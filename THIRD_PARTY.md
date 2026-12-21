@@ -31,7 +31,8 @@ code; `scripts/harvest_embedded.js` made files of them.
 that name (BSD-3-Clause), `quickjs.js` QuickJS-NG's `assert.js` (MIT),
 `graaljs.js` GraalJS's `assert.js` (UPL-1.0), `sm-*.js` Mozilla's shell helpers
 (MPL-2.0), and `tools/goquickjs-run/` go-quickjs's test262 runner (MIT). The
-wordmark's outlines are traced from Adwaita Sans (OFL-1.1).
+wordmark's outlines are traced from Adwaita Sans (OFL-1.1), and the site's font
+(`scripts/site/font.woff2`) is a subset of it; its license is in `scripts/site/font-OFL.txt`.
 
 **Not in this repository.** test262 (BSD-3-Clause, Ecma International),
 test262-harness (BSD-3-Clause), eshost (MIT) and the engines are downloaded by

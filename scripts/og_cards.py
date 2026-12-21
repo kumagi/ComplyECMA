@@ -20,25 +20,25 @@ CHROMES = ("google-chrome", "google-chrome-stable", "chromium", "chromium-browse
 
 CSS = """
 *{box-sizing:border-box;margin:0}
-body{width:1200px;background:#0e1015;font-family:"Noto Sans","Noto Sans CJK JP",system-ui,sans-serif;color:#f3f4f8}
-.card{position:relative;width:1200px;height:630px;overflow:hidden;background:#0e1015;padding:52px 64px}
+body{width:1200px;background:#0b0a1f;font-family:"Adwaita Sans","Noto Sans","Noto Sans CJK JP",system-ui,sans-serif;color:#f1f0ff}
+.card{position:relative;width:1200px;height:630px;overflow:hidden;background:#0b0a1f;padding:52px 64px}
 .logo{height:70px}
 .logo svg{position:static;display:block;height:70px}
-.tag{position:absolute;right:64px;top:62px;font-size:32px;line-height:1.3;color:#a3a9ba}
+.tag{position:absolute;right:64px;top:62px;font-size:32px;line-height:1.3;color:#aaa7d4}
 .name{font-weight:800;letter-spacing:-.03em;line-height:1.05;white-space:nowrap}
 .big{font-weight:900;letter-spacing:-.04em;line-height:.8;white-space:nowrap;font-size:236px}
-.big small{font-size:.56em;letter-spacing:-.02em;margin-left:.08em;color:#5fd08a}
+.big small{font-size:.56em;letter-spacing:-.02em;margin-left:.08em;color:#f7df1e}
 .row{position:absolute;left:64px;right:64px;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
-.side{font-size:34px;line-height:1.35;color:#a3a9ba;text-align:right;white-space:nowrap}
-.side b{display:block;color:#f3f4f8;font-size:54px;line-height:1.15;font-weight:800;letter-spacing:-.02em}
+.side{font-size:34px;line-height:1.35;color:#aaa7d4;text-align:right;white-space:nowrap}
+.side b{display:block;color:#f1f0ff;font-size:54px;line-height:1.15;font-weight:800;letter-spacing:-.02em}
 svg{position:absolute;left:0;bottom:0;display:block}
 h1{font-weight:800;letter-spacing:-.035em;line-height:1.1}
-p{color:#b9bece;font-size:34px;line-height:1.4}
-p b{color:#f3f4f8}
+p{color:#aaa7d4;font-size:34px;line-height:1.4}
+p b{color:#f1f0ff}
 .bars{position:absolute;left:64px;right:64px;bottom:0;display:flex;align-items:flex-end;gap:10px}
-.bars i{flex:1;border-radius:6px 6px 0 0;background:#5fd08a;min-height:4px}
+.bars i{flex:1;background:#f7df1e;min-height:4px}
 .board{position:absolute;left:64px;right:64px;top:248px;display:grid;grid-auto-flow:column;column-gap:56px}
-.board div{display:flex;justify-content:space-between;font-size:33px;line-height:1.25;border-bottom:1px solid #272b37;padding:7px 0}
+.board div{display:flex;justify-content:space-between;font-size:33px;line-height:1.25;border-bottom:1px solid #2b2956;padding:7px 0}
 .board b{font-weight:800}
 """
 
@@ -48,8 +48,8 @@ def esc(s):
 
 
 def _heat(v):
-    """0..1000 on the site's dark heat scale."""
-    a, b = (0x1F, 0x2B, 0x25), (0x86, 0xE2, 0xA6)
+    """0..1000 on the site's heat scale."""
+    a, b = (0x2A, 0x26, 0x54), (0xF7, 0xDF, 0x1E)
     return "#%02x%02x%02x" % tuple(round(x + (y - x) * v / 1000) for x, y in zip(a, b))
 
 
@@ -80,7 +80,7 @@ def _fit(text, size, width):
     return min(size, int(width / (0.60 * max(len(text), 1))))
 
 
-LOGO = f'<div class="logo">{logo.svg("#5fd08a")}</div>'
+LOGO = f'<div class="logo">{logo.svg("#f7df1e")}</div>'
 
 
 def score(name, tag, pct, side, svg):

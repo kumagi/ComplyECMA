@@ -1,4 +1,4 @@
-"""The ComplyECMA wordmark: the y of "Comply" is a green check mark.
+"""The ComplyECMA wordmark: the y of "Comply" is a check mark in JavaScript yellow.
 
 Outlines, so it looks the same on every machine. The letters are Adwaita Sans
 (Inter) at weight 760, SIL Open Font License 1.1; the y is drawn by hand.
@@ -12,7 +12,7 @@ CHECK = "M305.1 -51.6L320.8 -51.6L335.6 -16.2L375.6 -80.8L392.7 -80.8L333.9 14.0
 ICON_CHECK = "M10.1 23.2L19.0 23.2L25.6 39.0L44.2 9.0L53.9 9.0L25.4 55.0L15.7 55.0L20.3 47.6Z"
 
 
-def svg(check="var(--pass)"):
+def svg(check="var(--js)"):
     """Inline wordmark: letters take the text colour, size comes from CSS height."""
     return (f'<svg viewBox="{BOX}" role="img" aria-label="ComplyECMA"><path fill="currentColor" d="{LETTERS}"/>'
             f'<path fill="{check}" d="{CHECK}"/></svg>')
@@ -21,4 +21,4 @@ def svg(check="var(--pass)"):
 def favicon():
     return "data:image/svg+xml," + quote(
         "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' "
-        f"fill='#17803f'/><path fill='#fff' d='{ICON_CHECK}'/></svg>", safe="/:=' ")
+        f"fill='#0b0a1f'/><path fill='#f7df1e' d='{ICON_CHECK}'/></svg>", safe="/:=' ")

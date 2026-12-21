@@ -122,7 +122,7 @@ README.md explains the pipeline and how to measure; this file is what the code d
 - Smoke: `JSE=$PWD/work scripts/quickstart.sh <id> scripts` builds, measures and compares with
   `results/summary/`; `compare.py` does the last step for any run.
 - Report: `python3 scripts/gen_report.py` (reads `results/raw/` and rewrites `results/summary/`;
-  without raw results it reads the summary, with the same outcome) → `report/index.html` (+ `report/cat/*.html` per-aspect pages, `report/licenses/`).
+  without raw results it reads the summary, with the same outcome) → `report/index.html` (+ `report/cat/*.html` per-category pages, `report/licenses/`).
 - Report layout: `gen_report.py` = data, `report_site.py` = HTML, `scripts/site/*` =
   CSS/JS. `browse.js` `unpack()` must match `Site.pack()` / `build()` row order.
   Asset URLs carry `?v=<hash>` so cached data never meets newer HTML.
@@ -130,12 +130,21 @@ README.md explains the pipeline and how to measure; this file is what the code d
   (`Site.shards()`, `info()` in browse.js: same hash and `SHARDS` on both sides). Messages
   go through `clean_msg()` in gen_report: no host paths, no line numbers that count the
   harness. test262 sources come from `suite-src/test262`, filled by `collect.sh`.
-- Heat cells flip to `--on-heat` text at 65% in both themes (`report_site.py` `hi`);
-  each theme's `--heat1` is fitted so both inks tie there. Refit both if either changes.
+- The site shows two suites: test262 and "stress tests" (`scripts` + `enginetests`, `RAW` in
+  report_site.py). Everything before the site (measuring, `results/`) keeps the two names.
+- `scripts/categories.py` sorts the stress tests by path, description and source; run it with
+  a number to see a random sample. The order of its families is the order of the lights.
+- The field of lights: `Site._field()` writes `assets/field.js` (verdicts) and `paths.js` (test
+  names) in one order; `layout()` in common.js relies on it. Pages without a field don't load them.
+- Dark theme only; passing is JavaScript yellow (`--js`), the second engine of a comparison cyan.
+  Heat cells flip their ink at 45% (`heat` in report_site.py). `og_cards.py` repeats the colours.
+- `assets/font.woff2` is a Latin subset of Adwaita Sans; `font-OFL.txt` must stay beside it.
+  A character outside the subset falls back to the system font.
+- `MOVED` in report_site.py keeps old addresses alive as redirects; add to it when a page moves.
 - Engine pages show `homepage` (official site link) and `about` (a short description,
   written from the project's own site) from engines.yaml; give a new engine both.
   An engine without results yet is left out of the report.
-- Logo: `scripts/logo.py` holds the ComplyECMA wordmark (the y of Comply is a green
+- Logo: `scripts/logo.py` holds the ComplyECMA wordmark (the y of Comply is a yellow
   check) as SVG paths: `svg()` for the header, `favicon()` for the tab icon, and
   `og_cards.py` uses it for the cards. Glyphs are traced from Adwaita Sans (OFL).
 - Link previews: every `Site.shell()` call needs `desc=` and `card=`. `og_cards.py` draws

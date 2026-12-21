@@ -3,43 +3,56 @@
 gen_report.py aggregates results/raw into plain data and calls build().
 Styles and client code live as real files in scripts/site/.
 
-  index.html, cat/<aspect>.html     CSS, JS and test list inline
-  engine/, engine/<id>/, tests/, tests/<suite>/, engine/<id>/tests/<suite>/
-                                    thin pages sharing assets/
-  assets/browse-corpus.js           corpus rows (no test sources)
+  index.html                        the field: every test as one light
+  cat/<category>.html               the stress tests of one category
+  engine/, engine/<id>/, engine/<id>/tests/<suite>/
+  tests/, tests/<suite>/, tests/excluded/, method/
+  assets/field.js                   verdicts of all engines, packed, in field order
+  assets/paths.js                   the test behind each light, same order
+  assets/browse-corpus.js           stress test rows (no sources)
   assets/browse-div.js              test262 rows
-  assets/{browse,common}.js, assets/site.css
+  assets/{browse,common,index}.js, assets/site.css, assets/font.woff2
   assets/t/<n>.js                   source and error messages of a few tests,
                                     loaded when a test is opened
   og/<page>.png                     link-preview image of every page (og_cards.py)
+
+The site knows two suites, test262 and "stress" (everything else). The latter
+is measured as two, scripts and enginetests; RAW maps between them.
 """
+import base64
 import datetime
 import hashlib
 import html
 import json
 import os
 import re
+import shutil
 from collections import Counter
 
 import logo
 import og_cards as og
+from categories import CATEGORIES, FAMILIES
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "site")
 
 URL = "https://comply-ecma.kumagi.com/"     # link previews need absolute URLs
-SUITES = ["test262", "scripts", "enginetests"]
-SUITE_TITLE = {"test262": "test262", "scripts": "scripts",
-               "enginetests": "enginetests"}
+SUITES = ["test262", "stress"]
+RAW = {"test262": ["test262"], "stress": ["scripts", "enginetests"]}
+SUITE_NAME = {"test262": "test262", "stress": "stress tests"}
 SUITE_DESC = {
     "test262": "The official ECMAScript conformance suite, maintained by TC39.",
-    "scripts": "Adversarial and regression scripts from Ekuma's own "
-               "testdata. Ekuma is developed against these, so its score "
-               "here is expected to be near perfect.",
-    "enginetests": "Regression tests collected from the engines' own "
-                   "repositories: SpiderMonkey, V8, JerryScript, Duktape, "
-                   "go-quickjs, Lumen, GraalJS, Nova, QuickJS-NG, Rhino and V7.",
+    "stress": "Regression and torture tests that engine projects wrote for themselves, sorted by what they test.",
 }
+# project that wrote a stress test -> engines measured here that come from it
+PROJECT = {"ekuma": "ekuma", "v8": "node", "spidermonkey": "spidermonkey", "spidermonkey-jit": "spidermonkey",
+           "jerryscript": "jerryscript", "duktape": "duktape", "goquickjs": "goquickjs", "lumen": "lumen",
+           "graaljs": "graaljs", "nova": "nova", "quickjs": "quickjs", "rhino": "rhino", "v7": "v7"}
+SPECIMEN = "scripts:direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js"
+# pages that have moved: old address -> new one
+MOVED = {"cat/intl-time.html": "cat/dates.html", "cat/metaprog.html": "cat/proxies.html", "cat/memory.html": "cat/crash.html",
+         "cat/builtins.html": "cat/", "cat/semantics.html": "cat/control.html", "cat/misc.html": "cat/",
+         "tests/scripts/index.html": "tests/stress/", "tests/enginetests/index.html": "tests/stress/"}
 # test262 top-level areas in display order
 AREAS = ["language", "built-ins", "intl402", "staging", "annexB", "harness"]
 FAILCH = "AETXC"
@@ -47,8 +60,6 @@ FEW = 20        # below this many verdicts a cell shows a fraction, not a colour
 BIN = 150       # target tests per spectrum bin
 SHARDS = 4096   # files in assets/t/; browse.js has the same number
 
-THEME_INIT = ('<script>try{var t=localStorage.getItem("ce-theme");'
-              'if(t)document.documentElement.dataset.theme=t}catch(e){}</script>')
 ICON = f'<link rel="icon" href="{logo.favicon()}">'
 
 
@@ -118,7 +129,7 @@ def heat(p, t, href="", tip="", digits=0):
     if t < FEW:
         return f'<{tag} class="few"{attr} data-tip="{tip}">{p}/{t}</{tag}>'
     v = round(p / t * 100)
-    hi = " hi" if v >= 65 else ""   # text colour flips here in both themes (site.css)
+    hi = " hi" if v >= 45 else ""   # text colour flips here (site.css)
     return (f'<{tag} class="h{hi}"{attr} style="--v:{v}" data-tip="{tip}">'
             f'{pct(p, t, digits)}</{tag}>')
 
@@ -131,6 +142,20 @@ def area_key(path):
     return "/".join(parts[:3 if deep else 2]) or "?"
 
 
+def shown(r):
+    """Path of a test as the site shows it: stress tests start with their project."""
+    return "ekuma/" + r["p"] if r.get("suite") == "scripts" else r["p"]
+
+
+def np36(n):
+    s = ""
+    while True:
+        n, d = divmod(n, 36)
+        s = "0123456789abcdefghijklmnopqrstuvwxyz"[d] + s
+        if not n:
+            return s
+
+
 def median(xs):
     xs = sorted(xs)
     n = len(xs)
@@ -139,20 +164,18 @@ def median(xs):
 
 class Site:
     def __init__(self, out, engines, deferred, data, corpus, t262, code, rev,
-                 categories, cat_slug, sources, excluded):
+                 sources, excluded):
         self.out, self.engines, self.deferred = out, engines, deferred
         self.data, self.corpus, self.t262 = data, corpus, t262
         self.code, self.rev, self.sources = code, rev, sources
         self.excluded = excluded
-        self.cats = [(c, n, d) for c, n, d in categories
-                     if any(r["cat"] == c for r in corpus)]
-        self.cat_slug = cat_slug
-        self.all_cats = {c: [n, cat_slug[c]] for c, n, _d in categories}
+        self.cats = [c for c in CATEGORIES if any(r["cat"] == c[0] for r in corpus)]
+        self.no = {c: f"{k + 1:02}" for k, (c, *_x) in enumerate(self.cats)}
+        self.all_cats = {c: [n, c] for c, n, _d in CATEGORIES}
         self.ids = [e["id"] for e in engines]
         self.now = datetime.datetime.now()
-        self.n_suite = {"test262": len(t262)}
-        for s in SUITES[1:]:
-            self.n_suite[s] = sum(1 for r in corpus if r["suite"] == s)
+        self.n_suite = {"test262": len(t262), "stress": len(corpus)}
+        self.n_all = len(t262) + len(corpus)
 
         self.name, self.sub = {}, {}
         for e in engines:
@@ -163,46 +186,47 @@ class Site:
 
         self.score = {i: {s: self._score(i, s) for s in SUITES} for i in self.ids}
         # tests whose verdict depends on a $262 hook the engine's shell lacks
-        self.unm = {i: {s: sum(x[0] == "unmeasurable" for x in self.data[i].get(s, {}).values())
+        self.unm = {i: {s: sum(x[0] == "unmeasurable" for x in self.results(i, s))
                         for s in SUITES} for i in self.ids}
         self.ran = {i: {s: self.score[i][s][1] + self.unm[i][s] for s in SUITES} for i in self.ids}
         self.n_excl = sum(len(v) for v in excluded.values())
-        self.css, self.common = read("site.css"), read("common.js")
-        self.browse = read("browse.js")
         self.cards = {}
         self._areas()
         self._spectrum()
-        self._aspects()
+        self._categories()
+        self._field()
 
     # ------------------------------------------------------ aggregation --
 
+    def results(self, eid, suite):
+        for r in RAW[suite]:
+            yield from self.data[eid].get(r, {}).values()
+
     def _score(self, eid, suite):
-        v = [x[0] for x in self.data[eid].get(suite, {}).values()]
+        v = [x[0] for x in self.results(eid, suite)]
         p = v.count("pass")
         return p, p + v.count("fail")
 
     def _areas(self):
-        """{area: {eid: [pass, total]}} per suite, plus test262 top areas."""
+        """{area: {eid: [pass, total]}} per suite, plus test262 top areas. The
+        areas of the stress tests are the projects they come from."""
         self.top = {i: {a: [0, 0] for a in AREAS} for i in self.ids}
         self.area = {s: {} for s in SUITES}
         self.area_n = {s: Counter() for s in SUITES}
-        for r in self.t262:
-            self.area_n["test262"][area_key(r["p"])] += 1
-        for r in self.corpus:
-            self.area_n[r["suite"]][r["p"].split("/")[0]] += 1
-        for i in self.ids:
-            for s in SUITES:
-                for p, (st, *_x) in self.data[i].get(s, {}).items():
-                    if st not in ("pass", "fail"):
+        for suite, rows in (("test262", self.t262), ("stress", self.corpus)):
+            for r in rows:
+                k = area_key(r["p"]) if suite == "test262" else r["src"]
+                self.area_n[suite][k] += 1
+                per = self.area[suite].setdefault(k, {})
+                for i, ch in zip(self.ids, r["e"]):
+                    if ch != "P" and ch not in FAILCH:
                         continue
-                    k = area_key(p) if s == "test262" else p.split("/")[0]
-                    c = self.area[s].setdefault(k, {}).setdefault(i, [0, 0])
-                    c[0] += st == "pass"
-                    c[1] += 1
-                    if s == "test262":
-                        t = self.top[i].setdefault(p.split("/")[1], [0, 0])
-                        t[0] += st == "pass"
-                        t[1] += 1
+                    cells = [per.setdefault(i, [0, 0])]
+                    if suite == "test262":
+                        cells.append(self.top[i].setdefault(r["p"].split("/")[1], [0, 0]))
+                    for c in cells:
+                        c[0] += ch == "P"
+                        c[1] += 1
 
     def _spectrum(self):
         """Cut test262, in path order, into ~equal bins that never straddle a
@@ -234,19 +258,52 @@ class Site:
         self.spec = {"groups": groups, "labels": labels, "n": sizes,
                      "rate": rate, "median": med}
 
-    def _aspects(self):
-        """aspect x engine [pass, total], over shared scripts and everything."""
-        self.asp = {m: {c: {i: [0, 0] for i in self.ids} for c, *_ in self.cats}
-                    for m in ("scripts", "all")}
-        self.cat_n = {m: Counter() for m in ("scripts", "all")}
+    def _categories(self):
+        """category x engine [pass, total]."""
+        self.cat = {c: {i: [0, 0] for i in self.ids} for c, *_ in self.cats}
+        self.cat_n = Counter(r["cat"] for r in self.corpus)
         for r in self.corpus:
-            for m in (("scripts", "all") if r["suite"] == "scripts" else ("all",)):
-                self.cat_n[m][r["cat"]] += 1
-                for i, ch in zip(self.ids, r["e"]):
-                    if ch == "P" or ch in FAILCH:
-                        c = self.asp[m][r["cat"]][i]
-                        c[0] += ch == "P"
-                        c[1] += 1
+            for i, ch in zip(self.ids, r["e"]):
+                if ch == "P" or ch in FAILCH:
+                    c = self.cat[r["cat"]][i]
+                    c[0] += ch == "P"
+                    c[1] += 1
+
+    def _field(self):
+        """Every test in the order of the lights, in groups. common.js draws it."""
+        big = {a for a, n in Counter("/".join(r["p"].split("/")[1:3]) for r in self.t262).items() if n >= 1300}
+        by = {}
+        for r in self.t262:
+            top, sub = r["p"].split("/")[1:3]
+            deep = top in ("language", "built-ins")
+            k = f"{top}/{sub}" if deep and f"{top}/{sub}" in big else f"{top}/other" if deep else top
+            by.setdefault(k, []).append(("test262", r))
+        order = {a: n for n, a in enumerate(AREAS)}
+        groups = [[k, k, "test262", by[k], ""] for k in
+                  sorted(by, key=lambda k: (order.get(k.split("/")[0], 9), k.endswith("/other"), k))]
+        for c, name, _d in self.cats:
+            groups.append([self.no[c], name, "stress", [("stress", r) for r in sorted(
+                (r for r in self.corpus if r["cat"] == c), key=lambda r: (r["src"], r["p"]))], c])
+        flat = [r for g in groups for _s, r in g[3]]
+        packed = {}
+        for j, i in enumerate(self.ids):        # two bits a test: 0 fail, 1 pass, 2 no verdict
+            b = bytearray((len(flat) + 3) // 4)
+            for k, r in enumerate(flat):
+                ch = r["e"][j]
+                b[k >> 2] |= (1 if ch == "P" else 0 if ch in FAILCH else 2) << (k % 4 * 2)
+            packed[i] = base64.b64encode(b).decode()
+        self.field = {"groups": [[a, n, s, len(rows), c] for a, n, s, rows, c in groups],
+                      "ids": self.ids, "names": [self.name[i] for i in self.ids], "v": packed}
+        # front coding: length of the prefix shared with the path before, in base 36, then the rest
+        paths, last = [], ""
+        for r in flat:
+            p = shown(r)
+            k = 0
+            while k < min(len(p), len(last)) and p[k] == last[k]:
+                k += 1
+            paths.append(np36(k) + " " + p[k:])
+            last = p
+        self.paths = paths
 
     # ------------------------------------------------------- page shell --
 
@@ -274,7 +331,7 @@ class Site:
         if suite == "test262":
             return og.strips([self.spec["rate"][i]], self.spec["groups"], 128)
         j = self.ids.index(i)
-        rows = [r["e"][j] for r in sorted((r for r in self.corpus if r["suite"] == suite), key=lambda r: r["p"])]
+        rows = [r["e"][j] for r in sorted(self.corpus, key=lambda r: (self.no[r["cat"]], r["p"]))]
         n, rate = 120, []
         for b in range(n):
             part = rows[len(rows) * b // n:len(rows) * (b + 1) // n]
@@ -283,32 +340,25 @@ class Site:
             rate.append(p * 1000 // t if t else 0)
         return og.strips([rate], [["", 0, n]], 128)
 
-    def shell(self, rel, title, body, here="", scripts="", inline=False, *, desc, card, og_title=""):
+    def shell(self, rel, title, body, here="", scripts="", *, desc, card, og_title=""):
         base = "../" * rel.count("/")
-        css = (f"<style>{self.css}</style>" if inline else
-               f'<link rel="stylesheet" href="{base}assets/site.css?v={self.v}">')
-        common = (f"<script>{self.common}</script>" if inline else
-                  f'<script src="{base}assets/common.js?v={self.v}"></script>')
         nav = "".join(
             f'<a href="{base}{h}"{" aria-current=page" if here == k else ""}>{t}</a>'
-            for k, h, t in (("index", "index.html", "Overview"),
-                            ("engine", "engine/", "Engines"),
-                            ("tests", "tests/", "Tests"),
-                            ("cat", "cat/", "Aspects")))
+            for k, h, t in (("engine", "engine/", "Engines"), ("cat", "cat/", "Categories"),
+                            ("tests", "tests/", "Tests"), ("method", "method/", "Method")))
         doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0a1f">
 <title>{esc(title)}</title>{ICON}
 {self.meta(rel, og_title or title.split(" | ")[0], desc, card)}
-{THEME_INIT}
-{css}</head><body>
+<link rel="preload" href="{base}assets/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{base}assets/site.css?v={self.v}"></head><body>
 <div class="top"><div class="wrap"><a class="brand" href="{base}index.html">{logo.svg()}</a>
-<nav aria-label="Site">{nav}</nav>
-<button class="theme" type="button" aria-label="Switch between light and dark" title="Light / dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
-</div></div>
+<nav aria-label="Site">{nav}</nav></div></div>
 <main class="wrap">{body}</main>
 <footer class="wrap"><div class="foot">{self.footer(base)}</div></footer>
-{common}
+<script src="{base}assets/common.js?v={self.v}"></script>
 {scripts}
 </body></html>"""
         path = os.path.join(self.out, rel)
@@ -342,21 +392,61 @@ class Site:
             if s not in sidx:
                 sidx[s] = len(srcs)
                 srcs.append(s)
-            row = [SUITES.index(r["suite"]), r["p"], sidx[s], cidx[r["cat"]],
+            row = [RAW["stress"].index(r["suite"]), r["p"], sidx[s], cidx[r["cat"]],
                    clean_desc(r["d"], r["p"]), clean_desc(r["h"], r["p"]), r["e"]]
             out.append(row)
-        return {"suites": SUITES, "srcs": srcs, "cats": cats, "rows": out}
+        return {"suites": RAW["stress"], "srcs": srcs, "cats": cats, "rows": out}
 
     # ----------------------------------------------------------- pieces --
 
+    @staticmethod
+    def dots(text, cls="", tag="span", at=""):
+        """Text that common.js redraws as a dot matrix; without it, plain text."""
+        return f'<{tag} class="{f"dots {cls}".strip()}"{f" id={at}" if at else ""}>{esc(text)}</{tag}>'
+
+    def field_box(self, base, sel="", hint=True):
+        """The field of lights. sel: engine shown, or none for how many engines pass each test."""
+        attr = f' data-sel="{sel}"' if sel else ""
+        h = '<p class="pick" aria-live="polite">Select a light to see its test.</p>' if hint else ""
+        label = f"{self.name[sel]}: which of {self.n_all:,} tests pass" if sel else "How many engines pass each test"
+        return (f'<div class="field"{attr} data-base="{base}"><div class="lab"></div>'
+                f'<canvas role="img" aria-label="{esc(label)}"></canvas><i class="at" hidden></i><div class="lab b2"></div>'
+                f'<div class="key"></div>{h}</div>')
+
+    def field_js(self, base):
+        return (f'<script src="{base}assets/field.js?v={self.v}"></script>'
+                f'<script>CE.field(document.querySelector(".field"),"{self.v}")</script>')
+
+    def compare(self, me=""):
+        opt = "".join(f'<option value="{i}">{esc(self.name[i])}</option>' for i in self.ids if i != me)
+        return f'<label class="cmp">Compare with<select><option value="">nobody</option>{opt}</select></label>'
+
+    def meters(self, base, me=""):
+        """Category x engine, every cell a level meter that opens the tests behind it."""
+        head = "".join(f'<th data-i="{i}"><a href="{base}engine/{i}/">{esc(self.name[i])}</a></th>' for i in self.ids)
+        rows = ""
+        for fam, cs in FAMILIES:
+            cs = [c for c in cs if c in self.cats]
+            for k, (c, n, _d) in enumerate(cs):
+                cells = "".join(
+                    f'<td data-i="{i}">' + self.meter(*self.cat[c][i], f"{base}cat/{c}.html?e={i}&r=fail&sort=myfails",
+                                                      f"{self.name[i]}, {n}") + "</td>" for i in self.ids)
+                rows += (f'<tr{" class=fam" if not k else ""}><td class="fm">{esc(fam) if not k else ""}</td>'
+                         f'<td class="no">{self.no[c]}</td><th scope="row"><a href="{base}cat/{c}.html">{esc(n)}</a></th>'
+                         f'<td class="n">{self.cat_n[c]:,}</td>{cells}</tr>')
+        return (f'<div class="scroll"><table class="eq"><thead><tr><th colspan="4"></th>{head}</tr></thead>'
+                f'<tbody>{rows}</tbody></table></div>')
+
+    @staticmethod
+    def meter(p, t, href, what):
+        if not t:
+            return '<span class="none">·</span>'
+        tip = f"{what}: {pct(p, t)}, {p:,} of {t:,} pass"
+        return (f'<a class="m" href="{esc(href)}" data-tip="{esc(tip)}" style="--v:{p / t * 100:.1f}%">'
+                f'<span class="vh">{pct(p, t)}</span></a>')
+
     def elink(self, i, base):
         return f'<a href="{base}engine/{i}/">{esc(self.name[i])}</a>'
-
-    def axis(self):
-        w = {"language": 60, "built-ins": 60, "intl402": 48, "staging": 48}
-        return '<div class="axis-l" aria-hidden="true">' + "".join(
-            f'<span data-w="{w.get(a, 46)}">{esc(a)}</span>'
-            for a, *_ in self.spec["groups"]) + "</div>"
 
     def bar(self, label, p, t, href="", tick=None, note="", me=False, mono=False):
         tag, at = ("a", f' href="{esc(href)}"') if href else ("div", "")
@@ -377,25 +467,17 @@ class Site:
         head = "".join(f'<th class="r">{esc(a)}</th>' for a in AREAS)
         rows = []
         for i in self.ids:
-            td = [f'<td class="r"><b>{pct(*self.score[i]["test262"])}</b>'
-                  f'<small>{self.score[i]["test262"][0]:,}</small></td>']
-            td += [f'<td class="r">{pct(*self.top[i][a])}</td>' for a in AREAS]
-            for s in SUITES[1:]:
-                p, t = self.score[i][s]
-                if not t:
-                    td.append('<td class="r muted">not run</td>')
-                    continue
-                r, u = self.ran[i][s], self.unm[i][s]
-                part = (f"{r:,} of {self.n_suite[s]:,} run" if r < self.n_suite[s] * .999
-                        else f"{u:,} not measurable" if u else f"{p:,}")
-                shown = f"{p} / {t}" if t < FEW else pct(p, t)
-                td.append(f'<td class="r"><a href="{base}engine/{i}/tests/{s}/">'
-                          f'{shown}</a><small>{part}</small></td>')
+            p, t = self.score[i]["test262"]
+            td = [f'<td class="r"><a href="{base}engine/{i}/tests/test262/"><b>{pct(p, t)}</b></a><small>{p:,}</small></td>']
+            td += [f'<td class="r dim">{pct(*self.top[i][a])}</td>' for a in AREAS]
+            p, t = self.score[i]["stress"]
+            u = self.unm[i]["stress"]
+            td.append(f'<td class="r"><a href="{base}engine/{i}/tests/stress/"><b>{pct(p, t)}</b></a>'
+                      f'<small>{f"{u:,} not measurable" if u else f"{p:,}"}</small></td>')
             rows.append(f'<tr><th scope="row">{self.elink(i, base)}'
                         f'<small>{esc(self.sub[i])}</small></th>{"".join(td)}</tr>')
         return (f'<div class="scroll"><table class="data"><thead><tr><th>Engine</th>'
-                f'<th class="r">test262</th>{head}<th class="r">scripts</th>'
-                f'<th class="r">enginetests</th></tr></thead>'
+                f'<th class="r">test262</th>{head}<th class="r">stress tests</th></tr></thead>'
                 f'<tbody>{"".join(rows)}</tbody></table></div>')
 
     def area_table(self, suite, base, limit=30):
@@ -406,7 +488,7 @@ class Site:
 
         def row(a, n):
             # trailing slash: 'Array' must not also match 'ArrayBuffer'
-            q = (f"q=test/{a}/" if suite == "test262" else f"q={a}/")
+            q = f"q=test/{a}/" if suite == "test262" else f"src={a}"
             tds = "".join(
                 "<td>" + heat(*self.area[suite][a].get(i, (0, 0)),
                               href=f"{base}engine/{i}/tests/{suite}/?{q}&r=fail&sort=myfails",
@@ -417,7 +499,7 @@ class Site:
                     f'</a></th><td class="num muted"><span>{n:,}</span></td>{tds}</tr>')
         ar = [(a, n) for a, n in self.area_n[suite].most_common() if a in self.area[suite]]
         tbl = ('<div class="scroll"><table class="heat areas"><thead><tr>'
-               f'<th>Area</th><th>Tests</th>{head}</tr></thead><tbody>%s</tbody></table></div>')
+               f'<th>{"Area" if suite == "test262" else "Project"}</th><th>Tests</th>{head}</tr></thead><tbody>%s</tbody></table></div>')
         h = tbl % "".join(row(a, n) for a, n in ar[:limit])
         if len(ar) > limit:
             h += (f'<details style="margin-top:14px"><summary>Show the other '
@@ -430,38 +512,14 @@ class Site:
 
     # ------------------------------------------------------------ index --
 
-    def matrix(self, mode):
-        ids = [i for i in self.ids if mode == "all" or self.score[i]["scripts"][1]]
-        head = "".join(
-            f'<th title="{esc(d)}"><a href="cat/{self.cat_slug[c]}.html">{esc(n)}</a>'
-            f'<small>{self.cat_n[mode][c]:,} tests</small></th>'
-            for c, n, d in self.cats)
-        extra = "&src=ekuma" if mode == "scripts" else ""
-        rows = []
-        for i in ids:
-            tp = sum(self.asp[mode][c][i][0] for c, *_ in self.cats)
-            tt = sum(self.asp[mode][c][i][1] for c, *_ in self.cats)
-            cells = "".join("<td>" + heat(
-                *self.asp[mode][c][i],
-                href=f"cat/{self.cat_slug[c]}.html?e={i}{extra}",
-                tip="{}, {}: {:,} of {:,} pass".format(
-                    self.name[i], n, *self.asp[mode][c][i])) + "</td>"
-                for c, n, _d in self.cats)
-            rows.append(f'<tr><th scope="row">{self.elink(i, "")}</th>'
-                        f'<td class="sum">{heat(tp, tt)}</td>{cells}</tr>')
-        return (f'<div data-mx="{mode}"{" hidden" if mode == "all" else ""}>'
-                f'<div class="scroll"><table class="heat mx"><thead><tr><th>Engine</th>'
-                f'<th>Overall<small>{sum(self.cat_n[mode].values()):,} tests</small></th>'
-                f'{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>')
-
     def curated(self):
         """Short lists of corpus tests worth opening first. Only shared
         scripts count, and only engines that ran all of them."""
         use = [j for j, i in enumerate(self.ids)
-               if self.ran[i]["scripts"] >= self.n_suite["scripts"] * .99]
+               if self.ran[i]["stress"] >= self.n_suite["stress"] * .97]
         rows = []
         for r in self.corpus:
-            if r["suite"] != "scripts":
+            if r["suite"] != "scripts" or r["k"] == SPECIMEN:
                 continue
             v = [r["e"][j] for j in use]
             p, f = v.count("P"), sum(c in FAILCH for c in v)
@@ -488,25 +546,21 @@ class Site:
             "hang": pick(lambda x: x[2], lambda x: (-x[2], size(x))),
         }
 
-    def index(self):
-        spec, n = self.spec, len(self.ids)
-        rows = []
-        for k, i in enumerate(self.ids):
-            p, t = self.score[i]["test262"]
-            sc = {"all": [p / t, pct(p, t), f"{p:,} of {t:,} pass"]}
-            for a in AREAS[:4]:
-                q, u = self.top[i][a]
-                sc[a] = [q / u if u else 0, pct(q, u), f"{a}: {q:,} of {u:,} pass"]
-            rows.append(
-                f'<li class="row" data-s="{esc(jdump(sc))}"><span class="rk num">{k + 1}</span>'
-                f'<span class="nm">{self.elink(i, "")}<small>{esc(self.sub[i])}</small></span>'
-                f'<span class="pc num" data-tip="{p:,} of {t:,} pass">{pct(p, t)}</span>'
-                f'<canvas class="spec" data-e="{i}" data-name="{esc(self.name[i])}" role="img" '
-                f'aria-label="{esc(self.name[i])}: {pct(p, t)} of test262, by section"></canvas></li>')
-        sorts = "".join(
-            f'<button type="button" data-sort="{k}" aria-pressed="{str(k == "all").lower()}">{l}</button>'
-            for k, l in [("all", "Overall")] + [(a, a) for a in AREAS[:4]])
+    def specimen(self):
+        """One short test in full, with who passes."""
+        r = next((r for r in self.corpus if r["k"] == SPECIMEN), None)
+        if not r:
+            return ""
+        n = r["e"].count("P")
+        who = "".join(f'<li class="{"P" if ch == "P" else "F"}">{self.elink(i, "")}</li>' for i, ch in zip(self.ids, r["e"]))
+        code = (self.code.get(SPECIMEN) or "").strip()
+        return f"""
+<section id="specimen"><h2>What is <code>g</code>?</h2><div class="spec"><pre class="src" data-hl>{esc(code)}</pre>
+<div><p>A function declared inside <code>eval</code>, inside a catch block, is still visible after it.
+<b>{n} of {len(self.ids)} engines</b> agree. <a href="tests/stress/?q={esc(shown(r))}">Open this test</a></p><ul class="who">{who}</ul></div></div></section>"""
 
+    def index(self):
+        n = len(self.ids)
         cur = self.curated()
         picked, lists = [], {}
         for key, rs in cur.items():
@@ -517,137 +571,133 @@ class Site:
             for k, l in (("split", "Engines split evenly"),
                          ("hard", "Almost nobody passes"),
                          ("hang", "Something hangs")) if lists[k])
-
-        unrun = [self.name[i] for i in self.ids if not self.score[i]["scripts"][1]]
-        short = [i for i in self.ids if 0 < self.ran[i]["scripts"] < self.n_suite["scripts"] * .99]
-        gaps = ""
-        if unrun:
-            gaps += f" {', '.join(unrun)} has no scripts run yet."
-        for i in short:
-            gaps += f" {self.name[i]} has run only {self.ran[i]['scripts']} of them."
-
-        cats = "".join(
-            f'<a href="cat/{self.cat_slug[c]}.html"><b>{esc(nm)}</b>'
-            f'<span class="num">{self.cat_n["all"][c]:,}</span><small>{esc(d)}</small></a>'
-            for c, nm, d in self.cats)
-        srcs = "".join(
-            f'<tr><td>{esc(s)}</td><td><a href="licenses/{esc(lf)}">{esc(l)}</a></td>'
-            f'<td><code>{esc(rv[:12])}</code></td><td class="r">{k:,}</td></tr>'
-            for s, l, rv, k, lf in self.sources)
-        defer = "".join(f'<tr><td><b>{esc(e["name"])}</b></td><td class="muted">'
-                        f'{esc(e.get("note", ""))}</td></tr>' for e in self.deferred)
+        first = "hermes" if "hermes" in self.ids else self.ids[n // 2]
+        rack = "".join(
+            f'<button type="button" data-i="{i}" data-sub="{esc(self.sub[i])}" data-t="{pct(*self.score[i]["test262"])}" '
+            f'data-s="{pct(*self.score[i]["stress"])}" aria-pressed="false"><canvas aria-hidden="true"></canvas>'
+            f'<b>{esc(self.name[i])}</b><span>{pct(*self.score[i]["test262"])}</span></button>' for i in self.ids)
         body = f"""
-<header class="hero"><h1>How much of ECMAScript does each engine get right?</h1>
-<p class="lede"><b>{n} JavaScript engines</b>, from V8 to tiny embedded interpreters, run against
-<b>{self.n_suite['test262']:,} test262 conformance tests</b> and
-<b>{len(self.corpus):,} pathological scripts</b> written to break them.</p></header>
-
-<section id="test262" style="border:0;padding-top:0"><div class="shead"><div><h2>test262, section by section</h2>
-<p>Each strip is the whole suite in path order, about {BIN} tests per line. Solid colour means passing; a
-faded band is a part of the language the engine is missing. Strips line up, so you can read straight down.</p></div>
-<div class="seg" role="group" aria-label="Rank engines by">{sorts}</div></div>
-<div class="board board-wrap" id="board"><div class="axis">{self.axis()}</div>
-<ol>{''.join(rows)}</ol></div>
-{self.SCALE % '<span>Hover a strip to see which section it is.</span>'}</section>
-
-<section id="pathological"><div class="shead"><div><h2>Pathological JavaScript, by what it stresses</h2>
-<p>Pass rate per aspect. Select a cell to see the tests behind it. Cells with fewer than {FEW} results
-show a plain count, since a percentage would mean little.</p></div>
-<div class="seg" role="group" aria-label="Tests to compare">
-<button type="button" data-matrix="scripts" aria-pressed="true">{self.n_suite['scripts']:,} scripts</button>
-<button type="button" data-matrix="all" aria-pressed="false">All {len(self.corpus):,} tests</button></div></div>
-{self.matrix('scripts')}{self.matrix('all')}
-{self.SCALE % ''}
-<p class="note" data-mx="scripts">These scripts come from Ekuma's own repository, which is why Ekuma passes them all.{esc(gaps)}</p>
-<p class="note" data-mx="all" hidden>Adds regression tests from eight engine projects. An engine tends to do best on the ones from its own project.</p>
-</section>
-
+<header class="hero big"><h1>{self.n_all:,} ways to get JavaScript wrong.</h1>
+<p class="lede">Every light below is one test. It turns yellow when the engine gets it right, and stays dark when it does not.</p></header>
+<div class="read" id="read"><div><a class="dots js" id="r-name" href="engine/{first}/">{esc(self.name[first])}</a><small id="r-sub">{esc(self.sub[first])}</small></div>
+<div>{self.dots(pct(*self.score[first]["test262"]), at="r-t")}<small>of test262</small></div>
+<div>{self.dots(pct(*self.score[first]["stress"]), at="r-s")}<small>of stress tests</small></div>{self.compare()}</div>
+{self.field_box("", first)}
+<section id="engines"><h2>Choose an engine</h2><p class="sub">{n} engines, best test262 score first. <a href="engine/">All scores and versions</a></p>
+<div class="rack">{rack}</div></section>
+<section id="categories"><h2>{len(self.cats)} ways to stress an engine</h2><p class="sub">{len(self.corpus):,} tests beyond test262, sorted by what they attack.
+The numbers match the lower band of lights. Select a meter to see what that engine fails.</p>{self.meters("", first)}</section>
+{self.specimen()}
 <section id="notable"><div class="shead"><div><h2>Tests worth opening</h2>
-<p>Select a test to read its source and see who passes.</p></div>
+<p class="sub">Select a test to read its source and see who passes.</p></div>
 <div class="seg" role="group" aria-label="Choose a list">{tabs}</div></div>
 <div id="list"></div>
-<p style="margin-top:18px"><a href="tests/">Search and filter all {self.n_suite['test262'] + len(self.corpus):,} tests</a></p></section>
+<p style="margin-top:22px"><a href="tests/">Search and filter all {self.n_all:,} tests</a></p></section>"""
+        self.shell("index.html", "ComplyECMA: how much of ECMAScript each engine gets right", body, "index", scripts=(
+                       f"<script>window.PAGE={jdump(self.page_cfg('', rows=self.pack(picked), lists=lists))}</script>"
+                       f'<script src="assets/browse.js?v={self.v}"></script>{self.field_js("")}'
+                       f'<script src="assets/index.js?v={self.v}"></script>'),
+                   og_title=f"{self.n_all:,} ways to get JavaScript wrong",
+                   desc=f"{n} JavaScript engines, from V8 to tiny embedded interpreters, on {self.n_suite['test262']:,} "
+                        f"test262 conformance tests and {len(self.corpus):,} stress tests.",
+                   card=og.title(f"{self.n_all:,} ways to get JavaScript wrong", "", self.og_wall(330), 60))
 
-<section id="aspects"><div class="shead"><div><h2>Read the tests by aspect</h2>
-<p>Every pathological test with its full source.</p></div></div><div class="links">{cats}</div></section>
-
-<section id="scores"><div class="shead"><div><h2>All scores</h2>
-<p>Share of tests passed, and how much of each suite has been run.</p></div></div>{self.scores_table('')}</section>
-
-<section id="method"><div class="two"><div><h2>How it was measured</h2>
-<p style="margin-top:14px"><b>Only the language counts.</b> {self.n_excl:,} collected tests are left out because they check something
-ECMAScript does not define, such as shell functions, WebAssembly or the wording of error messages.
-<a href="tests/excluded/">See each one and why</a>.</p>
-<p style="margin-top:12px"><b>The same harness for everyone.</b> Regression tests expect the shell of the engine they were written for. Here they load
-their project's own helper files plus one shared replacement for shell functions, written in ES5 so that older engines can load it too.</p>
-<p style="margin-top:12px">Most engines run through test262-harness and eshost. Ekuma uses its own runner with the expected-failure list
-emptied, so its failures are reported raw.</p>
-<p style="margin-top:12px">test262 files run twice, in sloppy and strict mode, and pass only if both runs pass. Regression tests run once,
-in the mode their project runs them in.</p>
-<p style="margin-top:12px"><b>Not measurable is not a failure.</b> Some tests need a hook such as <code>$262.createRealm</code>, which not every
-engine's shell offers. Those results are shown as not measurable and do not count towards the score.</p></div>
-<div><h2>Not measured</h2><table class="data" style="margin-top:8px"><tbody>{defer}</tbody></table></div></div></section>
-
-<section id="sources"><div class="shead"><div><h2>Sources and licenses</h2>
-<p>Each test file keeps its upstream copyright and license header.</p></div></div>
-<div class="scroll"><table class="data"><thead><tr><th>Upstream suite</th><th>License</th><th>Revision</th>
-<th class="r">Tests</th></tr></thead><tbody>{srcs}</tbody></table></div></section>"""
-        cfg = self.page_cfg("", rows=self.pack(picked), lists=lists)
-        self.shell("index.html", "ComplyECMA: how much of ECMAScript each engine gets right",
-                   body, "index", inline=True, scripts=(
-                       f"<script>window.SPECTRUM={jdump(spec)};window.PAGE={jdump(cfg)}</script>"
-                       f"<script>{self.browse}</script><script>{read('index.js')}</script>"),
-                   og_title="How much of ECMAScript does each engine get right?",
-                   desc=f"{len(self.ids)} JavaScript engines, from V8 to tiny embedded interpreters, run against {self.n_suite['test262']:,} "
-                        f"test262 conformance tests and {len(self.corpus):,} pathological scripts.",
-                   card=og.title("How much of ECMAScript does each engine get right?", "", self.og_wall(262), 74))
-
-    # ------------------------------------------------------- cat pages --
+    # -------------------------------------------------- category pages --
 
     def cat_pages(self):
+        base = "../"
         for c, name, desc in self.cats:
             rows = [r for r in self.corpus if r["cat"] == c]
-            src = Counter(r["srcn"] for r in rows).most_common()
+            src = Counter(r["src"] for r in rows).most_common()
             lic = sorted({r["lic"] for r in rows if r["lic"]})
+            cells = "".join(f'<li>{self.meter(*self.cat[c][i], f"?e={i}&r=fail&sort=myfails", self.name[i])}'
+                            f'<b>{pct(*self.cat[c][i], 0)}</b><span>{esc(self.name[i])}</span></li>' for i in self.ids)
             body = f"""
-<header class="hero"><div class="crumb"><a href="../index.html">Overview</a>/<a href="./">Aspects</a>/</div>
-<h1>{esc(name)}</h1><p class="lede">{esc(desc)} <b>{len(rows):,} tests</b>, sources included.</p></header>
-{self.LIST}
-<section style="margin-top:40px"><h3>Where these tests come from</h3>
-<p class="muted" style="margin-top:8px">{', '.join(f'{esc(s)} ({k:,})' for s, k in src)}.
-Licenses: {esc(', '.join(lic) or 'see overview')}.</p></section>"""
-            cfg = self.page_cfg("../", rows=self.pack(rows))
-            self.shell(f"cat/{self.cat_slug[c]}.html", f"{name} tests | ComplyECMA", body,
-                       "cat", inline=True, desc=f"{len(rows):,} pathological JavaScript tests, with source, run on {len(self.ids)} engines. {desc}",
-                       og_title=f"{name}: pathological JavaScript tests",
+<header class="hero"><div class="crumb"><a href="../index.html">Home</a>/<a href="./">Categories</a>/</div>
+<div class="numbered">{self.dots(self.no[c], "js")}<h1>{esc(name)}</h1></div><p class="lede">{esc(desc)} <b>{len(rows):,} tests</b>.</p></header>
+<ol class="meters">{cells}</ol>
+<section><h2>Tests</h2>{self.LIST}</section>
+<section><h2>Where these tests come from</h2>
+<p class="sub">{', '.join(f'{esc(self.src_name(s))} ({k:,})' for s, k in src)}. Licenses: {esc(', '.join(lic))}.</p></section>"""
+            self.shell(f"cat/{c}.html", f"{name} | ComplyECMA", body, "cat",
+                       desc=f"{len(rows):,} JavaScript stress tests, with source, run on {len(self.ids)} engines. {desc}",
+                       og_title=f"{name}: {len(rows):,} JavaScript stress tests",
                        card=og.title(name, f"<b>{len(rows):,} tests</b>, {len(self.ids)} engines. {esc(desc)}",
-                                     self.og_bars(self.asp["all"][c].values(), 190)), scripts=(
-                           f"<script>window.PAGE={jdump(cfg)}</script>"
-                           f"<script>{self.browse}</script>"))
-        links = "".join(
-            f'<a href="{self.cat_slug[c]}.html"><b>{esc(nm)}</b>'
-            f'<span class="num">{self.cat_n["all"][c]:,}</span><small>{esc(d)}</small></a>'
-            for c, nm, d in self.cats)
-        self.shell("cat/index.html", "Aspects | ComplyECMA", f"""
-<header class="hero"><h1>Pathological tests by aspect</h1>
-<p class="lede">{len(self.corpus):,} tests sorted by what they stress, whichever repository they came from.</p></header>
-<div class="links">{links}</div>""", "cat", og_title="Pathological JavaScript, by aspect",
-                   desc=f"{len(self.corpus):,} tests sorted by what they stress: " + ", ".join(n for _c, n, _d in self.cats) + ".",
-                   card=og.title("Pathological tests by aspect", f"<b>{len(self.corpus):,} tests</b> sorted by what they stress",
-                                 og.strips([[a[c][i][0] * 1000 // a[c][i][1] if a[c][i][1] else 0 for c, *_ in self.cats]
-                                            for a in [self.asp["all"]] for i in self.ids],
+                                     self.og_bars(self.cat[c].values(), 190)), scripts=(
+                           f"<script>window.PAGE={jdump(self.page_cfg(base, rows=self.pack(rows)))}</script>"
+                           f'<script src="{base}assets/browse.js?v={self.v}"></script>'))
+        fams = ""
+        for fam, cs in FAMILIES:
+            fams += f'<section><h2>{esc(fam)}</h2><div class="cards">' + "".join(
+                f'<a href="{c}.html">{self.dots(self.no[c], "js")}<b>{esc(n)}</b><span>{self.cat_n[c]:,} tests</span>'
+                f'<small>{esc(d)}</small></a>' for c, n, d in cs if (c, n, d) in self.cats) + "</div></section>"
+        self.shell("cat/index.html", "Categories | ComplyECMA", f"""
+<header class="hero"><h1>Categories</h1>
+<p class="lede">{len(self.corpus):,} stress tests, sorted by what they test, whichever project they came from.
+<a href="../method/#sorting">How they are sorted</a></p></header>{fams}""", "cat", og_title="JavaScript stress tests by category",
+                   desc=f"{len(self.corpus):,} tests sorted by what they test: " + ", ".join(n for _c, n, _d in self.cats) + ".",
+                   card=og.title("Stress tests by category", f"<b>{len(self.corpus):,} tests</b> in {len(self.cats)} categories",
+                                 og.strips([[self.cat[c][i][0] * 1000 // max(1, self.cat[c][i][1]) for c, *_ in self.cats] for i in self.ids],
                                            [[c, k, 1] for k, (c, *_x) in enumerate(self.cats)], 270, 3), 68))
 
-    # ---------------------------------------------------- engine pages --
+    @staticmethod
+    def src_name(s):
+        return {"ekuma": "Ekuma", "v8": "V8", "spidermonkey": "SpiderMonkey", "spidermonkey-jit": "SpiderMonkey JIT",
+                "jerryscript": "JerryScript", "duktape": "Duktape", "goquickjs": "go-quickjs", "lumen": "Lumen", "graaljs": "GraalJS",
+                "nova": "Nova", "quickjs": "QuickJS-NG", "rhino": "Rhino", "v7": "V7"}.get(s, s)
 
-    def specfig(self, i):
-        s = {**self.spec, "rate": {i: self.spec["rate"][i]}}
-        h = (f'<div class="board-wrap specfig" id="spec">{self.axis()}'
-             f'<b>{esc(self.name[i])}</b><canvas class="spec big" data-e="{i}" '
-             f'data-name="{esc(self.name[i])}" role="img" aria-label="Pass rate by test262 section"></canvas>'
-             '<span>Median of all</span><canvas class="spec" role="img" '
-             'aria-label="Median pass rate of all engines by section"></canvas></div>')
-        return h, (f"<script>CE.spectra({jdump(s)},document.getElementById('spec'))</script>")
+    # ---------------------------------------------------------- method --
+
+    def method_page(self):
+        own = []
+        for i in self.ids:
+            mine = [s for s, e in PROJECT.items() if e == i]
+            rows = [r["e"][self.ids.index(i)] for r in self.corpus if r["src"] in mine]
+            if not rows:
+                continue
+            p, t = self.score[i]["stress"]
+            q = rows.count("P")
+            u = q + sum(c in FAILCH for c in rows)
+            own.append(f'<tr><th scope="row">{self.elink(i, "../")}</th><td class="r">{len(rows):,}</td><td class="r">{pct(q, u)}</td>'
+                       f'<td class="r">{pct(p, t)}</td><td class="r"><b>{pct(p - q, t - u)}</b></td></tr>')
+        srcs = "".join(
+            f'<tr><td>{esc(s)}</td><td><a href="../licenses/{esc(lf)}">{esc(l)}</a></td>'
+            f'<td><code>{esc(rv[:12])}</code></td><td class="r">{k:,}</td></tr>'
+            for s, l, rv, k, lf in self.sources)
+        defer = "".join(f'<tr><th scope="row">{esc(e["name"])}</th><td>{esc(e.get("note", ""))}</td></tr>' for e in self.deferred)
+        body = f"""
+<header class="hero"><h1>Method</h1><p class="lede">What is measured, how, and what the numbers cannot tell you.</p></header>
+<section class="prose"><h2>Two suites</h2>
+<p><b><a href="../tests/test262/">test262</a></b> is the official conformance suite. Its {self.n_suite['test262']:,} files follow the specification
+clause by clause. Each runs in sloppy and strict mode and passes only if both runs pass.</p>
+<p><b><a href="../tests/stress/">Stress tests</a></b> are {len(self.corpus):,} regression and torture tests that engine projects wrote for themselves.
+They run once, in the mode their project runs them in.</p>
+<p>{self.n_excl:,} more were collected but do not count, because they check something ECMAScript does not define, such as shell functions,
+WebAssembly or the wording of error messages. <a href="../tests/excluded/">See each one and why</a>.</p></section>
+<section class="prose"><h2>The same harness for everyone</h2>
+<p>Stress tests expect the shell of the engine they were written for. Here they load their project's own helper files plus one shared
+replacement for shell functions, written in ES5 so that older engines can load it too.</p>
+<p>Most engines run through test262-harness and eshost. Ekuma is a Go library and uses its own runner, with its list of expected failures emptied,
+so that its failures are reported raw.</p>
+<p><b>Not measurable is not a failure.</b> Some tests need a hook such as <code>$262.createRealm</code>, which not every engine's shell offers.
+Those results do not count towards the score.</p></section>
+<section id="sorting" class="prose"><h2>How stress tests are sorted</h2>
+<p>A script goes to the topic with the most evidence in its path, its description and its source. A script that checks nothing and only has to
+finish is a crash regression. Many tests touch several topics, and a program decides, so some will be in a place you would not have chosen.</p></section>
+<section id="own"><h2>Home advantage</h2><p class="sub">An engine is developed against its own project's tests, so it does well on them.
+The last column leaves those out.</p>
+<div class="scroll"><table class="data fit"><thead><tr><th>Engine</th><th class="r">Tests from its project</th><th class="r">Passes of those</th>
+<th class="r">All stress tests</th><th class="r">Without its own</th></tr></thead><tbody>{''.join(own)}</tbody></table></div></section>
+{self.versions('../engine/')}
+<section><h2>Not measured</h2><div class="scroll"><table class="data fit"><tbody>{defer}</tbody></table></div></section>
+<section id="sources"><h2>Sources and licenses</h2><p class="sub">Each test file keeps its upstream copyright and license header.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Upstream suite</th><th>License</th><th>Revision</th>
+<th class="r">Tests</th></tr></thead><tbody>{srcs}</tbody></table></div></section>"""
+        self.shell("method/index.html", "Method | ComplyECMA", body, "method", og_title="How ComplyECMA measures JavaScript engines",
+                   desc="Which tests count, how they run, how they are sorted, and which builds were measured.",
+                   card=og.title("Method", "Which tests count, how they run,<br>and which builds were measured.", self.og_wall(200), 110))
+
+    # ---------------------------------------------------- engine pages --
 
     def gaps(self, i, suite, base, k=12):
         """Areas with the most failures; tick marks the median engine."""
@@ -657,9 +707,18 @@ Licenses: {esc(', '.join(lic) or 'see overview')}.</p></section>"""
         out = []
         for a, (p, t) in ar[:k]:
             med = median([q / u * 100 for q, u in self.area[suite][a].values() if u])
-            q = f"test/{a}/" if suite == "test262" else f"{a}/"
-            out.append(self.bar(a, p, t, f"{base}engine/{i}/tests/{suite}/?q={q}&r=fail",
-                                med, f"{t - p:,} failing", mono=True))
+            q = f"q=test/{a}/" if suite == "test262" else f"src={a}"
+            out.append(self.bar(a if suite == "test262" else self.src_name(a), p, t, f"{base}engine/{i}/tests/{suite}/?{q}&r=fail",
+                                med, f"{t - p:,} failing", mono=suite == "test262"))
+        return "".join(out)
+
+    def cat_bars(self, i, base):
+        out = []
+        for c, n, _d in self.cats:
+            p, t = self.cat[c][i]
+            if t:
+                med = median([q / u * 100 for q, u in self.cat[c].values() if u])
+                out.append(self.bar(f"{self.no[c]} {n}", p, t, f"{base}cat/{c}.html?e={i}&r=fail&sort=myfails", med, f"{t - p:,} failing"))
         return "".join(out)
 
     KEY = ('<div class="key"><span><i></i>%s</span>'
@@ -672,14 +731,14 @@ Licenses: {esc(', '.join(lic) or 'see overview')}.</p></section>"""
         conf = f"{name} passes {pct(p262, t262)} of test262" if t262 else name
         place = f"#{rank['test262'].index(i) + 1} of {len(rank['test262'])}" if t262 else ""
         if t < FEW:
-            return {"og_title": f"{name} on {suite}", "desc": f"{suite} has not been run on {name} yet. {conf}.",
-                    "card": og.title(f"{name} on {suite}", f"Not run yet. <b>{esc(conf)}</b>.",
+            return {"og_title": f"{name} on {SUITE_NAME[suite]}", "desc": f"Not run on {name} yet. {conf}.",
+                    "card": og.title(f"{name} on {SUITE_NAME[suite]}", f"Not run yet. <b>{esc(conf)}</b>.",
                                      self.og_strip(i, "test262") if t262 else "")}
         if suite != "test262":
             side = f"<b>{pct(p262, t262)}</b>on test262" if t262 else ""
-            return {"og_title": f"{name} passes {pct(p, t)} of the {suite} suite",
+            return {"og_title": f"{name} passes {pct(p, t)} of the stress tests",
                     "desc": f"{p:,} of {t:,} tests pass. {conf}. {SUITE_DESC[suite]}",
-                    "card": og.score(name, f"{suite} suite", pct(p, t), side, self.og_strip(i, suite))}
+                    "card": og.score(name, "stress tests", pct(p, t), side, self.og_strip(i, suite))}
         if sub:
             best = [(a, self.top[i][a]) for a in ("language", "built-ins", "intl402") if self.top[i].get(a, [0, 0])[1]]
             side = "".join(f'{a} <b style="display:inline;font-size:40px;margin-left:12px">{pct(*v)}</b><br>' for a, v in best)
@@ -714,91 +773,61 @@ Licenses: {esc(', '.join(lic) or 'see overview')}.</p></section>"""
                        f'({esc(e["commit_date"])})')
         return ", ".join(out)
 
-    def versions(self):
-        rows = "".join(f'<tr><th scope="row"><a href="{e["id"]}/">{esc(self.name[e["id"]])}</a></th><td>{self.version(e)}</td></tr>'
+    def versions(self, base=""):
+        rows = "".join(f'<tr><th scope="row"><a href="{base}{e["id"]}/">{esc(self.name[e["id"]])}</a></th><td>{self.version(e)}</td></tr>'
                        for e in self.engines if e.get("version"))
         rev = f', on <a href="https://github.com/tc39/test262/commit/{self.rev}" rel="noopener">test262 {self.rev[:7]}</a>' if self.rev else ""
-        return (f'<section id="versions"><div class="shead"><div><h2>Versions measured</h2><p>Every score on this site comes from these builds{rev}. '
-                f'Where a commit is given, the engine was built from it.</p></div></div><div class="vers"><table>{rows}</table></div></section>')
+        return (f'<section id="versions"><h2>Versions measured</h2><p class="sub">Every score on this site comes from these builds{rev}. '
+                f'Where a commit is given, the engine was built from it.</p><div class="vers"><table>{rows}</table></div></section>')
 
     def engine_pages(self):
         rank = {s: self.ranking(s) for s in SUITES}
+        lst = lambda base, i, **kw: self.thin_list(base, focus=i, **kw)
         for e in self.engines:
             i, base = e["id"], "../../"
             facts = []
             for s in SUITES:
                 p, t = self.score[i][s]
-                if not t:
-                    facts.append(f'<div><dt>{s}</dt><dd class="muted">–<small>not run</small></dd></div>')
-                    continue
                 u = self.unm[i][s]
-                cov = (f", {u:,} not measurable" if u else "") if self.ran[i][s] >= self.n_suite[s] * .999 \
-                    else f", {self.n_suite[s]:,} in suite"
-                rk = (f'<small>#{rank[s].index(i) + 1} of {len(rank[s])}</small>'
-                      if s == "test262" else "")
-                facts.append(f'<div><dt><a href="tests/{s}/">{s}</a></dt><dd class="num">'
-                             f'{pct(p, t) if t >= FEW else f"{p} / {t}"}<small>{p:,} of {t:,}{cov}</small>{rk}</dd></div>')
-            notes = []
-            if e.get("variant_note"):
-                notes.append(esc(e["variant_note"]))
-            fig, figjs = self.specfig(i)
-            asp = []
-            for c, n, _d in self.cats:
-                p, t = self.asp["all"][c][i]
-                if t:
-                    asp.append(self.bar(n, p, t, f"{base}cat/{self.cat_slug[c]}.html?e={i}&r=fail",
-                                        note=f"{p:,} of {t:,}"))
+                facts.append(f'<div><a href="tests/{s}/">{self.dots(pct(p, t))}</a><small>of {SUITE_NAME[s]}, #{rank[s].index(i) + 1} of {len(rank[s])}</small>'
+                             f'<small>{p:,} of {t:,}{f", {u:,} not measurable" if u else ""}</small></div>')
+            note = f'<p class="note">{esc(e["variant_note"])}</p>' if e.get("variant_note") else ""
             body = f"""
-<header class="hero"><div class="crumb"><a href="{base}index.html">Overview</a>/<a href="../">Engines</a>/</div>
-<h1>{esc(self.name[i])}</h1>{self.ident(e)}
-<dl class="facts">{''.join(facts)}</dl>
-{''.join(f'<p class="note">{n}</p>' for n in notes)}</header>
-<section><div class="shead"><div><h2>test262, section by section</h2>
-<p>Solid colour means passing. Where this strip fades but the median stays solid, most engines have something this one lacks.</p></div></div>
-{fig}{self.SCALE % ''}</section>
-<section><div class="two"><div><h3>Where test262 failures concentrate</h3><div class="bars">{self.gaps(i, 'test262', base)}</div>
-{self.KEY % 'share passing'}</div>
-<div><h3>Pathological tests by aspect</h3><div class="bars">{''.join(asp) or '<p class="muted">No results yet.</p>'}</div></div></div></section>
-<section><div class="shead"><div><h2>Every test</h2></div></div>{self.LIST}</section>"""
+<header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="../">Engines</a>/</div>
+{self.dots(self.name[i], "js", "h1")}{self.ident(e)}{note}</header>
+<div class="read">{''.join(facts)}{self.compare(i)}</div>
+{self.field_box(base, i)}
+<section><div class="two"><div><h2>Stress tests by category</h2><div class="bars">{self.cat_bars(i, base)}</div></div>
+<div><h2>Where test262 failures concentrate</h2><div class="bars">{self.gaps(i, 'test262', base, 16)}</div></div></div>{self.KEY % 'share passing'}</section>
+<section><h2>Every test</h2>{self.LIST}</section>"""
             self.shell(f"engine/{i}/index.html", f"{self.name[i]} | ComplyECMA", body, "engine",
-                       scripts=figjs + self.thin_list(base, focus=i, data=["corpus", "div"]),
+                       scripts=self.field_js(base) + lst(base, i, data=["corpus", "div"]),
                        **self.og_engine(i, "test262", rank))
 
+            base = "../../../../"
             for s in SUITES:
-                base = "../../../../"
                 p, t = self.score[i][s]
-                other = "".join(
-                    f'<a href="../{x}/"{" aria-current=page" if x == s else ""}>{x}</a> ' for x in SUITES if x != s)
-                if t:
-                    pos = (f"#{rank[s].index(i) + 1} of {len(rank[s])} engines. " if s == "test262" else "")
-                    u = self.unm[i][s]
-                    cov = (f" Another {u:,} could not be measured because the engine's shell lacks a test hook." if u else "")
-                    if self.ran[i][s] < self.n_suite[s] * .999:
-                        cov += f" The suite has {self.n_suite[s]:,} tests; the rest have not been run on this engine."
-                    lede = f"<b>{pct(p, t) if t >= FEW else f'{p} / {t}'}</b> of tests pass: {p:,} of {t:,}. {pos}{cov}"
-                else:
-                    lede = "This suite has not been run on this engine yet."
-                fig, figjs, mid = "", "", ""
-                if s == "test262":
-                    fig, figjs = self.specfig(i)
-                    fig = f"<section>{fig}{self.SCALE % ''}</section>"
-                g = self.gaps(i, s, base, 16) if t else ""
-                if g:
-                    mid = (f'<section><h3 style="margin-bottom:10px">Where failures concentrate</h3>'
-                           f'<div class="bars">{g}</div>{self.KEY % "share passing"}</section>')
+                u = self.unm[i][s]
+                other = next(x for x in SUITES if x != s)
+                cov = f" Another {u:,} could not be measured because the engine's shell lacks a test hook." if u else ""
+                left = self.gaps(i, s, base, 16)
+                mid = f'<div><h2>By {"section" if s == "test262" else "project"}, most failures first</h2><div class="bars">{left}</div></div>'
+                if s == "stress":
+                    mid = f'<div><h2>By category</h2><div class="bars">{self.cat_bars(i, base)}</div></div>' + mid
                 body = f"""
-<header class="hero"><div class="crumb"><a href="{base}index.html">Overview</a>/<a href="{base}engine/">Engines</a>/<a href="../../">{esc(self.name[i])}</a>/</div>
-<h1>{esc(self.name[i])} on {s}</h1><p class="lede">{lede}</p>
-<p class="muted" style="margin-top:12px;font-size:14px">Other suites: {other} · <a href="{base}tests/{s}/">all engines on {s}</a></p></header>
-{fig}{mid}<section><div class="shead"><h2>Tests</h2></div>{self.LIST}</section>"""
-                self.shell(f"engine/{i}/tests/{s}/index.html", f"{self.name[i]} on {s} | ComplyECMA",
-                           body, "engine", scripts=figjs + self.thin_list(
-                               base, focus=i, suite=s, data=["div" if s == "test262" else "corpus"]),
+<header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="{base}engine/">Engines</a>/<a href="../../">{esc(self.name[i])}</a>/</div>
+<h1>{esc(self.name[i])} on {SUITE_NAME[s]}</h1></header>
+<div class="read"><div>{self.dots(pct(p, t), "js")}<small>{p:,} of {t:,} tests pass, #{rank[s].index(i) + 1} of {len(rank[s])} engines</small></div></div>
+<p class="muted">{cov} See also {esc(self.name[i])} on <a href="../{other}/">{SUITE_NAME[other]}</a>, or <a href="{base}tests/{s}/">all engines on {SUITE_NAME[s]}</a>.</p>
+<section><div class="{"two" if s == "stress" else ""}">{mid}</div>{self.KEY % "share passing"}</section>
+<section><h2>Tests</h2>{self.LIST}</section>"""
+                self.shell(f"engine/{i}/tests/{s}/index.html", f"{self.name[i]} on {SUITE_NAME[s]} | ComplyECMA",
+                           body, "engine", scripts=lst(base, i, suite=s, data=["div" if s == "test262" else "corpus"]),
                            **self.og_engine(i, s, rank, sub=True))
 
         self.shell("engine/index.html", "Engines | ComplyECMA", f"""
 <header class="hero"><h1>Engines</h1><p class="lede">{len(self.ids)} engines, ordered by test262 pass rate.
-Columns between test262 and scripts split test262 by top-level directory.</p></header>
+The columns after test262 split it by top-level directory.</p></header>
 {self.scores_table('../')}{self.versions()}""", "engine", og_title="JavaScript engines by test262 pass rate",
                    desc="Conformance scores of " + ", ".join(self.name[i] for i in rank["test262"]) + ".",
                    card=og.title(f"{len(self.ids)} JavaScript engines, ranked", "", og.board(
@@ -809,45 +838,55 @@ Columns between test262 and scripts split test262 by top-level directory.</p></h
     def suite_pages(self):
         base = "../../"
         for s in SUITES:
-            order = sorted((i for i in self.ids if self.score[i][s][1]),
-                           key=lambda i: (self.score[i][s][1] < FEW,
-                                          -self.score[i][s][0] / self.score[i][s][1]))
+            order = sorted((i for i in self.ids if self.score[i][s][1]), key=lambda i: -self.score[i][s][0] / self.score[i][s][1])
             bars = "".join(self.bar(
                 self.name[i], *self.score[i][s], f"{base}engine/{i}/tests/{s}/",
                 note="{:,} of {:,}".format(*self.score[i][s])) for i in order)
-            uneven = any(self.ran[i][s] < self.n_suite[s] * .999 for i in order)
-            note = ('<p class="note">Engines ran different numbers of these tests, so the rates are not '
-                    'directly comparable. Check the count beside each bar.</p>' if uneven else "")
-            ex = len(self.excluded.get(s, {}))
-            left = (f' <a href="{base}tests/excluded/">{ex:,} more were left out</a> because they do not test the language.'
-                    if ex else "")
+            stress = s == "stress"
+            left = (f' {self.n_excl:,} more <a href="{base}tests/excluded/">were left out</a> because they do not test the language.' if stress else "")
+            cats = (f'<section><h2>By category</h2><p class="sub">Select a meter to see what that engine fails there.</p>{self.meters(base)}</section>' if stress else "")
+            what = (("By project", "Where the tests come from. An engine tends to do best on its own project's tests.") if stress
+                    else ("By area", "Largest areas first. Select a cell to see what that engine fails there."))
+            title = SUITE_NAME[s][0].upper() + SUITE_NAME[s][1:] if stress else s
             body = f"""
-<header class="hero"><div class="crumb"><a href="{base}index.html">Overview</a>/<a href="../">Tests</a>/</div>
-<h1>{s}</h1><p class="lede">{esc(SUITE_DESC[s])} <b>{self.n_suite[s]:,} tests</b>.{left}</p></header>
-<section><h2 style="margin-bottom:16px">Pass rate by engine</h2><div class="bars">{bars}</div>{note}</section>
-<section><div class="shead"><div><h2>By area</h2><p>Largest areas first. Select a cell to see what that engine fails there.</p></div></div>
+<header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="../">Tests</a>/</div>
+<h1>{title}</h1><p class="lede">{esc(SUITE_DESC[s])} <b>{self.n_suite[s]:,} tests</b>.{left}</p></header>
+<section><h2>Pass rate by engine</h2><div class="bars">{bars}</div></section>
+{cats}<section><h2>{what[0]}</h2><p class="sub">{what[1]}</p>
 {self.area_table(s, base)}{self.SCALE % ''}</section>
-<section><div class="shead"><h2>Tests</h2></div>{self.LIST}</section>"""
-            self.shell(f"tests/{s}/index.html", f"{s} | ComplyECMA", body, "tests",
-                       scripts=self.thin_list(base, suite=s,
-                                              data=["div" if s == "test262" else "corpus"]),
-                       og_title=f"{s}: pass rates of {len(order)} JavaScript engines",
+<section><h2>Tests</h2>{self.LIST}</section>"""
+            self.shell(f"tests/{s}/index.html", f"{title} | ComplyECMA", body, "tests",
+                       scripts=self.thin_list(base, suite=s, data=["corpus" if stress else "div"]),
+                       og_title=f"{title}: pass rates of {len(order)} JavaScript engines",
                        desc=f"{self.n_suite[s]:,} tests. {SUITE_DESC[s]}",
-                       card=og.title(s, f"<b>{self.n_suite[s]:,} tests</b>, {len(order)} engines. {esc(SUITE_DESC[s].split('. ')[0].rstrip('.'))}.",
+                       card=og.title(title, f"<b>{self.n_suite[s]:,} tests</b>, {len(order)} engines. {esc(SUITE_DESC[s].split('. ')[0].rstrip('.'))}.",
                                      self.og_bars((self.score[i][s] for i in order), 200), 96))
-        links = "".join(f'<a href="{s}/"><b>{s}</b><span class="num">{self.n_suite[s]:,}</span>'
+        links = "".join(f'<a href="{s}/">{self.dots(f"{self.n_suite[s]:,}", "js")}<b>{SUITE_NAME[s]}</b>'
                         f'<small>{esc(SUITE_DESC[s])}</small></a>' for s in SUITES)
         self.shell("tests/index.html", "Tests | ComplyECMA", f"""
-<header class="hero"><h1>Tests</h1><p class="lede">Three suites, {self.n_suite['test262'] + len(self.corpus):,} tests.
-Open a suite, or search all of them below.</p></header>
-<div class="links">{links}</div>
-<section style="margin-top:40px"><div class="shead"><h2>All suites</h2></div>{self.LIST}</section>""", "tests",
-                   scripts=self.thin_list("../", data=["corpus", "div"]),
-                   og_title=f"{self.n_suite['test262'] + len(self.corpus):,} JavaScript tests, searchable",
-                   desc=f"test262 and {len(self.corpus):,} pathological scripts. See which of {len(self.ids)} engines pass each one.",
-                   card=og.title(f"{self.n_suite['test262'] + len(self.corpus):,} tests",
-                                 f"test262 and {len(self.corpus):,} pathological scripts.<br>See which engines pass each one.",
+<header class="hero"><h1>Tests</h1><p class="lede">All {self.n_all:,}. The brighter a light, the more of the {len(self.ids)} engines pass that test.</p></header>
+{self.field_box("../")}
+<div class="cards wide">{links}</div>
+<section><h2>Search every test</h2>{self.LIST}</section>""", "tests",
+                   scripts=self.field_js("../") + self.thin_list("../", data=["corpus", "div"]),
+                   og_title=f"{self.n_all:,} JavaScript tests, searchable",
+                   desc=f"test262 and {len(self.corpus):,} stress tests. See which of {len(self.ids)} engines pass each one.",
+                   card=og.title(f"{self.n_all:,} tests",
+                                 f"test262 and {len(self.corpus):,} stress tests.<br>See which engines pass each one.",
                                  self.og_wall(200), 110))
+
+    def moved(self):
+        """Old addresses lead to the new pages and keep their query."""
+        old = dict(MOVED)
+        for i in self.ids:
+            old.update({f"engine/{i}/tests/{s}/index.html": f"engine/{i}/tests/stress/" for s in RAW["stress"]})
+        for a, b in old.items():
+            path, to = os.path.join(self.out, a), "../" * a.count("/") + b
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved | ComplyECMA</title><meta name="robots" content="noindex">'
+                        f'<link rel="canonical" href="{URL}{b}"><script>location.replace("{to}"+location.search)</script>'
+                        f'<meta http-equiv="refresh" content="0;url={to}"><p>This page has moved to <a href="{to}">{URL}{b}</a>.</p></html>\n')
 
     WHY = {
         "WebAssembly or asm.js": "Other specifications.",
@@ -886,12 +925,12 @@ Open a suite, or search all of them below.</p></header>
         lists = "".join(
             f'<details id="r{k}" style="margin-top:14px"><summary>{esc(r)} ({len(v):,})</summary>'
             f'<ul class="paths">' + "".join(
-                f'<li><code>{esc(("" if s == "enginetests" else s + "/") + p)}</code>'
+                f'<li><code>{esc(("" if s == "enginetests" else "ekuma/") + p)}</code>'
                 + (f' <span class="muted">{esc(d)}</span>' if d else "") + "</li>"
                 for s, p, d in sorted(v)) + "</ul></details>"
             for k, (r, v) in enumerate(rows))
         self.shell("tests/excluded/index.html", "Tests left out | ComplyECMA", f"""
-<header class="hero"><div class="crumb"><a href="../../index.html">Overview</a>/<a href="../">Tests</a>/</div>
+<header class="hero"><div class="crumb"><a href="../../index.html">Home</a>/<a href="../">Tests</a>/</div>
 <h1>Tests left out</h1><p class="lede"><b>{self.n_excl:,} collected tests</b> do not count, because they check something
 other than ECMAScript. The rules are the same for every engine.</p></header>
 <section><div class="scroll"><table class="data"><thead><tr><th>Reason</th><th class="r">Tests</th></tr></thead>
@@ -914,7 +953,7 @@ JavaScriptCore, QuickJS and Boa stayed in.</p></section>
                      for f in sorted(os.listdir(d)) if f != "index.html")
         self.shell("licenses/index.html", "License texts | ComplyECMA", f"""
 <header class="hero"><h1>License texts</h1><p class="lede">Licenses of the upstream projects whose tests appear here.</p></header>
-<div class="links">{li}</div>""", desc="Licenses of the upstream projects whose tests appear on ComplyECMA.",
+<div class="cards files">{li}</div>""", desc="Licenses of the upstream projects whose tests appear on ComplyECMA.",
                    card=og.title("License texts", "The upstream projects whose tests appear here.", self.og_wall(200), 96))
 
     # ----------------------------------------------------------- output --
@@ -939,33 +978,30 @@ JavaScriptCore, QuickJS and Boa stayed in.</p></section>
         return {n: f"CE_T({n},{jdump(d)})\n" for n, d in enumerate(out)}
 
     def build(self):
-        cats = list(self.all_cats)
-        cidx = {c: i for i, c in enumerate(cats)}
         files = {
             "browse-corpus.js": "window.BC_CORPUS=" + jdump(self.pack(self.corpus)) + ";\n",
-            "browse-div.js": "window.BC_DIV=" + jdump({"cats": cats, "rows": [
-                [r["p"].removeprefix("test/"), cidx[r["cat"]], clean_text(r["d"]), r["e"]]
-                for r in self.t262]}) + ";\n",
-            "browse.js": self.browse, "common.js": self.common, "site.css": self.css,
+            "browse-div.js": "window.BC_DIV=" + jdump({"rows": [
+                [r["p"].removeprefix("test/"), clean_text(r["d"]), r["e"]] for r in self.t262]}) + ";\n",
+            "field.js": "window.CE_FIELD=" + jdump(self.field) + ";\n",
+            "paths.js": "window.CE_PATHS=" + jdump(self.paths) + ";\n",
+            **{n: read(n) for n in ("browse.js", "common.js", "index.js", "site.css", "font-OFL.txt")},
         }
+        assets = os.path.join(self.out, "assets")
+        os.makedirs(os.path.join(assets, "t"), exist_ok=True)
         h = hashlib.sha256()
-        os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
-        for fn, txt in files.items():
+        for fn, txt in [*files.items(), *((f"t/{n}.js", t) for n, t in self.shards().items())]:
             b = txt.encode("utf-8", "replace")
             h.update(b)
-            with open(os.path.join(self.out, "assets", fn), "wb") as f:
+            with open(os.path.join(assets, fn), "wb") as f:
                 f.write(b)
-        os.makedirs(os.path.join(self.out, "assets", "t"), exist_ok=True)
-        for n, txt in self.shards().items():
-            b = txt.encode("utf-8", "replace")
-            h.update(b)
-            with open(os.path.join(self.out, "assets", "t", f"{n}.js"), "wb") as f:
-                f.write(b)
+        shutil.copyfile(os.path.join(SITE, "font.woff2"), os.path.join(assets, "font.woff2"))
         self.v = h.hexdigest()[:10]     # cache-buster: HTML and data must match
+        self.moved()
         self.index()
         self.cat_pages()
         self.engine_pages()
         self.suite_pages()
+        self.method_page()
         self.excluded_page()
         self.license_index()
         print(f"  link previews: {len(self.cards)}, newly drawn: {og.render(os.path.join(self.out, 'og'), self.cards)}")

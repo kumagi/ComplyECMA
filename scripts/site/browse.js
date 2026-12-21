@@ -1,6 +1,8 @@
 /* ComplyECMA test list. One component for every page that lists tests.
    window.PAGE: {engines:[[id,name]], base, rev, v, focus, suite, data:[..],
                  cats:{id:[name,slug]}, rows?}
+   A row has suite (as measured: test262, scripts, enginetests), kind (as shown:
+   test262, stress), p (path) and sp (path as shown).
    Rows come either inline (PAGE.rows) or from assets/browse-{corpus,div}.js.
    Verdict letters: P pass, A/E/X/C fail, T timeout, U not measurable, M/s/. no result. */
 (function () {
@@ -10,12 +12,12 @@
   const FAIL = new Set("AETXC"), CLS = { P: "P", T: "T", A: "F", E: "F", X: "F", C: "F", U: "U" };
   const WORD = { P: "pass", A: "fail", E: "fail", X: "fail", C: "crash", T: "timeout", U: "not measurable, the engine lacks a test hook", M: "no result", s: "skipped", ".": "not run" };
   const BATCH = 200;
-  const fmt = n => n.toLocaleString("en-US");
+  const fmt = window.CE.fmt;
   const engIdx = id => ENG.findIndex(e => e[0] === id);
 
   function unpack(kind, raw) {
-    if (kind === "div") return raw.rows.map(r => ({ suite: "test262", p: "test/" + r[0], src: "test262", srcn: "test262", lic: "", cat: raw.cats[r[1]], d: r[2], h: "", e: r[3] }));
-    return raw.rows.map(r => { const s = raw.srcs[r[2]]; return { suite: raw.suites[r[0]], p: r[1], src: s[0], srcn: s[1], lic: s[2], cat: raw.cats[r[3]], d: r[4], h: r[5], e: r[6] }; });
+    if (kind === "div") return raw.rows.map(r => ({ suite: "test262", kind: "test262", p: "test/" + r[0], sp: "test/" + r[0], src: "test262", srcn: "test262", lic: "", cat: "", d: r[1], h: "", e: r[2] }));
+    return raw.rows.map(r => { const s = raw.srcs[r[2]]; const suite = raw.suites[r[0]]; return { suite, kind: "stress", p: r[1], sp: (suite === "scripts" ? "ekuma/" : "") + r[1], src: s[0], srcn: s[1], lic: s[2], cat: raw.cats[r[3]], d: r[4], h: r[5], e: r[6] }; });
   }
   function tally(rows) {
     for (const r of rows) {
@@ -81,7 +83,7 @@
       (r.d && r.h ? '<p class="full muted">' + esc(r.h) + "</p>" : "") +
       (li ? "<h4>How it fails</h4><ul class=\"errs\">" + li + "</ul>" : '<p class="muted">No engine fails this test.</p>') +
       '<p class="from">From ' + (t262 ? '<a href="https://github.com/tc39/test262/blob/' + P.rev + "/" + esc(r.p) + '" target="_blank" rel="noopener">test262 on GitHub</a>' : esc(r.srcn || r.src) + (r.lic ? " · " + esc(r.lic) : "")) +
-      (cat ? " · " + esc(cat[0]) : "") + "</p></div><div><h4>Test source</h4>" +
+      (cat ? ' · <a href="' + P.base + "cat/" + cat[1] + '.html">' + esc(cat[0]) + "</a>" : "") + "</p></div><div><h4>Test source</h4>" +
       (got[0] ? '<pre class="src" tabindex="0"><code>' + highlight(got[0]) + "</code></pre>" : '<p class="muted">The source is not available here.</p>') + "</div></div>";
   }
 
@@ -96,7 +98,7 @@
     };
     let cur = [], shown = 0;
     const uniq = k => [...new Set(ROWS.map(r => r[k]))].sort();
-    const suites = uniq("suite"), srcs = uniq("src"), cats = uniq("cat");
+    const suites = uniq("kind"), srcs = uniq("src"), cats = uniq("cat").filter(Boolean);
 
     box.innerHTML = (opt.filters ? '<form class="filters" onsubmit="return false"></form>' : "") +
       '<div class="count" aria-live="polite"></div><table class="tl" style="--n:' + N + '"><colgroup></colgroup><thead></thead><tbody></tbody></table>' +
@@ -113,16 +115,16 @@
       const a = [["all", "Any"], ["split", "Engines disagree"], ["close", "Close to an even split"], ["nobody", "Nobody passes"]];
       if (on) a.push(["easy", nm + " fails, most pass"], ["onlyfail", "Only " + nm + " fails"], ["onlypass", "Only " + nm + " passes"]);
       h += sel("a", "Agreement", a);
-      if (suites.length > 1) h += sel("suite", "Suite", [["all", "All suites"]].concat(suites.map(s => [s, s])));
-      if (srcs.length > 1) h += sel("src", "Source", [["all", "All sources"]].concat(srcs.map(s => [s, s])));
-      if (cats.length > 1) h += sel("cat", "Aspect", [["all", "All aspects"]].concat(cats.map(c => [c, (P.cats[c] || [c])[0]])));
+      if (suites.length > 1) h += sel("suite", "Suite", [["all", "All suites"]].concat(suites.map(s => [s, s === "stress" ? "stress tests" : s])));
+      if (srcs.length > 1) h += sel("src", "Project", [["all", "All projects"]].concat(srcs.map(s => [s, s])));
+      if (cats.length > 1) h += sel("cat", "Category", [["all", "All categories"]].concat(Object.keys(P.cats).filter(c => cats.includes(c)).map(c => [c, P.cats[c][0]])));
       const so = [["path", "Path"], ["fails", "Most engines failing"], ["split", "Most contested"]];
       if (on) so.push(["myfails", nm + " failures first"]);
       h += sel("sort", "Sort by", so) + '<button type="button">Reset</button>';
       form.innerHTML = h;
     }
     function match(r, q) {
-      if (st.suite !== "all" && r.suite !== st.suite) return false;
+      if (st.suite !== "all" && r.kind !== st.suite) return false;
       if (st.src !== "all" && r.src !== st.src) return false;
       if (st.cat !== "all" && r.cat !== st.cat) return false;
       const c = st.e >= 0 ? r.e[st.e] || "." : "", n = r.np + r.nf;
@@ -142,7 +144,7 @@
         case "onlyfail": if (!FAIL.has(c) || r.nf !== 1 || !r.np) return false; break;
         case "onlypass": if (c !== "P" || r.np !== 1 || !r.nf) return false; break;
       }
-      if (q) { if (!r._s) r._s = (r.p + "\n" + r.d + "\n" + r.h).toLowerCase(); if (!r._s.includes(q)) return false; }
+      if (q) { if (!r._s) r._s = (r.sp + "\n" + r.d + "\n" + r.h).toLowerCase(); if (!r._s.includes(q)) return false; }
       return true;
     }
     function head() {
@@ -152,7 +154,7 @@
       $("colgroup").innerHTML = (on ? '<col class="cv">' : "") + "<col>" + '<col class="ce">'.repeat(N);
       $("thead").innerHTML = "<tr>" + (on ? "<th><span class=vh>" + esc(ENG[st.e][1]) + "</span></th>" : "") +
         '<th style="vertical-align:bottom">' + (opt.filters ? "Test <span style='float:right;padding-right:10px'>% passing in this view</span>" : "Test") + "</th>" + ENG.map((e, i) => {
-          const n = p[i] + f[i], v = n ? Math.floor(p[i] / n * 100) : null;
+          const n = p[i] + f[i], v = n ? (p[i] === n ? 100 : Math.min(99, Math.round(p[i] / n * 100))) : null;
           return '<th class="rot' + (i === st.e ? " foc" : "") + '" data-tip="' + esc(e[1] + ": " + (n ? fmt(p[i]) + " of " + fmt(n) + " pass" : "no results here")) + '"><a href="' + P.base + "engine/" + e[0] + '/">' + esc(e[1]) + "</a>" + (opt.filters ? "<em>" + (v == null ? "–" : v) + "</em>" : "") + "</th>";
         }).join("") + "</tr>";
       if (form) box.style.setProperty("--ft", (getComputedStyle(form).position === "sticky" ? form.offsetHeight : 0) + "px");
@@ -160,9 +162,9 @@
     function rowsHTML(a, b) {
       let h = "";
       for (let i = a; i < b; i++) {
-        const r = cur[i], cut = r.p.lastIndexOf("/") + 1, d = r.d || r.h;
+        const r = cur[i], cut = r.sp.lastIndexOf("/") + 1, d = r.d || r.h;
         h += '<tr class="t" data-i="' + i + '">' + (st.e >= 0 ? '<td class="big">' + cell(r.e[st.e] || ".", st.e, true) + "</td>" : "") +
-          '<td class="nmc"><button type="button" aria-expanded="false"><span class="dir">' + esc(r.p.slice(0, cut)) + "</span>" + esc(r.p.slice(cut)) + "</button>" + (d ? "<p>" + esc(d) + "</p>" : "") + "</td>";
+          '<td class="nmc"><button type="button" aria-expanded="false"><span class="dir">' + esc(r.sp.slice(0, cut)) + "</span>" + esc(r.sp.slice(cut)) + "</button>" + (d ? "<p>" + esc(d) + "</p>" : "") + "</td>";
         for (let j = 0; j < N; j++) h += '<td class="c' + (j === st.e ? " foc" : "") + '">' + cell(r.e[j] || ".", j) + "</td>";
         h += "</tr>";
       }
@@ -178,7 +180,7 @@
     function apply() {
       const q = st.q.trim().toLowerCase();
       cur = ROWS.filter(r => match(r, q));
-      const path = (a, b) => a.p < b.p ? -1 : a.p > b.p ? 1 : 0, bad = r => FAIL.has(r.e[st.e]) ? 1 : 0;
+      const path = (a, b) => a.sp < b.sp ? -1 : a.sp > b.sp ? 1 : 0, bad = r => FAIL.has(r.e[st.e]) ? 1 : 0;
       if (st.sort === "fails") cur.sort((a, b) => b.nf - a.nf || path(a, b));
       else if (st.sort === "split") cur.sort((a, b) => Math.min(b.np, b.nf) - Math.min(a.np, a.nf) || path(a, b));
       else if (st.sort === "myfails" && st.e >= 0) cur.sort((a, b) => bad(b) - bad(a) || b.np - a.np || path(a, b));
@@ -228,6 +230,7 @@
   }
 
   /* ---- mount ---- */
+  document.querySelectorAll("pre[data-hl]").forEach(p => { p.innerHTML = highlight(p.textContent); });
   if (P.lists) {           // index: a few short curated lists, switched by tabs
     const box = document.getElementById("list"), tabs = document.querySelectorAll("[data-list]");
     const all = tally(unpack("corpus", P.rows));
@@ -248,7 +251,7 @@
   });
   Promise.all(P.data.map(load)).then(parts => {
     let rows = [].concat(...parts);
-    if (P.suite) rows = rows.filter(r => r.suite === P.suite);
+    if (P.suite) rows = rows.filter(r => r.kind === P.suite);
     List(box, tally(rows), { filters: true });
   }).catch(() => { box.innerHTML = '<p class="empty">The test data did not load. Check your connection and reload the page.</p>'; });
 })();

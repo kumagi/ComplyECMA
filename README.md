@@ -12,6 +12,9 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 | `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 858 |
 | `enginetests` | regression tests of eleven engine projects, [curated](enginetests/SOURCES.md) | 11,441 |
 
+The site shows the last two together as "stress tests", sorted into 16 categories by what
+they test (`scripts/categories.py`).
+
 The engines and the exact versions measured are in [engines.yaml](engines.yaml).
 
 ## Try it

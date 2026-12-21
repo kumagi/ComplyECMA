@@ -24,6 +24,7 @@ import shutil
 
 import yaml
 
+import categories
 import dump_t262_meta
 import report_site
 import summary
@@ -509,82 +510,6 @@ def load_corpus_meta():
     return meta
 
 
-# ------------------------------------------------------------- categories --
-# The corpus is grouped by *aspect under test* rather than by suite or
-# upstream repo. First matching rule wins; order is roughly most-specific
-# to least-specific.
-
-CATEGORIES = [
-    ("intl-time", "Intl, Date & time",
-     "Intl.* constructors, Date, time zones and calendars."),
-    ("regexp", "RegExp",
-     "Regular-expression parsing, matching semantics and engine limits."),
-    ("async", "Async & concurrency",
-     "Promises, async functions, generators, Atomics, SharedArrayBuffer."),
-    ("modules", "Modules",
-     "import/export syntax, module namespaces, linking, evaluation order."),
-    ("metaprog", "Proxies & property semantics",
-     "Proxy/Reflect traps, property descriptors, prototypes, accessors."),
-    ("memory", "Resource pressure",
-     "Deep recursion, huge inputs, GC and stack stress."),
-    ("syntax", "Syntax & early errors",
-     "Grammar corner cases, directives, escapes, parse-time errors."),
-    ("builtins", "Built-in objects",
-     "Array/String/JSON/Math/TypedArray/Object method conformance."),
-    ("semantics", "Core semantics",
-     "Coercion, equality, operators, scoping, destructuring, evaluation."),
-    ("misc", "Misc regression",
-     "Engine-specific regressions that fit no single aspect above."),
-]
-CAT_SLUG = {cid: re.sub(r"[^a-z0-9]+", "-", cid) for cid, _n, _d in CATEGORIES}
-
-CAT_RULES = [
-    ("intl-time", r"intl|locale|collator|datetimeformat|numberformat|"
-                 r"pluralrules|segmenter|relativetimeformat|temporal|"
-                 r"timezone|\bdate\b|calendar"),
-    ("regexp", r"regexp|regex"),
-    ("async", r"\basync\b|\bawait\b|promise|generator|\byield\b|atomics|"
-              r"sharedarraybuffer|asynciterator|asyncgenerator|"
-              r"finalizationregistry|weakref"),
-    ("modules", r"\bmodule\b|\bimport\b|\bexport\b|namespace-object|"
-                r"dynamic-import|import-assert|import-attrib"),
-    ("metaprog", r"\bproxy\b|\breflect\b|definepropert|getownproperty|"
-                 r"__proto__|\bgetter\b|\bsetter\b|descriptor|propertyis|"
-                 r"toprimitive|hasownproperty|internalslot|internal-slot|"
-                 r"species"),
-    ("memory", r"stack-?overflow|recursion|recursive|deep-|deeply|huge|"
-               r"\boom\b|outofmemory|gc-|garbage|stress-|long-string|"
-               r"large-|exponential|quadratic|many-"),
-    ("syntax", r"\bsyntax\b|\bparse[rs]?\b|early-?error|\bstrict\b|"
-               r"\bsloppy\b|directive|unicode-?escape|comment|hashbang|"
-               r"numeric-?separator|private-|optional-?chain|\basi\b|"
-               r"tokeniz"),
-    ("builtins", r"\barray\b|\bstring\b|\bjson\b|\bmath\b|\bnumber\b|"
-                 r"\bboolean\b|\bsymbol\b|\bmap\b|\bset\b|weakmap|weakset|"
-                 r"typedarray|typed-array|dataview|arraybuffer|\berror\b|"
-                 r"typeerror|rangeerror|syntaxerror|\beval\b|\bfunction\b|"
-                 r"\bobject\b|iterator|iterable|aggregateerror|\bbigint\b|"
-                 r"wellknown|enum-|valueof|tostring|constructor"),
-    ("semantics", r"coerc|equality|comparison|relational|typeof|"
-                 r"\barguments\b|closure|scope|lexical|destructuring|spread|"
-                 r"template|this-|assignment|operator|bitwise|shift|nullish|"
-                 r"optional|\bvoid\b|delete-operator|for-of|for-in|label|"
-                 r"break-|continue|switch|try-|catch|throw|unary|binary|"
-                 r"call-|apply|bind|new-target|super-|derived|class-|"
-                 r"extends|instanceof"),
-]
-CAT_RES = [(cid, re.compile(pat, re.I)) for cid, pat in CAT_RULES]
-
-
-def categorize(suite, path, desc, hint):
-    """Classify a corpus test into one of CATEGORIES by aspect under test."""
-    hay = f"{path} {desc} {hint}".lower()
-    for cid, rx in CAT_RES:
-        if rx.search(hay):
-            return cid
-    return "misc"
-
-
 def load_t262_desc():
     p = os.path.join(RAW, "test262-desc.json")
     if not os.path.exists(p):
@@ -697,14 +622,13 @@ def main():
             "k": k, "suite": suite, "p": p, "src": src,
             "srcn": m.get("srcn") or ("ekuma" if suite == "scripts" else src),
             "lic": m.get("lic") or ("BSD-0-Clause" if suite == "scripts" else ""),
-            "cat": categorize(suite, p, m.get("d", ""), m.get("h", "")),
+            "cat": categories.classify(p, m.get("d", ""), m.get("c") or ""),
             "d": m.get("d", ""), "h": m.get("h", ""), "e": verdicts(suite, p)})
         code[k] = m.get("c") or ""
 
     # ---- test262: every test ---------------------------------------------
     desc = load_t262_desc()
-    t262 = [{"p": p, "d": desc.get(p, ""), "e": verdicts("test262", p),
-             "cat": categorize("test262", p, desc.get(p, ""), "")}
+    t262 = [{"p": p, "d": desc.get(p, ""), "e": verdicts("test262", p)}
             for p in sorted({p for i in eids for p in data[i]["test262"]})]
 
     for r in t262:
@@ -730,7 +654,7 @@ def main():
 
     report_site.Site(
         OUT, ready, [e for e in engines if e.get("status") == "deferred"],
-        data, corpus, t262, code, rev, CATEGORIES, CAT_SLUG,
+        data, corpus, t262, code, rev,
         corpus_sources(corpus_meta), excluded).build()
 
     print(f"wrote {OUT}")
