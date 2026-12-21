@@ -60,8 +60,8 @@
   homepage: https://github.com/hajimehoshi/ekuma
   version: "development version"
   source: https://github.com/hajimehoshi/ekuma
-  commit: b0275bc747ad91d189e39ec5fbf8722d517dbe99
-  commit_date: "2026-12-20"
+  commit: c20962b3a59506d10a75ada6d4eb824a40f1846a
+  commit_date: "2026-12-22"
   about: >-
     Ekuma is a JavaScript engine in pure Go by Hajime Hoshi. It needs no cgo, so
     it builds and embeds anywhere Go does.

@@ -123,6 +123,7 @@ date/make-day-month-rounding-order.js
 date/month-carry-is-exact.js
 date/parse-24h-submillisecond.js
 destructuring/bindings-written-once-by-each-step.js
+destructuring/duplicate-proto.js
 destructuring/plain-array-close.js
 destructuring/plain-array-step-throws.js
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js
@@ -143,6 +144,7 @@ direct-eval/one-source-at-one-site-sees-the-current-values.js
 direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js
 direct-eval/private-name-in-class-heritage.js
 direct-eval/spread-calls-of-eval.js
+direct-eval/strict-direct-eval-outer-eval-scope-this.js
 direct-eval/var-in-a-function-created-by-eval.js
 direct-eval/var-redeclares-a-destructured-catch-binding.js
 dynamic-function-cache/cache-observables.js
@@ -567,6 +569,7 @@ intl-collator/search-collation.js
 intl-collator/tailoring-defaults-of-thai-and-danish.js
 intl-collator/uppercase-collation.js
 intl-datetimeformat/format-matches-formattoparts.js
+intl-datetimeformat/format-range-date-only-timezone.js
 intl-datetimeformat/format-range-fractional-second-digits.js
 intl-datetimeformat/format-range-resolved-pattern.js
 intl-datetimeformat/format-range-spec-compliance.js
@@ -653,6 +656,7 @@ object-assign/later-source-after-the-target-took-the-shape-of-the-first.js
 object-assign/proto-key.js
 object-assign/target-and-source-without-prototypes.js
 object-freeze-private/freeze-private.js
+promises/allsettled-custom-resolve.js
 promises/combinator-then.js
 promises/saved-capability-executor.js
 promises/split-capability.js
@@ -666,6 +670,7 @@ prototype-reads/megamorphic-reads-see-the-current-descriptor.js
 prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js
 prototype-reads/own-property-added-after-a-cached-read.js
 prototype-reads/own-property-after-delete-shadows-a-cached-read.js
+prototype-reads/primitive-prototype-mutations.js
 prototype-reads/sites-shared-by-numbers-and-objects-read-number-prototype.js
 prototype-reads/string-prototype-mutations.js
 prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js
@@ -760,6 +765,7 @@ string-mappings/repeated-fill-alignment.js
 string-mappings/unicode-17-casing.js
 string-mappings/uppercase-ascii.js
 string-mappings/uppercase-expansion.js
+super-inline/home-object-super-eval.js
 super-inline/super-observables.js
 tagged-template/member-receiver.js
 tagged-template/optional-member-receiver.js
@@ -790,6 +796,7 @@ temporal-calendars/hebrew-month-day.js
 temporal-calendars/islamic-calendar-resolution.js
 temporal-calendars/plainyearmonth-string-limits.js
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js
+temporal-calendars/unknown-era-order.js
 temporal-namespace/computed-own-property-query-on-first-use.js
 temporal-namespace/computed-read-on-first-use.js
 temporal-namespace/date-to-instant.js

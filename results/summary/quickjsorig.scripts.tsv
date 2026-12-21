@@ -1,35 +1,36 @@
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: expecting ';'
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	assert	Values differ: actual=true, expected=false", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	assert	Values differ: actual=2, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertArray (test.js)\\n    at <eval> (test.js)\\n
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	assert	Array length: actual=2, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 assignment/destructuring-resolves-global-before-getter.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 assignment/strict-global-reference-before-coercion.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 assignment/unresolvable-name-before-global-lexical.js	fail	assert	Values differ: actual=undefined, expected=2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 bigint/comparisons-with-numbers.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 bigint/int64-boundaries.js	fail	assert	Values differ: actual=-1, expected=18446744073709551615", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	assert	Values differ: actual=3,3,3, expected=1,2,3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	assert	Array[0]: actual=3, expected=1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
 class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unexpected token in expression: '@'
 class-inline-new/inline-new.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at expectThrows (test.js)\\n    at <eval> (test.js)\\n
 date/make-day-large-year.js	fail	assert	Values differ: actual=NaN, expected=0", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 date/make-day-month-rounding-order.js	fail	assert	Values differ: actual=1598918400000, expected=1472688000000", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 date/month-carry-is-exact.js	fail	assert	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-date/parse-24h-submillisecond.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+date/parse-24h-submillisecond.js	fail	assert	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	assert	Values differ: actual=undefined, expected=function", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: redeclaration of 'h'
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: invalid property name
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: redeclaration of 'arguments'
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: redeclaration of 'blocked'
-direct-eval/declarations-in-catch-clauses.js	fail	error	TypeError: not a function
-direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=functionfunction f(x = eval(\\"var f = 3\\"), y = () => f) { return typeof f + y();
-direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	SyntaxError: stack overflow
-for-in/array-keys-and-two-prototypes.js	fail	assert	Values differ: actual=0,1,a,5,c,7,d, expected=0,1,a,2,5,b,c,3,7,d", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-for-in/keys-added-during-the-loop-come-up-only-from-prototypes.js	fail	assert	Values differ: actual=0,1, expected=0,1,3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	assert	Values differ: actual=0,2,x, expected=0,2,x,1,y", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-for-in/proxy-as-a-prototype.js	fail	assert	Values differ: actual=a,b ownKeys,gopd:a,gopd:b,ownKeys,gopd:a,gopd:b,gopd:b,getPrototypeOf, expected=a,b ownKeys,gopd:b,getPrototypeOf", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-for-in/proxy-get-prototype-of-not-replayed.js	fail	assert	Values differ: actual=2, expected=1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/10-to-an-integer-power.js	fail	assert	Values differ: actual=23,210, expected=", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=function e() { return 99;
+direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	assert	Values differ: actual=function, expected=number", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at f (test.js)\\n    at <eval> (test.js)\\n
+direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	assert	Values differ: actual=function, expected=number", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at f (test.js)\\n    at <eval> (test.js)\\n
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	assert	with-bound function receives with object: actual=undefined, expected=[object Object]", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at testStrictEvalThis (test.js)\\n    at <eval> (test.js)\\n
+for-in/array-keys-and-two-prototypes.js	fail	assert	Array length: actual=7, expected=10", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+for-in/keys-added-during-the-loop-come-up-only-from-prototypes.js	fail	assert	Array length: actual=2, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	assert	Array length: actual=3, expected=5", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+for-in/proxy-as-a-prototype.js	fail	assert	Array length: actual=8, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+for-in/proxy-get-prototype-of-not-replayed.js	fail	assert	shadowing chain calls getPrototypeOf once: actual=2, expected=1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/10-to-an-integer-power.js	fail	assert	Values differ: actual=1.0000000000000001e+23, expected=1e+23", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	TypeError: cannot define variable 'g'
 general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: redeclaration of 'f'
 general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -37,35 +38,35 @@ general/a-long-chain-of-bound-functions.js	fail	error	InternalError: out of memo
 general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	assert	Values differ: actual=y, expected=", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/accessor-import-meta.js	fail	error	SyntaxError: expecting ';'
 general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	Test did not run to completion
-general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	assert	Values differ: actual=n,done,val,ret|n,done,val,n,done,val,ret|n,done,val,n,done,val,ret|n,done,val,ret|caught|3, expected=n,done,ret|n,done,val,n,done,ret|n,done,n,done,val,ret|n,done,ret|caught|3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	assert	Array length: actual=4, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/array-iterator-reentrant-length.js	fail	assert	Values differ: actual=b, expected=a", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/async-function-return-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/async-generator-return-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/async-generator-yield-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	TypeError: not a function
 general/atomics-pause-arguments.js	fail	error	TypeError: not an integral number
-general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	assert	Values differ: actual=1/-1 5/5 5/5 5/5|1/-1 4294967291/-5 9223372036854775803/-5 -5/-5|1/-1 4294967295/-1 9223372036854775807/-1 -1/-1|1/-1 3/3 3/3 3/3, expected=1/-1 5/5 5/5 5/5|1/-1 4294967291/-5 9223372036854775803/-5 18446744073709551611/-5|1/-1 4294967295/-1 9223372036854775807/-1 18446744073709551615/-1|1/-1 3/3 3/3 3/3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	assert	Values differ: actual=-5, expected=18446744073709551611", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 general/bigint-steps-retain-prefix-and-postfix-values.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-global-descriptors-and-own-keys.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/block-level-function-arguments-and-parameter-expressions.js	fail	assert	Values differ: actual=top top, expected=top block", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/block-level-function-arguments-and-parameter-expressions.js	fail	assert	Values differ: actual=top, expected=block", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/built-in-constructors-take-the-prototype-of-new-target.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	assert	Values differ: actual=return,add,next,return, expected=return,add,next,return,ret", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	assert	Array length: actual=4, expected=5", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	assert	Values differ: actual=no error, expected=TypeError", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	assert	assignment to a read-only property of a with scope: actual=no error, expected=TypeError", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 general/cross-realm-join-cycle.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/decimal-numbers-with-more-than-800-digits.js	fail	assert	Values differ: actual=9007199254740992, expected=9007199254740994", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/flatmap-reentry-during-abrupt-close.js	fail	assert	Values differ: actual=inner,inner,outer, expected=inner,outer", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/decimal-numbers-with-more-than-800-digits.js	fail	assert	numeric literal: actual=9007199254740992, expected=9007199254740994", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/flatmap-reentry-during-abrupt-close.js	fail	assert	Array length: actual=3, expected=2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/for-of-with-two-bindings-observes-replaced-iteration.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/foreign-lazy-has-instance.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/foreign-promise-await.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/function-own-keys-after-a-definition.js	fail	assert	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	assert	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	assert	Values differ: actual=length,name,prototype,x|length,name,prototype,x, expected=length,name,arguments,caller,prototype,x|length,name,prototype,x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/function-own-keys-after-an-assignment.js	fail	assert	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/function-own-keys-after-deleting-an-initial-property.js	fail	assert	Values differ: actual=length,prototype,x, expected=length,arguments,caller,prototype,x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/function-own-keys-after-a-definition.js	fail	assert	Array length: actual=4, expected=6", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	assert	Array length: actual=4, expected=6", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	assert	Array length: actual=4, expected=6", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+general/function-own-keys-after-an-assignment.js	fail	assert	Array length: actual=4, expected=6", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+general/function-own-keys-after-deleting-an-initial-property.js	fail	assert	Array length: actual=3, expected=5", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: expecting ';'
 general/getter-of-caller.js	fail	error	TypeError: cannot read property 'get' of undefined
 general/global-declaration-error-order.js	fail	assert	Values differ: actual=function TypeError() {\\n    [native code]\\n}, expected=function SyntaxError() {\\n    [native code]\\n}", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at expectSyntaxError (test.js)\\n    at <eval> (test.js)\\n
@@ -78,9 +79,9 @@ general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceErr
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 general/nested-bound-function-calls.js	fail	error	InternalError: stack overflow
 general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/order-of-the-constants-of-math.js	fail	assert	Values differ: actual=min,max,abs,floor,ceil,round,sqrt,acos, expected=E,LN10,LN2,LOG10E,LOG2E,PI,SQRT1_2,SQRT2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/order-of-the-constants-of-math.js	fail	assert	Array[0]: actual=min, expected=E", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	assert	Values differ: actual=f true f true, expected=x,x,f,x,x true TypeError y false", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	assert	Array length: actual=1, expected=5", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/promise-combinator-element-settlement-return-value.js	fail	assert	Values differ: actual=undefined, expected=[object Object]", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 general/promise-job-realm-after-revocation.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -96,14 +97,14 @@ general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: unknown unicod
 general/revoked-promise-handler-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: 'ShadowRealm' is not defined
 general/shortest-nondecimal-number-strings.js	fail	assert	Values differ: actual=0.11111111111111111111111111111111112, expected=0.1111111111111111111111111111111112", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: unexpected line terminator in regexp
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	assert	Error: { message: "Values differ: actual=\\\\ , expected=\\\\u2028", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js
 general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
-general/template-literals.js	fail	assert	Values differ: actual=<A|1|B2> f1,f2,a,b 50 56789 0 x, expected=<A|1|B2> a,f1,b,f2 50 56789 0 x", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/template-literals.js	fail	assert	Array[0]: actual=f1, expected=a", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	ReferenceError: 'Temporal' is not defined
-general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	assert	Values differ: actual=no error,no error, expected=TypeError,TypeError", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	assert	Expected an exception", stack: "    at Test262Error (test.js)\\n    at throws (test.js)\\n    at <eval> (test.js)\\n
 general/thenable-resolver-self-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	assert	Values differ: actual=rhs, expected=has", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertArray (test.js)\\n    at <eval> (test.js)\\n
-global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	assert	Values differ: actual=4, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertArray (test.js)\\n    at <eval> (test.js)\\n
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	assert	Array[0]: actual=rhs, expected=has", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	assert	Array length: actual=4, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 global-variables/cached-globals-after-adding-and-deleting-properties.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 global-variables/declaration-property-order.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -119,6 +120,7 @@ intl-collator/search-collation.js	fail	error	ReferenceError: 'Intl' is not defin
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: 'Intl' is not defined
@@ -175,19 +177,21 @@ iteration-without-results/skipped-step-error-realm.js	unmeasurable		Error: Error
 native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 native-calls/synchronous-context.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 object-assign/getter-mutating-the-source.js	fail	assert	Values differ: actual=3, expected=2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+promises/allsettled-custom-resolve.js	fail	error	TypeError: cannot read property 'call' of undefined
 prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	assert	Values differ: actual=setter:asetter:b, expected=setter:a", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-proxy/for-in-over-a-proxy.js	fail	assert	Values differ: actual=b,c,d ownKeys,gopd:a,gopd:b,gopd:c,gopd:b,gopd:c,getPrototypeOf,getPrototypeOf, expected=b,c,d ownKeys,gopd:a,gopd:b,gopd:c,getPrototypeOf", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-proxy/global-assignment-around-getter.js	fail	assert	Values differ: actual=get,has,set 2, expected=has,get,has,set 2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	assert	Values differ: actual=get:inherited,get:missing,has:inherited,set:inherited,has:inherited,set:inherited, expected=has:inherited,has:inherited,get:inherited,has:missing,has:inherited,has:inherited,set:inherited,has:inherited,has:inherited,set:inherited", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	assert	Array length: actual=2, expected=1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+proxy/for-in-over-a-proxy.js	fail	assert	Array length: actual=8, expected=5", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+proxy/global-assignment-around-getter.js	fail	assert	Array length: actual=3, expected=4", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	assert	Array length: actual=6, expected=10", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: expecting ';'
 reentry/array-elements.js	fail	assert	Values differ: actual=b, expected=a", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertEqual (test.js)\\n    at assertEqual (test.js)\\n    at assertEqual (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 reentry/objects.js	fail	assert	Values differ: actual=3, expected=2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertEqual (test.js)\\n    at assertEqual (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
-regexp-literal-lending/receiver-used-by-script-code.js	fail	assert	Values differ: actual=true,true,true,true 2 true, expected=true,true,true,true 4 true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+regexp-literal-lending/receiver-used-by-script-code.js	fail	assert	Values differ: actual=2, expected=4", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	assert	Values differ: actual=undefined, expected=b", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 regexp-non-ascii/legacy-static-getters.js	fail	assert	Values differ: actual=undefined, expected=é", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 regexp-result-storage/legacy-statics-groups.js	fail	assert	Values differ: actual=undefined, expected=foo", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 sort/default-comparison-coercion.js	fail	assert	Values differ: actual=1, expected=0", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected token in expression: '@'
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	InternalError: stack overflow
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	InternalError: stack overflow
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	InternalError: stack overflow
@@ -207,8 +211,9 @@ temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: 'Temporal' is 
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: 'Intl' is not defined
-temporal-calendars/plainyearmonth-string-limits.js	fail	assert	Values differ: actual=+275760-10-01[u-ca=iso8601] -> ReferenceError, -271821-03-31[u-ca=iso8601] -> ReferenceError, +275760-10-01[u-ca=hebrew] -> ReferenceError, -271821-03-31[u-ca=hebrew] -> ReferenceError, +275760-10-01[u-ca=chinese] -> ReferenceError, -271821-03-31[u-ca=chinese] -> ReferenceError, +275760-10-01[u-ca=dangi] -> ReferenceError, -271821-03-31[u-ca=dangi] -> ReferenceError, +275760-10-01[u-ca=persian] -> ReferenceError, -271821-03-31[u-ca=persian] -> ReferenceError, +275760-10-01[u-ca=islamic-civil] -> ReferenceError, -271821-03-31[u-ca=islamic-civil] -> ReferenceError, +275760-10-01[u-ca=islamic-tbla] -> ReferenceError, -271821-03-31[u-ca=islamic-tbla] -> ReferenceError, +275 …
+temporal-calendars/plainyearmonth-string-limits.js	fail	assert	+275760-10-01[u-ca=iso8601]: actual=function ReferenceError() {\\n    [native code]\\n}, expected=function RangeError() {\\n    [native code]\\n}", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at throws (test.js)\\n    at <eval> (test.js)\\n
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	ReferenceError: 'Temporal' is not defined
+temporal-calendars/unknown-era-order.js	fail	assert	Values differ: actual=ReferenceError: 'Temporal' is not defined, expected=TypeError", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/date-to-instant.js	fail	error	TypeError: not a function
@@ -225,17 +230,17 @@ temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: 'Tem
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: 'Temporal' is not defined
-temporal-time-zones/factory-is-not-a-time-zone.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	assert	ZonedDateTime.from: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: 'Temporal' is not defined
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: not a function
 typed-array/immutable-element-descriptors.js	fail	error	TypeError: not a function
 typed-array/immutable-element-store.js	fail	error	TypeError: not a function
-typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	assert	Values differ: actual=1,-1,false,-1,-1,-1,8,5 1,7,true,-1,4,-1,8,5 1,7,true,3,4,-1,8,5 -1,-1,true,-1,-1,-1,8,5 -1,-1,true,1,-1,-1,8,5 -1,-1,true,-1,-1,-1,8,1 1,7,true,3,4,5,8,8, expected=1,7,false,-1,-1,-1,8,5 1,7,true,-1,4,-1,8,5 1,7,true,3,4,-1,8,5 -1,-1,true,-1,-1,-1,8,5 -1,-1,true,1,-1,-1,8,5 -1,-1,true,-1,-1,-1,8,1 1,7,true,3,4,5,8,8", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	assert	Values differ: actual=-1, expected=7", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	SyntaxError: invalid hex string
-typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	assert	Values differ: actual=true,255,255, expected=true,0,255", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
-typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	assert	Values differ: actual=false,0, expected=true,255", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	assert	Array[0]: actual=255, expected=0", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: expecting ';'
 using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: expecting ';'
 using/async-generator-return.js	fail	error	SyntaxError: expecting ';'

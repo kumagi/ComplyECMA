@@ -24,7 +24,7 @@ for f in glob.glob(src + "/*/*"):
     m = re.match(r"(.+)\.test262@([\w-]+)((?:\.retry)?\.json)$", n)
     if m:
         parts.setdefault(m.group(1) + ".test262" + m.group(3), []).append(f)
-    elif n.endswith(".json") or n.startswith("ekuma.enginetests."):
+    elif n.endswith(".json") or n.startswith("ekuma."):
         shutil.copy2(f, os.path.join(raw, n))
 for n, fs in parts.items():
     rows = [r for f in fs for r in json.load(open(f))]

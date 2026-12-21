@@ -8,8 +8,8 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 H="${REMOTE_HOST:-$RUN_HOST}"; RUN="${RUN:-v2}"; ID="${1:?engine id}"; S="${2:-all}"
 [ "$S" = all ] && S="scripts enginetests test262"
 rsync -a "$HERE" "$HERE/../corpus" "$(at_host "$H" tools/complyecma/)"
-if [ "$ID" = ekuma ]; then   # Go library, own runner; scripts/test262 results need no shared harness
-  on_host "$H" "J=\${JSE:-\$HOME/develop/jsengines}; bash \$J/tools/complyecma/scripts/measure_ekuma.sh \$J/results/$RUN"; exit
+if [ "$ID" = ekuma ]; then   # a Go library with a runner of its own
+  on_host "$H" "J=\${JSE:-\$HOME/develop/jsengines}; bash \$J/tools/complyecma/scripts/measure_ekuma.sh \$J/results/$RUN $S"; exit
 fi
 JOBS=""; for s in $S; do JOBS="$JOBS $ID:$s"; done
 on_host "$H" "J=\${JSE:-\$HOME/develop/jsengines}; PARALLEL=${PARALLEL:-1} THREADS=${THREADS:-8} bash \$J/tools/complyecma/scripts/measure.sh \$J/results/$RUN $JOBS"

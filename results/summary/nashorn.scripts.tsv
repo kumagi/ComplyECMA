@@ -1,12 +1,12 @@
-arguments/a-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=true,1,1, expected=true,9,3
-arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=true,1,1,1,1, expected=true,9,3,9,3
+arguments/a-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=1, expected=9
+arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=1, expected=9
 arguments/alias-shadowed-in-a-block.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 arguments/apply-with-spread-this.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/forwarded-object-writes.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: Expected ; but found function
-arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Values differ: actual=2,2,2,2,2, expected=2,2,7,accessor,
+arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Array[2]: actual=2, expected=7
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Expected ; but found arguments
 arguments/optional-apply.js	fail	error	SyntaxError: Expected an operand but found .
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Values differ: actual=y, expected=written
@@ -15,7 +15,7 @@ arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Expect
 arguments/with-binding-in-forwarding-call.js	fail	error	Error: ES6 spread operator is not yet implemented
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: Expected an operand but found *
 array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: Expected an operand but found *
-array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=0, expected=0,1,2
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Array length: actual=1, expected=3
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 array-methods/copies-of-each-kind-of-elements.js	fail	error	TypeError: a.toReversed is not a function
 array-methods/copies-of-short-arrays-and-of-long-arrays-cut-short.js	fail	error	TypeError: a.toReversed is not a function
@@ -37,7 +37,6 @@ assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-ge
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: Expected an operand but found =
 assignment/append-plain-object-index.js	fail	error	TypeError: Object.hasOwn is not a function
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: Expected an operand but found =
-assignment/compound-coercion-and-setter.js	fail	error	Error: ES6 spread operator is not yet implemented
 assignment/destructuring-resolves-global-before-getter.js	fail	error	ReferenceError: "globalThis" is not defined
 assignment/destructuring-rhs-retains-result.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/destructuring-source-assigned-to-target.js	fail	error	Error: ES6 destructuring is not yet implemented
@@ -46,10 +45,8 @@ assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: Expected an operand but found =
 assignment/member-reference-before-getter.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/member-reference-before-value.js	fail	error	SyntaxError: Expected an operand but found ?
-assignment/setter-observes-old-destination.js	fail	error	Error: ES6 spread operator is not yet implemented
 assignment/strict-global-reference-before-coercion.js	fail	error	ReferenceError: "globalThis" is not defined
 assignment/unresolvable-name-before-global-lexical.js	fail	error	ReferenceError: "globalThis" is not defined
-assignment/updates-of-literal-indices.js	fail	error	TypeError: t.join is not a function
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/a-sum-accumulated-in-a-loop-carries-past-512-bits.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -81,12 +78,13 @@ class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Expected ide
 class-inline-new/inline-new.js	fail	error	SyntaxError: Expected ident but found error
 concatenation-deque/deque.js	fail	error	TypeError: pe.padEnd is not a function
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: Invalid hex digit
-constant-array-literals/array-methods.js	fail	error	TypeError: a.fill is not a function
+constant-array-literals/array-methods.js	fail	error	Error: ES6 spread operator is not yet implemented
 constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-literal-unchanged.js	fail	error	Error: ES6 spread operator is not yet implemented
 date/make-day-month-rounding-order.js	fail	error	SyntaxError: Expected an operand but found *
 date/month-carry-is-exact.js	fail	error	SyntaxError: Expected an operand but found *
 date/parse-24h-submillisecond.js	fail	error	TypeError: Number.isNaN is not a function
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: Expected ( but found {
+destructuring/duplicate-proto.js	fail	error	Error: ES6 destructuring is not yet implemented
 destructuring/plain-array-close.js	fail	error	Error: ES6 destructuring is not yet implemented
 destructuring/plain-array-step-throws.js	fail	error	Error: ES6 destructuring is not yet implemented
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
@@ -97,23 +95,24 @@ direct-eval/arguments-in-parameter-defaults.js	fail	error	Error: ES6 destructuri
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
 direct-eval/declarations-in-catch-clauses.js	fail	error	Error: ES6 destructuring is not yet implemented
 direct-eval/generator-arguments.js	fail	error	TypeError: Array.from is not a function
-direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	Values differ: actual=param,block,param, expected=param,block,block
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	Values differ: actual=param, expected=block
 direct-eval/spread-calls-of-eval.js	fail	error	Error: ES6 spread operator is not yet implemented
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: test.js<eval>:8:11 Expected an operand but found .
 direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, got Error: ES6 destructuring is not yet implemented
 dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: Expected , but found function
 for-await-close/non-object-result.js	fail	error	SyntaxError: Expected ; but found function
 for-await-close/return-value.js	fail	error	SyntaxError: Expected ; but found function
 for-await-close/throw.js	fail	error	SyntaxError: Expected ; but found function
 for-in/array-keys-and-two-prototypes.js	fail	error	SyntaxError: Expected an operand but found .
-for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Values differ: actual=0,1,2,x,y, expected=0,2,x,1,y
-for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Values differ: actual=a,m,x,y,z,added, expected=a,x,w,added
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array length: actual=6, expected=4
 for-in/proxy-as-a-prototype.js	fail	error	ReferenceError: "Proxy" is not defined
 for-in/proxy-get-prototype-of-not-replayed.js	fail	error	ReferenceError: "Proxy" is not defined
 general/10-to-an-integer-power.js	fail	error	SyntaxError: Expected an operand but found *
 general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	ReferenceError: "globalThis" is not defined
 general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	SyntaxError: Expected ident but found ...
-general/a-long-chain-of-bound-functions.js	fail	error	Values differ: actual=1,g,g,g,g,g, expected=1200001,bound bound ,bound g,bound g,bound bound g,bound bound g
+general/a-long-chain-of-bound-functions.js	fail	error	Values differ: actual=1, expected=1200001
 general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/a-map-or-set-made-from-another-calls-replaced-iteration-methods.js	fail	error	Error: ES6 spread operator is not yet implemented
 general/a-map-or-set-made-from-another-has-its-entries-in-order.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -126,7 +125,7 @@ general/a-subclass-of-map-or-set-made-from-a-map-or-set-calls-its-adder.js	fail	
 general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	Values differ: actual=7, expected=2
 general/a-weakmap-entry-through-replacements-and-deletions.js	fail	error	SyntaxError: Missing space after numeric literal
 general/accessor-import-meta.js	fail	error	SyntaxError: Expected an operand but found import
-general/adding-the-empty-string-to-a-number.js	fail	error	SyntaxError: Missing space after numeric literal
+general/adding-the-empty-string-to-a-number.js	fail	error	SyntaxError: Expected an operand but found *
 general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: Missing space after numeric literal
 general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	SyntaxError: Expected ; but found function
 general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Error: ES6 destructuring is not yet implemented
@@ -144,7 +143,7 @@ general/array-iterator-reentrant-length.js	fail	error	Values differ: actual=unde
 general/array-literal-spread-of-each-kind-of-array.js	fail	error	Error: ES6 spread operator is not yet implemented
 general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/array-with-a-few-holes.js	fail	error	TypeError: a.includes is not a function
-general/arrow-function-own-keys.js	fail	error	Values differ: actual=prototype,length,name,x, expected=length,name,x
+general/arrow-function-own-keys.js	fail	error	Array length: actual=4, expected=3
 general/async-function-return-resolution-realm.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	SyntaxError: Expected ; but found function
 general/async-generator-return-realm.js	fail	error	SyntaxError: Expected ) but found function
@@ -162,25 +161,25 @@ general/binary-first-use-after-global-mutations.js	unmeasurable		Error: test.js 
 general/binary-global-descriptors-and-own-keys.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: "Reflect" is not defined
-general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Values differ: actual=next,TypeError: new Set([1, 2, 3]).isSupersetOf is not a function, expected=return,add,next,return,ret
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=2, expected=5
 general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/calls-of-one-line-functions-return-their-values-and-update-captured-variables.js	fail	error	SyntaxError: Missing space after numeric literal
 general/calls-without-a-receiver-from-a-function-pass-undefined-or-the-global-object-as-this.js	fail	error	ReferenceError: "globalThis" is not defined
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/class-with-fields-accessors-and-inheritance.js	fail	error	SyntaxError: Expected ident but found error
-general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	Values differ: actual=true,b,,a,,false,true, expected=true,b,i,a,g,false,true
+general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	Values differ: actual=undefined, expected=i
 general/compound-assignment-with-number-keys.js	fail	error	SyntaxError: Expected an operand but found *
 general/compound-subtraction-from-elements-subtraction-of-products-and-sums-at-an-offset-index.js	fail	error	SyntaxError: Missing space after numeric literal
 general/computed-super-property-evaluation-order.js	fail	error	Error: ES6 super keyword is not yet implemented
 general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/concat-of-packed-integer-and-fractional-arrays.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: test.js Error: $262.IsHTMLDDA is not supported by this engine
-general/constructors-of-one-function-that-forward-to-init-methods-of-many-classes-nest-and-see-later-changes.js	fail	error	Values differ: actual=0, expected=7
+general/constructors-of-one-function-that-forward-to-init-methods-of-many-classes-nest-and-see-later-changes.js	fail	error	the value passed to the setter on the prototype: actual=0, expected=7
 general/constructors-that-forward-their-arguments-to-an-init-method.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 general/copying-a-map-or-set-observes-the-adder-getter.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/cross-realm-join-cycle.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
-general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Values differ: actual=false|2, expected=true|1,2
-general/current-realm-array-species-getter.js	fail	error	Values differ: actual=0,false,2, expected=1,true,2
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Values differ: actual=false, expected=true
+general/current-realm-array-species-getter.js	fail	error	Values differ: actual=0, expected=1
 general/current-realm-array-species-inherited-getter.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/current-realm-array-species-is-not-a-constructor.js	fail	error	Values differ: actual=false, expected=true
 general/current-realm-array-species-value.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
@@ -207,11 +206,11 @@ general/foreign-lazy-has-instance.js	unmeasurable		Error: test.js Error: $262.cr
 general/foreign-promise-await.js	fail	error	SyntaxError: Expected ) but found function
 general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 general/function-length-after-deleting-initial-properties.js	fail	error	TypeError: Cannot delete property "name" of () => {}
-general/function-own-keys-after-a-definition.js	fail	error	Values differ: actual=prototype,length,name,x, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Values differ: actual=prototype,length,name,x, expected=length,name,arguments,caller,prototype,x
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Error: ES6 generator is not yet implemented
-general/function-own-keys-after-an-assignment.js	fail	error	Values differ: actual=prototype,length,name,x, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Values differ: actual=prototype,length,name,x, expected=length,arguments,caller,prototype,x
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=4, expected=5
 general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Expected ( but found [
 general/generator-delegated-return-destructuring.js	fail	error	Error: ES6 generator is not yet implemented
 general/generator-nested-return.js	fail	error	Error: ES6 generator is not yet implemented
@@ -222,7 +221,7 @@ general/global-declaration-error-order.js	fail	error	Values differ: actual=funct
 general/global-let-and-var.js	fail	error	ReferenceError: "globalThis" is not defined
 general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	TypeError: Map.groupBy is not a function
 general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	ReferenceError: "Proxy" is not defined
-general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	Values differ: actual=0, expected=23
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	the setter called by the stores: actual=0, expected=23
 general/init-methods-with-falsy-defaults-called-by-constructors-of-one-function.js	fail	error	SyntaxError: Missing space after numeric literal
 general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/instanceof-sees-changes-after-a-cached-check.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
@@ -254,8 +253,8 @@ general/moving-array-elements-across-runs-of-holes.js	fail	error	Error: ES6 clas
 general/named-properties-on-sliced-packed-arrays.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/nested-bound-function-calls.js	fail	error	Error: ES6 spread operator is not yet implemented
 general/normalize-of-long-runs-of-combining-marks-also-across-the-chunks-of-a-long-string.js	fail	error	TypeError: a.normalize is not a function
-general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Error: ES6 spread operator is not yet implemented
-general/number-parsefloat-and-number-parseint-are-the-globals.js	fail	error	TypeError: Number.parseInt is not a function
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	TypeError: s.normalize is not a function
+general/number-parsefloat-and-number-parseint-are-the-globals.js	fail	error	Values differ: actual=false, expected=true
 general/numeric-loads-and-loop-steps.js	fail	error	SyntaxError: Expected an operand but found *
 general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	SyntaxError: Expected ident but found ...
 general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
@@ -264,7 +263,7 @@ general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js
 general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	ReferenceError: "Proxy" is not defined
 general/object-spread-copies-enumerable-data-properties-into-an-independent-object.js	fail	error	SyntaxError: Expected ident but found ...
 general/optional-chaining-and-nullish.js	fail	error	SyntaxError: Expected an operand but found .
-general/order-of-the-constants-of-math.js	fail	error	Values differ: actual=E,LN10,LN2,LOG2E,LOG10E,PI,SQRT1_2,SQRT2, expected=E,LN10,LN2,LOG10E,LOG2E,PI,SQRT1_2,SQRT2
+general/order-of-the-constants-of-math.js	fail	error	Array[3]: actual=LOG2E, expected=LOG10E
 general/ordinary-call-reuses-a-constructor-frame.js	fail	error	ReferenceError: "new.target" is not defined
 general/own-keys-of-many-scattered-indices-in-ascending-order.js	fail	error	ReferenceError: "Reflect" is not defined
 general/packed-array-elements.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -276,14 +275,13 @@ general/postfix-updates-of-local-variables-convert-once.js	fail	error	SyntaxErro
 general/prefix-update-operands-convert-once.js	fail	error	SyntaxError: Missing space after numeric literal
 general/prefix-update-result-survives-destructuring.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: Missing space after numeric literal
-general/prepending-in-template-literals.js	fail	error	TypeError: Array.from is not a function
 general/prepending-non-ascii-strings-while-reading-the-length.js	fail	error	SyntaxError: Invalid hex digit
 general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: Expected ident but found error
 general/promise-combinator-element-settlement-return-value.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/promise-job-realm-after-revocation.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/promise-try-callback-order-and-promise-identity.js	fail	error	ReferenceError: "Promise" is not defined
-general/properties-added-to-built-in-objects.js	fail	error	Values differ: actual=1|extra|extra|6|prototype,length,name,p0|1|8|9|11|Boolean|abs,extra, expected=1|extra|extra|6|length,name,prototype,p0|1|8|9|11|Boolean|abs,extra
+general/properties-added-to-built-in-objects.js	fail	error	Array[0]: actual=prototype, expected=length
 general/properties-of-shapes-of-every-size.js	fail	error	TypeError: Object.assign is not a function
 general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/random-access-to-a-long-non-ascii-string-with-pairs-across-every-64th-code-unit.js	fail	error	SyntaxError: Invalid hex digit
@@ -311,12 +309,11 @@ general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fa
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: "ShadowRealm" is not defined
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444424112323232234233, expected=314404114120102000000000000000000000000
 general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	ReferenceError: "Proxy" is not defined
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: test.js<eval>:1:0 Expected an operand but found /
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028
 general/spread-and-rest.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
-general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Values differ: actual=1,5, expected=0,1
-general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Values differ: actual=6,true,, expected=5,false,stored
-general/stores-at-the-length-of-an-array-with-room.js	fail	error	Values differ: actual=5,true, expected=5,false
-general/stores-to-literal-indices.js	fail	error	TypeError: t.join is not a function
+general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Values differ: actual=1, expected=0
+general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Values differ: actual=6, expected=5
+general/stores-at-the-length-of-an-array-with-room.js	fail	error	Values differ: actual=true, expected=false
 general/strict-equality-of-each-kind-of-value.js	fail	error	SyntaxError: Missing space after numeric literal
 general/string-as-utf-16.js	fail	error	SyntaxError: Invalid hex digit
 general/string-concatenation-conversion-order.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -328,19 +325,19 @@ general/string-prefix-and-suffix-at-surrogate-boundaries.js	fail	error	TypeError
 general/string-range-error-argument-conversion.js	fail	error	Values differ: actual=false, expected=true
 general/string-raw-joins-a-surrogate-pair-split-across-many-parts.js	fail	error	SyntaxError: Invalid hex digit
 general/string-replacement-at-surrogate-boundaries.js	fail	error	Values differ: actual=😀😀, expected=?_?_
-general/string-replacement-callback-code-unit-positions.js	fail	error	Values differ: actual=, expected=0,1,2,1,3
+general/string-replacement-callback-code-unit-positions.js	fail	error	Array length: actual=0, expected=5
 general/string-search-at-surrogate-boundaries.js	fail	error	TypeError: s.includes is not a function
 general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	SyntaxError: Expected an operand but found *
 general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/super-property-in-a-method-that-uses-this-only-through-super.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/switch-compares-the-discriminant-strictly.js	fail	error	SyntaxError: Missing space after numeric literal
 general/template-literal-and-tagged-template.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
-general/template-literals.js	fail	error	Values differ: actual=<A|1|ignored2> a,f1,f2 50 56789 0 x, expected=<A|1|B2> a,f1,b,f2 50 56789 0 x
+general/template-literals.js	fail	error	Values differ: actual=<A|1|ignored2>, expected=<A|1|B2>
 general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	SyntaxError: Expected an operand but found )
 general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 general/thenable-resolver-self-resolution-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/this-in-sloppy-and-strict-functions.js	fail	error	ReferenceError: "globalThis" is not defined
-general/toexponential-rounding-and-exponents.js	fail	error	Values differ: actual=1.23e+2 1.2e-4 5e+0 1.235e+13 -6.3e-3 3.100000000000000000e+0, expected=1.23e+2 1.2e-4 5e+0 1.235e+13 -6.3e-3 3.100000000000000089e+0
+general/toexponential-rounding-and-exponents.js	fail	error	Values differ: actual=3.100000000000000000e+0, expected=3.100000000000000089e+0
 general/tofixed-and-toprecision-truncate-their-digit-counts.js	fail	error	RangeError: fractionDigits argument to toFixed must be in [0, 20]
 general/tofixed-rounding-and-long-fractions.js	fail	error	SyntaxError: Expected an operand but found *
 general/toprecision-fixed-maximum-precision.js	fail	error	RangeError: precision argument toPrecision() must be in [1, 21]
@@ -349,10 +346,11 @@ general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	
 general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	ReferenceError: "Reflect" is not defined
 general/typed-array-lookup-stops-before-a-proxy.js	fail	error	ReferenceError: "Proxy" is not defined
 general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	Values differ: actual=42, expected=undefined
-general/typed-array-set-from-an-overlapping-long-view-of-the-same-type.js	fail	error	Values differ: actual=0,0,0,0,0, expected=0,0,255,0,110
+general/typed-array-set-from-an-overlapping-long-view-of-the-same-type.js	fail	error	Values differ: actual=0, expected=255
 general/typed-array-set-overlapping-shared-subarrays.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined
 general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	TypeError: ta.slice is not a function
 general/union-and-symmetricdifference-copy-the-set-after-getting-the-keys-iterator.js	fail	error	Error: ES6 spread operator is not yet implemented
+general/unshift-into-an-array-with-room.js	fail	error	Array[19]: actual=0, expected=0
 general/with-scope-outside-a-block-binding.js	fail	error	ReferenceError: "globalThis" is not defined
 general/with-scope-resolved-before-a-destructuring-step.js	fail	error	SyntaxError: Expected ident but found ...
 general/yield-delegation.js	fail	error	Error: ES6 generator is not yet implemented
@@ -379,7 +377,7 @@ global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialize
 increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: Missing space after numeric literal
 increment-index-reads/reads-of-int32-elements.js	fail	error	Error: ES6 destructuring is not yet implemented
 increment-index-reads/reads-other-than-elements.js	fail	error	SyntaxError: Expected an operand but found *
-intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
+intl-collator-cache/cache-observables.js	fail	error	Error: ES6 spread operator is not yet implemented
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: "Intl" is not defined
@@ -387,6 +385,7 @@ intl-collator/search-collation.js	fail	error	ReferenceError: "Intl" is not defin
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-matches-formattoparts.js	fail	error	Error: ES6 destructuring is not yet implemented
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: "Intl" is not defined
@@ -449,7 +448,7 @@ iteration-without-results/yield-star-result-getter-resumption.js	fail	error	Erro
 json/parse-escaped-multibyte-chunk-boundary.js	fail	error	SyntaxError: Invalid hex digit
 json/parse-escaped-non-ascii-strings.js	fail	error	Error: ES6 spread operator is not yet implemented
 native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
-native-calls/math-min-and-max-of-two-arguments.js	fail	error	TypeError: Object.is is not a function
+native-calls/math-min-and-max-of-two-arguments.js	fail	error	Error: ES6 destructuring is not yet implemented
 native-calls/push-and-pop-on-other-receivers.js	fail	error	Values differ: actual=false, expected=true
 native-calls/state-of-a-resolve-function-that-is-a-weak-key.js	fail	error	ReferenceError: "Promise" is not defined
 native-calls/synchronous-context.js	fail	error	SyntaxError: Expected an operand but found .
@@ -462,15 +461,17 @@ object-assign/later-source-after-the-target-took-the-shape-of-the-first.js	fail	
 object-assign/proto-key.js	fail	error	TypeError: Object.assign is not a function
 object-assign/target-and-source-without-prototypes.js	fail	error	TypeError: Object.assign is not a function
 object-freeze-private/freeze-private.js	fail	error	SyntaxError: Expected ident but found error
+promises/allsettled-custom-resolve.js	fail	error	ReferenceError: "Promise" is not defined
 promises/combinator-then.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 promises/saved-capability-executor.js	fail	error	ReferenceError: "Promise" is not defined
 promises/split-capability.js	fail	error	ReferenceError: "Promise" is not defined
 prototype-reads/megamorphic-read-mutations.js	fail	error	ReferenceError: "Proxy" is not defined
+prototype-reads/primitive-prototype-mutations.js	fail	error	SyntaxError: Missing space after numeric literal
 prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	ReferenceError: "Proxy" is not defined
 proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	ReferenceError: "Proxy" is not defined
 proxy/a-proxy-installed-as-a-prototype-after-a-store-site-cached-an-addition.js	fail	error	ReferenceError: "Proxy" is not defined
-proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Values differ: actual=setter:asetter:b, expected=setter:a
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Array length: actual=2, expected=1
 proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	ReferenceError: "Proxy" is not defined
 proxy/class-fields-on-a-proxy-receiver.js	fail	error	SyntaxError: Expected ( but found =
 proxy/for-in-over-a-proxy.js	fail	error	ReferenceError: "Proxy" is not defined
@@ -494,20 +495,20 @@ reentry/objects.js	fail	error	SyntaxError: Expected ident but found ...
 reentry/operators-continue-after-their-operands-call-functions.js	fail	error	SyntaxError: Expected ( but found =
 reentry/regexp.js	fail	error	SyntaxError: Unsupported RegExp flag: y
 reentry/resizable-buffers.js	fail	error	Error: ES6 spread operator is not yet implemented
-regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=0 true, expected=8 true
+regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=0, expected=8
 regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	SyntaxError: Unsupported RegExp flag: y
-regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=ax,ax 0 true, expected=0,0 2 true
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=ax, expected=0
 regexp-literal-lending/assigned-test.js	fail	error	SyntaxError: Unsupported RegExp flag: y
 regexp-literal-lending/method-found-through-a-proxy.js	fail	error	ReferenceError: "Proxy" is not defined
-regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=ax a,b ax a,b 0 true, expected=ax a,b ax a,b 4 true
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=0, expected=4
 regexp-literal-lending/receiver-of-a-call-that-evaluates-the-literal-again.js	fail	error	SyntaxError: Unsupported RegExp flag: y
-regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=true,true,true,true 0 true, expected=true,true,true,true 4 true
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=0, expected=4
 regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	SyntaxError: Unsupported RegExp flag: y
-regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=0 true, expected=4 true
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=0, expected=4
 regexp-literal-lending/symbol-methods.js	fail	error	TypeError: Cannot redefine property "undefined" of [object RegExp]
 regexp-modified/assigned-exec.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/assigned-symbol-match.js	fail	error	Error: ES6 spread operator is not yet implemented
-regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=axax,true axax,true axax true 0, expected=axax,true axax,true abab false 2
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=axax, expected=abab
 regexp-modified/exec-changed-during-replace.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/length-of-the-result-of-exec.js	fail	error	SyntaxError: Expected an operand but found *
 regexp-modified/own-properties.js	fail	error	SyntaxError: Unsupported RegExp flag: y
@@ -538,12 +539,13 @@ string-mappings/normalize-combining-marks.js	fail	error	TypeError: "é".repeat(
 string-mappings/pad-paths.js	fail	error	SyntaxError: Invalid hex digit
 string-mappings/repeated-fill-alignment.js	fail	error	Error: ES6 spread operator is not yet implemented
 string-mappings/unicode-17-casing.js	fail	error	SyntaxError: Invalid hex digit
+super-inline/home-object-super-eval.js	fail	error	SyntaxError: Expected ( but found =
 super-inline/super-observables.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: Expected an operand but found .
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError
 tail-calls/apply-with-a-typed-array.js	fail	error	SyntaxError: Missing space after numeric literal
-tail-calls/apply-with-an-array-like.js	fail	error	Values differ: actual=length,0,length,0,f 7 x, expected=length,0,f 7 x
+tail-calls/apply-with-an-array-like.js	fail	error	Array length: actual=5, expected=3
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError
 tail-calls/bound-function.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError
 tail-calls/call-a-million-deep.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError
@@ -563,8 +565,9 @@ temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: "Temporal" is 
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: "Intl" is not defined
-temporal-calendars/plainyearmonth-string-limits.js	fail	error	Values differ: actual=+275760-10-01[u-ca=iso8601] -> ReferenceError, -271821-03-31[u-ca=iso8601] -> ReferenceError, +275760-10-01[u-ca=hebrew] -> ReferenceError, -271821-03-31[u-ca=hebrew] -> ReferenceError, +275760-10-01[u-ca=chinese] -> ReferenceError, -271821-03-31[u-ca=chinese] -> ReferenceError, +275760-10-01[u-ca=dangi] -> ReferenceError, -271821-03-31[u-ca=dangi] -> ReferenceError, +275760-10-01[u-ca=persian] -> ReferenceError, -271821-03-31[u-ca=persian] -> ReferenceError, +275760-10-01[u-ca=islamic-civil] -> ReferenceError, -271821-03-31[u-ca=islamic-civil] -> ReferenceError, +275760-10-01[u-ca=islamic-tbla] -> ReferenceError, -271821-03-31[u-ca=islamic-tbla] -> ReferenceError, +275 …
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	+275760-10-01[u-ca=iso8601]: actual=function ReferenceError() { [native code] }, expected=function RangeError() { [native code] }
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	ReferenceError: "Temporal" is not defined
+temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=ReferenceError: "Temporal" is not defined, expected=TypeError
 temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/date-to-instant.js	fail	error	TypeError: new Date(0).toTemporalInstant is not a function
@@ -581,7 +584,7 @@ temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: "Tem
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: Expected an operand but found )
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: "Temporal" is not defined
-temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	Values differ: actual=false, expected=true
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: Expected an operand but found .
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: "Temporal" is not defined
@@ -601,13 +604,13 @@ typed-array/long-sort.js	fail	error	TypeError: a.sort is not a function
 typed-array/search-and-int-join.js	fail	error	ReferenceError: "Float16Array" is not defined
 typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	TypeError: a.indexOf is not a function
 typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: a.setFromHex is not a function
-typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Error: ES6 spread operator is not yet implemented
-typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false,255, expected=true,255
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: new Int8Array([127, -128, 0, -1, 1, -128, 127, 42, -42]).sort is not a function
 typedarray-apply/apply-observables.js	fail	error	TypeError: Cannot redefine property "length" of [object Uint8Array]
-typedarray-subarray/subarray-observables.js	fail	error	Values differ: actual=, expected=ctor,species
+typedarray-subarray/subarray-observables.js	fail	error	Array length: actual=0, expected=2
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined
-uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Values differ: actual=true, expected=alphabet,last,true
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Array length: actual=1, expected=3
 uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined
 using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: Expected ; but found a
 using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: Expected ; but found function

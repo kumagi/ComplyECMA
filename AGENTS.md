@@ -15,6 +15,9 @@ README.md explains the pipeline and how to measure; this file is what the code d
   harness and raw results. Everything is self-contained there, `node/` and `jre/` included.
 - `engines.yaml` pins each engine (`version`, `source`, `commit`); `install_engine.sh`
   builds exactly that and the site shows it. Change them together with a new measurement.
+- Every host must run the same builds. After changing an engine, copy it to all of them
+  and compare checksums: a stale JerryScript on one host once cost it dozens of tests.
+- Give every sweep a new run name, or `collect.sh` picks up leftovers of an older one.
 - `measure.sh` shares 10 GB between its jobs on hosts below 24 GB. LLRT needs PARALLEL=1.
 - glibc 2.44 rounds cosh/sinh/expm1 near the end of the double range differently from
   2.43, so one scripts test depends on the host for engines that use the system libm.
@@ -28,7 +31,8 @@ README.md explains the pipeline and how to measure; this file is what the code d
 - `$JSE/results/<run>/<id>.<suite>.json` — raw results of a sweep (`.part` = unfinished).
 - `$JSE/enginetests-raw/` — harvest; `$JSE/enginetests/` — curated suite. Never
   edit the latter: `curate_enginetests.py` rebuilds it (not during a sweep!).
-- `$JSE/scripts-suite/` — curated copy of `$JSE/ekuma/testdata/scripts`.
+- `$JSE/scripts-suite/` — curated copy of `$JSE/ekuma/testdata/scripts`; its harness is our
+  ES5 port of Ekuma's (`corpus/scripts-harness/`), so check that for changes when updating.
 - Tests from go-quickjs and Lumen live inside their Go/Rust code: `harvest_embedded.sh`
   records them with `tools/harvest-hooks/`, `harvest_embedded.js` turns them into
   files and `harvest_graaljs.py` takes GraalJS's; the header of `harvest_embedded.sh` lists

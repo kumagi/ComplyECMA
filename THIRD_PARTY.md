@@ -20,7 +20,7 @@ texts are in [enginetests/licenses/](enginetests/licenses/), and every file in
 | `…/quickjs` | QuickJS-NG | MIT |
 | `…/nova` | Nova | MPL-2.0 |
 | `…/v7/large_ast.js` | Cesanta V7 | GPL-2.0-only |
-| `suite-src/scripts`, `corpus/ekuma-scripts`, `corpus/scripts-harness` | Ekuma, testdata/scripts | 0BSD |
+| `suite-src/scripts`, `corpus/scripts-harness` | Ekuma, testdata/scripts | 0BSD |
 
 **Changes.** The tests are modified copies: `scripts/curate_enginetests.py` puts
 a header in front, a closing call at the end, and rewrites imports that point

@@ -408,7 +408,7 @@ spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected
 spidermonkey/js1_5/Date/regress-309925-02.js	fail	error	FAILED! Correctly parse Date strings with HH:MM(comment) : Expected value 'Thu Sep 24 0105 11:58:00 GMT-0752 (Pacific Standard Time)', Actual value 'Invalid Date'
 spidermonkey/js1_5/Exceptions/regress-350650-n.js	fail	error	expected Error but got uncaught exception
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value '[3, ,]', Actual value '[3, , ]'
-spidermonkey/js1_5/GC/regress-319980-01.js	fail	timeout	context deadline exceeded
+spidermonkey/js1_5/GC/regress-319980-01.js	fail	error	TypeError: Function.prototype.apply called on a value that is not a function
 spidermonkey/js1_5/Regress/regress-179524.js	fail	error	FAILED! [reported from test()] Section 14 of test -  : Expected value 'A', Actual value 'a'
 spidermonkey/js1_5/Regress/regress-317476.js	fail	error	FAILED! The error thrown by JS_ReportError should be catchable : Expected value 'error', Actual value 'no error'
 spidermonkey/js1_5/Regress/regress-352208.js	fail	error	FAILED! [reported from test()] new Function("setter/*
@@ -503,7 +503,7 @@ v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at 
 v8/json-parser-recursive.js	fail	error	RangeError: maximum call stack size exceeded
 v8/json.js	fail	error	Failure: expected <"1979-01-11T08:00:00.000Z"> found <null>
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.6130923562870626>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.8062207293652589>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not a function
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
@@ -591,7 +591,6 @@ v8/regress/regress-crbug-482998.js	fail	timeout	context deadline exceeded
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: defineProperty is not a function
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: v8BreakIterator is not a constructor
-v8/regress/regress-crbug-808192.js	fail	timeout	context deadline exceeded
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	parse	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-902672.js	fail	error	Object <{}> is not an instance of <TypeError> but of <RangeError>

@@ -1,12 +1,12 @@
-arguments/lexical-declarations-named-arguments.js	fail	error	Error: thread 'main' (1791997) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+arguments/lexical-declarations-named-arguments.js	fail	error	Error: thread 'main' (2006227) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
 arguments/with-binding-in-forwarding-call.js	fail	error	Values differ: actual=[object Object], expected=9
-array-length/stores-that-only-remove-elements.js	fail	error	TypeError: Could not set property 'length' of [object Array].
+array-length/stores-that-only-remove-elements.js	fail	error	Array length: actual=3, expected=1
 array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	error	Values differ: actual=0, expected=2
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
-assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	Values differ: actual=expr source,key source,get,default,expr target,key target, expected=expr source,key source,expr target,get,default,key target
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[2]: actual=get, expected=expr target
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
-assignment/member-reference-before-getter.js	fail	error	Values differ: actual=,1, expected=1,
+assignment/member-reference-before-getter.js	fail	error	Values differ: actual=undefined, expected=1
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=2, expected=1
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: Ridiculous bits value for BigInt.asIntN
 bigint/int64-boundaries.js	fail	error	RangeError: exponent over bounds
@@ -16,30 +16,32 @@ captured-variables/function-declarations-instantiated-together.js	fail	error	Val
 captured-variables/parameter-assigned-through-arguments.js	fail	error	Values differ: actual=1, expected=7
 class-fields/cached-definition-receivers.js	fail	error	Error: Uncaught exception: Error: can't access private field or method: proxy private fields are not supported yet
 class-fields/literal-initializers.js	fail	error	SyntaxError:
-class-fields/private-is-extensible-order.js	fail	error	Error: thread 'main' (1793572) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
-class-inline-new/inline-new.js	fail	error	Error: thread 'main' (1793608) has overflowed its stack
-concatenation-memo/repeated-results-keep-their-contents.js	fail	error	Error: thread 'main' (1793617) panicked at nova_vm/src/ecmascript/execution/agent.rs:252:32:
+class-fields/private-is-extensible-order.js	fail	error	Error: thread 'main' (2015575) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
+class-inline-new/inline-new.js	fail	error	Error: thread 'main' (2015579) has overflowed its stack
+concatenation-memo/repeated-results-keep-their-contents.js	fail	error	Error: thread 'main' (2015586) panicked at nova_vm/src/ecmascript/execution/agent.rs:252:32:
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Values differ: actual=NaN, expected=86400000
+date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
+destructuring/duplicate-proto.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
-direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Values differ: actual=false,false,true, expected=true,true,true
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	Values differ: actual=42, expected=99
+direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Values differ: actual=��, expected=😀
+direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	an element store in a heritage: actual=42, expected=99
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
 direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: Redeclaration of variable 'e'
-direct-eval/generator-arguments.js	fail	error	Error: thread 'main' (1795196) panicked at nova_vm/src/ecmascript/builtins/ecmascript_function.rs:914:67:
-for-await-close/non-object-result.js	fail	error	Error: thread 'main' (1795274) panicked at nova_vm/src/engine/bytecode/vm.rs:368:21:
-general/10-to-an-integer-power.js	fail	error	Values differ: actual=-323,-322,-321,-320,-319,-318,-317,-316,-315,-314,-313,-312,-311,-310,-309,-308,-307,-306,-305,-304,-303,-302,-301,-300,-299,-298,-297,-296,-295,-294,-293,-292,-291,-290,-289,-288,-287,-286,-285,-284,-283,-282,-281,-280,-279,-278,-277,-276,-275,-274,-273,-272,-271,-270,-269,-268,-267,-266,-265,-264,-263,-262,-261,-260,-259,-258,-257,-256,-255,-254,-253,-252,-251,-250,-249,-248,-247,-246,-245,-244,-243,-242,-241,-240,-239,-238,-237,-236,-235,-234,-233,-232,-231,-230,-229,-228,-227,-226,-225,-224,-223,-222,-221,-220,-219,-218,-217,-216,-215,-214,-213,-212,-211,-210,-209,-208,-207,-206,-205,-204,-203,-202,-201,-200,-199,-198,-197,-196,-195,-194,-193,-192,-191,-190,-189,-18 …
-general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 190675 bytes failed
+direct-eval/generator-arguments.js	fail	error	Error: thread 'main' (2016490) panicked at nova_vm/src/ecmascript/builtins/ecmascript_function.rs:914:67:
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	ReferenceError: Cannot access undeclared variable 'w'.
+for-await-close/non-object-result.js	fail	error	Error: thread 'main' (2016515) panicked at nova_vm/src/engine/bytecode/vm.rs:368:21:
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=0, expected=1e-323
+general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 190597 bytes failed
 general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	Values differ: actual=y, expected=
-general/a-store-to-object-prototype-before-its-first-use.js	fail	error	Values differ: actual=false, expected=true
-general/accessor-import-meta.js	fail	error	Error: thread 'main' (1796280) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:540:59:
-general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	Values differ: actual=,2, expected=3,2
-general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Values differ: actual=n,done,val,ret|n,done,val,n,done,val,ret|n,done,val,n,done,val,ret|n,done,val,ret|caught|3, expected=n,done,ret|n,done,val,n,done,ret|n,done,n,done,val,ret|n,done,ret|caught|3
-general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	Values differ: actual=1,2,2,50, expected=a,b,2,50
+general/a-store-to-object-prototype-before-its-first-use.js	fail	error	the position in Reflect.ownKeys: actual=false, expected=true
+general/accessor-import-meta.js	fail	error	Error: thread 'main' (2017144) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:540:59:
+general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	Array[0]: actual=undefined, expected=3
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	Values differ: actual=1, expected=a
 general/array-iterator-cache-observes-data-slot-writes.js	fail	error	Values differ: actual=2, expected=0
 general/array-iterator-reentrant-length.js	fail	error	Values differ: actual=b, expected=a
 general/array-length-after-a-cached-property-store.js	fail	error	Values differ: actual=true, expected=false
@@ -47,36 +49,36 @@ general/async-function-return-resolution-realm.js	fail	error	Error: Uncaught exc
 general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed caller.Object.prototype
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	timeout	Test timed out
 general/atomics-pause-arguments.js	fail	error	TypeError: Not a callable object
-general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=1/-1 5/5 5/5 5/5|1/-1 4294967291/-5 9223372036854775803/-5 18446744073709551611/-5|1/-1 4294967295/-1 9223372036854775807/9223372036854775807 18446744073709551615/-1|1/-1 3/-4294967293 3/-9223372036854775805 3/-18446744073709551613, expected=1/-1 5/5 5/5 5/5|1/-1 4294967291/-5 9223372036854775803/-5 18446744073709551611/-5|1/-1 4294967295/-1 9223372036854775807/-1 18446744073709551615/-1|1/-1 3/3 3/3 3/3
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=9223372036854775807, expected=-1
 general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	TypeError: Expected this to be TypedArray
-general/binary-global-descriptors-and-own-keys.js	fail	error	Values differ: actual=ArrayBuffer,BigInt,BigInt64Array,BigUint64Array,Boolean,DataView,Date,Error,EvalError,FinalizationRegistry,Float32Array,Float64Array,Function,Int8Array,Int16Array,Int32Array, expected=ArrayBuffer,SharedArrayBuffer,Int8Array,Uint8Array,Uint8ClampedArray,Int16Array,Uint16Array,Int32Array,Uint32Array,Float16Array,Float32Array,Float64Array,BigInt64Array,BigUint64Array,DataView,Atomics
-general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js	fail	error	Values differ: actual=-123456789,-123456789,-2147483648,-61728395,4171510507,-1,5,5,5,-2147483641, expected=-123456789,-123456789,-123456789,-61728395,4171510507,-559939579,0,5,5,-2147483641
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top top, expected=top block
-general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	Values differ: actual=[object Map], expected=[object Map]
-general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Values differ: actual=return,add,next,TypeError: Not a callable object, expected=return,add,next,return,ret
+general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=BigInt, expected=SharedArrayBuffer
+general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js	fail	error	Values differ: actual=-2147483648, expected=-123456789
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
+general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	a built-in constructor of another realm: actual=[object Map], expected=[object Map]
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=4, expected=5
 general/builtin-namespace-first-use-in-another-realm.js	fail	error	Values differ: actual=function () { [ native code ] }, expected=function () { [ native code ] }
-general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	Values differ: actual=no error, expected=TypeError
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/class-with-fields-accessors-and-inheritance.js	fail	error	ReferenceError: Uninitialized this binding
 general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	TypeError: Not a callable object
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Uncaught exception: Error: $262.IsHTMLDDA is not supported by this engine
 general/cross-realm-join-cycle.js	fail	error	RangeError: Maximum call stack size exceeded
 general/dataview-detached-during-length-conversion.js	fail	error	Expected test to throw error of type TypeError, got Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
-general/delete-of-a-super-property-before-super.js	fail	error	Values differ: actual=key,ReferenceError, expected=ReferenceError
+general/delete-of-a-super-property-before-super.js	fail	error	Array length: actual=2, expected=1
 general/deleting-many-properties-keeps-the-order-and-values-of-the-others.js	fail	error	Error: killed by SIGKILL
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	TypeError: Not a callable object
-general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	Values differ: actual=55357;55357,120, expected=55357;55357,56832,120
-general/empty-string-search-inside-surrogate-pair.js	fail	error	Error: thread 'main' (1798998) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:962:43:
-general/exact-ties-finer-than-one-ulp.js	fail	error	Values differ: actual=5.960464477539062e-8 0.45000000000000001110223024625156540423631668090820313 5.960464477539063e-8 9.5e+0 100, expected=5.960464477539063e-8 0.45000000000000001110223024625156540423631668090820313 5.960464477539063e-8 -1e+1 100
+general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	Array length: actual=2, expected=3
+general/empty-string-search-inside-surrogate-pair.js	fail	error	Error: thread 'main' (2039680) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:962:43:
+general/exact-ties-finer-than-one-ulp.js	fail	error	Values differ: actual=5.960464477539062e-8, expected=5.960464477539063e-8
 general/flatmap-reentry-during-abrupt-close.js	fail	error	TypeError: Cannot read property 'call' of undefined.
-general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	Values differ: actual=0, expected=2
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	a replaced next method of array iterators: actual=0, expected=2
 general/foreign-lazy-has-instance.js	fail	error	Values differ: actual=function TypeError() { [ native code ] }, expected=function TypeError() { [ native code ] }
-general/function-own-keys-after-a-definition.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Values differ: actual=length,name,prototype,x|length,name,prototype,x, expected=length,name,arguments,caller,prototype,x|length,name,prototype,x
-general/function-own-keys-after-an-assignment.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Values differ: actual=length,prototype,x, expected=length,arguments,caller,prototype,x
-general/function-prototype-tostring-native-accessor-names.js	fail	error	Error: thread 'main' (1799067) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
-general/generator-delegated-return-destructuring.js	fail	error	Values differ: actual=finally, expected=close,finally
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
+general/function-prototype-tostring-native-accessor-names.js	fail	error	Error: thread 'main' (2039983) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
+general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
 general/getter-of-caller.js	fail	error	TypeError: Cannot read property 'get' of undefined.
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [ native code ] }, expected=function SyntaxError() { [ native code ] }
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: Not a callable object
@@ -86,15 +88,15 @@ general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 general/lone-surrogates-join-into-a-pair.js	fail	error	Values differ: actual=false, expected=true
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught exception: Error: $262.IsHTMLDDA is not supported by this engine
-general/many-top-level-declarations-and-private-names.js	fail	error	Values differ: actual=1,false,function,undefined,ReferenceError,20,SyntaxError, expected=1,false,function,function,ReferenceError,20,SyntaxError
-general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=77 77 true true true true 96 174 14,15,k0,[object Object],1000000000000000000000000000000, expected=38 38 true true true true 96 174 14,15,k0,[object Object],1000000000000000000000000000000
+general/many-top-level-declarations-and-private-names.js	fail	error	Values differ: actual=undefined, expected=function
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=77, expected=38
 general/mapped-arguments-for-a-method-called-apply.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them
-general/mapped-arguments-outlive-the-call.js	fail	error	Values differ: actual=1,2,1, expected=2,3,4
+general/mapped-arguments-outlive-the-call.js	fail	error	Values differ: actual=1, expected=2
 general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	Values differ: actual=2, expected=4
 general/math-functions-of-numbers-match-their-general-calls.js	fail	error	TypeError: Not a callable object
 general/math-subnormal-and-endpoint.js	fail	error	Values differ: actual=false, expected=true
-general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=e9.65e5,65.301.65e5,e9.65e5 e9,65.301,e9 fffd.e9.fffd,d800.65.301.dc00,fffd.e9.fffd 1e9b.323,17f.323.307,1e69, expected=e9.65e5,65.301.65e5,e9.65e5 e9,65.301,e9 d800.e9.dc00,d800.65.301.dc00,d800.e9.dc00 1e9b.323,17f.323.307,1e69
-general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Values differ: actual=get a,default,target a,get b,target rest|12, expected=target a,get a,default,target rest,get b|12
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=�é�, expected=�é�
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Array[0]: actual=get a, expected=target a
 general/object-prototype-is-immutable-across-realms.js	fail	error	Values differ: actual=true, expected=false
 general/padstart-and-padend-of-short-strings.js	fail	error	Values differ: actual=abc��, expected=abc😀
 general/pending-revoked-promise-handler-realm.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
@@ -102,48 +104,48 @@ general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Error
 general/promise-combinator-element-settlement-return-value.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
 general/promise-job-realm-after-revocation.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
 general/promise-try-callback-order-and-promise-identity.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
-general/property-read-chains-behave-as-separate-reads.js	fail	error	Values differ: actual=upper, expected=middle
-general/prototype-filled-from-the-end.js	fail	error	Values differ: actual=mundefined,mundefined,mundefined, expected=mundefined,m50,m50
-general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Values differ: actual=1, expected=1,2
-general/random-access-to-a-long-non-ascii-string-with-pairs-across-every-64th-code-unit.js	fail	error	Error: thread 'main' (1806385) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2239:58:
+general/property-read-chains-behave-as-separate-reads.js	fail	error	a shadowed inherited first link: actual=upper, expected=middle
+general/prototype-filled-from-the-end.js	fail	error	Values differ: actual=undefined, expected=50
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Array length: actual=1, expected=2
+general/random-access-to-a-long-non-ascii-string-with-pairs-across-every-64th-code-unit.js	fail	error	Error: thread 'main' (2044058) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2239:58:
 general/regexp-captures-of-a-short-string.js	fail	error	Values differ: actual=undefined, expected=12345678
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=undefined, expected=first
 general/regexp-legacy-static-property-order-and-identity.js	fail	error	Values differ: actual=5, expected=24
 general/regexp-literal-offsets-and-result-storage.js	fail	error	TypeError: Cannot read property 'index' of null.
-general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	Values differ: actual=true:0,1,index,input,groups, expected=true:0,1,index,input,groups,indices
+general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	Array length: actual=5, expected=6
 general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	Values differ: actual=// //, expected=02/01/2026 04/03/2026
 general/regexp-replace-with-a-string-leaves-lastindex-and-legacy-properties.js	fail	error	Values differ: actual=undefined, expected=3
 general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: Invalid regular expression: Invalid unicode property name and/or value
-general/remainders-of-2-to-the-63-by-a-constant-and-by-a-parameter.js	fail	error	Values differ: actual=0, expected=8
+general/remainders-of-2-to-the-63-by-a-constant-and-by-a-parameter.js	fail	error	the remainder by a constant: actual=0, expected=8
 general/revoked-promise-handler-realm.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
 general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fail	error	TypeError: Not a callable object
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: Cannot access undeclared variable 'ShadowRealm'.
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=3.14404114120101444444424e123, expected=314404114120102000000000000000000000000
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: Invalid eval source text: Unterminated regular expression
-general/string-as-utf-16.js	fail	error	Error: thread 'main' (1807191) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2239:58:
-general/string-prefix-and-suffix-at-surrogate-boundaries.js	fail	error	Error: thread 'main' (1807235) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2503:57:
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028
+general/string-as-utf-16.js	fail	error	Error: thread 'main' (2044833) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2239:58:
+general/string-prefix-and-suffix-at-surrogate-boundaries.js	fail	error	Values differ: actual=false, expected=true
 general/string-replacement-at-surrogate-boundaries.js	fail	error	Values differ: actual=😀, expected=_�
-general/string-replacement-callback-code-unit-positions.js	fail	error	Values differ: actual=0, expected=0,1,2,1,3
-general/string-search-at-surrogate-boundaries.js	fail	error	Error: thread 'main' (1807275) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:962:43:
-general/string-split-at-surrogate-boundaries.js	fail	error	Values differ: actual=1, expected=2
+general/string-replacement-callback-code-unit-positions.js	fail	error	Array length: actual=1, expected=5
+general/string-search-at-surrogate-boundaries.js	fail	error	Values differ: actual=-1, expected=0
+general/string-split-at-surrogate-boundaries.js	fail	error	Array length: actual=1, expected=2
 general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
 general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	TypeError: 'null' is not a constructor.
-general/template-literals.js	fail	error	Values differ: actual=<A|1|B2> f1,f2,a,b 50 56789 0 x, expected=<A|1|B2> a,f1,b,f2 50 56789 0 x
+general/template-literals.js	fail	error	Array[0]: actual=f1, expected=a
 general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	TypeError: Cannot read property 'from' of undefined.
-general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Values differ: actual=no error,no error, expected=TypeError,TypeError
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Expected an exception
 general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
-general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	Values differ: actual=false, expected=true
-general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	Error: thread 'main' (1808273) panicked at nova_vm/src/ecmascript/builtins/typed_array/normal_typed_array.rs:1918:52:
+general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	the position in Reflect.ownKeys: actual=false, expected=true
+general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	Error: thread 'main' (2045821) panicked at nova_vm/src/ecmascript/builtins/typed_array/normal_typed_array.rs:1918:52:
 general/union-and-symmetricdifference-copy-the-set-after-getting-the-keys-iterator.js	fail	error	TypeError: Not a callable object
-general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=,,,undefined,1,2,3, expected=1,2,3,object,,,
-global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Values differ: actual=6, expected=3
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=1
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=6, expected=3
 global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	Values differ: actual=property 2, expected=binding
 global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
 global-variables/delete-resolves-global-binding.js	fail	error	Values differ: actual=true, expected=false
-global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	Values differ: actual=absent, expected=lexical
-global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Error: thread 'main' (1808590) panicked at nova_vm/src/ecmascript/types/spec/reference.rs:337:17:
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	read/lexical created by the second lookup (sloppy, cold): lexical binding: actual=absent, expected=lexical
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Error: thread 'main' (2046535) panicked at nova_vm/src/ecmascript/types/spec/reference.rs:337:17:
 global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	Values differ: actual=undefined, expected=ReferenceError
 intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
@@ -153,6 +155,7 @@ intl-collator/search-collation.js	fail	error	ReferenceError: Cannot access undec
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 intl-datetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
@@ -201,73 +204,75 @@ iteration-without-results/borrowed-collection-entries.js	fail	error	Values diffe
 iteration-without-results/borrowed-helper-next.js	fail	error	TypeError: Not a callable object
 iteration-without-results/borrowed-helper-return.js	fail	error	TypeError: Not a callable object
 iteration-without-results/builtin-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
-iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Values differ: actual=key,value, expected=value,key
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Values differ: actual=key, expected=value
 iteration-without-results/exhausted-built-in-iterators-stay-done-and-keep-their-kind.js	fail	error	TypeError: Not a callable object
 iteration-without-results/generator-reentry-realm.js	fail	error	yielded array: expected receiver.Array.prototype, observed caller.Array.prototype
 iteration-without-results/map-entry-realm.js	fail	error	Values differ: actual=, expected=
 iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	Values differ: actual=0, expected=1
 iteration-without-results/plain-array-for-of-close.js	fail	error	Values differ: actual=undefined, expected=20
 json/a-gap-whose-copies-form-a-pair.js	fail	error	Values differ: actual=false, expected=true
-json/parse-escaped-non-ascii-strings.js	fail	error	Error: thread 'main' (1809162) panicked at nova_vm/src/ecmascript/types/language/string/data.rs:313:64:
+json/parse-escaped-non-ascii-strings.js	fail	error	Error: thread 'main' (2048010) panicked at nova_vm/src/ecmascript/types/language/string/data.rs:313:64:
 native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	fail	error	Values differ: actual=SyntaxError, expected=SyntaxError
 native-calls/synchronous-context.js	fail	error	tail callee: expected C.Array.prototype, observed A.Array.prototype
 object-assign/proto-key.js	fail	error	Values differ: actual=undefined, expected=3
+promises/allsettled-custom-resolve.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
 promises/combinator-then.js	fail	error	Values differ: actual=0, expected=1
 promises/saved-capability-executor.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
 promises/split-capability.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
 prototype-reads/cached-prototype-reads-see-the-prototype-lose-properties.js	fail	error	Values differ: actual=function () { return "m2"; }, expected=a2
-proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	Values differ: actual=mid mid, expected=mid x:true
-proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	Values differ: actual=undefined undefined, expected=undefined trap
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	Values differ: actual=mid, expected=x
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	Values differ: actual=undefined, expected=trap
 proxy/class-fields-on-a-proxy-receiver.js	fail	error	Error: Uncaught exception: Error: can't access private field or method: proxy private fields are not supported yet
-proxy/instanceof-with-proxies.js	fail	error	Values differ: actual=false true Symbol(Symbol.hasInstance),getPrototypeOf, expected=true true Symbol(Symbol.hasInstance),prototype,getPrototypeOf
-reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	Error: thread 'main' (1809526) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+proxy/instanceof-with-proxies.js	fail	error	Values differ: actual=false, expected=true
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	Error: thread 'main' (2048822) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
 reentry/array-elements.js	fail	error	Values differ: actual=4, expected=3
 reentry/collections.js	fail	error	TypeError: Not a callable object
 reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	Values differ: actual=0, expected=1
 reentry/objects.js	fail	error	Values differ: actual=0, expected=2
 reentry/operators-continue-after-their-operands-call-functions.js	fail	error	TypeError: class heritage is not a constructor
 reentry/regexp.js	fail	error	TypeError: Not a callable object
-regexp-literal-lending/a-literal-in-a-loop-after-a-test-getter-is-defined.js	fail	error	Values differ: actual=2, expected=4
-regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=4 true, expected=8 true
-regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	Values differ: actual=0,1 1 true, expected=0,0 2 true
-regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=0,0 1 true, expected=0,0 2 true
-regexp-literal-lending/assigned-test.js	fail	error	Values differ: actual=0,1 1 true, expected=0,0 2 true
-regexp-literal-lending/callee-that-is-not-the-string-method.js	fail	error	Values differ: actual=axax,axax 0 0 1 true, expected=axax,axax 7 0 2 true
-regexp-literal-lending/method-found-through-a-proxy.js	fail	error	Values differ: actual=1,1 1 true, expected=1,1 2 true
-regexp-literal-lending/method-getter.js	fail	error	Values differ: actual=true,true 1 true, expected=true,true 2 true
-regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=ax a,b ax a,b 3 true, expected=ax a,b ax a,b 4 true
+regexp-literal-lending/a-literal-in-a-loop-after-a-test-getter-is-defined.js	fail	error	the matches of the built-in test: actual=2, expected=4
+regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=4, expected=8
+regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	Values differ: actual=1, expected=0
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=1, expected=2
+regexp-literal-lending/assigned-test.js	fail	error	Values differ: actual=1, expected=0
+regexp-literal-lending/callee-that-is-not-the-string-method.js	fail	error	Values differ: actual=0, expected=7
+regexp-literal-lending/method-found-through-a-proxy.js	fail	error	Values differ: actual=1, expected=2
+regexp-literal-lending/method-getter.js	fail	error	Values differ: actual=1, expected=2
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=3, expected=4
 regexp-literal-lending/receiver-of-a-call-that-evaluates-the-literal-again.js	fail	error	TypeError: Cannot read property 'index' of null.
-regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=true,true,true,true 2 true, expected=true,true,true,true 4 true
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=2, expected=4
 regexp-literal-lending/replacer.js	fail	error	Values differ: actual=a[true31a[true31]a[true33]]a[true33a[true31]a[true33]], expected=a[true41a[true41]a[true43]]a[true43a[true41]a[true43]]
-regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Values differ: actual=baa,2,0,3,aba,2,0,3,aab,2,0,3, expected=baa,2,0,3,baa,2,0,3,baa,2,0,3
-regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=2 true, expected=4 true
-regexp-literal-lending/symbol-methods.js	fail	error	Values differ: actual=ax b 1 a,b ax b 1 a,b 1 true ax b 1 a,b ax b 1 a,b 2 true ax b 1 a,b ax b 1 a,b 1 true ax b 1 a,b ax b 1 a,b 1 true, expected=ax b 1 a,b ax b 1 a,b 2 true ax b 1 a,b ax b 1 a,b 4 true ax b 1 a,b ax b 1 a,b 2 true ax b 1 a,b ax b 1 a,b 2 true
+regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Values differ: actual=aba, expected=baa
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=2, expected=4
+regexp-literal-lending/symbol-methods.js	fail	error	Values differ: actual=1, expected=2
 regexp-modified/length-of-the-result-of-exec.js	fail	error	Error: memory allocation of 72057594037927920 bytes failed
-regexp-modified/own-properties.js	fail	error	Values differ: actual=axab abab  TypeError, expected=axab axab lastIndex TypeError
+regexp-modified/own-properties.js	fail	error	Values differ: actual=abab, expected=axab
 regexp-modified/prototype-modified-during-split.js	fail	error	TypeError: Not a callable object
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
 regexp-modified/recompiled-during-replace.js	fail	error	TypeError: Not a callable object
-regexp-modified/subclass.js	fail	error	Values differ: actual=axax a,b g,g,g,v,v,v, expected=axax a,b g,g,g,y,y,y
+regexp-modified/subclass.js	fail	error	Array[3]: actual=v, expected=y
 regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	Values differ: actual=15, expected=10
 regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	SyntaxError: regex parse error:
-regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Values differ: actual=ᵒˣ|ᵒ||ˣ|19, expected=ᵒˣ|ᵒ||ˣ|17
+regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Values differ: actual=19, expected=17
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Values differ: actual=��, expected=😀
 regexp-result-storage/1-captures.js	fail	error	TypeError: Cannot read property '1' of undefined.
 regexp-result-storage/16-captures.js	fail	error	TypeError: Cannot read property '1' of undefined.
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
-sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	Error: thread 'main' (1809768) panicked at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/slice/sort/shared/smallsort.rs:854:5:
+sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	Error: thread 'main' (2050516) panicked at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/slice/sort/shared/smallsort.rs:854:5:
 string-appends/prepending-to-local-strings.js	fail	error	Values differ: actual=😀���ééééééééééééééééééééxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyz, expected=😀���ééééééééééééééééééééxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyz
-string-appends/surrogate-seam-inplace.js	fail	error	Values differ: actual=65533, expected=55296
-string-appends/text-of-appends.js	fail	error	Values differ: actual=0123456789abcdefghijklmnopqrstuvwxyz😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀�, expected=0123456789abcdefghijklmnopqrstuvwxyz���������������������������������������������������������������������������������
-string-appends/text-of-prepends.js	fail	error	Values differ: actual=�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀0123456789abcdefghijklmnopqrstuvwxyz, expected=���������������������������������������������������������������������������������0123456789abcdefghijklmnopqrstuvwxyz
+string-appends/surrogate-seam-inplace.js	fail	error	lone high surrogate preserved: actual=65533, expected=55296
+string-appends/text-of-appends.js	fail	error	string of case 4: actual=0123456789abcdefghijklmnopqrstuvwxyz😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀�, expected=0123456789abcdefghijklmnopqrstuvwxyz���������������������������������������������������������������������������������
+string-appends/text-of-prepends.js	fail	error	string of case 4: actual=�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀0123456789abcdefghijklmnopqrstuvwxyz, expected=���������������������������������������������������������������������������������0123456789abcdefghijklmnopqrstuvwxyz
+super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid eval source text: 'super' can only be referenced in members of derived classes or object literal expressions.
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	ReferenceError: Cannot access undeclared variable 'tag'.
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-with-a-typed-array.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
-tail-calls/bound-function.js	fail	error	Error: thread 'main' (1810755) has overflowed its stack
+tail-calls/bound-function.js	fail	error	Error: thread 'main' (2051996) has overflowed its stack
 tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/call-through-a-bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/indirect-and-proxy-tail-calls.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -283,21 +288,22 @@ temporal-calendars/gregory-bce-year.js	fail	error	TypeError: Cannot read propert
 temporal-calendars/hebrew-date-fields.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-calendars/hebrew-month-day.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
-temporal-calendars/plainyearmonth-string-limits.js	fail	error	Values differ: actual=+275760-10-01[u-ca=iso8601] -> TypeError, -271821-03-31[u-ca=iso8601] -> TypeError, +275760-10-01[u-ca=hebrew] -> TypeError, -271821-03-31[u-ca=hebrew] -> TypeError, +275760-10-01[u-ca=chinese] -> TypeError, -271821-03-31[u-ca=chinese] -> TypeError, +275760-10-01[u-ca=dangi] -> TypeError, -271821-03-31[u-ca=dangi] -> TypeError, +275760-10-01[u-ca=persian] -> TypeError, -271821-03-31[u-ca=persian] -> TypeError, +275760-10-01[u-ca=islamic-civil] -> TypeError, -271821-03-31[u-ca=islamic-civil] -> TypeError, +275760-10-01[u-ca=islamic-tbla] -> TypeError, -271821-03-31[u-ca=islamic-tbla] -> TypeError, +275760-10-01[u-ca=islamic-umalqura] -> TypeError, -271821-03-31[u-ca=isla …
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	+275760-10-01[u-ca=iso8601]: actual=function TypeError() { [ native code ] }, expected=function RangeError() { [ native code ] }
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=TypeError: Cannot read property 'from' of undefined., expected=TypeError
 temporal-namespace/date-to-instant.js	fail	error	TypeError: Not a callable object
-temporal-namespace/enumerable-property.js	fail	error	Values differ: actual=x 3, expected=x 9
+temporal-namespace/enumerable-property.js	fail	error	Values differ: actual=3, expected=9
 temporal-namespace/foreign-new-target.js	fail	error	Values differ: actual=false, expected=true
-temporal-namespace/own-property-order.js	fail	error	Values differ: actual=Duration,x, expected=Now,x
+temporal-namespace/own-property-order.js	fail	error	Array[0]: actual=Duration, expected=Now
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-time-zones/boundary-date-time-limits.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	TypeError: Cannot read property 'from' of undefined.
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	TypeError: Cannot read property 'from' of undefined.
-temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	Values differ: actual=false, expected=true
-temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	Error: thread 'main' (1811422) panicked at nova_vm/src/ecmascript/builtins/temporal/instant/instant_prototype.rs:593:9:
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	Error: thread 'main' (2054219) panicked at nova_vm/src/ecmascript/builtins/temporal/instant/instant_prototype.rs:593:9:
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	TypeError: Cannot read property 'from' of undefined.
-temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	Error: thread 'main' (1811426) panicked at nova_vm/src/ecmascript/builtins/temporal/instant/instant_prototype.rs:593:9:
+temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	Error: thread 'main' (2054232) panicked at nova_vm/src/ecmascript/builtins/temporal/instant/instant_prototype.rs:593:9:
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: Not a callable object
 typed-array/constant-index-fast-path.js	fail	error	Values differ: actual=255, expected=0
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: Not a callable object
@@ -308,16 +314,16 @@ typed-array/length.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.p
 typed-array/little-endian.js	fail	error	ReferenceError: Cannot access undeclared variable 'Float16Array'.
 typed-array/search-and-int-join.js	fail	error	ReferenceError: Cannot access undeclared variable 'Float16Array'.
 typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: Not a callable object
-typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false,255,255, expected=true,0,255
-typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false,255, expected=true,255
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typedarray-apply/apply-observables.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
 typedarray-subarray/subarray-observables.js	fail	error	Values differ: actual=false, expected=true
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	TypeError: Not a callable object
-uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Values differ: actual=true, expected=alphabet,last,true
-uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	Values differ: actual=false;0,0,0,0, expected=true;0,1,2,0
-using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	Error: thread 'main' (1811821) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
-using/async-dispose-sync-between-nulls.js	fail	error	Error: thread 'main' (1811822) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3726:57:
-using/async-generator-return.js	fail	error	Error: thread 'main' (1811824) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3726:57:
-using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	Error: thread 'main' (1811825) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
-using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	Values differ: actual=close,close,body, expected=v,close,v,close,body
-using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	Error: thread 'main' (1811827) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Array length: actual=1, expected=3
+uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	Values differ: actual=false, expected=true
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	Error: thread 'main' (2055274) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+using/async-dispose-sync-between-nulls.js	fail	error	Error: thread 'main' (2055276) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3726:57:
+using/async-generator-return.js	fail	error	Error: thread 'main' (2055284) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3726:57:
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	Error: thread 'main' (2055290) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	Array length: actual=3, expected=5
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	Error: thread 'main' (2055294) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:

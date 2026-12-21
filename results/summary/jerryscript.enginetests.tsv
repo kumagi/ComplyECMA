@@ -93,7 +93,6 @@ duktape/dev/test-dev-object-literal-getset.js	fail	error	output differs at line 
 duktape/dev/test-dev-postincdec.js	fail	error	output differs at line 13: expected 'should print
 duktape/dev/test-dev-preincdec.js	fail	error	output differs at line 11: expected 'should print
 duktape/dev/test-dev-primary-identifier.js	fail	error	output differs at line 4: expected 'function inne
-duktape/dev/test-dev-propaccess-random.js	fail	timeout	Test timed out
 duktape/dev/test-dev-refzero-long-cascade.js	fail	error	Error: exit status 10
 duktape/dev/test-dev-regexp-parse.js	fail	error	output differs at line 4: expected 'ReferenceErro
 duktape/expr/test-expr-arithop.js	fail	error	output differs at line 34: expected '1 3 -1e+100
@@ -140,80 +139,71 @@ duktape/spec/test-spec-redeclare-global.js	fail	error	TypeError: Expected a func
 duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceE
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><5
-goquickjs/annexb/TestAnnexB.js	fail	error	case 7: TypeError:
+goquickjs/annexb/TestAnnexB.js	fail	error	case 7: TypeError: Expected a function
 goquickjs/annexb/TestAnnexBBlockFunctionHoisting.js	fail	error	case 11: got 'function', expected 'object'
 goquickjs/annexb/TestAnnexBCallAssignmentTarget.js	fail	error	case 0: got 'SyntaxError SyntaxError SyntaxError
 goquickjs/annexb/TestAnnexBForInInitializer.js	fail	error	case 0: got 'obj,k k', expected 'init,obj,k k'
-goquickjs/annexb/TestAnnexBHTMLComments.js	fail	error	SyntaxError:
+goquickjs/annexb/TestAnnexBHTMLComments.js	fail	error	SyntaxError: Unexpected end of input [test.js
 goquickjs/annexb/TestNodeQuirksLanguage.js	fail	error	case 14: got 'undefined', expected '3'
 goquickjs/arrayfixed/TestArrayFillFastPath.js	fail	error	got 'holes: 1,1,1,1,1 len 5
-goquickjs/arraylike/TestArrayFromAsync-0.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-1.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-2.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-3.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-4.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-5.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-6.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-7.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-8.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayFromAsync-9.js	fail	error	TypeError:
-goquickjs/arraylike/TestArrayMethodsAreGeneric.js	fail	error	case 14: TypeError:
-goquickjs/arraylike/TestJoinCycle.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
-goquickjs/arrayspecies/TestArrayChangeByCopy.js	fail	error	case 0: TypeError:
+goquickjs/arraylike/TestArrayFromAsync-0.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-1.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-2.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-3.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-4.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-5.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-6.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-7.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-8.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayFromAsync-9.js	fail	error	TypeError: Expected a function
+goquickjs/arraylike/TestArrayMethodsAreGeneric.js	fail	error	case 14: TypeError: Cannot read property 'call' o
+goquickjs/arraylike/TestJoinCycle.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+goquickjs/arrayspecies/TestArrayChangeByCopy.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/assign/TestAssignmentToComputedMemberOrder.js	fail	error	case 4: got 'toString,operand,toString|3', expect
-goquickjs/assign/TestCompoundAssignmentEvaluatesOnce.js	fail	error	SyntaxError:
+goquickjs/assign/TestCompoundAssignmentEvaluatesOnce.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
 goquickjs/assign/TestSuperAssignmentWithoutPrototype.js	fail	error	case 0: got 'TypeError,0', expected 'TypeError,1'
-goquickjs/asyncwork/TestAsyncWorkInterruption.js	fail	error	got 'function () { /* ecmascript */ }', expected
 goquickjs/atomics/TestAtomics.js	fail	error	case 4: got 'TypeError,TypeError,RangeError,TypeE
 goquickjs/atomics/TestSharedArrayBuffer.js	fail	error	case 0: got '4,,,[object SharedArrayBuffer],3,tru
 goquickjs/atoms/TestAtomsSharedAcrossRuntimes.js	fail	error	got '4,length,prototype,zzOwnName,04,4294967295,S
-goquickjs/base64/TestUint8ArrayBase64AndHex.js	fail	error	case 0: TypeError:
-goquickjs/base64/TestUint8ArrayBase64Errors.js	fail	error	case 0: expected a SyntaxError, got TypeError:
-goquickjs/base64/TestUint8ArrayBase64RoundTrip.js	fail	error	TypeError:
-goquickjs/bigint_long/TestLongBigIntConversions.js	fail	error	RangeError:
-goquickjs/bigint_long/TestLongBigIntOperationsAreInterruptible.js	fail	error	case 0: RangeError:
+goquickjs/base64/TestUint8ArrayBase64AndHex.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/base64/TestUint8ArrayBase64Errors.js	fail	error	case 0: expected a SyntaxError, got TypeError: Ex
+goquickjs/base64/TestUint8ArrayBase64RoundTrip.js	fail	error	TypeError: Expected a function
+goquickjs/bigint_long/TestLongBigIntConversions.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
+goquickjs/bigint_long/TestLongBigIntOperationsAreInterruptible.js	fail	error	case 0: RangeError: Cannot allocate memory for a
 goquickjs/branch/TestDeadZoneMarks.js	fail	error	case 3: got 'undefined', expected 'ReferenceError
 goquickjs/branch/TestSwitchDeadZone.js	fail	error	case 0: got 'undefined', expected 'ReferenceError
-goquickjs/buffers/TestNewArrayBuffer.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/buffers/TestNewTypedArray.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/buffers_go127/TestNewTypedArrayMethod.js	fail	error	got 'function () { /* ecmascript */ }', expected
 goquickjs/builtinorder/TestArgumentListMustBeAnObject.js	fail	error	case 4: got 'undefined', expected 'TypeError'
 goquickjs/builtinorder/TestArrayMethodsReturnTheCoercedReceiver.js	fail	error	case 0: got 'false', expected 'true'
 goquickjs/builtinorder/TestBoundFunctionInstanceOf.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/builtinorder/TestFinalSigmaLooksPastPunctuation.js	fail	error	case 0: got 'a.σ', expected 'a.ς'
 goquickjs/builtinorder/TestHypotPrefersInfinityOverNaN.js	fail	error	case 1: got 'NaN', expected 'Infinity'
 goquickjs/builtinorder/TestObjectPrototypeKeepsItsPrototype.js	fail	error	case 1: got '[object Object]', expected 'TypeErro
-goquickjs/builtinorder/TestSumPreciseZeroSign.js	fail	error	case 0: TypeError:
-goquickjs/callbackargs/TestCallbackArgumentsAreNotShared.js	fail	error	case 9: TypeError:
-goquickjs/callbackargs/TestPerMatchCallbackArguments.js	fail	error	SyntaxError:
-goquickjs/callerror/TestCallContext.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/callerror/TestErrorStaysInItsRuntime.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/callerror/TestErrorUnwrapsToTheGoError.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/calltree/TestCallTree.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
-goquickjs/class/TestClassMemberGrammarEdges.js	fail	error	SyntaxError:
+goquickjs/builtinorder/TestSumPreciseZeroSign.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/callbackargs/TestCallbackArgumentsAreNotShared.js	fail	error	case 9: TypeError: Expected a function
+goquickjs/callbackargs/TestPerMatchCallbackArguments.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/calltree/TestCallTree.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+goquickjs/class/TestClassMemberGrammarEdges.js	fail	error	SyntaxError: Property identifier expected [test.js
 goquickjs/class/TestPrivateAddedOnlyOnce.js	fail	error	case 2: got 'no throw', expected 'TypeError'
 goquickjs/class/TestPrivateMembersAreMembers.js	fail	error	case 0: got '42', expected '42,TypeError'
 goquickjs/class/TestSuperConstructorIsRead.js	fail	error	case 3: got 'TypeError,false', expected 'TypeErro
-goquickjs/class/TestSuperProperties.js	fail	error	SyntaxError:
-goquickjs/class/TestSuperReferenceOrder.js	fail	error	SyntaxError:
-goquickjs/clone/TestForeignValueRefusedConcurrently.js	fail	error	case 1: got 'function () { /* ecmascript */ }', e
+goquickjs/class/TestSuperProperties.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+goquickjs/class/TestSuperReferenceOrder.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
 goquickjs/construct/TestTypedArrayLengthIsConvertedFirst.js	fail	error	case 0: got 'RangeError', expected 'TypeError'
-goquickjs/dataview/TestArrayBufferTransfer.js	fail	error	case 0: TypeError:
-goquickjs/dataview/TestDataViewCheckOrder.js	fail	error	case 0: TypeError:
+goquickjs/dataview/TestArrayBufferTransfer.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/dataview/TestDataViewCheckOrder.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/dataview/TestDataViewErrors.js	fail	error	case 8: expected a TypeError, nothing was thrown
-goquickjs/dataview/TestFloat16.js	fail	error	case 0: TypeError:
-goquickjs/discard/TestDiscardedMemberUpdates.js	fail	error	SyntaxError:
-goquickjs/discard/TestDiscardedUpdates.js	fail	error	SyntaxError:
-goquickjs/dispose/TestAsyncDisposableStack-0.js	fail	error	ReferenceError:
-goquickjs/dispose/TestAsyncDisposableStack-1.js	fail	error	ReferenceError:
-goquickjs/dispose/TestAsyncDisposableStack-3.js	fail	error	TypeError:
-goquickjs/dispose/TestAwaitUsingDeclarations-0.js	fail	error	SyntaxError:
-goquickjs/dispose/TestAwaitUsingDeclarations-1.js	fail	error	SyntaxError:
-goquickjs/dispose/TestDisposableStack.js	fail	error	case 0: ReferenceError:
-goquickjs/dispose/TestUsingDeclarations.js	fail	error	SyntaxError:
-goquickjs/earlyerror/TestDynamicImportSyntax.js	fail	error	SyntaxError:
+goquickjs/dataview/TestFloat16.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/discard/TestDiscardedMemberUpdates.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+goquickjs/discard/TestDiscardedUpdates.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+goquickjs/dispose/TestAsyncDisposableStack-0.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+goquickjs/dispose/TestAsyncDisposableStack-1.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+goquickjs/dispose/TestAsyncDisposableStack-3.js	fail	error	TypeError: Expected a function
+goquickjs/dispose/TestAwaitUsingDeclarations-0.js	fail	error	SyntaxError: Expected ';' token [test.js
+goquickjs/dispose/TestAwaitUsingDeclarations-1.js	fail	error	SyntaxError: Expected ';' token [test.js
+goquickjs/dispose/TestDisposableStack.js	fail	error	case 0: ReferenceError: DisposableStack is not de
+goquickjs/dispose/TestUsingDeclarations.js	fail	error	SyntaxError: Expected ';' token [test.js
+goquickjs/earlyerror/TestDynamicImportSyntax.js	fail	error	SyntaxError: Expected ')' token [Test
 goquickjs/earlyerror/TestEarlyErrors.js	fail	error	case 29: expected a SyntaxError, nothing was thro
-goquickjs/earlyerror/TestEarlyErrorsDoNotOverreach.js	fail	error	case 12: got 'function () { /* ecmascript */ }',
 goquickjs/earlyerror/TestLegacySyntaxUnderStrict.js	fail	error	case 15: got 'no throw', expected 'SyntaxError'
 goquickjs/earlyerror/TestPrivateAccessorPairIsOneMember.js	fail	error	case 0: got 'no throw', expected 'SyntaxError'
 goquickjs/earlyerror/TestPrivateInGrammar.js	fail	timeout	Test timed out
@@ -223,16 +213,14 @@ goquickjs/eval/TestEvalInAParameterDefault.js	fail	error	case 4: expected a Synt
 goquickjs/fastpath/TestMathCallFastPaths.js	fail	error	case 0: got '-2,-0,-2,3,-0,0,NaN,-0,5.5,NaN,NaN,3
 goquickjs/fastpath/TestNumberAndCaseFastPaths.js	fail	error	case 2: got 'HELLO, WORLD 123!|hello, world 123!|
 goquickjs/fold/TestDeadCode.js	fail	error	case 0: got 'undefined:undefined|undefined:undefi
-goquickjs/gcyield/TestWithGCYield.js	fail	error	Error: exit status 10
-goquickjs/generator_state/TestResumedFramesAreSetUp.js	fail	assert	Test262Error: got 'number | false | ctor ReferenceError | async number false | derived threw TypeError | newTarget false', expected 'number | false | ctor ReferenceError | async number false | newTarget true | derived ReferenceError,1,true'
-goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: exit status 10
-goquickjs/interrupt/TestNativeLoopsAreInterruptible.js	fail	error	Error: exit status 10
-goquickjs/interrupt/TestStringSearchIsLinear.js	fail	error	Error: exit status 10
-goquickjs/intl/TestIntlFormats.js	fail	error	case 0: ReferenceError:
+goquickjs/generator_state/TestResumedFramesAreSetUp.js	fail	assert	Test262Error: got 'number | false | ctor ReferenceError | async number false | derived threw TypeError: Super binding must be a constructor | newTarget false', expected 'number | false | ctor ReferenceError | async number false | newTarget true | derived ReferenceError,1,true'
+goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/interrupt/TestNativeLoopsAreInterruptible.js	fail	timeout	Test timed out
+goquickjs/intl/TestIntlFormats.js	fail	error	case 0: ReferenceError: Intl is not defined
 goquickjs/intl/TestIntlIsBuiltWhenAskedFor.js	fail	error	case 0: got 'undefined', expected 'object'
-goquickjs/intl/TestIntlLocale.js	fail	error	case 0: ReferenceError:
-goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 2: ReferenceError:
-goquickjs/intlcase/TestIntlOptionsCaseIsASCII.js	fail	error	case 3: got 'ReferenceError: ,ReferenceError: ',
+goquickjs/intl/TestIntlLocale.js	fail	error	case 0: ReferenceError: Intl is not defined
+goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 2: ReferenceError: Intl is not defined
+goquickjs/intlcase/TestIntlOptionsCaseIsASCII.js	fail	error	case 3: got 'ReferenceError: Intl is not defined,
 goquickjs/iterator/TestAsyncDelegationAwaitsTheResultNotTheValue-0.js	fail	assert	Test262Error: got 'false', expected 'true'
 goquickjs/iterator/TestAsyncGeneratorYieldRejection-0.js	fail	assert	Test262Error: got 'resolved', expected 'rejected:e | done=true value=undefined'
 goquickjs/iterator/TestAsyncGeneratorYieldRejection-1.js	fail	assert	Test262Error: got 'r1=[object Promise]', expected 'caught:e | r1=after'
@@ -240,53 +228,48 @@ goquickjs/iterator/TestAsyncGeneratorYieldRejection-2.js	fail	assert	Test262Erro
 goquickjs/iterator/TestForAwaitOverSyncIterator-0.js	fail	assert	Test262Error: got 'caught:r', expected 'finally | caught:r'
 goquickjs/iterator/TestIteratorHelperClosing.js	fail	error	case 7: got 'false', expected 'true'
 goquickjs/iterator/TestIteratorHelperErrors.js	fail	error	case 0: expected a TypeError, got ReferenceError:
-goquickjs/iterator/TestIteratorHelperLimits.js	fail	error	case 0: expected a RangeError, got TypeError:
-goquickjs/iterator/TestIteratorHelpers.js	fail	error	SyntaxError:
+goquickjs/iterator/TestIteratorHelperLimits.js	fail	error	case 0: expected a RangeError, got TypeError: Exp
+goquickjs/iterator/TestIteratorHelpers.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
 goquickjs/iterator/TestReturnClosesThroughDestructuring-4.js	fail	assert	Test262Error: got '0,reject', expected '1,reject'
-goquickjs/iterclose/TestFlatMapInnerThrowClosesOnlyTheOuter.js	fail	error	ReferenceError:
+goquickjs/iterclose/TestFlatMapInnerThrowClosesOnlyTheOuter.js	fail	error	ReferenceError: Iterator is not defined
 goquickjs/iterclose/TestIteratorClose.js	fail	error	got 'ReferenceError', expected 'TypeError'
-goquickjs/iterclose/TestIteratorConcatFinishedAfterFailedClose.js	fail	error	ReferenceError:
+goquickjs/iterclose/TestIteratorConcatFinishedAfterFailedClose.js	fail	error	ReferenceError: Iterator is not defined
 goquickjs/jit/TestJITDestructuring.js	fail	error	case 5: got '5000:5000:20000', expected '5000:500
-goquickjs/jit/TestJITPrivateMembers.js	fail	error	SyntaxError:
-goquickjs/jit/TestJITTailCalls.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/jit/TestJITPrivateMembers.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
 goquickjs/joinsplit/TestJoinAndSplit.js	fail	error	case 6: got '1.01,-2,1,0.00,1e+21,123.4560000000,
-goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	TypeError:
-goquickjs/json/TestJSONRawAndSource.js	fail	error	case 0: TypeError:
+goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	TypeError: Expected a function
+goquickjs/json/TestJSONRawAndSource.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/json_layout/TestJSONBatchesAreBounded.js	fail	error	Error: exit status 10
-goquickjs/json_layout/TestJSONBuffersAreNotShared.js	fail	error	Error: exit status 10
-goquickjs/json_layout/TestJSONReviverKeys.js	fail	error	case 0: TypeError:
-goquickjs/json_layout/TestJSONStringifyLengths.js	fail	error	case 0: TypeError:
+goquickjs/json_layout/TestJSONReviverKeys.js	fail	error	case 0: TypeError: Cannot read property 'source'
+goquickjs/json_layout/TestJSONStringifyLengths.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/lazyglobal/TestLazyGlobalsAreDataProperties.js	fail	error	got 'none | none | undefined | none', expected 't
-goquickjs/lazyglobal/TestLazyGlobalsBuildOnce.js	fail	error	TypeError:
-goquickjs/leaf/TestLeafForward.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/lazyglobal/TestLazyGlobalsBuildOnce.js	fail	error	TypeError: Cannot read property 'value' of undefined
+goquickjs/leaf/TestLeafForward.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/leaf/TestPureLeafPushPop.js	fail	error	case 2: got ' 1', expected 'set9 1'
-goquickjs/leaf/TestPureLeaves.js	fail	error	case 12: got 'ReferenceError: ', expected 'Refere
 goquickjs/lexical/TestErrorCauseIsAskedFor.js	fail	error	case 0: got 'undefined', expected '1'
 goquickjs/lexical/TestFinallyCompletionValues.js	fail	error	case 1: got '39', expected 'undefined'
 goquickjs/lexical/TestForHeadPerIterationBindings.js	fail	error	case 0: got 'inside,inside,inside,inside', expect
 goquickjs/lexical/TestGlobalLexicalCollisions-4.js	fail	error	expected a SyntaxError, nothing was thrown
 goquickjs/lexical/TestStrictAssignmentToAnUnresolvableName.js	fail	error	case 0: got 'no throw', expected 'ReferenceError'
-goquickjs/loader_error/TestLoaderErrors.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/mapcompact/TestMapCompaction.js	fail	error	case 5: TypeError:
-goquickjs/mapkey/TestIntersectionSeesChanges.js	fail	error	TypeError:
-goquickjs/mapkey/TestMapSetKeepPlusZero.js	fail	error	TypeError:
-goquickjs/memlimit/TestMemoryLimitResultsCountedOnce.js	fail	error	Error: exit status 10
-goquickjs/nesting/TestLongChains.js	fail	error	case 3: SyntaxError:
+goquickjs/mapcompact/TestMapCompaction.js	fail	error	case 5: TypeError: Expected a function
+goquickjs/mapkey/TestIntersectionSeesChanges.js	fail	error	TypeError: Expected a function
+goquickjs/mapkey/TestMapSetKeepPlusZero.js	fail	error	TypeError: Expected a function
+goquickjs/nesting/TestLongChains.js	fail	error	case 3: SyntaxError: Maximum number of function a
 goquickjs/numparse/TestNumberParsingMatchesV8.js	fail	error	got '0e+0,NaN,NaN,NaN,1152921504606847000,7.55578
 goquickjs/promise_subclass/TestPromiseCapabilityResolveThrows.js	fail	error	Error: Unhandled exception: Error: rej
-goquickjs/puredepth/TestPureRecursionDepth.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/puredepth/TestPureRecursionDepth.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/quadratic/TestLinearBuilds.js	fail	error	Error: exit status 10
 goquickjs/quadratic/TestLocaleFinalSigma.js	fail	error	got '3bf 3b4 3bf 3c3/69 69 307 3c3 | 3bf 3b4 3bf
-goquickjs/quadratic/TestUnicodeLastIndexInAPair.js	fail	error	SyntaxError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-0.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-1.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-2.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-3.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-4.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-5.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-6.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-7.js	fail	error	TypeError:
-goquickjs/quickjs/TestArrayFromAsyncProtocol-8.js	fail	error	TypeError:
+goquickjs/quadratic/TestUnicodeLastIndexInAPair.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+goquickjs/quickjs/TestArrayFromAsyncProtocol-0.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestArrayFromAsyncProtocol-1.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestArrayFromAsyncProtocol-2.js	fail	error	TypeError: Cannot read property 'call' of undefined
+goquickjs/quickjs/TestArrayFromAsyncProtocol-3.js	fail	error	TypeError: Cannot read property 'call' of undefined
+goquickjs/quickjs/TestArrayFromAsyncProtocol-4.js	fail	error	TypeError: Cannot read property 'call' of undefined
+goquickjs/quickjs/TestArrayFromAsyncProtocol-5.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestArrayFromAsyncProtocol-6.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestArrayFromAsyncProtocol-7.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestArrayFromAsyncProtocol-8.js	fail	error	TypeError: Expected a function
 goquickjs/quickjs/TestAsyncGeneratorQueue-2.js	fail	assert	Test262Error: got '[object Promise],true', expected '9,true'
 goquickjs/quickjs/TestAsyncGeneratorQueue-3.js	fail	assert	Test262Error: got 'resolved', expected 'RangeError'
 goquickjs/quickjs/TestAsyncGeneratorReturnAwaits-0.js	fail	assert	Test262Error: got 'tick 1,g1,g2,g3,tick 2', expected 'tick 1,g1,g2,tick 2,g3'
@@ -297,108 +280,105 @@ goquickjs/quickjs/TestBigInt65.js	fail	error	got '1142 5589 -1386386053 0,true,t
 goquickjs/quickjs/TestBigIntAsN.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/quickjs/TestBigIntWrapCall.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/quickjs/TestBuiltinsDoNotForward-5.js	fail	error	got '0 1 1901', expected '5 15 1901'
-goquickjs/quickjs/TestBuiltinsDoNotForward.js	fail	error	case 6: TypeError:
-goquickjs/quickjs/TestConvertingValuesThatReferToThemselves.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/quickjs/TestBuiltinsDoNotForward.js	fail	error	case 6: TypeError: Expected a function
+goquickjs/quickjs/TestConvertingValuesThatReferToThemselves.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/quickjs/TestDateParsing.js	fail	error	case 4: got '1000,NaN,NaN,4000,NaN', expected '10
 goquickjs/quickjs/TestDateSetters.js	fail	error	case 1: got '-2592000000,-2592000000', expected '
 goquickjs/quickjs/TestDeleteOptionalChain.js	fail	error	case 0: got 'true,true', expected 'true,false'
 goquickjs/quickjs/TestDestructuringOrder.js	fail	error	case 0: got 'source,source-key,target,target-key,
 goquickjs/quickjs/TestForOfAsyncHead.js	fail	error	case 1: got 'SyntaxError', expected 'ok'
 goquickjs/quickjs/TestGlobalDeclarationConflicts.js	fail	error	case 4: got 'no throw', expected 'TypeError'
-goquickjs/quickjs/TestHashbangAndCommentTerminators.js	fail	error	case 0: SyntaxError:
+goquickjs/quickjs/TestHashbangAndCommentTerminators.js	fail	error	case 0: SyntaxError: Invalid (unexpected) charact
 goquickjs/quickjs/TestIntegrityLevels.js	fail	error	case 5: got '[object Object]', expected 'TypeErro
-goquickjs/quickjs/TestLoneSurrogatesThroughTheEngine.js	fail	error	TypeError:
+goquickjs/quickjs/TestLoneSurrogatesThroughTheEngine.js	fail	error	TypeError: Expected a function
 goquickjs/quickjs/TestMappedArguments.js	fail	error	case 5: got '9', expected 'undefined'
 goquickjs/quickjs/TestNumberFormatting.js	fail	error	case 14: got '1.5e+0', expected '1.4e+0'
 goquickjs/quickjs/TestOptionalChainCalls.js	fail	error	case 6: got 'no error', expected 'TypeError'
 goquickjs/quickjs/TestOptionalChainEdges.js	fail	error	case 6: got 'ReferenceError', expected 'SyntaxErr
-goquickjs/quickjs/TestPrivateClassMembers.js	fail	error	SyntaxError:
-goquickjs/quickjs/TestPromiseCombinatorProtocol-7.js	fail	error	TypeError:
-goquickjs/quickjs/TestPromiseCombinatorProtocol-8.js	fail	error	TypeError:
-goquickjs/quickjs/TestPromiseWithResolvers-4.js	fail	error	TypeError:
-goquickjs/quickjs/TestPromiseWithResolvers.js	fail	error	case 0: TypeError:
-goquickjs/quickjs/TestRegExp.js	fail	error	SyntaxError:
-goquickjs/quickjs/TestRegExpMatchResults.js	fail	error	SyntaxError:
+goquickjs/quickjs/TestPrivateClassMembers.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+goquickjs/quickjs/TestPromiseCombinatorProtocol-7.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestPromiseCombinatorProtocol-8.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestPromiseWithResolvers-4.js	fail	error	TypeError: Expected a function
+goquickjs/quickjs/TestPromiseWithResolvers.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/quickjs/TestRegExp.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/quickjs/TestRegExpMatchResults.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/quickjs/TestRegExpTestUsesExec.js	fail	error	case 5: got '2 undefined', expected '2 b'
-goquickjs/quickjs/TestStackOverflowIsAnErrorNotACrash.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
-goquickjs/quickjs/TestStackOverflowIsCatchableFromScript.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+goquickjs/quickjs/TestStackOverflowIsAnErrorNotACrash.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+goquickjs/quickjs/TestStackOverflowIsCatchableFromScript.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 goquickjs/quickjs/TestSymbolAndErrorShape.js	fail	error	case 6: got 'message,errors', expected 'message,c
 goquickjs/quickjs/TestTryFinally.js	fail	error	case 1: got '2', expected '1'
-goquickjs/realm_run/TestNestedDeadlineStopsOnlyTheCall.js	fail	error	got 'function () { /* ecmascript */ }', expected
-goquickjs/regexp_nested/TestRegExpNestedCountedQuantifiersEnd.js	fail	error	SyntaxError:
+goquickjs/regexp_nested/TestRegExpNestedCountedQuantifiersEnd.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 goquickjs/regexpfast/TestRegExpLiteralArgReuse.js	fail	error	got '[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab,[b][b],3
 goquickjs/regexpfast/TestRegExpLiteralReuse.js	fail	error	got '0/true,0/true,0/true,0/true;true,true,0;6,6,
-goquickjs/regexpfast/TestRegExpPiecesTogether.js	fail	error	SyntaxError:
-goquickjs/regexpfast/TestRegExpResultRoom.js	fail	error	SyntaxError:
-goquickjs/regexpfast/TestRegExpUnitReads.js	fail	error	SyntaxError:
+goquickjs/regexpfast/TestRegExpPiecesTogether.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpfast/TestRegExpResultRoom.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpfast/TestRegExpUnitReads.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpflags/TestGlobalReplaceLeavesWhatItsExecsWould.js	fail	error	got '["axbxcx",null,null,null,0,"XXb","baa","x",n
 goquickjs/regexpflags/TestRegExpFlagsAreReadAsTheScriptLeftThem.js	fail	error	got '["bbb","baa","baa","bbb","ccc","ddd","eee",0
-goquickjs/regexpflags/TestReplaceWithTheBuiltInExec.js	fail	error	SyntaxError:
+goquickjs/regexpflags/TestReplaceWithTheBuiltInExec.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpflags/TestSplitWithTheBuiltInExec.js	fail	error	got '[["a","b","","c"],["a","1",null,"b","2",null
-goquickjs/regexpmatch/TestRegExpASCIISubjectsAgreeWithNode.js	fail	error	SyntaxError:
+goquickjs/regexpmatch/TestRegExpASCIISubjectsAgreeWithNode.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpmatch/TestRegExpCaseFoldingAgreesWithNode.js	fail	error	got '[6,6,"ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ","ς",
-goquickjs/regexpmatch/TestRegExpLazyRunsAgreeWithNode.js	fail	error	SyntaxError:
-goquickjs/regexpmatch/TestRegExpNamedGroupsAgreeWithNode.js	fail	error	SyntaxError:
-goquickjs/regexpmatch/TestRegExpNamedReplaceAgreesWithNode.js	fail	error	SyntaxError:
+goquickjs/regexpmatch/TestRegExpLazyRunsAgreeWithNode.js	fail	error	SyntaxError: Invalid escape [test.js
+goquickjs/regexpmatch/TestRegExpNamedGroupsAgreeWithNode.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmatch/TestRegExpNamedReplaceAgreesWithNode.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpmatch/TestRegExpProtocolAgreesWithNode.js	fail	error	got 'false|b|true|xcc|a,b|2|1|true|ee|2|0|ff|2|tr
-goquickjs/regexpmatch/TestRegExpReplaceTemplateAgreesWithNode.js	fail	error	SyntaxError:
-goquickjs/regexpmatch/TestRegExpReplacementPieces.js	fail	error	SyntaxError:
+goquickjs/regexpmatch/TestRegExpReplaceTemplateAgreesWithNode.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmatch/TestRegExpReplacementPieces.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpmatch/TestRegExpSearchAgreesWithNode.js	fail	error	got '1|3|-1|2|0|2|-1|0|3|2|1|0|1|object|1|TypeErr
-goquickjs/regexpmatch/TestRegExpUnicodeRunsAgreeWithNode.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestAstralLiteralsInPatterns.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestIgnoreCaseComparisons.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestNamedBackreferenceNeedsAName.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestRegExpClassSets.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestRegExpModifiers.js	fail	error	SyntaxError:
-goquickjs/regexpmod/TestRegExpPropertyEscapes.js	fail	error	SyntaxError:
+goquickjs/regexpmatch/TestRegExpUnicodeRunsAgreeWithNode.js	fail	error	SyntaxError: Invalid escape [test.js
+goquickjs/regexpmod/TestAstralLiteralsInPatterns.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmod/TestIgnoreCaseComparisons.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmod/TestNamedBackreferenceNeedsAName.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmod/TestRegExpClassSets.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+goquickjs/regexpmod/TestRegExpModifiers.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpmod/TestRegExpPropertyEscapes.js	fail	error	SyntaxError: Invalid escape [test.js
 goquickjs/regexpmod/TestUnicodeEscapesAreRestricted.js	fail	error	case 8: got 'SyntaxError', expected 'true'
-goquickjs/regexpproto/TestMatchIndices.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpAccessors.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpBuiltinShortcuts.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpConstructorFromRegExpLike.js	fail	error	case 7: TypeError:
-goquickjs/regexpproto/TestRegExpDuplicateNamedGroups.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpGroupNames.js	fail	error	SyntaxError:
+goquickjs/regexpproto/TestMatchIndices.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+goquickjs/regexpproto/TestRegExpAccessors.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+goquickjs/regexpproto/TestRegExpBuiltinShortcuts.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpproto/TestRegExpConstructorFromRegExpLike.js	fail	error	case 7: TypeError: Expected a function
+goquickjs/regexpproto/TestRegExpDuplicateNamedGroups.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpproto/TestRegExpGroupNames.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpproto/TestRegExpLegacyStatics.js	fail	error	case 1: got '||||||||||', expected 'a||c||ac|ac|c
-goquickjs/regexpproto/TestRegExpLiteralEarlyErrors.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpLookaroundCaptures.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpLookbehind.js	fail	error	SyntaxError:
-goquickjs/regexpproto/TestRegExpSymbolMethodProtocol.js	fail	error	SyntaxError:
+goquickjs/regexpproto/TestRegExpLiteralEarlyErrors.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpproto/TestRegExpLookaroundCaptures.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpproto/TestRegExpLookbehind.js	fail	error	SyntaxError: Invalid group [test.js
+goquickjs/regexpproto/TestRegExpSymbolMethodProtocol.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpproto/TestStringPatternDispatch.js	fail	error	case 0: got 'aXbXc,1', expected 'aXbXc,0'
-goquickjs/regexpreplace/TestRegExpReplaceDirect.js	fail	error	SyntaxError:
+goquickjs/regexpreplace/TestRegExpReplaceDirect.js	fail	error	SyntaxError: Invalid group [test.js
 goquickjs/regexpreplace/TestRegExpSplitPieces.js	fail	error	got '["a","b","","c"]:1,1,0,1;["a","1",null,"b","
-goquickjs/resizable_arraybuffer/TestResizableArrayBuffer.js	fail	error	case 0: TypeError:
-goquickjs/setops/TestCollectionConstructorSources.js	fail	error	case 1: TypeError:
-goquickjs/setops/TestCollectionConstructorUsesAdder.js	fail	error	case 13: TypeError:
-goquickjs/setops/TestIteratorMethodIdentity.js	fail	error	case 10: TypeError:
-goquickjs/setops/TestRecentBuiltins.js	fail	error	case 0: TypeError:
-goquickjs/setops/TestSetOperationErrors.js	fail	error	case 4: expected a RangeError, got TypeError:
-goquickjs/setops/TestSetOperations.js	fail	error	case 0: TypeError:
-goquickjs/setops/TestSetOperationsWalkStepByStep.js	fail	error	case 0: TypeError:
+goquickjs/resizable_arraybuffer/TestResizableArrayBuffer.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/setops/TestCollectionConstructorSources.js	fail	error	case 1: TypeError: Key must be an object
+goquickjs/setops/TestCollectionConstructorUsesAdder.js	fail	error	case 13: TypeError: Key must be an object
+goquickjs/setops/TestIteratorMethodIdentity.js	fail	error	case 10: TypeError: Expected a function
+goquickjs/setops/TestRecentBuiltins.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/setops/TestSetOperationErrors.js	fail	error	case 4: expected a RangeError, got TypeError: Exp
+goquickjs/setops/TestSetOperations.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/setops/TestSetOperationsWalkStepByStep.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/shape/TestPropertyCaches.js	fail	error	case 14: got 'true', expected 'TypeError'
 goquickjs/shortbigint/TestShortBigInt.js	fail	error	case 9: got '-9223372036854775808,7ffffffffffffff
-goquickjs/stackreuse/TestClosedRuntimeKeepsNoStack.js	fail	error	case 0: got 'function () { /* ecmascript */ }', e
-goquickjs/tailcall/TestTailCalls.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
-goquickjs/template/TestRegExpModifierGroups.js	fail	error	case 0: SyntaxError:
-goquickjs/template/TestTaggedTemplates.js	fail	error	SyntaxError:
-goquickjs/temporal/TestTemporalDurationAddSubtract.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalDurationCompare.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalDurationFoundation.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalDurationIntlFormatting.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalDurationRound.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalDurationTotal.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalInstantDifferenceAndRounding.js	fail	error	ReferenceError:
+goquickjs/tailcall/TestTailCalls.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+goquickjs/template/TestRegExpModifierGroups.js	fail	error	case 0: SyntaxError: Invalid group
+goquickjs/template/TestTaggedTemplates.js	fail	error	SyntaxError: Invalid unicode escape sequence [test.js
+goquickjs/temporal/TestTemporalDurationAddSubtract.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationCompare.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationIntlFormatting.js	fail	error	ReferenceError: Intl is not defined
+goquickjs/temporal/TestTemporalDurationRound.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationTotal.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalInstantDifferenceAndRounding.js	fail	error	ReferenceError: Temporal is not defined
 goquickjs/temporal/TestTemporalInstantErrors.js	fail	error	got 'ReferenceError', expected 'TypeError'
-goquickjs/temporal/TestTemporalIsLazy.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalNowFoundation.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalPlainDateFoundation.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalPlainYearMonthAndMonthDayFoundation.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalStringsAndRange.js	fail	error	ReferenceError:
-goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	ReferenceError:
+goquickjs/temporal/TestTemporalIsLazy.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalNowFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainDateFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainYearMonthAndMonthDayFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalStringsAndRange.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	ReferenceError: Temporal is not defined
 goquickjs/tostring/TestFullCaseMappings.js	fail	error	case 5: got 'false', expected 'true'
-goquickjs/tostring/TestFunctionToString.js	fail	error	case 0: got 'function () { /* ecmascript */ }', e
-goquickjs/tostring/TestFunctionToStringAfterAByteOrderMark.js	fail	error	case 0: got 'function () { /* ecmascript */ }', e
-goquickjs/tostring/TestNormalizeForms.js	fail	error	case 0: TypeError:
+goquickjs/tostring/TestFunctionToString.js	fail	error	case 14: got 'function () { [native code] }', exp
+goquickjs/tostring/TestNormalizeForms.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/tostring/TestNormalizeIsAccepted.js	fail	error	case 0: got 'undefined', expected 'function'
 goquickjs/tostring/TestStringPatternArgumentsArePatterns.js	fail	error	case 3: got '1', expected '2'
 goquickjs/tostring/TestStringPatternOnlyAsksObjects.js	fail	error	case 0: Error: asked
@@ -406,31 +386,31 @@ goquickjs/tree/TestArgumentsReads.js	fail	error	case 0: got '1/2/3/:3 | 9/2/3/:3
 goquickjs/tree/TestArrayAppendThroughTheChain.js	fail	error	got '0,1,2 0,1,2,3|4 3 0,1 0 TypeError 0 TypeErro
 goquickjs/tree/TestArrayPushThroughTheChain.js	fail	error	got '0,1,2 | 0,1,2 | 2 | 0,1,2 | 0,1,2,3 | 1,2,3
 goquickjs/tree/TestTreeTierMatchesInterpreter.js	fail	error	case 9: got 'k,k,k,k,k,3,11/3/0,k,k,k,k,k,5,21/4/
-goquickjs/typedarray/TestBase64Decoding.js	fail	error	case 0: TypeError:
+goquickjs/typedarray/TestBase64Decoding.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/typedarray/TestBigIntBuiltins.js	fail	error	case 11: got '0', expected '-9223372036854775808'
-goquickjs/typedarray/TestFloat16Rounding.js	fail	error	case 0: TypeError:
-goquickjs/typedarray/TestSubarrayConvertsBeforeChecking.js	fail	error	case 0: TypeError:
-goquickjs/typedarray/TestTypedArrayCallbackReceivesView.js	fail	error	case 7: TypeError:
+goquickjs/typedarray/TestFloat16Rounding.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/typedarray/TestSubarrayConvertsBeforeChecking.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArrayCallbackReceivesView.js	fail	error	case 7: TypeError: Expected a function
 goquickjs/typedarray/TestTypedArrayConstructorChecks.js	fail	error	case 11: got 'true,0', expected 'true,1'
 goquickjs/typedarray/TestTypedArrayDefineRefusals.js	fail	error	case 0: got 'false,false,true,false', expected 'f
-goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 0: TypeError:
-goquickjs/typedarray/TestTypedArrayFromMapsIntoTheResult.js	fail	error	case 2: TypeError:
+goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArrayFromMapsIntoTheResult.js	fail	error	case 2: TypeError: Expected a function
 goquickjs/typedarray/TestTypedArrayIndexThroughReceiver.js	fail	error	case 0: got '[object Object]', expected 'undefine
 goquickjs/typedarray/TestTypedArrayIndicesAreNotProperties.js	fail	error	case 1: got '{"value":1,"writable":true,"enumerab
 goquickjs/typedarray/TestTypedArrayIterableSources.js	fail	error	Error: exit status 10
-goquickjs/typedarray/TestTypedArrayMethodDetails.js	fail	error	case 0: TypeError:
-goquickjs/typedarray/TestTypedArrayMethods.js	fail	error	case 9: TypeError:
-goquickjs/typedarray/TestTypedArrayNumberKeys.js	fail	error	case 8: TypeError:
-goquickjs/typedarray/TestTypedArraySearchesAfterCoercion.js	fail	error	case 0: TypeError:
+goquickjs/typedarray/TestTypedArrayMethodDetails.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArrayMethods.js	fail	error	case 9: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArrayNumberKeys.js	fail	error	case 8: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArraySearchesAfterCoercion.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/typedarray/TestTypedArraySetOrder.js	fail	error	case 3: got 'undefined', expected 'TypeError'
-goquickjs/typedarray/TestTypedArraySliceSpecies.js	fail	error	case 1: TypeError:
-goquickjs/typedarray/TestTypedArraySortOwnsItsValues.js	fail	error	case 0: TypeError:
-goquickjs/typedarray/TestTypedArrayWithSortAndDelete.js	fail	error	case 0: TypeError:
-goquickjs/unicode17/TestUnicode17.js	fail	error	SyntaxError:
+goquickjs/typedarray/TestTypedArraySliceSpecies.js	fail	error	case 1: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArraySortOwnsItsValues.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/typedarray/TestTypedArrayWithSortAndDelete.js	fail	error	case 0: TypeError: Expected a function
+goquickjs/unicode17/TestUnicode17.js	fail	error	SyntaxError: Identifier expected [test.js
 goquickjs/updatelocal/TestIndexedStores.js	fail	error	got '[[7,2,3,9,5],[],[1,2],[1,6],"TypeError",[42,
 goquickjs/updatelocal/TestPushAndPopOfPlainArrays.js	fail	error	got '[5,"[1,null,3,4,5]",5,4,null,1,false,"",6,tr
 goquickjs/updatelocal/TestSortIsStableAndThorough.js	fail	error	got '[true,"1,2,3,,","1,10,9,a,b","stop",true,tru
-goquickjs/upsert/TestMapUpsert.js	fail	error	case 0: TypeError:
+goquickjs/upsert/TestMapUpsert.js	fail	error	case 0: TypeError: Expected a function
 goquickjs/with/TestDestructuringResolvesTargetsFirst-0.js	fail	error	got 'binding::source,binding::sourceKey,sourceKey
 goquickjs/with/TestWithAssignmentResolvesFirst.js	fail	error	case 0: got 'undefined,2', expected '2,0'
 goquickjs/with/TestWithInheritedVisibility.js	fail	error	got '7,outer,7,1', expected '7,outer,8,1'
@@ -439,108 +419,105 @@ goquickjs/with/TestWithRechecksTheBinding.js	fail	error	case 0: got 'has:Object|
 goquickjs/with/TestWithReferenceResolvedOnce.js	fail	error	case 1: got 'undefined,3', expected '3,0'
 goquickjs/with/TestWithResolvesBeforeEvaluating.js	fail	error	case 0: got 'undefined,true', expected 'true,unde
 goquickjs/wordsize/TestLengthsPastAnInt32.js	fail	error	Error: exit status 10
-graaljs/GR-1714.js	fail	error	RangeError:
-graaljs/GR-24939.js	fail	error	error expected for: function () { /* ecmascript *
+graaljs/GR-24939.js	fail	error	error expected for: function () {
 graaljs/GR-25572.js	fail	error	not the same: expected [0], got [Infinity]
 graaljs/GR-26202.js	fail	error	not the same: expected [undefined], got [42]
-graaljs/GR-30873.js	fail	error	ReferenceError:
+graaljs/GR-30873.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-32016.js	fail	error	not the same: expected [[object Object]], got [[o
-graaljs/GR-33277.js	fail	error	ReferenceError:
+graaljs/GR-33277.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-33662.js	fail	error	not the same: expected [3], got [2]
 graaljs/GR-34150.js	fail	error	not the same: expected [true], got [false]
-graaljs/GR-35146.js	fail	error	ReferenceError:
-graaljs/GR-37366.js	fail	error	ReferenceError:
+graaljs/GR-35146.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-37366.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-38631.js	fail	error	not the same: expected [true], got [false]
-graaljs/GR-40875.js	fail	error	TypeError:
+graaljs/GR-40875.js	fail	error	TypeError: ArrayBuffer has been detached
 graaljs/GR-41576.js	fail	error	not the same: expected [i:a:b:0:1:2], got [a:b:0:
-graaljs/GR-42258.js	fail	error	ReferenceError:
+graaljs/GR-42258.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-44191.js	fail	error	not the same: expected [7], got [6]
-graaljs/GR-47574.js	fail	error	ReferenceError:
+graaljs/GR-47574.js	fail	error	ReferenceError: Temporal is not defined
 graaljs/GR-48463.js	fail	error	not the same: expected [0], got [8]
-graaljs/GR-51131.js	fail	error	TypeError:
+graaljs/GR-51131.js	fail	error	TypeError: Argument cannot be converted to an object
 graaljs/GR-52775.js	fail	error	not the same: expected [foo], got [undefined]
 graaljs/GR-53897.js	fail	error	expected RangeError, got 0
-graaljs/GR-54098.js	fail	error	SyntaxError:
-graaljs/GR-54110-typed-array-elements.js	fail	error	TypeError:
-graaljs/GR-54881.js	fail	error	TypeError:
-graaljs/GR-56527.js	fail	error	ReferenceError:
-graaljs/GR-56677.js	fail	error	SyntaxError:
+graaljs/GR-54098.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+graaljs/GR-54110-typed-array-elements.js	fail	error	TypeError: Cannot redefine property: 0
+graaljs/GR-54881.js	fail	error	TypeError: Expected a function
+graaljs/GR-56527.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-56677.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 graaljs/GR-56689.js	fail	timeout	Test timed out
-graaljs/GR-56690.js	fail	error	RangeError:
+graaljs/GR-56690.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 graaljs/GR-58180.js	fail	error	expected TypeError, got Error: $262.agent.broadca
-graaljs/GR-62433.js	fail	error	SyntaxError:
+graaljs/GR-62433.js	fail	error	SyntaxError: Super is not allowed to be used here [test.js
 graaljs/GR-62580.js	fail	error	not the same: expected [293878861100], got [NaN]
-graaljs/GR-63039.js	fail	error	ReferenceError:
-graaljs/GR-63512.js	fail	error	ReferenceError:
+graaljs/GR-63039.js	fail	error	ReferenceError: Iterator is not defined
+graaljs/GR-63512.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-70776.js	fail	error	not the same: expected [2], got [3]
-graaljs/GR-73064.js	fail	error	ReferenceError:
-graaljs/GR-74400.js	fail	error	expected SyntaxError, got TypeError
-graaljs/GR-74425.js	fail	error	TypeError:
-graaljs/GR-74487.js	fail	error	error expected for: function () { /* ecmascript *
-graaljs/GR-74733.js	fail	error	TypeError:
+graaljs/GR-73064.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-74400.js	fail	error	expected SyntaxError, got TypeError: Expected a f
+graaljs/GR-74425.js	fail	error	TypeError: Expected a function
+graaljs/GR-74487.js	fail	error	error expected for: () => 10..toString({ valueOf(
+graaljs/GR-74733.js	fail	error	TypeError: Expected a function
 graaljs/GR-74784.js	fail	error	not the same: expected [1], got [0]
 graaljs/GR-75118.js	fail	error	not the same: expected [8], got [undefined]
-graaljs/GR-76553.js	fail	error	ReferenceError:
+graaljs/GR-76553.js	fail	error	ReferenceError: Float16Array is not defined
 graaljs/GR-81715.js	fail	error	not the same: expected [1], got [0]
 graaljs/array_prototype_setter.js	fail	error	not the same: expected [0], got [2]
 graaljs/array_sort.js	fail	error	not the same: expected [5], got [4]
 graaljs/array_splice_large_length.js	fail	timeout	Test timed out
 graaljs/array_splice_remove_range_offset.js	fail	timeout	Test timed out
-graaljs/array_to_reversed.js	fail	error	TypeError:
-graaljs/arraybuffer-transfer.js	fail	error	TypeError:
-graaljs/arrow_function_in_for_statement_head.js	fail	error	error expected for: function () { /* ecmascript *
-graaljs/arrow_parameters_yield_await.js	fail	error	error expected for: function () { /* ecmascript *
+graaljs/array_to_reversed.js	fail	error	TypeError: Cannot read property 'call' of undefined
+graaljs/arraybuffer-transfer.js	fail	error	TypeError: Cannot read property 'name' of undefined
+graaljs/arrow_function_in_for_statement_head.js	fail	error	error expected for: () => Function(code)
+graaljs/arrow_parameters_yield_await.js	fail	error	error expected for: () => new Function(code)
 graaljs/async_generator_reentrant_then_getter_order.js	fail	assert	Test262Error: not the same: expected [1], got [0]
-graaljs/atomics-pause.js	fail	error	TypeError:
-graaljs/class_strict_evaluation.js	fail	error	error expected for: function () { /* ecmascript *
-graaljs/const_reassign_ident_global.js	fail	error	TypeError:
+graaljs/atomics-pause.js	fail	error	TypeError: Expected a function
+graaljs/class_strict_evaluation.js	fail	error	error expected for: () => {
 graaljs/const_update_coercion.js	fail	error	not the same: expected [1], got [0]
-graaljs/eszett_uppercase.js	fail	error	Error: exit status 10
-graaljs/explicit-resource-management/enabled.js	fail	error	SyntaxError:
-graaljs/float16.js	fail	error	TypeError:
+graaljs/explicit-resource-management/enabled.js	fail	error	SyntaxError: Expected ';' token [test.js
+graaljs/float16.js	fail	error	TypeError: Expected a function
 graaljs/github_graaljs_323.js	fail	error	not the same: expected [name], got [prototype]
 graaljs/github_graaljs_488.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
-graaljs/github_graaljs_654.js	fail	error	expected RangeError, got TypeError
+graaljs/github_graaljs_654.js	fail	error	expected RangeError, got TypeError: Expected a fu
 graaljs/github_graaljs_671.js	fail	error	not the same: expected [false], got [true]
-graaljs/github_graaljs_963.js	fail	error	ReferenceError:
-graaljs/github_graaljs_964.js	fail	error	ReferenceError:
+graaljs/github_graaljs_963.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/github_graaljs_964.js	fail	error	ReferenceError: Temporal is not defined
 graaljs/hoistable_block_scope_declarations.js	fail	error	not the same: expected [undefined], got [function
-graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	ReferenceError:
-graaljs/intl/GR-65931.js	fail	error	ReferenceError:
-graaljs/intl/plural_rules_select_range_notation.js	fail	error	ReferenceError:
-graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	ReferenceError:
-graaljs/iterator-helpers/iterator_concat.js	fail	error	ReferenceError:
-graaljs/iterator-helpers/iterator_invalidreceiver.js	fail	error	ReferenceError:
-graaljs/iterator-helpers/iterator_methods.js	fail	error	ReferenceError:
-graaljs/json-parse-with-source.js	fail	error	TypeError:
+graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/GR-65931.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/plural_rules_select_range_notation.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	ReferenceError: Intl is not defined
+graaljs/iterator-helpers/iterator_concat.js	fail	error	ReferenceError: Iterator is not defined
+graaljs/iterator-helpers/iterator_invalidreceiver.js	fail	error	ReferenceError: Iterator is not defined
+graaljs/iterator-helpers/iterator_methods.js	fail	error	ReferenceError: Iterator is not defined
+graaljs/json-parse-with-source.js	fail	error	TypeError: Cannot read property 'source' of undefined
 graaljs/math_hypot.js	fail	error	not the same: expected [1.7976931348623157e+308],
-graaljs/module/export_syntax.js	fail	error	SyntaxError:
-graaljs/module/import_string_star.js	fail	error	SyntaxError:
-graaljs/module/import_syntax.js	fail	error	SyntaxError:
-graaljs/module/module_namespace_object.js	fail	error	error expected for: function () { /* ecmascript *
+graaljs/module/export_syntax.js	fail	error	SyntaxError: Export not defined in module [test.js
+graaljs/module/import_string_star.js	fail	error	SyntaxError: Identifier expected [imp
+graaljs/module/import_syntax.js	fail	error	SyntaxError: Identifier expected [imp
+graaljs/module/module_namespace_object.js	fail	error	error expected for: () => Object.hasOwn(ns,'answe
 graaljs/object_freeze_seal.js	fail	error	not the same: expected [false], got [true]
-graaljs/parser_async_accessor.js	fail	error	SyntaxError:
-graaljs/parser_class_hash_constructor_name.js	fail	error	SyntaxError:
+graaljs/parser_async_accessor.js	fail	error	SyntaxError: Expected argument list [<anonymous>:2:5]
+graaljs/parser_class_hash_constructor_name.js	fail	error	SyntaxError: Expected ';' token [<anonymous>:1:24]
 graaljs/parser_labelled_block_functions.js	fail	error	not the same: expected [undefined], got [21]
 graaljs/parser_large_integer_literals.js	fail	error	not the same: expected [9223372036854778000], got
-graaljs/parser_legacy_non_octal_float.js	fail	error	SyntaxError:
-graaljs/parser_optional_chain_assignment_target.js	fail	error	SyntaxError:
-graaljs/parser_web_compat_call_target.js	fail	error	SyntaxError:
+graaljs/parser_legacy_non_octal_float.js	fail	error	SyntaxError: Identifier expected [<anonymous>:1:11]
+graaljs/parser_optional_chain_assignment_target.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+graaljs/parser_web_compat_call_target.js	fail	error	SyntaxError: Invalid left-hand side in assignment [<anonymous>:
 graaljs/realm/generator_resume_realm.js	fail	error	not the same: expected [[object Object]], got [[o
-graaljs/regexp_indices_integrity_level.js	fail	error	SyntaxError:
-graaljs/regexp_legacy_features.js	fail	error	error expected for: function () { /* ecmascript *
+graaljs/regexp_indices_integrity_level.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+graaljs/regexp_legacy_features.js	fail	error	error expected for: () => new MyRegExp(/foo/).com
 graaljs/regexp_prototype_replace_spec_order.js	fail	error	not the same: expected [0: result[0]
-graaljs/revocable_proxy.js	fail	error	TypeError:
+graaljs/revocable_proxy.js	fail	error	TypeError: Handler cannot be null
 graaljs/setmutablebinding_global.js	fail	error	ReferenceError:
 graaljs/setmutablebinding_with.js	fail	error	Error: Unhandled exception: Expected:
-graaljs/species_constructor_not_an_object.js	fail	error	TypeError:
-graaljs/string_wellformed.js	fail	error	TypeError:
-graaljs/symbol-as-weakmap-key.js	fail	error	TypeError:
-graaljs/temporal-plain-date-add-subtract-date-duration-without-time.js	fail	error	ReferenceError:
-graaljs/temporal/temporal_constructors_no_species.js	fail	error	ReferenceError:
-graaljs/temporal/zonedDateTime_era.js	fail	error	ReferenceError:
-graaljs/typedarray-set.js	fail	error	TypeError:
-graaljs/typedarray-species.js	fail	error	error expected for: function () { /* ecmascript *
+graaljs/species_constructor_not_an_object.js	fail	error	TypeError: Constructor must be an object
+graaljs/string_wellformed.js	fail	error	TypeError: Expected a function
+graaljs/symbol-as-weakmap-key.js	fail	error	TypeError: Key must be an object
+graaljs/temporal-plain-date-add-subtract-date-duration-without-time.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/temporal/temporal_constructors_no_species.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/temporal/zonedDateTime_era.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/typedarray-set.js	fail	error	TypeError: Expected a function
+graaljs/typedarray-species.js	fail	error	error expected for: () => source.filter(() => tru
 graaljs/without-utc-offset1.js	fail	error	not the same: expected [0], got [NaN]
 jerryscript/date-getters.js	fail	assert	assertion failed: false
 jerryscript/date-prototype-toprimitive.js	fail	assert	assertion failed: false
@@ -563,19 +540,18 @@ jerryscript/regression-test-issue-4901.js	fail	error	Error: Error: Received unex
 jerryscript/regression-test-issue-5101.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 jerryscript/stack-limit.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 lumen/adjacent_searches_preserve_state_and_fall_back_before_effects.js	fail	error	got '2,1,1,,,,0/2,1,1,,,,0/2,1,1,,,,1/2,2,2,,,,2'
-lumen/affine_streams_guard_length_growth_aliases_and_prototypes.js	fail	error	TypeError:
-lumen/borrowed_lookup_retries_with_the_original_receiver_and_index_order.js	fail	error	TypeError:
-lumen/builtins/array_iterator/typed_array_detach_and_fixed_view_shrink_recheck_length.js	fail	error	TypeError:
-lumen/builtins/collections/brand/collection_factories_create_the_correct_internal_slot.js	fail	error	TypeError:
+lumen/affine_streams_guard_length_growth_aliases_and_prototypes.js	fail	error	TypeError: Expected a function
+lumen/borrowed_lookup_retries_with_the_original_receiver_and_index_order.js	fail	error	TypeError: Expected a function
+lumen/builtins/array_iterator/typed_array_detach_and_fixed_view_shrink_recheck_length.js	fail	error	TypeError: Expected a function
+lumen/builtins/collections/brand/collection_factories_create_the_correct_internal_slot.js	fail	error	TypeError: Expected a function
 lumen/builtins/collections/lookup/warmed_reads_preserve_keys_aliasing_and_live_mutations.js	fail	assert	Error: Unhandled exception: Error: assertion
-lumen/byte_streams_keep_store_results_and_observe_view_changes.js	fail	error	TypeError:
+lumen/byte_streams_keep_store_results_and_observe_view_changes.js	fail	error	TypeError: Expected a function
 lumen/bytecode/array_literal/spread_literals_compile_and_preserve_iterator_order.js	fail	error	Error: Unhandled exception: Error: array literal spread
-lumen/bytecode/array_search/unary_comparisons_use_live_bindings_and_stop_before_getters.js	fail	error	TypeError:
+lumen/bytecode/array_search/unary_comparisons_use_live_bindings_and_stop_before_getters.js	fail	error	TypeError: Expected a function
 lumen/bytecode/closure_sum/hot_calls_preserve_coercion_and_live_inputs.js	fail	error	got '95|4|35.5|4x1x2x3x4x5x6x7|3931|560|150323855
 lumen/bytecode/collection_insert/moved_arguments_preserve_aliases_keys_and_insertion_order.js	fail	assert	Error: Unhandled exception: Error: assertion
 lumen/bytecode/computed_objects/computed_data_objects_preserve_keys_definitions_and_names.js	fail	error	Error: Unhandled exception: Error: key/value order
 lumen/bytecode/logical_assignment/logical_assignments_preserve_short_circuit_and_reference_order.js	fail	error	Error: Unhandled exception: Error: property order
-lumen/bytecode/named_functions/named_expressions_compile_with_read_only_self_references.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
 lumen/bytecode/promise_arrow/custom_capability_cannot_resolve_an_existing_chain.js	fail	assert	Test262Error: got '', expected 'true,true,foreign,12'
 lumen/bytecode/promise_arrow/numeric_chain_guard_misses_preserve_iteration_and_rejections.js	fail	assert	Test262Error: got 'species,37,bad', expected 'species,37,bad,x12345678,get,38,301'
 lumen/bytecode/region/private_arrays_nested_captures_and_fresh_identity.js	fail	error	got '400', expected '4201'
@@ -583,8 +559,8 @@ lumen/cached_batch_rechecks_fixed_and_indexed_inputs_in_execution_order.js	fail	
 lumen/cached_replace_guards_stateful_regexp_and_indexed_prototype.js	fail	assert	Error: Unhandled exception: Error: assertion failed
 lumen/cached_search_rechecks_live_inputs_and_publishes_last_success.js	fail	assert	Error: Unhandled exception: Error: assertion failed
 lumen/cached_stores_observe_prototype_descriptor_changes.js	fail	error	Error: Unhandled exception: Error: array prototype setter
-lumen/cached_typed_length_rechecks_bounds_and_prototype_descriptors.js	fail	error	TypeError:
-lumen/computed_insertion_rechecks_callback_mutations.js	fail	error	TypeError:
+lumen/cached_typed_length_rechecks_bounds_and_prototype_descriptors.js	fail	error	TypeError: Expected a function
+lumen/computed_insertion_rechecks_callback_mutations.js	fail	error	TypeError: Expected a function
 lumen/conditional_branches_borrow_locals_and_consume_temporary_strings_once.js	unmeasurable		Error: Unhandled exception: Error: $262.IsHTMLDDA is not supported by this engine
 lumen/discarded_calls_preserve_aliased_state_and_named_string_receivers.js	fail	error	got '4,1,1,,,/4,1,1,,,/4,0,0,,,/4,0,0,,,/4,0,0,,,
 lumen/discarded_exec_preserves_last_success_and_guarded_index_updates.js	fail	error	got '5,,,,0|5,,,,0|5,,,,2|5,,,,0|1|5,,,,0|7', exp
@@ -593,20 +569,20 @@ lumen/discarded_regexp_loops_order_stateful_and_independent_matches.js	fail	erro
 lumen/discarded_search_sequence_keeps_source_order_and_rechecks_lookups.js	fail	error	got '5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,
 lumen/discarded_split_rechecks_species.js	fail	error	got '|||||||||||2', expected '-|-|-|-|-|-|-|-|-|-
 lumen/discriminant_shadowing_fallthrough_and_default.js	fail	assert	Error: Unhandled exception: Error: assertion
-lumen/exact_search_offsets_and_program_changes.js	fail	error	TypeError:
+lumen/exact_search_offsets_and_program_changes.js	fail	error	TypeError: Cannot read property '1' of null
 lumen/existing_head_tdz_const_and_global_setters.js	fail	assert	Error: Unhandled exception: Error: assertion
 lumen/fixed_buffer_publication_keeps_brand_aliases_and_transfer.js	fail	error	Error: Unhandled exception: Error: buffer
 lumen/function_source_preserves_unicode_comments_and_template_offsets.js	fail	error	Error: Unhandled exception: Error: function source mismatch
 lumen/functions_keep_exact_source_after_the_callers_buffer_is_reused.js	fail	error	Error: Unhandled exception: Error: outer source
-lumen/global_captures_are_fresh_and_keep_legacy_state.js	fail	error	SyntaxError:
-lumen/growth_deletion_and_bulk_construction_keep_indexes_consistent.js	fail	error	TypeError:
+lumen/global_captures_are_fresh_and_keep_legacy_state.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/growth_deletion_and_bulk_construction_keep_indexes_consistent.js	fail	error	TypeError: Expected a function
 lumen/indexed_search_prefix_rechecks_storage_and_replays_aliases_once.js	fail	assert	Error: Unhandled exception: Error: assertion failed
-lumen/internal_data_properties_preserve_exotic_objects_and_proxy_descriptors.js	fail	error	TypeError:
-lumen/interpreter/arrays/regexp_capture_arrays_keep_descriptors_indices_and_unicode_values.js	fail	error	SyntaxError:
+lumen/internal_data_properties_preserve_exotic_objects_and_proxy_descriptors.js	fail	error	TypeError: Cannot redefine property: 0
+lumen/interpreter/arrays/regexp_capture_arrays_keep_descriptors_indices_and_unicode_values.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 lumen/interpreter/buffers/private_and_exposed_buffers_have_independent_lifetimes.js	fail	error	Error: Unhandled exception: Error: identity
-lumen/interpreter/element_access/typed_reads_recheck_detachment_and_resizing.js	fail	error	TypeError:
-lumen/interpreter/element_access/typed_view_cache_rechecks_aliases_and_live_storage.js	fail	error	TypeError:
-lumen/interpreter/field_method/inherited_updates_recheck_home_target_and_private_brand.js	fail	error	SyntaxError:
+lumen/interpreter/element_access/typed_reads_recheck_detachment_and_resizing.js	fail	error	TypeError: Expected a function
+lumen/interpreter/element_access/typed_view_cache_rechecks_aliases_and_live_storage.js	fail	error	TypeError: Expected a function
+lumen/interpreter/field_method/inherited_updates_recheck_home_target_and_private_brand.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
 lumen/jit/x64/array_loop/affine_reverse_and_dynamic_offsets.js	fail	error	got '5', expected 'undefined'
 lumen/jit/x64/array_loop/dense/counted_paths_and_invalidated_guards.js	fail	error	got 'true', expected 'undefined'
 lumen/jit/x64/array_loop/dense/independent_lanes_and_tail.js	fail	error	got '128', expected 'undefined'
@@ -614,19 +590,19 @@ lumen/jit/x64/array_loop/dense/late_exit_and_exceptions.js	fail	error	got '4,8',
 lumen/jit/x64/array_loop/dense/matrix_and_method_guards.js	fail	error	got '3,2,13,4,10,13', expected 'undefined'
 lumen/jit/x64/array_loop/dense/preserve_sequential_dependencies_and_negative_zero.js	fail	error	got '0,0,-1.5,-Infinity', expected 'undefined'
 lumen/jit/x64/array_loop/indexed/cold_indexed_temporaries_warm_and_reenter_after_side_exit.js	fail	error	got '[object Object]', expected 'undefined'
-lumen/jit/x64/array_loop/memo/memo_rechecks_mutable_streams_and_scalars.js	fail	error	Error: exit status 10
+lumen/jit/x64/array_loop/memo/memo_rechecks_mutable_streams_and_scalars.js	fail	error	Error: Unhandled exception: 42
 lumen/jit/x64/array_loop/nested/already_compiled_stages_still_fuse_and_recheck_methods.js	fail	error	got '[object Object]', expected 'undefined'
 lumen/jit/x64/array_loop/nested/character_table_and_deopt.js	fail	error	got '0', expected 'undefined'
 lumen/jit/x64/array_loop/nested/nested_arrays.js	fail	error	got '8,9,10,11,1', expected 'undefined'
 lumen/jit/x64/array_loop/nested/reverse_character_writes_preserve_holes_and_prototype_setters.js	fail	error	Error: Unhandled exception: 3
-lumen/jit/x64/array_loop/nested/text_accumulator_preserves_prefix_and_method_identity.js	fail	error	got 'function () { /* ecmascript */ }', expected
+lumen/jit/x64/array_loop/nested/text_accumulator_preserves_prefix_and_method_identity.js	fail	error	got 'function(){calls++;return 'Q'}', expected 'u
 lumen/jit/x64/array_loop/scaled_fields_check_ranges_and_refresh_owners.js	fail	error	Error: Unhandled exception: 42
-lumen/jit/x64/numeric_loop/views/loop_guards_preserve_aliases_and_exit_state.js	fail	error	TypeError:
-lumen/leaf_view_calls_recheck_guards_before_the_only_write.js	fail	error	TypeError:
+lumen/jit/x64/numeric_loop/views/loop_guards_preserve_aliases_and_exit_state.js	fail	error	TypeError: Expected a function
+lumen/leaf_view_calls_recheck_guards_before_the_only_write.js	fail	error	TypeError: Expected a function
 lumen/null_checks_keep_host_exceptions_and_operand_order.js	unmeasurable		Error: Unhandled exception: Error: $262.IsHTMLDDA is not supported by this engine
-lumen/numeric_view_stores_preserve_conversion_bounds_and_aliases.js	fail	error	TypeError:
+lumen/numeric_view_stores_preserve_conversion_bounds_and_aliases.js	fail	error	TypeError: Expected a function
 lumen/projected_matches_decline_without_replaying_effects.js	fail	assert	Error: Unhandled exception: Error: assertion failed
-lumen/projected_matches_publish_last_success_and_preserve_array_semantics.js	fail	error	SyntaxError:
+lumen/projected_matches_publish_last_success_and_preserve_array_semantics.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 lumen/projected_matches_respect_indexed_getters_and_prototype_changes.js	fail	assert	Error: Unhandled exception: Error: assertion failed
 lumen/push_built_array_shift_matches_the_spec_path_in_every_tier.js	fail	error	Error: Unhandled exception: Error: line 7: hole-proto-getter [0,["P",2]] !== hole-proto-get
 lumen/reentry_resets_tdz_and_continue_targets_outer_loop.js	fail	assert	Error: Unhandled exception: Error: assertion
@@ -637,52 +613,51 @@ lumen/regexp_spans_preserve_unicode_empty_matches_and_stateful_aliases.js	fail	e
 lumen/repeated_discard_calls_keep_last_index_and_guard_each_callee.js	fail	error	got '7/3/3//7/1/1//7/0/0//7/3/3//7/1/1//7/0/0//7/
 lumen/repeated_searches_keep_program_and_position_separate.js	fail	error	got '3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,
 lumen/scalar_templates_match_interpreter_edges_and_fallbacks.js	fail	error	got 'number:0,number:0,number:0,number:NaN,-0,num
-lumen/scatter_stores_recheck_field_views_on_each_entry.js	fail	error	TypeError:
+lumen/scatter_stores_recheck_field_views_on_each_entry.js	fail	error	TypeError: Expected a function
 lumen/search_revalidates_after_from_index_coercion.js	fail	error	Error: Unhandled exception: Error: undefined !== 42
 lumen/splice_rechecks_descriptors_after_user_code.js	fail	error	Error: Unhandled exception: Error: splice
 lumen/stack_receiver_store_rechecks_coercion_and_clamping.js	fail	error	got 'true,0,0,true,0,0,true,0,0,true,0,0,true,0,0
 lumen/string_range_validation_expires_when_an_element_changes.js	fail	error	got '1,0,/1,0,/2,0,', expected '1,0,oooo/1,0,two/
 lumen/sync_generators_match_the_coroutine_protocol_in_every_tier.js	fail	error	Error: Unhandled exception: Error: line 37: gen-in-gen-done [{"done":true},{"done":true},{"
 lumen/temporal_feature_installs_the_temporal_surface.js	fail	error	got 'undefined', expected 'function'
-lumen/tests/abstract_subclass.js	fail	error	expected a TypeError, got ReferenceError:
-lumen/tests/annexb_html_comments.js	fail	error	SyntaxError:
-lumen/tests/annexb_web_compat_batch.js	fail	error	SyntaxError:
-lumen/tests/array_buffer_slice_and_transfer_detach.js	fail	error	TypeError:
-lumen/tests/array_buffer_species_and_transfer_resizable.js	fail	error	TypeError:
+lumen/tests/abstract_subclass.js	fail	error	expected a TypeError, got ReferenceError: Iterato
+lumen/tests/annexb_html_comments.js	fail	error	SyntaxError: Unexpected end of input [test.js
+lumen/tests/annexb_web_compat_batch.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+lumen/tests/array_buffer_slice_and_transfer_detach.js	fail	error	TypeError: Expected a function
+lumen/tests/array_buffer_species_and_transfer_resizable.js	fail	error	TypeError: Expected a function
 lumen/tests/array_from_async-0.js	fail	error	got 'undefined', expected 'function'
-lumen/tests/array_from_async-1.js	fail	error	TypeError:
-lumen/tests/array_from_async-2.js	fail	error	TypeError:
-lumen/tests/array_from_async-3.js	fail	error	TypeError:
-lumen/tests/array_from_async-4.js	fail	error	TypeError:
+lumen/tests/array_from_async-1.js	fail	error	TypeError: Expected a function
+lumen/tests/array_from_async-2.js	fail	error	TypeError: Expected a function
+lumen/tests/array_from_async-3.js	fail	error	TypeError: Expected a function
+lumen/tests/array_from_async-4.js	fail	error	TypeError: Expected a function
 lumen/tests/arraybuffer_accessor_getters.js	fail	error	got ',', expected 'true,16'
 lumen/tests/async_disposable_stack-0.js	fail	error	got 'undefined', expected 'symbol'
-lumen/tests/async_disposable_stack-1.js	fail	error	ReferenceError:
+lumen/tests/async_disposable_stack-1.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
 lumen/tests/atomics_basic.js	fail	error	got 'false', expected 'true'
 lumen/tests/atomics_wait_notify_validation_order.js	fail	error	got 'no', expected 'TypeError'
-lumen/tests/cldr_unit_patterns_correct_ids.js	fail	error	ReferenceError:
-lumen/tests/collator_three_level_compare.js	fail	error	ReferenceError:
-lumen/tests/collection_brand_checks.js	fail	error	TypeError:
+lumen/tests/cldr_unit_patterns_correct_ids.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/collator_three_level_compare.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/collection_brand_checks.js	fail	error	TypeError: Expected a function
 lumen/tests/compound_assignment_resolves_reference_once.js	fail	error	case 1: expected a ReferenceError, nothing was th
-lumen/tests/dataview_float16.js	fail	error	TypeError:
-lumen/tests/dataview_length_tracking_and_toprimitive.js	fail	error	TypeError:
+lumen/tests/dataview_float16.js	fail	error	TypeError: Expected a function
+lumen/tests/dataview_length_tracking_and_toprimitive.js	fail	error	TypeError: Expected a function
 lumen/tests/date_setter_order_and_invalid.js	fail	error	got 'false,-54000000', expected 'true,0'
-lumen/tests/date_to_temporal_instant.js	fail	error	TypeError:
+lumen/tests/date_to_temporal_instant.js	fail	error	TypeError: Expected a function
 lumen/tests/dense_unshift_preserves_ownership_and_observable_writes.js	fail	error	got '64,48,112,0,3,true', expected '64,48,112,5,3
-lumen/tests/disposable_stack.js	fail	error	ReferenceError:
+lumen/tests/disposable_stack.js	fail	error	ReferenceError: DisposableStack is not defined
 lumen/tests/error_cause.js	fail	error	got 'undefined', expected 'y'
-lumen/tests/float16_array.js	fail	error	TypeError:
-lumen/tests/float16_rounds_once.js	fail	error	TypeError:
-lumen/tests/function_to_string_source_text.js	fail	error	got 'function () { /* ecmascript */ }', expected
-lumen/tests/iterator_concat_return_closes_inner.js	fail	error	ReferenceError:
-lumen/tests/iterator_eager_close_on_found_propagates.js	fail	error	TypeError:
-lumen/tests/iterator_flatmap.js	fail	error	TypeError:
-lumen/tests/iterator_helper_return_propagates.js	fail	error	ReferenceError:
-lumen/tests/iterator_helpers.js	fail	error	TypeError:
+lumen/tests/float16_array.js	fail	error	TypeError: Expected a function
+lumen/tests/float16_rounds_once.js	fail	error	TypeError: Expected a function
+lumen/tests/iterator_concat_return_closes_inner.js	fail	error	ReferenceError: Iterator is not defined
+lumen/tests/iterator_eager_close_on_found_propagates.js	fail	error	TypeError: Expected a function
+lumen/tests/iterator_flatmap.js	fail	error	TypeError: Expected a function
+lumen/tests/iterator_helper_return_propagates.js	fail	error	ReferenceError: Iterator is not defined
+lumen/tests/iterator_helpers.js	fail	error	TypeError: Expected a function
 lumen/tests/iterator_helpers_close_and_from.js	fail	error	got 'false', expected 'true'
 lumen/tests/iterator_helpers_require_object_this.js	fail	error	got 'ReferenceError', expected 'TypeError'
-lumen/tests/iterator_take_closes_on_bad_limit.js	fail	error	ReferenceError:
-lumen/tests/iterator_take_drop.js	fail	error	TypeError:
-lumen/tests/iterator_take_exhaustion_closes.js	fail	error	TypeError:
+lumen/tests/iterator_take_closes_on_bad_limit.js	fail	error	ReferenceError: Iterator is not defined
+lumen/tests/iterator_take_drop.js	fail	error	TypeError: Expected a function
+lumen/tests/iterator_take_exhaustion_closes.js	fail	error	TypeError: Expected a function
 lumen/tests/jit_array_push_pop_intrinsics_preserve_live_guards_and_ownership.js	fail	error	got '1:true:true:0:1:17:1:1:-1:1:true:true:0:true
 lumen/tests/jit_linked_scan_preserves_loose_htmldda_null_semantics.js	unmeasurable		Error: Unhandled exception: Error: $262.IsHTMLDDA is not supported by this engine
 lumen/tests/jit_literal_test_concat_append_and_remainder_guards.js	fail	error	Error: Unhandled exception: Error: guard failed
@@ -692,93 +667,93 @@ lumen/tests/jit_peek_truthiness_covers_all_value_kinds.js	unmeasurable		Error: U
 lumen/tests/jit_regexp_array_guard_rechecks_elements_bounds_and_program.js	fail	error	Error: Unhandled exception: warm
 lumen/tests/jit_regexp_batch_keeps_match_order_and_replays_guard_misses.js	fail	error	Error: Unhandled exception: reset
 lumen/tests/jit_scheduler_active_prefix_materializes_and_deopts_transactionally.js	unmeasurable		Error: Unhandled exception: Error: $262.IsHTMLDDA is not supported by this engine
-lumen/tests/json_parse_reviver_context_source.js	fail	error	TypeError:
-lumen/tests/json_stringify_compact_fallback_observes_reads_once.js	fail	error	TypeError:
-lumen/tests/listformat_to_parts_and_temporal_removed_methods.js	fail	error	ReferenceError:
-lumen/tests/locale_canonicalization_and_likely_subtags.js	fail	error	ReferenceError:
-lumen/tests/lookbehind_backwards_matching.js	fail	error	SyntaxError:
-lumen/tests/map_getorinsert.js	fail	error	TypeError:
+lumen/tests/json_parse_reviver_context_source.js	fail	error	TypeError: Cannot read property 'source' of undefined
+lumen/tests/json_stringify_compact_fallback_observes_reads_once.js	fail	error	TypeError: Expected a function
+lumen/tests/listformat_to_parts_and_temporal_removed_methods.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/locale_canonicalization_and_likely_subtags.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/lookbehind_backwards_matching.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/map_getorinsert.js	fail	error	TypeError: Expected a function
 lumen/tests/math_constants_and_hypot.js	fail	error	got 'NaN', expected 'Infinity'
-lumen/tests/math_sum_precise.js	fail	error	case 0: TypeError:
-lumen/tests/named_backreferences.js	fail	error	SyntaxError:
+lumen/tests/math_sum_precise.js	fail	error	case 0: TypeError: Expected a function
+lumen/tests/named_backreferences.js	fail	error	SyntaxError: Invalid group [test.js
 lumen/tests/named_eval_defaults.js	fail	error	got '', expected 'c'
 lumen/tests/number_methods_fixed.js	fail	error	got '0.2', expected '0.1'
-lumen/tests/numberformat_exact_decimal_inputs.js	fail	error	ReferenceError:
+lumen/tests/numberformat_exact_decimal_inputs.js	fail	error	ReferenceError: Intl is not defined
 lumen/tests/optional_chaining.js	fail	error	case 1: expected a TypeError, nothing was thrown
 lumen/tests/ordinary_function_properties_survive_collection_and_redefinition.js	fail	error	got 'true/true/true/true/true/42/true/false/false
 lumen/tests/parse_int_numeric_prefix_and_coercion_order.js	fail	error	got 'false', expected 'true'
 lumen/tests/private_elements_on_non_extensible_receivers.js	fail	error	got 'no,no,no', expected 'TypeError,TypeError,Typ
-lumen/tests/promise_try_regexp_escape-1.js	fail	error	TypeError:
-lumen/tests/promise_try_regexp_escape-2.js	fail	error	TypeError:
-lumen/tests/regex_group_name_validation.js	fail	error	SyntaxError:
-lumen/tests/regex_inline_modifiers.js	fail	error	SyntaxError:
-lumen/tests/regex_literal_parse_validation.js	fail	error	SyntaxError:
-lumen/tests/regex_lookaround_capture_rollback.js	fail	error	SyntaxError:
-lumen/tests/regex_prop_invalid_special.js	fail	error	SyntaxError:
-lumen/tests/regex_prop_syntax.js	fail	error	SyntaxError:
-lumen/tests/regex_property_escapes.js	fail	error	SyntaxError:
-lumen/tests/regex_smuggle_range_and_vflag.js	fail	error	SyntaxError:
-lumen/tests/regexp_class_and_property_escapes.js	fail	error	SyntaxError:
+lumen/tests/promise_try_regexp_escape-1.js	fail	error	TypeError: Expected a function
+lumen/tests/promise_try_regexp_escape-2.js	fail	error	TypeError: Expected a function
+lumen/tests/regex_group_name_validation.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regex_inline_modifiers.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regex_literal_parse_validation.js	fail	error	SyntaxError: Invalid escape [test.js
+lumen/tests/regex_lookaround_capture_rollback.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regex_prop_invalid_special.js	fail	error	SyntaxError: Invalid escape [test.js
+lumen/tests/regex_prop_syntax.js	fail	error	SyntaxError: Invalid escape [test.js
+lumen/tests/regex_property_escapes.js	fail	error	SyntaxError: Invalid escape [test.js
+lumen/tests/regex_smuggle_range_and_vflag.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_class_and_property_escapes.js	fail	error	SyntaxError: Invalid escape [test.js
 lumen/tests/regexp_continuation_cache_keeps_program_and_start_position.js	fail	error	got '! ! !||true||8|a? b? c?||! ! !||true||8|a? b
-lumen/tests/regexp_d_flag_indices.js	fail	error	SyntaxError:
-lumen/tests/regexp_duplicate_named_groups_matching.js	fail	error	SyntaxError:
-lumen/tests/regexp_flags_getter_generic.js	fail	error	SyntaxError:
-lumen/tests/regexp_group_name_surrogate_escapes.js	fail	error	SyntaxError:
-lumen/tests/regexp_literal_prefix_keeps_boundaries_captures_and_branches.js	fail	error	SyntaxError:
+lumen/tests/regexp_d_flag_indices.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_duplicate_named_groups_matching.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regexp_flags_getter_generic.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_group_name_surrogate_escapes.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regexp_literal_prefix_keeps_boundaries_captures_and_branches.js	fail	error	SyntaxError: Invalid group [test.js
 lumen/tests/regexp_literal_replace_observes_live_component_getters.js	fail	error	got 'xbx|yby|zbz|0|own', expected 'xbx|yby|aba|0|
-lumen/tests/regexp_literal_replacements_keep_indices_captures_and_empty_matches.js	fail	error	SyntaxError:
-lumen/tests/regexp_match_and_matchall.js	fail	error	SyntaxError:
-lumen/tests/regexp_optional_literal_branches_preserve_backtracking.js	fail	error	SyntaxError:
-lumen/tests/regexp_proto_getters.js	fail	error	SyntaxError:
-lumen/tests/regexp_repeat_keeps_ambiguous_counts_and_capture_rollback.js	fail	error	SyntaxError:
-lumen/tests/regexp_repeated_initial_captures_keep_arrays_fresh_and_offsets_distinct.js	fail	error	SyntaxError:
+lumen/tests/regexp_literal_replacements_keep_indices_captures_and_empty_matches.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_match_and_matchall.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regexp_optional_literal_branches_preserve_backtracking.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regexp_proto_getters.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_repeat_keeps_ambiguous_counts_and_capture_rollback.js	fail	error	SyntaxError: Invalid group [test.js
+lumen/tests/regexp_repeated_initial_captures_keep_arrays_fresh_and_offsets_distinct.js	fail	error	SyntaxError: Invalid group [test.js
 lumen/tests/regexp_repeated_literal_substitutions_observe_program_and_statics.js	fail	error	got 'éx🚀||0|éx🚀||0|é🚀||0|é🚀||0|é
-lumen/tests/regexp_replace_dollar_substitutions.js	fail	error	SyntaxError:
+lumen/tests/regexp_replace_dollar_substitutions.js	fail	error	SyntaxError: Invalid group [test.js
 lumen/tests/regexp_replacement_rechecks_exec_after_coercion_and_observes_last_index.js	fail	error	case 0: got 'a|bc|z|2|get,call,index', expected '
 lumen/tests/regexp_split_unlimited_handles_empty_matches_captures_and_overrides.js	fail	error	got '["a",",",null,"b",null,";",""]|true|7||a-
 lumen/tests/regexp_test_rechecks_exec_and_preserves_last_index_and_captures.js	fail	error	got 'true|2|false|0||false|index|true|2|TypeError
-lumen/tests/regexp_v_case_folding_precedes_set_operations_and_tracks_modifiers.js	fail	error	SyntaxError:
-lumen/tests/regexp_v_classes_include_lone_surrogates.js	fail	error	SyntaxError:
-lumen/tests/regexp_v_flag_class_sets.js	fail	error	SyntaxError:
+lumen/tests/regexp_v_case_folding_precedes_set_operations_and_tracks_modifiers.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_v_classes_include_lone_surrogates.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+lumen/tests/regexp_v_flag_class_sets.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 lumen/tests/repeated_regexp_splits_keep_fresh_arrays_and_live_statics.js	fail	error	got '||', expected '🙂|z|q'
 lumen/tests/resizable_arraybuffer.js	fail	error	got 'undefined', expected 'true'
-lumen/tests/set_disjoint_from_checks_live_receiver.js	fail	error	TypeError:
-lumen/tests/set_map_brand_checks.js	fail	error	TypeError:
-lumen/tests/set_methods.js	fail	error	case 0: TypeError:
-lumen/tests/set_operations_spec.js	fail	error	case 0: TypeError:
+lumen/tests/set_disjoint_from_checks_live_receiver.js	fail	error	TypeError: Expected a function
+lumen/tests/set_map_brand_checks.js	fail	error	TypeError: Expected a function
+lumen/tests/set_methods.js	fail	error	case 0: TypeError: Expected a function
+lumen/tests/set_operations_spec.js	fail	error	case 0: TypeError: Expected a function
 lumen/tests/shared_array_buffer_aliasing.js	fail	error	got '0', expected 'not-equal'
 lumen/tests/shared_array_buffer_getters.js	fail	error	got 'undefined', expected 'false'
 lumen/tests/small_holey_arrays_keep_absence_and_prototype_setter_semantics.js	fail	error	got '0|true|4', expected '7|false|4'
-lumen/tests/sort_keeps_equal_keys_stable_during_a_nested_sort.js	fail	error	TypeError:
+lumen/tests/sort_keeps_equal_keys_stable_during_a_nested_sort.js	fail	error	TypeError: Expected a function
 lumen/tests/sort_rechecks_typed_array_indices_when_deleting_holes.js	fail	error	got 'TypeError,7,5,', expected 'TypeError,5,7,0'
 lumen/tests/sort_singleton_observes_length_only.js	fail	error	Error: Unhandled exception: unexpected write
 lumen/tests/statement_completion_values.js	fail	error	got '7', expected 'undefined'
-lumen/tests/string_normalize_forms.js	fail	error	case 0: TypeError:
-lumen/tests/string_replace_named_group_callback.js	fail	error	SyntaxError:
+lumen/tests/string_normalize_forms.js	fail	error	case 0: TypeError: Expected a function
+lumen/tests/string_replace_named_group_callback.js	fail	error	SyntaxError: Invalid group [test.js
 lumen/tests/super_assignment_null_base_throws.js	fail	error	got 'TypeError:0', expected 'TypeError:1'
-lumen/tests/ta_index_properties.js	fail	error	case 0: TypeError:
-lumen/tests/ta_returns_ta.js	fail	error	TypeError:
-lumen/tests/temporal_basics.js	fail	error	ReferenceError:
-lumen/tests/temporal_duration_arithmetic_and_parsing.js	fail	error	ReferenceError:
-lumen/tests/temporal_duration_round_relative.js	fail	error	ReferenceError:
-lumen/tests/temporal_named_timezones.js	fail	error	ReferenceError:
-lumen/tests/temporal_round_string.js	fail	error	ReferenceError:
-lumen/tests/temporal_tostring_options.js	fail	error	ReferenceError:
-lumen/tests/temporal_until_since.js	fail	error	ReferenceError:
-lumen/tests/temporal_zoned.js	fail	error	ReferenceError:
-lumen/tests/to_string_tag.js	fail	error	ReferenceError:
+lumen/tests/ta_index_properties.js	fail	error	case 0: TypeError: Cannot redefine property: 0
+lumen/tests/ta_returns_ta.js	fail	error	TypeError: Expected a function
+lumen/tests/temporal_basics.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_duration_arithmetic_and_parsing.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_duration_round_relative.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_named_timezones.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_round_string.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_tostring_options.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_until_since.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_zoned.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/to_string_tag.js	fail	error	ReferenceError: Temporal is not defined
 lumen/tests/typedarray_exotic_internals.js	fail	error	case 0: got '7', expected '3'
-lumen/tests/typedarray_iteration_semantics.js	fail	error	TypeError:
-lumen/tests/typedarray_subarray_semantics.js	fail	error	case 0: TypeError:
-lumen/tests/uint8_setfrom.js	fail	error	TypeError:
-lumen/tests/utf16_semantics.js	fail	error	TypeError:
-lumen/tests/weak_collections_symbol_keys.js	fail	error	case 0: TypeError:
-lumen/tests/weakmap_get_or_insert.js	fail	error	case 0: TypeError:
-lumen/typed_allocations_use_byte_limits_and_large_stores_wrap.js	fail	error	RangeError:
+lumen/tests/typedarray_iteration_semantics.js	fail	error	TypeError: Expected a function
+lumen/tests/typedarray_subarray_semantics.js	fail	error	case 0: TypeError: Expected a function
+lumen/tests/uint8_setfrom.js	fail	error	TypeError: Expected a function
+lumen/tests/utf16_semantics.js	fail	error	TypeError: Cannot read property 'call' of undefined
+lumen/tests/weak_collections_symbol_keys.js	fail	error	case 0: TypeError: Key must be an object
+lumen/tests/weakmap_get_or_insert.js	fail	error	case 0: TypeError: Expected a function
+lumen/typed_allocations_use_byte_limits_and_large_stores_wrap.js	fail	error	TypeError: Expected a function
 lumen/typedarray_constructor_copies_internal_elements.js	fail	error	Error: Unhandled exception: Error: typedarray constructor
 lumen/typedarray_set_preserves_bytes_overlap_and_validation.js	fail	error	Error: Unhandled exception: Error: typedarray set mismatch
-lumen/weak_collections_preserve_key_validation_and_identity.js	fail	error	TypeError:
-lumen/whitespace_and_comments_preserve_asi_and_function_source.js	fail	error	ReferenceError:
+lumen/weak_collections_preserve_key_validation_and_identity.js	fail	error	TypeError: Key must be an object
+lumen/whitespace_and_comments_preserve_asi_and_function_source.js	fail	error	ReferenceError: Variables declared by let/const must be initial
 quickjs/array-fromasync-enumerable.js	fail	error	SyntaxError: Await expression is not allowed here [test.js
 quickjs/array-sort-identical-values.js	fail	error	TypeError: Expected a function
 quickjs/async-generator-queue.js	fail	error	SyntaxError: Await expression is not allowed here [test.js
@@ -856,7 +831,7 @@ quickjs/reexport-error-module.js	fail	error	SyntaxError: Await expression is not
 quickjs/regexp-delete-lastindex-recompile.js	fail	assert	assertion failed: got |a|, expected |b|
 quickjs/resize_array_buffer_index_valueOf.js	fail	error	TypeError: Expected a function
 quickjs/str-pad-leak.js	fail	error	Error: exit status 10
-quickjs/test_bigint.js	fail	assert	assertion failed: got |-32776875415699457|, expec
+quickjs/test_bigint.js	fail	assert	assertion failed: got |-94390496264193|, expected
 quickjs/test_language.js	fail	error	SyntaxError: Expected ';' token [test.js
 quickjs/test_string_exports.js	fail	error	SyntaxError: Identifier expected [tes
 quickjs/typedarray-lastindexof-shrink.js	fail	error	TypeError: Expected a function
@@ -1231,7 +1206,7 @@ spidermonkey/ecma_6/Proxy/global-receiver.js	fail	error	Error: Error: Received u
 spidermonkey/ecma_6/Proxy/proxy-no-receiver-overwrite.js	fail	assert	Error: Unhandled exception: Error: Assertion failed: expected exception TypeError, no excep
 spidermonkey/ecma_6/Proxy/proxy-with-revoked-arguments.js	fail	assert	Error: Unhandled exception: Error: Assertion failed: expected exception TypeError, no excep
 spidermonkey/ecma_6/Proxy/regress-bug950407.js	fail	error	FAILED! Setting __proto__ on a proxy to an Array
-spidermonkey/ecma_6/Proxy/revoke-as-side-effect.js	fail	assert	assertEq: got [unprintable], expected [object Obj
+spidermonkey/ecma_6/Proxy/revoke-as-side-effect.js	fail	assert	assertEq: got null, expected [object Object]
 spidermonkey/ecma_6/Reflect/defineProperty.js	fail	assert	assertEq: got true, expected false
 spidermonkey/ecma_6/Reflect/get.js	fail	assert	assertEq: got false, expected true
 spidermonkey/ecma_6/Reflect/getPrototypeOf.js	fail	error	Error: Unhandled exception: Error: Congratulations on fixing bug 888969! Please update this
@@ -1281,7 +1256,7 @@ spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected
 spidermonkey/js1_5/Exceptions/regress-121658.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test
 spidermonkey/js1_5/Function/regress-364023.js	fail	error	SyntaxError: Maximum number of literals reached [<eval>:32510:6
-spidermonkey/js1_5/GC/regress-203278-2.js	fail	timeout	Test timed out
+spidermonkey/js1_5/GC/regress-203278-2.js	fail	error	Error: exit status 10
 spidermonkey/js1_5/GC/regress-319980-01.js	fail	timeout	Test timed out
 spidermonkey/js1_5/Regress/regress-155081-2.js	fail	error	SyntaxError: Maximum number of literals reached [test.js
 spidermonkey/js1_5/Regress/regress-155081.js	fail	error	SyntaxError: Maximum number of literals reached [test.js
@@ -1443,7 +1418,6 @@ v8/es6/regress-for-of-async-property.js	fail	error	SyntaxError: Expected ';' tok
 v8/es6/regress-private-name-heritage-recalc.js	fail	error	SyntaxError: Private field must be declared in an enclosing cla
 v8/es6/regress-rewriter-completion-values.js	fail	error	Failure: expected <undefined> found <42>
 v8/es6/regress/regress-576662.js	fail	error	Did not throw exception
-v8/es6/regress/regress-cr895860.js	fail	timeout	Test timed out
 v8/es6/regress/regress-crbug-465671-null.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 v8/es6/regress/regress-crbug-465671.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 v8/es6/sloppy-no-duplicate-generators.js	fail	error	Failure: expected <"undefined"> found <"function"
@@ -1507,7 +1481,7 @@ v8/harmony/bigint/as-int-n.js	fail	error	Failure: expected <-42> found <42>
 v8/harmony/bigint/dataview.js	fail	error	Did not throw exception, expected TypeError
 v8/harmony/bigint/div-special-cases.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/misc.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
-v8/harmony/bigint/mul-special-cases.js	fail	error	Failure: expected <415615905939142535123148286334
+v8/harmony/bigint/mul-special-cases.js	fail	error	Failure: expected <310311456849139833686892187034
 v8/harmony/bigint/regress-fftmul-2.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/regress-minuszero.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/regressions.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
@@ -1875,7 +1849,7 @@ v8/regress/regress-crbug-1055138-2.js	fail	error	Failure: expected <1> found <2>
 v8/regress/regress-crbug-1055138-3.js	fail	error	Failure: expected <[42,153,42]> found <[42,42,42]
 v8/regress/regress-crbug-1072947.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 v8/regress/regress-crbug-1077508.js	fail	error	Failure (array element at index 0): expected <und
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <152> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <151> found <-1>
 v8/regress/regress-crbug-1191886.js	fail	error	Error: exit status 10
 v8/regress/regress-crbug-1195977.js	fail	error	TypeError: Cannot redefine property: 0
 v8/regress/regress-crbug-1209152.js	fail	error	Error: exit status 10

@@ -857,7 +857,7 @@ Open a suite, or search all of them below.</p></header>
         "Duktape-only API": "Uses Duktape's C-facing API or buffer types.",
         "QuickJS std / os modules": "Uses QuickJS's own library modules.",
         "Java interop": "Calls into Java.",
-        "Ekuma's own implementation choices": "Ekuma's repository keeps its own limits, stack traces and messages apart from tests of the language.",
+        "Ekuma's own implementation choices": "Ekuma's repository keeps tests of its own limits and stack traces apart from tests of the language.",
         "Host shell or browser behaviour": "Depends on a browser or on command-line options.",
         "Engine-specific stack trace or error text": "ECMAScript specifies which error is thrown, not what it says or how a stack trace looks.",
         "Legacy Function.arguments / Function.caller": "An old extension that ECMAScript leaves out for ordinary functions.",

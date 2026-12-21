@@ -19,16 +19,16 @@ array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	S
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: ta.sort is not a function
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	ReferenceError: globalThis is not defined
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	TypeError: Object.hasOwn is not a function
-assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	Values differ: actual=expr source,key source,get,default,expr target,key target, expected=expr source,key source,expr target,get,default,key target
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[2]: actual=get, expected=expr target
 assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	ReferenceError: globalThis is not defined
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: expected expression, got '=':
 assignment/append-plain-object-index.js	fail	error	TypeError: Object.hasOwn is not a function
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: expected expression, got '=':
 assignment/destructuring-resolves-global-before-getter.js	fail	error	ReferenceError: globalThis is not defined
-assignment/failed-strict-store-converts-key-once.js	fail	error	Values differ: actual=undefined, expected=function TypeError() {
+assignment/failed-strict-store-converts-key-once.js	fail	error	toString key, base 4: actual=undefined, expected=function TypeError() {
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: expected expression, got '=':
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: expected expression, got '=':
-assignment/member-reference-before-getter.js	fail	error	Values differ: actual=,1, expected=1,
+assignment/member-reference-before-getter.js	fail	error	Values differ: actual=undefined, expected=1
 assignment/member-reference-before-value.js	fail	error	SyntaxError: expected expression, got '?':
 assignment/strict-global-reference-before-coercion.js	fail	error	ReferenceError: globalThis is not defined
 assignment/unresolvable-name-before-global-lexical.js	fail	error	ReferenceError: globalThis is not defined
@@ -60,6 +60,7 @@ date/make-day-month-rounding-order.js	fail	error	SyntaxError: expected expressio
 date/month-carry-is-exact.js	fail	error	SyntaxError: expected expression, got '*':
 date/parse-24h-submillisecond.js	fail	error	SyntaxError: invalid for/in left-hand side:
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: missing ( before catch:
+destructuring/duplicate-proto.js	fail	error	SyntaxError: property name __proto__ appears more than once in object literal:
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: illegal character:
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: invalid property id:
@@ -67,21 +68,22 @@ direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=function blocked() { return 3; }, expected=outer
 direct-eval/declarations-in-catch-clauses.js	fail	error	TypeError: redeclaration of let e
 direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	Values differ: actual=function, expected=undefined
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: expected expression, got '.':
 direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: redeclaration of let e
 dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: missing ) after argument list:
 for-await-close/non-object-result.js	fail	error	SyntaxError: missing ; before statement:
 for-await-close/return-value.js	fail	error	SyntaxError: missing ; before statement:
 for-await-close/throw.js	fail	error	SyntaxError: missing ; before statement:
 for-in/array-keys-and-two-prototypes.js	fail	error	SyntaxError: expected expression, got '.':
-for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Values differ: actual=0,1,2,x,y, expected=0,2,x,1,y
-for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Values differ: actual=a,x,z,added, expected=a,x,w,added
-for-in/proxy-as-a-prototype.js	fail	error	Values differ: actual=a,b ownKeys,gopd:a,gopd:b, expected=a,b ownKeys,gopd:b,getPrototypeOf
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array[2]: actual=z, expected=w
+for-in/proxy-as-a-prototype.js	fail	error	Array[1]: actual=gopd:a, expected=gopd:b
 for-in/proxy-get-prototype-of-not-replayed.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/10-to-an-integer-power.js	fail	error	SyntaxError: expected expression, got '*':
 general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	ReferenceError: globalThis is not defined
 general/a-key-that-for-in-gives-for-an-array-index-has-the-length-of-its-string.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	SyntaxError: invalid property id:
-general/a-long-chain-of-bound-functions.js	fail	error	Values differ: actual=1,g,g,g,g,g, expected=1200001,bound bound ,bound g,bound g,bound bound g,bound bound g
+general/a-long-chain-of-bound-functions.js	fail	error	Values differ: actual=1, expected=1200001
 general/a-product-added-to-a-sum-in-a-loop-is-rounded-first.js	fail	error	SyntaxError: expected expression, got '*':
 general/a-store-to-object-prototype-before-its-first-use.js	fail	error	TypeError: Object.hasOwn is not a function
 general/a-weakmap-entry-through-replacements-and-deletions.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
@@ -89,7 +91,7 @@ general/accessor-import-meta.js	fail	error	SyntaxError: import declarations may 
 general/adding-the-empty-string-to-a-number.js	fail	error	SyntaxError: expected expression, got '*':
 general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	SyntaxError: missing ; before statement:
-general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Values differ: actual=n,done,val|n,done,val,n,done,val|n,done,val,n,done,val|n,done,val|caught|3, expected=n,done,ret|n,done,val,n,done,ret|n,done,n,done,val,ret|n,done,ret|caught|3
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array[2]: actual=val, expected=ret
 general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	SyntaxError: missing : after property id:
 general/appending-non-ascii-strings-while-reading-the-length-and-the-end.js	fail	error	TypeError: s.at is not a function
 general/arguments-passed-on-after-a-parameter-is-assigned.js	fail	error	TypeError: arguments is not iterable
@@ -100,8 +102,8 @@ general/array-from-array-like-too-long.js	fail	error	Expected test to throw erro
 general/array-from-gets-the-iterator-method-once.js	fail	error	TypeError: [1, 2].values is not a function
 general/array-iterator-cache-observes-data-slot-writes.js	fail	error	TypeError: source.values is not a function
 general/array-iterator-reentrant-length.js	fail	error	TypeError: Array.prototype.values is undefined
-general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Values differ: actual=,2, expected=1,2,3
-general/arrow-function-own-keys.js	fail	error	Values differ: actual=x,length,name, expected=length,name,x
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Array length: actual=2, expected=3
+general/arrow-function-own-keys.js	fail	error	Array[0]: actual=x, expected=length
 general/async-function-return-resolution-realm.js	fail	error	SyntaxError: missing ) in parenthetical:
 general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	SyntaxError: missing ; before statement:
 general/async-generator-return-realm.js	fail	error	SyntaxError: missing ) in parenthetical:
@@ -117,28 +119,28 @@ general/bigint.js	fail	error	SyntaxError: identifier starts immediately after nu
 general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	Values differ: actual=[object Uint8ArrayPrototype], expected=[object Uint8ArrayPrototype]
 general/binary-first-use-after-global-mutations.js	fail	error	Values differ: actual=function toString() {
 general/binary-global-descriptors-and-own-keys.js	fail	error	SyntaxError: invalid for/in left-hand side:
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block block, expected=top block
-general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Values differ: actual=add,next,TypeError: (intermediate value).isSupersetOf is not a function, expected=return,add,next,return,ret
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=3, expected=5
 general/builtin-namespace-first-use-in-another-realm.js	fail	error	TypeError: Object.hasOwn is not a function
 general/calls-of-one-line-functions-return-their-values-and-update-captured-variables.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/calls-without-a-receiver-from-a-function-pass-undefined-or-the-global-object-as-this.js	fail	error	ReferenceError: globalThis is not defined
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	Error: test.js Error: regexp too big
-general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	Values differ: actual=no error, expected=ReferenceError
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
 general/class-with-fields-accessors-and-inheritance.js	fail	error	SyntaxError: illegal character:
 general/compound-assignment-with-number-keys.js	fail	error	SyntaxError: expected expression, got '*':
 general/compound-subtraction-from-elements-subtraction-of-products-and-sums-at-an-offset-index.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
-general/computed-super-property-evaluation-order.js	fail	error	Values differ: actual=key,get1,rhs,key,set1:10,key,get1,rhs,key,set1:11, expected=key,get1,rhs,key,set1:10,key,get1,rhs,set1:11
-general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	Values differ: actual=,3, expected=5,3
+general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
+general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	Values differ: actual=undefined, expected=5
 general/concat-of-packed-integer-and-fractional-arrays.js	fail	error	TypeError: origSpecies is not a non-null object
 general/copying-a-map-or-set-observes-the-adder-getter.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/cross-realm-join-cycle.js	fail	error	Values differ: actual=,x,x, expected=,x
-general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Values differ: actual=false|2, expected=true|1,2
-general/current-realm-array-species-getter.js	fail	error	Values differ: actual=0,false,2, expected=1,true,2
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Values differ: actual=false, expected=true
+general/current-realm-array-species-getter.js	fail	error	Values differ: actual=0, expected=1
 general/current-realm-array-species-inherited-getter.js	fail	error	Values differ: actual=, expected=
 general/current-realm-array-species-is-not-a-constructor.js	fail	error	Values differ: actual=false, expected=true
-general/current-realm-array-species-value.js	fail	error	Values differ: actual=false,1,2, expected=true,1,2
-general/decimal-numbers-with-more-than-800-digits.js	fail	error	Values differ: actual=0, expected=1
-general/delete-of-a-super-property-before-super.js	fail	error	Values differ: actual=key,ReferenceError, expected=ReferenceError
+general/current-realm-array-species-value.js	fail	error	Values differ: actual=false, expected=true
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	leading zeros of a fraction: actual=0, expected=1
+general/delete-of-a-super-property-before-super.js	fail	error	Array length: actual=2, expected=1
 general/delete-of-an-optional-chain-whose-last-link-short-circuits.js	fail	error	SyntaxError: expected expression, got '.':
 general/destructuring.js	fail	error	SyntaxError: invalid property id:
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	TypeError: s.difference is not a function
@@ -155,23 +157,23 @@ general/for-of-with-two-bindings-over-entries.js	fail	error	SyntaxError: invalid
 general/foreign-promise-await.js	fail	error	SyntaxError: missing ) in parenthetical:
 general/forward-ctor-cache-respects-overridden-apply.js	fail	error	SyntaxError: in strict mode code, functions may be declared only at top level or immediately within another function:
 general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	TypeError: arguments is not iterable
-general/function-own-keys-after-a-definition.js	fail	error	Values differ: actual=x,prototype,length,name, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Values differ: actual=x,prototype,length,name, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Values differ: actual=x,prototype,length,name|x,prototype,length,name, expected=length,name,arguments,caller,prototype,x|length,name,prototype,x
-general/function-own-keys-after-an-assignment.js	fail	error	Values differ: actual=x,prototype,length,name, expected=length,name,arguments,caller,prototype,x
-general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Values differ: actual=x,prototype,length, expected=length,arguments,caller,prototype,x
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
 general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: missing : after property id:
-general/generator-delegated-return-destructuring.js	fail	error	Values differ: actual=finally, expected=close,finally
-general/generator-return-runs-finally.js	fail	error	Values differ: actual=1, expected=1,cleanup
+general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
+general/generator-return-runs-finally.js	fail	error	Array length: actual=1, expected=2
 general/getter-of-caller.js	fail	error	TypeError: Object.getOwnPropertyDescriptor(...) is undefined
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() {
 general/global-let-and-var.js	fail	error	ReferenceError: globalThis is not defined
 general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	TypeError: Map.groupBy is not a function
-general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	Values differ: actual=23, expected=234
-general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	Values differ: actual=23, expected=234
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	the trap called by push: actual=23, expected=234
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	the setter called by push: actual=23, expected=234
 general/init-methods-with-falsy-defaults-called-by-constructors-of-one-function.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
-general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Values differ: actual=false,true,false, expected=true,false,true
-general/instanceof-sees-changes-after-a-cached-check.js	fail	error	Values differ: actual=true, expected=false
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Values differ: actual=false, expected=true
+general/instanceof-sees-changes-after-a-cached-check.js	fail	error	an own @@hasInstance: actual=true, expected=false
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/iterator-includes-non-number-skip.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/lazy-globals-and-prototypes.js	fail	error	TypeError: Object.hasOwn is not a function
@@ -197,7 +199,7 @@ general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js
 general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object Boolean], expected=[object object]
 general/object-spread-copies-enumerable-data-properties-into-an-independent-object.js	fail	error	SyntaxError: invalid property id:
 general/optional-chaining-and-nullish.js	fail	error	SyntaxError: expected expression, got '.':
-general/order-of-the-constants-of-math.js	fail	error	Values differ: actual=toSource,abs,acos,asin,atan,atan2,ceil,clz32, expected=E,LN10,LN2,LOG10E,LOG2E,PI,SQRT1_2,SQRT2
+general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=toSource, expected=E
 general/packed-array-elements.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/padstart-and-padend-of-short-strings.js	fail	error	TypeError: s.padStart is not a function
 general/pending-revoked-promise-handler-realm.js	fail	error	ReferenceError: Promise is not defined
@@ -209,9 +211,9 @@ general/promise-combinator-element-settlement-return-value.js	fail	error	Referen
 general/promise-job-realm-after-revocation.js	fail	error	ReferenceError: Promise is not defined
 general/promise-reaction-self-resolution-realm.js	fail	error	ReferenceError: Promise is not defined
 general/promise-try-callback-order-and-promise-identity.js	fail	error	ReferenceError: Promise is not defined
-general/properties-added-to-built-in-objects.js	fail	error	Values differ: actual=1|extra|extra|6|prototype,p0,p1,p2|1|8|9|11|Boolean|abs,extra, expected=1|extra|extra|6|length,name,prototype,p0|1|8|9|11|Boolean|abs,extra
+general/properties-added-to-built-in-objects.js	fail	error	Array[0]: actual=prototype, expected=length
 general/property-store-cache-does-not-add-to-string-primitives.js	fail	error	Values differ: actual=false, expected=true
-general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Values differ: actual=, expected=1,2
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Array length: actual=0, expected=2
 general/reading-units-and-comparing-a-string-while-prepending-to-it.js	fail	error	TypeError: s.at is not a function
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	TypeError: re[Symbol.match] is not a function
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
@@ -221,19 +223,19 @@ general/regexp-literal-offsets-and-result-storage.js	fail	error	SyntaxError: inv
 general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	ReferenceError: globalThis is not defined
 general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	SyntaxError: invalid regexp group:
 general/regexp-search-restores-lastindex-before-reading-the-index.js	fail	error	TypeError: RegExp.prototype[Symbol.search] is undefined
-general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	Values differ: actual=a,c:0, expected=a,c:3
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	Values differ: actual=0, expected=3
 general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: invalid regular expression flag u
 general/remainders-of-2-to-the-63-by-a-constant-and-by-a-parameter.js	fail	error	SyntaxError: expected expression, got '*':
 general/repeated-deletes-from-one-object.js	fail	error	TypeError: Object.values is not a function
 general/repeated-stores-with-string-keys-that-are-array-indices.js	fail	error	TypeError: Object.hasOwn is not a function
 general/replace-and-replaceall-with-and-without-dollar-patterns.js	fail	error	TypeError: "foo-foo-foo".replaceAll is not a function
-general/return-before-super-inside-try.js	fail	error	Values differ: actual=caught,ReferenceError, expected=ReferenceError
+general/return-before-super-inside-try.js	fail	error	Array length: actual=2, expected=1
 general/return-value-survives-iterator-close.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/revoked-promise-handler-realm.js	fail	error	ReferenceError: Promise is not defined
 general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fail	error	TypeError: (intermediate value).intersection is not a function
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: ShadowRealm is not defined
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000
-general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Values differ: actual=2,1, expected=1,2
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Array[0]: actual=2, expected=1
 general/strict-equality-of-each-kind-of-value.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/string-concatenation-conversion-order.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/string-concatenation.js	fail	error	SyntaxError: expected expression, got ')':
@@ -242,7 +244,7 @@ general/string-range-error-argument-conversion.js	fail	error	SyntaxError: invali
 general/string-replacement-at-surrogate-boundaries.js	fail	error	TypeError: "\\uD83D\\uDE00\\uD83D\\uDE00".replaceAll is not a function
 general/string-replacement-callback-code-unit-positions.js	fail	error	TypeError: "\\uD83D\\uDE00".replaceAll is not a function
 general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	SyntaxError: expected expression, got '*':
-general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	Values differ: actual=true,false, expected=true,true
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	Values differ: actual=false, expected=true
 general/switch-compares-the-discriminant-strictly.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	SyntaxError: expected expression, got ')':
 general/thenable-resolver-self-resolution-realm.js	fail	error	ReferenceError: Promise is not defined
@@ -252,7 +254,7 @@ general/tofixed-rounding-and-long-fractions.js	fail	error	SyntaxError: expected 
 general/toprecision-rounding-of-integer-and-fraction-digits.js	fail	error	SyntaxError: expected expression, got '*':
 general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	TypeError: "\\uDFFF\\uDBFF".toWellFormed is not a function
 general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	SyntaxError: invalid for/in left-hand side:
-general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	Values differ: actual=setter, expected=setter,convert
+general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	Array length: actual=1, expected=2
 general/typed-array-set-overlapping-shared-subarrays.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
 general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	Values differ: actual=6, expected=0
 general/union-and-symmetricdifference-copy-the-set-after-getting-the-keys-iterator.js	fail	error	TypeError: s.union is not a function
@@ -285,6 +287,7 @@ intl-collator/search-collation.js	fail	error	Values differ: actual=en-US, expect
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=undefined, expected=false
 intl-collator/uppercase-collation.js	fail	error	Values differ: actual=default, expected=phonebk
 intl-datetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: invalid for/in left-hand side:
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	TypeError: yearTZ.formatRangeToParts is not a function
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	TypeError: dtf.formatRange is not a function
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	TypeError: enMonth2.formatRange is not a function
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	TypeError: kek.formatRangeToParts is not a function
@@ -342,6 +345,7 @@ iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	
 iteration-without-results/plain-array-for-of-close.js	fail	error	SyntaxError: invalid for/in left-hand side:
 iteration-without-results/plain-array-from-close.js	fail	error	Values differ: actual=undefined, expected=20
 iteration-without-results/skipped-step-error-realm.js	fail	error	Values differ: actual=false, expected=true
+native-calls/math-min-and-max-of-two-arguments.js	fail	error	SyntaxError: invalid for/in left-hand side:
 native-calls/push-and-pop-on-other-receivers.js	fail	error	Values differ: actual=undefined, expected=7
 native-calls/state-of-a-resolve-function-that-is-a-weak-key.js	fail	error	ReferenceError: Promise is not defined
 native-calls/synchronous-context.js	fail	error	SyntaxError: expected expression, got '.':
@@ -349,21 +353,23 @@ object-assign-merge/assign-observables.js	fail	error	SyntaxError: invalid proper
 object-assign/elements-of-the-source.js	fail	error	SyntaxError: invalid property id:
 object-assign/proto-key.js	fail	error	TypeError: Object.hasOwn is not a function
 object-freeze-private/freeze-private.js	fail	error	SyntaxError: illegal character:
+promises/allsettled-custom-resolve.js	fail	error	ReferenceError: Promise is not defined
 promises/combinator-then.js	fail	error	ReferenceError: Promise is not defined
 promises/saved-capability-executor.js	fail	error	ReferenceError: Promise is not defined
 promises/split-capability.js	fail	error	ReferenceError: Promise is not defined
 prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	SyntaxError: invalid for/in left-hand side:
 prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js	fail	error	Values differ: actual=4, expected=4
+prototype-reads/primitive-prototype-mutations.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 prototype-reads/sites-shared-by-numbers-and-objects-read-number-prototype.js	fail	error	Values differ: actual=object!, expected=number!
 prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	fail	error	SyntaxError: invalid for/in left-hand side:
 proxy/a-proxy-installed-as-a-prototype-after-a-store-site-cached-an-addition.js	fail	error	TypeError: Object.hasOwn is not a function
 proxy/class-fields-on-a-proxy-receiver.js	fail	error	SyntaxError: missing : after property id:
-proxy/for-in-over-a-proxy.js	fail	error	Values differ: actual=b,c,d , expected=b,c,d ownKeys,gopd:a,gopd:b,gopd:c,getPrototypeOf
+proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=0, expected=5
 proxy/global-assignment-around-getter.js	fail	error	ReferenceError: globalThis is not defined
 proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	ReferenceError: globalThis is not defined
-proxy/instanceof-with-proxies.js	fail	error	Values differ: actual=true false , expected=true true Symbol(Symbol.hasInstance),prototype,getPrototypeOf
+proxy/instanceof-with-proxies.js	fail	error	Values differ: actual=false, expected=true
 proxy/private-fields-are-no-own-keys.js	fail	error	SyntaxError: illegal character:
-proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	Values differ: actual=x:object 2:object , expected=x:number 2:number
+proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	Array[1]: actual=object, expected=number
 reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: missing ; before statement:
 reentry/array-arguments.js	fail	error	TypeError: a.toSpliced is not a function
 reentry/array-elements.js	fail	error	SyntaxError: invalid for/in left-hand side:
@@ -372,16 +378,16 @@ reentry/objects.js	fail	error	SyntaxError: invalid for/in left-hand side:
 reentry/operators-continue-after-their-operands-call-functions.js	fail	error	SyntaxError: missing : after property id:
 reentry/regexp.js	fail	error	TypeError: re[Symbol.split] is not a function
 reentry/resizable-buffers.js	fail	error	TypeError: buffer.resize is not a function
-regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=0 true, expected=8 true
-regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=ax,ax 0 true, expected=0,0 2 true
-regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=ax a,b ax a,b 0 true, expected=ax a,b ax a,b 4 true
-regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=true,true,true,true 0 true, expected=true,true,true,true 4 true
-regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Values differ: actual=baa,2,0,2,baa,2,0,2,baa,2,0,2, expected=baa,2,0,3,baa,2,0,3,baa,2,0,3
-regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=0 true, expected=4 true
+regexp-literal-lending/assigned-exec.js	fail	error	Values differ: actual=0, expected=8
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	Values differ: actual=ax, expected=0
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=0, expected=4
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=0, expected=4
+regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Values differ: actual=2, expected=3
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=0, expected=4
 regexp-literal-lending/symbol-methods.js	fail	error	TypeError: can't redefine non-configurable property "undefined"
 regexp-modified/assigned-exec.js	fail	error	TypeError: "ab".matchAll is not a function
 regexp-modified/assigned-symbol-match.js	fail	error	TypeError: "ab".matchAll is not a function
-regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=axax,true axax,true axax true 0, expected=axax,true axax,true abab false 2
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=axax, expected=abab
 regexp-modified/exec-changed-during-replace.js	fail	error	TypeError: "ab".matchAll is not a function
 regexp-modified/length-of-the-result-of-exec.js	fail	error	SyntaxError: expected expression, got '*':
 regexp-modified/own-properties.js	fail	error	TypeError: "ab".matchAll is not a function
@@ -401,6 +407,7 @@ string-mappings/pad-paths.js	fail	error	TypeError: "a".padStart is not a functio
 string-mappings/repeated-fill-alignment.js	fail	error	TypeError: "\\xE9".padEnd is not a function
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
 string-mappings/uppercase-expansion.js	fail	error	Values differ: actual=false, expected=true
+super-inline/home-object-super-eval.js	fail	error	SyntaxError: missing : after property id:
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: expected expression, got '.':
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	InternalError: too much recursion
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	InternalError: too much recursion
@@ -412,7 +419,7 @@ tail-calls/call-through-a-bound-function.js	fail	error	InternalError: too much r
 tail-calls/indirect-and-proxy-tail-calls.js	fail	error	InternalError: too much recursion
 tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	InternalError: too much recursion
 tail-calls/mutual-recursion-a-million-deep.js	fail	error	InternalError: too much recursion
-tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	Values differ: actual=false, expected=true
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	Reflect.apply: actual=false, expected=true
 tail-calls/spread-arguments-a-million-deep.js	fail	error	TypeError: arguments is not iterable
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=g is not a function, expected=1 is not a function
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	InternalError: too much recursion
@@ -424,6 +431,7 @@ temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: Temporal is no
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic, expected=islamic-tbla
 temporal-calendars/plainyearmonth-string-limits.js	fail	error	SyntaxError: invalid for/in left-hand side:
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=ReferenceError: Temporal is not defined, expected=TypeError
 temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/date-to-instant.js	fail	error	TypeError: (intermediate value).toTemporalInstant is not a function
@@ -440,13 +448,12 @@ temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: Temp
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: invalid for/in left-hand side:
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: Temporal is not defined
-temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	Values differ: actual=false, expected=true
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: expected expression, got '.':
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Temporal is not defined
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: Uint8Array.fromBase64 is not a function
 typed-array/constant-index-fast-path.js	fail	error	TypeError: dab.transfer is not a function
-typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	Values differ: actual=[object Int8Array] [object Int16Array] [object Float32Array] [object Uint8Array] [object Uint8Array], expected=1,44,7,-1,2 1,4464,7,-1 2,4 1,0,3 9,0
 typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: (intermediate value).sliceToImmutable is not a function
 typed-array/element-access.js	fail	error	SyntaxError: expected expression, got '*':
@@ -459,13 +466,13 @@ typed-array/little-endian.js	fail	error	SyntaxError: identifier starts immediate
 typed-array/long-sort.js	fail	error	TypeError: a.sort is not a function
 typed-array/search-and-int-join.js	fail	error	SyntaxError: invalid for/in left-hand side:
 typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: a.setFromHex is not a function
-typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false,255,255, expected=true,0,255
-typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false,255, expected=true,255
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: (intermediate value).sort is not a function
 typedarray-apply/apply-observables.js	fail	error	TypeError: ab.transfer is not a function
-typedarray-subarray/subarray-observables.js	fail	error	Values differ: actual=ctor, expected=ctor,species
+typedarray-subarray/subarray-observables.js	fail	error	Array length: actual=1, expected=2
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
-uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Values differ: actual=true, expected=alphabet,last,true
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Array length: actual=1, expected=3
 uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
 uri/encodeuri-safe-prefix.js	fail	error	SyntaxError: invalid for/in left-hand side:
 uri/encodeuricomponent-safe-prefix.js	fail	error	SyntaxError: invalid for/in left-hand side:

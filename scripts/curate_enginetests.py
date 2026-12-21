@@ -489,11 +489,7 @@ def convert(key, src, rel, info, body, scan, parses=True):
 def curate_scripts(portable):
     """ekuma's testdata/scripts, minus the non-ECMAScript part, with an ES5 harness.
 
-    Upstream keeps tests of its own limits, stack traces and messages under
-    ekuma/ since 1919ff3. For the older revision we measure, ekuma_own.json maps
-    the former paths, and ekuma-scripts/ holds the two files that were split."""
-    own = json.load(open(os.path.join(HERE, "..", "corpus", "ekuma_own.json")))
-    split = os.path.join(HERE, "..", "corpus", "ekuma-scripts")
+    Upstream keeps tests of its own limits and stack traces under ekuma/."""
     src, out = os.path.join(JSE, "ekuma/testdata/scripts"), os.path.join(JSE, "scripts-suite")
     for d in ("harness", "testdata"):
         shutil.rmtree(os.path.join(out, d), ignore_errors=True)
@@ -505,10 +501,8 @@ def curate_scripts(portable):
             rel = os.path.relpath(p, src)
             why = None
             if f.endswith(".js") and "_FIXTURE" not in f:
-                if os.path.exists(os.path.join(split, rel)):
-                    p = os.path.join(split, rel)
-                if rel.startswith("ekuma/") or rel in own:
-                    why = (EK, own.get(rel, rel))
+                if rel.startswith("ekuma/"):
+                    why = (EK, rel)
                 elif rel.startswith("decorat"):
                     why = (PROP, "decorators")
                 else:

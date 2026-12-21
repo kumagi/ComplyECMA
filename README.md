@@ -9,7 +9,7 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 | suite | what | tests |
 |---|---|---|
 | `test262` | the official conformance suite, at a [pinned revision](results/test262-revision.txt) | 54,110 |
-| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 851 |
+| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 858 |
 | `enginetests` | regression tests of eleven engine projects, [curated](enginetests/SOURCES.md) | 11,441 |
 
 The engines and the exact versions measured are in [engines.yaml](engines.yaml).
@@ -99,10 +99,10 @@ To spread the work over several machines, copy `scripts/hosts.example.sh` to
 machine itself. SpiderMonkey 45 is the hard one to build: it needs Python 2.7,
 which the installer compiles.
 
-Ekuma is a Go library without a command line and goes through its own test262
-runner: `measure_ekuma.sh` for `enginetests`, and in its checkout
-`EKUMA_TEST262=$JSE/test262 go test -run '^TestTest262$'` and
-`go test -v -run '^TestScripts$'` for the others.
+Ekuma is a Go library without a command line and goes through its own test
+runner; `run_engine.sh ekuma` starts `measure_ekuma.sh` for that. The `scripts`
+suite comes from its repository, so a new Ekuma means rebuilding that suite
+(`curate_enginetests.py --scripts-only`) and measuring it again on every engine.
 
 ### Adding an engine
 
