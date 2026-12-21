@@ -1,0 +1,29 @@
+# comply-ecma.kumagi.com — ComplyECMA static report
+# Install: sudo cp comply-ecma.nginx /etc/nginx/sites-available/comply-ecma
+#          sudo ln -sf /etc/nginx/sites-available/comply-ecma /etc/nginx/sites-enabled/
+#          sudo nginx -t && sudo systemctl reload nginx
+#          sudo certbot --nginx -d comply-ecma.kumagi.com
+# certbot rewrites this into an HTTPS server block and adds the redirect.
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name comply-ecma.kumagi.com;
+
+    root /var/www/comply-ecma;
+    index index.html;
+
+    # large single-file report: allow big requests/responses, enable gzip
+    client_max_body_size 10m;
+    gzip on;
+    gzip_types text/html application/javascript application/json;
+    gzip_min_length 1024;
+
+    location /.well-known/acme-challenge/ {
+        root /var/www/comply-ecma;
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

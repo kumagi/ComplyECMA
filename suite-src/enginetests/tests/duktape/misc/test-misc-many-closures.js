@@ -1,0 +1,37 @@
+/*---
+description: duk misc/test-misc-many-closures.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  Test limits on inner functions.
+ */
+
+/*===
+test 1 ok
+test 2 ok
+test 3 ok
+===*/
+
+function test(n) {
+    var src = '';
+
+    src += '(function () {';
+    for (i = 0; i < n; i++) {
+        src += 'function innerfunc' + i + '() {} ';
+    }
+    src += '})';
+
+    eval(src);
+}
+
+test(100);
+print('test 1 ok');
+test(200);
+print('test 2 ok');
+test(10000);
+print('test 3 ok');
+
+
+;__ce.end("test 1 ok\ntest 2 ok\ntest 3 ok\n");

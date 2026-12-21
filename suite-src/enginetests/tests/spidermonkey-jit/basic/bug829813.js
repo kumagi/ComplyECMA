@@ -1,0 +1,14 @@
+/*---
+description: jit basic/bug829813.js
+info: source=spidermonkey-jit-test license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, jit-prologue.js, sm-shell.js]
+flags: [noStrict]
+---*/
+
+for (x in [0]) {
+    (function() {
+        return Object.propertyIsEnumerable
+    })().call([0], x)
+}
+
+;__ce.end(undefined);

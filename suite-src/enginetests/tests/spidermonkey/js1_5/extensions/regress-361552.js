@@ -1,0 +1,35 @@
+/*---
+description: sm js1_5/extensions/regress-361552.js
+info: source=spidermonkey-mozjs-45.0.2 license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, sm-root-shell.js, sm-shell.js]
+flags: [noStrict]
+---*/
+/* -*- indent-tabs-mode: nil; js-indent-level: 2 -*- */
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+//-----------------------------------------------------------------------------
+var BUGNUMBER = 361552;
+var summary = 'Crash with setter, watch, Script';
+var actual = '';
+var expect = '';
+
+printBugNumber(BUGNUMBER);
+printStatus (summary);
+ 
+expect = actual = 'No Crash';
+
+if (typeof Script == 'undefined')
+{
+  print('Test skipped. Script not defined.');
+}
+else
+{
+  this.__defineSetter__('x', gc);
+  this.watch('x', new Script(''));
+  x = 3;
+}
+reportCompare(expect, actual, summary);
+
+;__ce.end(undefined);

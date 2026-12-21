@@ -1,0 +1,29 @@
+/*---
+description: lumen jit::x64::numeric_expr::tests::primitive_moves_and_numeric_conditions_preserve_values
+info: source=lumen license=MIT rev=e77da3a
+includes: [host.js, embedded.js]
+flags: [noStrict]
+---*/
+
+            function test(x,y,z) {
+                var a=x,b=y,c=z;
+                a=b; b=c; c=x;
+                var mask=0;
+                if ((x>>>32)<y) mask|=1;
+                if ((x>>33)<=y) mask|=2;
+                if ((x&-1)>y) mask|=4;
+                if ((x^0)>=y) mask|=8;
+                if ((x|0)==y) mask|=16;
+                if ((x>>>0)!==y) mask|=32;
+                if ((x<<-1)===y) mask|=64;
+                if ((x>>>0)!=(y>>>0)) mask|=128;
+                return [a===y,b===z,c===x,mask].join(",");
+            }
+            var values=[-0,1,-1,2147483648,4294967295,NaN,Infinity,-Infinity,
+                -1.75,1e28,"2",null,true,false,undefined,{valueOf(){return 3}}];
+            var out=[];
+            for(var i of values) for(var j of values) out.push(test(i,j,3n));
+            checkEval(out.join(";"), "true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,174;true,true,true,26;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,172;true,true,true,163;true,true,true,163;true,true,true,174;true,true,true,58;true,true,true,174;true,true,true,160;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,58;true,true,true,162;true,true,true,2;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,44;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,160;true,true,true,162;true,true,true,226;true,true,true,162;true,true,true,162;true,true,true,2;true,true,true,163;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,162;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,160;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,58;true,true,true,162;true,true,true,2;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,44;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,160;true,true,true,162;true,true,false,90;true,true,false,163;true,true,false,172;true,true,false,163;true,true,false,163;false,true,false,32;true,true,false,35;true,true,false,44;true,true,false,172;true,true,false,35;true,true,false,163;true,true,false,42;true,true,false,163;true,true,false,58;true,true,false,32;true,true,false,163;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,58;true,true,true,162;true,true,true,2;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,44;true,true,true,163;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,162;true,true,true,160;true,true,true,162;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,236;true,true,true,174;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,172;true,true,true,163;true,true,true,58;true,true,true,172;true,true,true,174;true,true,true,172;true,true,true,160;true,true,true,163;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,174;true,true,true,26;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,172;true,true,true,163;true,true,true,163;true,true,true,174;true,true,true,58;true,true,true,174;true,true,true,160;true,true,true,163;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,90;true,true,true,163;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,32;true,true,true,35;true,true,true,44;true,true,true,172;true,true,true,35;true,true,true,163;true,true,true,42;true,true,true,163;true,true,true,58;true,true,true,32;true,true,true,163;true,true,true,172;true,true,true,174;true,true,true,172;true,true,true,163;true,true,true,163;false,true,true,160;true,true,true,163;true,true,true,172;true,true,true,172;true,true,true,163;true,true,true,174;true,true,true,172;true,true,true,174;true,true,true,172;true,true,true,160;true,true,true,58");
+        
+
+;__ce.end(undefined);

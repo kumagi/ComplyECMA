@@ -1,0 +1,95 @@
+/*---
+description: go-quickjs TestTemporalStringsAndRange
+info: source=go-quickjs license=MIT rev=68e0be2
+includes: [host.js, embedded.js]
+flags: [noStrict]
+---*/
+new Temporal.Instant(0n).epochNanoseconds.toString()
+;
+checkEval(new Temporal.Instant(1n).epochNanoseconds.toString(), "1");
+checkEval(new Temporal.Instant(999999999n).epochNanoseconds.toString(), "999999999");
+checkEval(new Temporal.Instant(1000000000n).epochNanoseconds.toString(), "1000000000");
+checkEval(new Temporal.Instant(-1n).epochNanoseconds.toString(), "-1");
+checkEval(new Temporal.Instant(-1000000000n).epochNanoseconds.toString(), "-1000000000");
+checkEval(new Temporal.Instant(-1000000001n).epochNanoseconds.toString(), "-1000000001");
+checkEval(new Temporal.Instant(8640000000000000000000n).epochNanoseconds.toString(), "8640000000000000000000");
+checkEval(new Temporal.Instant(-8640000000000000000000n).epochNanoseconds.toString(), "-8640000000000000000000");
+checkEval(new Temporal.Instant(-1000000001n).toString(), "1969-12-31T23:59:58.999999999Z");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(8640000000000000000001n)), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(-8640000000000000000001n)), "RangeError");
+checkEval(Temporal.PlainDate.from("1970-01-01").toZonedDateTime("UTC").epochMilliseconds / 864e5, "0");
+checkEval(Temporal.Instant.fromEpochMilliseconds(0 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "1970-01-01");
+checkEval(Temporal.PlainDate.from("1969-12-31").toZonedDateTime("UTC").epochMilliseconds / 864e5, "-1");
+checkEval(Temporal.Instant.fromEpochMilliseconds(-1 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "1969-12-31");
+checkEval(Temporal.PlainDate.from("2000-02-29").toZonedDateTime("UTC").epochMilliseconds / 864e5, "11016");
+checkEval(Temporal.Instant.fromEpochMilliseconds(11016 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "2000-02-29");
+checkEval(Temporal.PlainDate.from("0000-01-01").toZonedDateTime("UTC").epochMilliseconds / 864e5, "-719528");
+checkEval(Temporal.Instant.fromEpochMilliseconds(-719528 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "0000-01-01");
+checkEval(Temporal.PlainDate.from("-000001-12-31").toZonedDateTime("UTC").epochMilliseconds / 864e5, "-719529");
+checkEval(Temporal.Instant.fromEpochMilliseconds(-719529 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "-000001-12-31");
+checkEval(Temporal.PlainDate.from("-271821-04-20").toZonedDateTime("UTC").epochMilliseconds / 864e5, "-100000000");
+checkEval(Temporal.Instant.fromEpochMilliseconds(-100000000 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "-271821-04-20");
+checkEval(Temporal.PlainDate.from("+275760-09-13").toZonedDateTime("UTC").epochMilliseconds / 864e5, "100000000");
+checkEval(Temporal.Instant.fromEpochMilliseconds(100000000 * 864e5).toZonedDateTimeISO("UTC").toPlainDate().toString(), "+275760-09-13");
+checkEval(Temporal.Instant.from("1970-01-01T00:00Z").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("19700101T00Z").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("1970-01-01T000000Z").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("+0019700101T000000Z").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("1970-01-01t00:00:00.000000001z").toString(), "1970-01-01T00:00:00.000000001Z");
+checkEval(Temporal.Instant.from("1969-12-31 23:59:59.999999999Z").toString(), "1969-12-31T23:59:59.999999999Z");
+checkEval(Temporal.Instant.from("2000-02-29T12:34:56.123400000+01:30").toString(), "2000-02-29T11:04:56.1234Z");
+checkEval(Temporal.Instant.from("2000-01-01T00:00:00-00:00:30.5").toString(), "2000-01-01T00:00:30.5Z");
+checkEval(Temporal.Instant.from("1970-01-01T00+010030").toString(), "1969-12-31T22:59:30Z");
+checkEval(Temporal.Instant.from("2016-12-31T23:59:60Z").toString(), "2016-12-31T23:59:59Z");
+checkEval(Temporal.Instant.from("+010000-01-01T00:00:00Z").toString(), "+010000-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("0000-01-01T00:00:00Z").toString(), "0000-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("2020-01-01T00:00:00+00:00[America/New_York][u-ca=iso8601]").toString(), "2020-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("1970-01-01T00:00Z[u-ca=iso8601][u-ca=discord]").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("1970-01-01T00:00Z[!-02:30]").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("1970-01-01T00:00Z[+12]").toString(), "1970-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("2020-01-01T00:00:00Z[x-extra=value]").toString(), "2020-01-01T00:00:00Z");
+checkEval(Temporal.Instant.from("-271821-04-20T00:00:00Z").toString(), "-271821-04-20T00:00:00Z");
+checkEval(Temporal.Instant.from("+275760-09-13T00:00:00Z").toString(), "+275760-09-13T00:00:00Z");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("-271821-04-19T23:59:59.999999999Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("+275760-09-13T00:00:00.000000001Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from(" 1970-01-01T00:00:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("1970-01-01T00:00:00Z ")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-02-30T00:00:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2021-02-29T00:00:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T24:00:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:60:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00.1234567890Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00+24:00")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("-000000-01-01T00:00:00Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[UTC][Europe/Paris]")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[U-CA=iso8601]")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[u-ca=iso8601][!u-ca=gregory]")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[-07:00:01]")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[!x-unknown=value]")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Z[")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("2020-01-01T00:00:00Zjunk")), "RangeError");
+checkEval(Temporal.Instant.from("1969-12-31T23:59:59.999999999Z").add({nanoseconds: 2}).toString(), "1970-01-01T00:00:00.000000001Z");
+checkEval((() => { const a = Temporal.Instant.from("1969-12-31T23:59:59.999999999Z"), b = a.add({nanoseconds: 2});
+		return [Temporal.Instant.compare(a, b), Temporal.Instant.compare(b, a), Temporal.Instant.compare(a, a)].join() })(), "-1,1,0");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.Instant.from("+275760-09-13T00:00:00Z").add({nanoseconds: 1})), "RangeError");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("uTc").timeZoneId, "UTC");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("+0130").timeZoneId, "+01:30");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30Z").timeZoneId, "UTC");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30-07:00").timeZoneId, "-07:00");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30-12:12[+01:46]").timeZoneId, "+01:46");
+checkEval(new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30Z[America/New_York]").timeZoneId, "America/New_York");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30-07:00:00")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("-12:12:59.9")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("-000000-10-31T17:45Z")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => new Temporal.Instant(0n).toZonedDateTimeISO("2021-08-19T17:30Z[UTC][Europe/Paris]")), "RangeError");
+checkEval(Temporal.PlainTime.from("T12:34:56.987654321[u-ca=unknown]").toString(), "12:34:56.987654321");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.PlainTime.from("2021-12")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.PlainTime.from("12-14")), "RangeError");
+checkEval((f => { try { return "accepted " + f() } catch (e) { return e.name } })(() => Temporal.PlainTime.from("1214")), "RangeError");
+
+;__ce.end(undefined);

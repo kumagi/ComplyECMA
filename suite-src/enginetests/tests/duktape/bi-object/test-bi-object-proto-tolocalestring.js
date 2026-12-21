@@ -1,0 +1,84 @@
+/*---
+description: duk bi-object/test-bi-object-proto-tolocalestring.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+basic
+string proto-toString
+TypeError
+===*/
+
+print('basic');
+
+function basicTest() {
+    var proto, obj;
+
+    function test(o) {
+        var t;
+
+        try {
+            t = Object.prototype.toLocaleString.call(o);
+            print(typeof t, t);
+        } catch (e) {
+            print(e.name);
+        }
+    }
+
+    // toLocaleString() inherited from Object.prototype, causes
+    // proto.toString() to be called eventually
+
+    proto = Object.create(Object.constructor);
+    proto.toString = function() { return 'proto-toString'; };
+    obj = Object.create(proto);
+    test(obj);
+
+    // non-calleble toString()
+
+    proto.toString = 123;
+    test(obj);
+}
+
+basicTest();
+
+/*===
+coercion
+TypeError
+TypeError
+string true
+string false
+string 123
+string foo
+string 1,2
+string [object Object]
+===*/
+
+print('coercion');
+
+function coercionTest() {
+    function test(o) {
+        var t;
+
+        try {
+            t = Object.prototype.toLocaleString.call(o);
+            print(typeof t, t);
+        } catch (e) {
+            print(e.name);
+        }
+    }
+
+    test(undefined);
+    test(null);
+    test(true);
+    test(false);
+    test(123);
+    test('foo');
+    test([1,2]);
+    test({ foo: 1, bar: 1 });
+}
+
+coercionTest();
+
+
+;__ce.end("basic\nstring proto-toString\nTypeError\ncoercion\nTypeError\nTypeError\nstring true\nstring false\nstring 123\nstring foo\nstring 1,2\nstring [object Object]\n");

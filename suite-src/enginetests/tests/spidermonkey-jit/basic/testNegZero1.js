@@ -1,0 +1,17 @@
+/*---
+description: jit basic/testNegZero1.js
+info: source=spidermonkey-jit-test license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, jit-prologue.js, sm-shell.js]
+flags: [noStrict]
+---*/
+function testNegZero1Helper(z) {
+    for (let j = 0; j < 5; ++j) { z = -z; }
+    return Math.atan2(0, -0) == Math.atan2(0, z);
+}
+
+var testNegZero1 = function() { return testNegZero1Helper(0); }
+testNegZero1.name = 'testNegZero1';
+testNegZero1Helper(1);
+assertEq(testNegZero1(), true);
+
+;__ce.end(undefined);

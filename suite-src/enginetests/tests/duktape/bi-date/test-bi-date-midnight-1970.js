@@ -1,0 +1,25 @@
+/*---
+description: duk bi-date/test-bi-date-midnight-1970.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+1970-01-01T00:00:00.000Z
+0 Infinity
+===*/
+
+/* Midnight Jan 1, 1970 time value is +0 (check sign).  E5.1 Section 15.9.1.1. */
+
+function midnight1970Test() {
+    var d;
+
+    d = new Date(Date.UTC(1970, 0, 1, 0, 0, 0, 0));
+    print(d.toISOString());
+    print(d.getTime(), 1 / d.getTime());  // 1/x to test sign
+}
+
+midnight1970Test();
+
+
+;__ce.end("1970-01-01T00:00:00.000Z\n0 Infinity\n");

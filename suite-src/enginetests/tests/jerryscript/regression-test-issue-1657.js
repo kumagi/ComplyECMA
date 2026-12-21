@@ -1,0 +1,28 @@
+/*---
+description: jerry regression-test-issue-1657.js
+info: source=jerryscript license=Apache-2.0 rev=b706935
+includes: [host.js, jerry.js]
+flags: [noStrict]
+---*/
+// Copyright JS Foundation and other contributors, http://js.foundation
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+/* Negative out-of-range years should NOT cause hangs. */
+new Date(-565224, 1);
+Date.UTC(-565224, 1);
+new Date().setFullYear(-565224);
+new Date().setUTCFullYear(-565224);
+new Date().setYear(-565224);
+
+;__ce.end(undefined);

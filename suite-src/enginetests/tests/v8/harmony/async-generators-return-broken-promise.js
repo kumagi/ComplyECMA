@@ -1,0 +1,74 @@
+/*---
+description: v8 mjsunit/harmony/async-generators-return-broken-promise.js
+info: source=v8-mjsunit license=BSD-3-Clause rev=1abfef69
+includes: [host.js, mjsunit.js]
+flags: [noStrict, async]
+---*/
+// Copyright 2022 the V8 project authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+// Flags: --allow-natives-syntax
+
+d8.file.execute('test/mjsunit/test-async.js');
+
+function getBrokenPromise() {
+  let brokenPromise = Promise.resolve(42);
+  Object.defineProperty(brokenPromise, 'constructor', {
+    get: function () {
+      throw new Error('broken promise');
+    }
+  });
+  return brokenPromise;
+}
+
+testAsync(test => {
+  test.plan(1);
+
+  let gen = (async function* () { })();
+
+  test.throwsAsync(gen.return(getBrokenPromise()), Error, 'broken promise');
+}, "close suspendedStart async generator");
+
+testAsync(test => {
+  test.plan(1);
+
+  let unblock;
+  let blocking = new Promise(res => { unblock = res; });
+
+  let gen = (async function* (){ await blocking; })();
+  gen.next();
+
+  test.throwsAsync(gen.return(getBrokenPromise()), Error, 'broken promise');
+
+  unblock();
+}, "close blocked suspendedStart async generator");
+
+testAsync(test => {
+  test.plan(2);
+
+  let gen = (async function* (){
+    try {
+      yield 1;
+    } catch (err) {
+      test.equals(err.message, 'broken promise');
+      return 2;
+    }
+  })();
+  gen.next()
+    .then(() => {
+      try {
+        return gen.return(getBrokenPromise())
+      } catch {
+        test.unreachable();
+      }
+    })
+    .then(
+      val => {
+        test.equals(val, {done: true, value: 2});
+      },
+      test.unexpectedRejection()
+    );
+}, "resume suspendedYield async generator with throw completion");
+
+;__ce.end(undefined, $DONE);

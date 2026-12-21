@@ -1,0 +1,22 @@
+/*---
+description: jit basic/setCallGlobal.js
+info: source=spidermonkey-jit-test license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, jit-prologue.js, sm-shell.js]
+flags: [noStrict]
+---*/
+var x = 1;
+function f() {
+  function g() { 
+    var t=0;
+    for (var i=0; i<3; i++)
+      x = i;
+  };
+  g();
+  eval("var x = 2");
+  g();
+  assertEq(x, 2);
+}
+f();
+assertEq(x, 2);
+
+;__ce.end(undefined);

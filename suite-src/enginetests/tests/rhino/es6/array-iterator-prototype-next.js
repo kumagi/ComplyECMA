@@ -1,0 +1,29 @@
+/*---
+description: rhino es6/array-iterator-prototype-next.js
+info: source=rhino-jstests license=MPL-2.0 rev=d83cecf
+includes: [host.js, mjsunit.js]
+flags: [noStrict]
+---*/
+// Copyright 2018 the V8 project authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+// Flags: --allow-natives-syntax
+/* Test behaviors when the prototype has elements */
+
+(function () {
+  var array = [,];
+
+  function next() {
+    return array[Symbol.iterator]().next();
+  }
+
+  assertEquals(next().value, undefined);
+
+  array.__proto__.push(5);
+  assertEquals(next().value, 5);
+})();
+
+"success";
+
+;__ce.end(undefined);

@@ -1,0 +1,52 @@
+/*---
+description: graaljs module/module_namespace_object.mjs
+info: source=graaljs license=UPL-1.0 rev=0d3eadf1
+includes: [host.js, graaljs.js]
+flags: [module, async]
+---*/
+import "./complyecma-setup_FIXTURE.js";
+/*
+ * Copyright (c) 2022, 2022, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * Licensed under the Universal Permissive License v 1.0 as shown at http://oss.oracle.com/licenses/upl.
+ */
+
+
+
+import * as ns from './module_namespace_object.js';
+
+assertThrows(() => ns.answer, ReferenceError);
+assertTrue('answer' in ns);
+assertTrue(Reflect.has(ns, 'answer'));
+assertThrows(() => Object.getOwnPropertyDescriptor(ns, 'answer'), ReferenceError);
+assertThrows(() => Object.hasOwn(ns,'answer'), ReferenceError);
+assertThrows(() => Object.prototype.hasOwnProperty.call(ns,'answer'), ReferenceError);
+assertThrows(() => ns.answer = 42, TypeError);
+
+assertThrows(() => Object.seal(ns), ReferenceError);
+assertThrows(() => Object.freeze(ns), ReferenceError);
+assertThrows(() => Object.isSealed(ns), ReferenceError);
+assertThrows(() => Object.isFrozen(ns), ReferenceError);
+
+export const answer = 42;
+
+assertSame(42, ns.answer);
+assertTrue('answer' in ns);
+assertTrue(Reflect.has(ns, 'answer'));
+assertSame(42, Object.getOwnPropertyDescriptor(ns, 'answer').value);
+assertTrue(Object.hasOwn(ns,'answer'));
+assertTrue(Object.prototype.hasOwnProperty.call(ns,'answer'));
+assertThrows(() => ns.answer = 42, TypeError);
+
+Object.seal(ns);
+assertThrows(() => Object.freeze(ns), TypeError);
+assertTrue(Object.isSealed(ns));
+assertFalse(Object.isFrozen(ns));
+
+let o = Object.create(ns);
+assertTrue('answer' in o);
+assertSame(42, o.answer);
+assertSame('Module', o[Symbol.toStringTag]);
+
+;__ce.end(undefined, $DONE);

@@ -1,0 +1,81 @@
+/*---
+description: duk bug/test-bug-enum-shadow-nonenumerable.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  Issue revealed by test262 ch12/12.6/12.6.4/12.6.4-2:
+ *
+ *  Enumeration issue: property P is enumerated by Duktape in this situation:
+ *
+ *      PARENT <-- contains P as enumerable property
+ *        ^
+ *        | internal prototype
+ *        |
+ *      OBJECT <-- contains P as non-enumerable property
+ *
+ *  Not sure what E5/E5.1 specification says about this (it is somewhat vague
+ *  for strict enumeration rules) but test262 requires that in the above case
+ *  P must not be enumerated.  Post ES5.1 the requirement is clear: P must
+ *  not be enumerated.
+ */
+
+/*===
+test1
+foo
+bar
+y enums "prop": false
+test2
+child enums "prop": false
+===*/
+
+/* Simple object case */
+function test1() {
+    var x = {};
+    var y = Object.create(x);
+
+    Object.defineProperty(x, 'prop', {
+        value: 'foo', writable: true, enumerable: true, configurable: false
+    });
+
+    Object.defineProperty(y, 'prop', {
+        value: 'bar', writable: true, enumerable: false, configurable: false
+    });
+
+    print(x.prop);
+    print(y.prop);
+
+    var hasProp = false;
+    for (var name in y) {
+        if (name === 'prop') { hasProp = true; }
+    }
+    print('y enums "prop":', hasProp);
+}
+
+/* Function case */
+function test2() {
+    var proto = { prop: 'foo' };
+    var constructor = function () {};
+    constructor.prototype = proto;
+
+    var child = new constructor();
+    Object.defineProperty(child, 'prop', {
+        value: 'bar', writable: true, enumerable: false, configurable: false
+    });
+
+    var hasProp = false;
+    for (var name in child) {
+        if (name === 'prop') { hasProp = true; }
+    }
+    print('child enums "prop":', hasProp);
+}
+
+print('test1');
+test1();
+
+print('test2');
+test2();
+
+
+;__ce.end("test1\nfoo\nbar\ny enums \"prop\": false\ntest2\nchild enums \"prop\": false\n");

@@ -1,0 +1,142 @@
+# ComplyECMA agent notes
+
+If `AGENTS.local.md` exists, read it too: it describes this installation's machines
+(names, limits, deployment). It is ignored by git. **Keep host names, addresses and
+other details of the machines there and in `scripts/hosts.local.sh`, not in tracked files.**
+
+README.md explains the pipeline and how to measure; this file is what the code does not say.
+
+## Where things run
+
+- Scripts you start by hand source `scripts/env.sh`: everything runs on this machine
+  unless `scripts/hosts.local.sh` names others (`BUILD_HOST`, `RUN_HOST`, `SUITE_HOST`,
+  `MEASURE_HOSTS`). `on_host` / `at_host` hide the difference between ssh and local.
+- `$JSE` (default `~/develop/jsengines`, always that on remote hosts) holds engines,
+  harness and raw results. Everything is self-contained there, `node/` and `jre/` included.
+- `engines.yaml` pins each engine (`version`, `source`, `commit`); `install_engine.sh`
+  builds exactly that and the site shows it. Change them together with a new measurement.
+- `measure.sh` shares 10 GB between its jobs on hosts below 24 GB. LLRT needs PARALLEL=1.
+- glibc 2.44 rounds cosh/sinh/expm1 near the end of the double range differently from
+  2.43, so one scripts test depends on the host for engines that use the system libm.
+
+## Key paths under $JSE
+
+- `$JSE/tools/test262-harness` — vendored harness; `bin/run.js` is the entry.
+- `$JSE/tools/test262-harness/node_modules/eshost` — vendored eshost with our
+  agents in `lib/agents/` + `lib/cli-agent.js`, `lib/runtime-lib.js`.
+- `$JSE/tools/complyecma/` — copy of `scripts/` and `corpus/`, synced by `run_engine.sh`.
+- `$JSE/results/<run>/<id>.<suite>.json` — raw results of a sweep (`.part` = unfinished).
+- `$JSE/enginetests-raw/` — harvest; `$JSE/enginetests/` — curated suite. Never
+  edit the latter: `curate_enginetests.py` rebuilds it (not during a sweep!).
+- `$JSE/scripts-suite/` — curated copy of `$JSE/ekuma/testdata/scripts`.
+- Tests from go-quickjs and Lumen live inside their Go/Rust code: `harvest_embedded.sh`
+  records them with `tools/harvest-hooks/`, `harvest_embedded.js` turns them into
+  files and `harvest_graaljs.py` takes GraalJS's; the header of `harvest_embedded.sh` lists
+  the steps. It sums up steps done by hand and has not been run end to end. Recordings and
+  single-case results: `corpus/recordings/` (they belong in `$JSE/upstream-src/embedded/`
+  and `$JSE/results/cases-all/`). `corpus/embedded_alone.json` lists cases that disturb their
+  neighbours when grouped into one file and so get a file of their own.
+- Rebuild enginetests with `curate_enginetests.py scan.json --syntax syntax.json` (both in
+  `corpus/recordings/`), copy `$JSE/enginetests/` to every measurement host, and let
+  `collect.sh` bring it back into `suite-src/`, which is what git tracks.
+- After a sweep, run `retry_timeouts.py $JSE/results/<run>` on each host, but only
+  after the sweep itself has finished: two retry runs at once share `work/retry/`
+  and report "retry failed".
+- `measure.sh` itself prints `ALL-DONE` when its sweep ends; a chained job must wait
+  on its own distinct marker, or it fires before the retries have run.
+
+## Harness patches (reapplied by setup_harness.sh, keep idempotent)
+
+- `eshost/lib/ConsoleAgent.js`: `MODULE_EXTENSION` static → rename temp file
+  for module tests (llrt uses `.mjs`).
+- `test262-stream/lib/index.js`: fixturePattern accepts `_FIXTURE` without
+  `.js` (new test262 ships .bin/extensionless fixtures).
+- `test262-harness/lib/agent-pool.js`: tolerate `Test262:AsyncTestFailure:`
+  lines without `name: message` (ekuma `$DONE("string")`).
+
+- `eshost/lib/ConsoleAgent.js`: records `this.lastExit` (by `install_agents.sh`);
+  agents judge success by exit status, not by parsing output.
+
+## Agent details (`agents/`, installed by `install_agents.sh`)
+
+- `host-eval.cjs`: LLRT always loads a file as strict (module/CJS), so `llrt.js`
+  runs script tests through this wrapper, which indirect-evals the source as a
+  sloppy global Script and prints `Uncaught Name: msg` on error. Module tests go
+  straight to `llrt` as `.mjs`. `install_agents.sh` copies it to `lib/`.
+- `runtime-lib.js`: the `print` fallback binds `console.log` when it is defined, so
+  a test that replaces `console` cannot swallow `$DONE`. A native
+  `createRealm` that returns a bare global (Kiesel, Nova) is wrapped: the runtime is
+  evaluated in the new realm and that realm's `$262` is returned.
+- `corpus/harness/host.js`: in module tests the setup fixture runs before the
+  adapter's prelude, so `ce.nativePrint` falls back to `console.log` on engines
+  without a global `print` (Kiesel, LLRT). Editing host.js means re-curating.
+- Lumen: measured with the standalone `lumen` shell, patched by `install_engine.sh`
+  so scripts get a module loader for dynamic `import()` (as Lumen's own
+  test262-runner does); without it 220 test262 files fail on the host, not the engine.
+- GraalJS: native Community standalone, with the options its own test262 runner uses
+  (staged features, Temporal, ShadowRealm; off by default, said on its page).
+- go-quickjs (`goquickjs`) is go-quickjs/go-quickjs, not a cgo binding. Its `qjs` runs
+  CommonJS and has no `$262`, so `tools/goquickjs-run` is built inside its tree
+  (cmd/goquickjs-run); `bin/goquickjs-run-arm64` is the one for ARM hosts.
+- `dependencies.js`, `write-sources.js` replace eshost's files of the same name. eshost
+  knew fixtures by bare file name and mixed up directories (~140 test262 files wrong on
+  every engine); ours goes by path. It copies nothing from above the test's directory.
+- The prelude must leave no global but `print` and `$262`; `host-vm.cjs` makes the
+  runtime's own globals non-enumerable. A test enumerates the global object.
+- JerryScript is built with its own test262 options (`--mem-heap=20480` etc., see
+  `install_engine.sh`); the 512 KB default heap fails hundreds of tests.
+
+## Suite semantics
+
+- enginetests/scripts-suite includes must stay ES5: an ES6 construct there makes
+  every test fail on Duktape, muJS, V7, Nashorn and Rhino.
+- Missing `$262` hooks must throw `$262.x is not supported by this engine`;
+  gen_report turns exactly that text into "not measurable".
+- `enginetests` files carry `noStrict`/`onlyStrict` and run once.
+- Every test without such a flag runs twice (sloppy + strict); gen_report uses
+  fail-dominant merge per file.
+- test262-stream auto-includes `assert.js`+`sta.js` from the suite's
+  includesDir; `flags:[async]` pulls `doneprintHandle.js`. enginetests
+  harness dir must contain all three (ours are in `corpus/harness`).
+- Includes are prepended to test source → top-level `function` declarations
+  hoist across the concatenation; test-local defs override shims.
+- Harness bookkeeping must survive tests that tamper with built-ins on purpose
+  (setters on `Array.prototype[0]`, patched `String.prototype.replace`, RegExp
+  internals): append with `__ce.add` (defineProperty), use the saved method
+  copies in host.js, no `arr[arr.length] =`, `push`, `join` or regexes.
+  `add` also sets `length` itself: muJS does not grow it on defineProperty.
+- Duktape tests carry upstream YAML metadata (`/*--- ... ---*/`): `custom` /
+  `nonstandard` → "Duktape-only API"; `skip`, `duktape_config`, `timezone` →
+  "Disabled or host-bound upstream" (`upstream_excluded()` in curate).
+
+## Verification
+
+- `python3 -c "import yaml; yaml.safe_load(open('engines.yaml'))"` — registry sanity.
+- dash accepts one option per `ulimit` call; a combined call silently sets
+  nothing, and one runaway goja test then swaps the whole host.
+- `bash -n scripts/*.sh` — shell syntax.
+- Smoke: `JSE=$PWD/work scripts/quickstart.sh <id> scripts` builds, measures and compares with
+  `results/summary/`; `compare.py` does the last step for any run.
+- Report: `python3 scripts/gen_report.py` (reads `results/raw/` and rewrites `results/summary/`;
+  without raw results it reads the summary, with the same outcome) → `report/index.html` (+ `report/cat/*.html` per-aspect pages, `report/licenses/`).
+- Report layout: `gen_report.py` = data, `report_site.py` = HTML, `scripts/site/*` =
+  CSS/JS. `browse.js` `unpack()` must match `Site.pack()` / `build()` row order.
+  Asset URLs carry `?v=<hash>` so cached data never meets newer HTML.
+- Opening a test loads its source and every engine's message from `assets/t/<n>.js`
+  (`Site.shards()`, `info()` in browse.js: same hash and `SHARDS` on both sides). Messages
+  go through `clean_msg()` in gen_report: no host paths, no line numbers that count the
+  harness. test262 sources come from `suite-src/test262`, filled by `collect.sh`.
+- Heat cells flip to `--on-heat` text at 65% in both themes (`report_site.py` `hi`);
+  each theme's `--heat1` is fitted so both inks tie there. Refit both if either changes.
+- Engine pages show `homepage` (official site link) and `about` (a short description,
+  written from the project's own site) from engines.yaml; give a new engine both.
+  An engine without results yet is left out of the report.
+- Logo: `scripts/logo.py` holds the ComplyECMA wordmark (the y of Comply is a green
+  check) as SVG paths: `svg()` for the header, `favicon()` for the tab icon, and
+  `og_cards.py` uses it for the cards. Glyphs are traced from Adwaita Sans (OFL).
+- Link previews: every `Site.shell()` call needs `desc=` and `card=`. `og_cards.py` draws
+  `report/og/*.png` with Chrome; unchanged cards come from `results/og-cache/`.
+- Publish: `scripts/deploy.sh` rsyncs `report/` to `$DEPLOY_TARGET`; server setup is in its
+  header and `scripts/comply-ecma.nginx`.
+- Licenses: a new source of tests needs its text in `enginetests/licenses/`, an entry in
+  `LIC_FILES` (gen_report.py), and a row in `enginetests/SOURCES.md` and `THIRD_PARTY.md`.

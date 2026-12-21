@@ -1,0 +1,45 @@
+/*---
+description: duk bi-global/test-bi-global-global-binding.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  'globalThis' binding based on https://github.com/tc39/proposal-global
+ */
+
+/*===
+object
+true
+object
+true
+true
+false
+true
+===*/
+
+function test() {
+    var pd, g;
+
+    // Standard trick to access global object.
+    g = new Function('return this')();
+
+    // proposal-global provides 'globalThis' for cleaner standard access.
+    print(typeof globalThis);
+    print(g === globalThis);
+
+    // Attributes in current proposal.
+    pd = Object.getOwnPropertyDescriptor(g, 'globalThis');
+    print(typeof pd);
+    if (pd) {
+        print(pd.value === g);
+        print(pd.writable);
+        print(pd.enumerable);
+        print(pd.configurable);
+    }
+}
+
+test();
+
+
+;__ce.end("object\ntrue\nobject\ntrue\ntrue\nfalse\ntrue\n");

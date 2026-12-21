@@ -1,0 +1,4 @@
+* -text
+*.xz binary
+suite-src/** linguist-vendored
+corpus/harness/** linguist-vendored=false

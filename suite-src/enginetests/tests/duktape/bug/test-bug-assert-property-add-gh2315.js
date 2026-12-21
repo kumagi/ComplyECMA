@@ -1,0 +1,25 @@
+/*---
+description: duk bug/test-bug-assert-property-add-gh2315.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+// https://github.com/svaarala/duktape/issues/2315
+
+/*===
+===*/
+
+function main() {
+    var v1 = [13.37,13.37,13.37];
+    var v2 = [13.37];
+    var v3 = {a:v2,length:v2};
+    var v4 = v3;
+    v4.__proto__ = v1;
+    var v5 = v4.sort();
+    for (var v6 in v5) {
+    }
+}
+main();
+
+
+;__ce.end("");

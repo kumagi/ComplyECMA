@@ -1,0 +1,46 @@
+/*---
+description: sm ecma_6/Class/strictExecution.js
+info: source=spidermonkey-mozjs-45.0.2 license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, sm-root-shell.js, sm-ecma_6-shell.js, sm-ecma_6-Class-shell.js, sm-shell.js]
+flags: [noStrict]
+---*/
+// Classes are always strict mode. Check computed property names and heritage
+// expressions as well.
+
+class a { constructor() { Object.preventExtensions({}).prop = 0; } }
+assertThrowsInstanceOf(() => new a(), TypeError);
+var aExpr = class { constructor() { Object.preventExtensions().prop = 0; } };
+assertThrowsInstanceOf(() => new aExpr(), TypeError);
+
+function shouldThrowCPN() {
+    class b {
+        [Object.preventExtensions({}).prop = 4]() { }
+        constructor() { }
+    }
+}
+function shouldThrowCPNExpr() {
+    var b = class {
+        [Object.preventExtensions({}).prop = 4]() { }
+        constructor() { }
+    };
+}
+assertThrowsInstanceOf(shouldThrowCPN, TypeError);
+assertThrowsInstanceOf(shouldThrowCPNExpr, TypeError);
+
+function shouldThrowHeritage() {
+    class b extends (Object.preventExtensions({}).prop = 4) {
+        constructor() { }
+    }
+}
+function shouldThrowHeritageExpr() {
+    var b = class extends (Object.preventExtensions({}).prop = 4) {
+        constructor() { }
+    };
+}
+assertThrowsInstanceOf(shouldThrowHeritage, TypeError);
+assertThrowsInstanceOf(shouldThrowHeritageExpr, TypeError);
+
+if (typeof reportCompare === "function")
+    reportCompare(0, 0, "OK");
+
+;__ce.end(undefined);

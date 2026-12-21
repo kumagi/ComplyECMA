@@ -1,0 +1,47 @@
+/*---
+description: duk dev/test-dev-eval-bound.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  A bound eval call is an indirect eval, even if called via 'eval'
+ *  and the final function being the built-in native eval function.
+ */
+
+/*===
+6
+local foo
+global foo
+global foo
+===*/
+
+var FOO = 'global foo';
+
+var origEval = eval;
+
+function test() {
+    var eval;
+    var FOO = 'local foo';
+
+    // Basic test.
+    eval = origEval.bind(null, 'print(1+2+3)');
+    eval('print(1000)');
+
+    // Direct eval sees our closure.
+    eval = origEval;
+    eval('print(FOO)');
+
+    // Indirect eval does not.
+    eval = origEval;
+    (1, eval)('print(FOO)');
+
+    // Bound eval also doesn't see our closure.
+    eval = origEval.bind(null, 'print(FOO)');
+    eval('print(1000)');
+}
+
+test();
+
+
+;__ce.end("6\nlocal foo\nglobal foo\nglobal foo\n");

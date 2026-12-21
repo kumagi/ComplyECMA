@@ -1,0 +1,31 @@
+/*---
+description: duk misc/test-misc-do-while-without-term.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  There is a bug filed at:
+ *
+ *    https://bugs.ecmascript.org/show_bug.cgi?id=8
+ *
+ *  The bug is about the expression:
+ *
+ *    do{;}while(false)false
+ *
+ *  which is prohibited in the specification but allowed in actual
+ *  implementations.  The syntax error is that a do statement is
+ *  supposed to be followed by a semicolon and since there is no
+ *  newline following the right parenthesis, an automatic semicolon
+ *  should not be allowed.
+ */
+
+/*===
+OK
+===*/
+
+eval("do{;}while(false)false");
+print("OK");
+
+
+;__ce.end("OK\n");

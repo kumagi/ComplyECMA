@@ -1,0 +1,26 @@
+/*---
+description: duk prop/test-prop-misc-array-nonextensible-1.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+2 foo,bar
+5 foo,bar,,,
+true
+5 ,bar,,,
+5 ,bar,,,
+===*/
+
+var arr = [ 'foo', 'bar' ];
+Object.preventExtensions(arr);
+print(arr.length, String(arr));
+arr.length = 5;  // allowed, .length exists already
+print(arr.length, String(arr));
+print(delete arr[0]);  // still allowed
+print(arr.length, String(arr));
+arr[0] = 'foo';  // rejected
+print(arr.length, String(arr));
+
+
+;__ce.end("2 foo,bar\n5 foo,bar,,,\ntrue\n5 ,bar,,,\n5 ,bar,,,\n");

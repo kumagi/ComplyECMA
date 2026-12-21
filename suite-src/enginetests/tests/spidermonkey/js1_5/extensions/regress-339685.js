@@ -1,0 +1,35 @@
+/*---
+description: sm js1_5/extensions/regress-339685.js
+info: source=spidermonkey-mozjs-45.0.2 license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, sm-root-shell.js, sm-shell.js]
+flags: [noStrict]
+---*/
+/* -*- indent-tabs-mode: nil; js-indent-level: 2 -*- */
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+//-----------------------------------------------------------------------------
+var BUGNUMBER = 339685;
+var summary = 'Setting __proto__ null should not affect __iterator__';
+var actual = '';
+var expect = 'No Error';
+
+printBugNumber(BUGNUMBER);
+printStatus (summary);
+ 
+var d = { a:2, b:3 };
+
+d.__proto__ = null;
+
+try {
+  for (var p in d)
+    ;
+  actual = 'No Error';
+} catch(e) {
+  actual = e + '';
+}
+
+reportCompare(expect, actual, summary);
+
+;__ce.end(undefined);

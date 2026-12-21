@@ -1,0 +1,123 @@
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Values differ: actual=2, expected=3
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Values differ: actual=13, expected=14
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
+assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=3,5, expected=3,3
+assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
+assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
+class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Invalid or unexpected token
+date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
+date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000
+date/month-carry-is-exact.js	fail	error	RangeError: Invalid time value
+date/parse-24h-submillisecond.js	fail	error	Values differ: actual=false, expected=true
+direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Invalid or unexpected token
+direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=ok, expected=SyntaxError
+direct-eval/private-name-in-class-heritage.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
+for-in/array-keys-and-two-prototypes.js	fail	error	Values differ: actual=0,1,2,3,a,b,5,c,7,d, expected=0,1,a,2,5,b,c,3,7,d
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Values differ: actual=0,1,2,x,y, expected=0,2,x,1,y
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Values differ: actual=a,x,added, expected=a,x,w,added
+for-in/proxy-as-a-prototype.js	fail	error	Values differ: actual=a,b ownKeys,getPrototypeOf,gopd:b, expected=a,b ownKeys,gopd:b,getPrototypeOf
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	Values differ: actual=2, expected=1
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=23,210, expected=
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	TypeError: Cannot add property g, object is not extensible
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Identifier 'f' has already been declared
+general/accessor-import-meta.js	fail	error	SyntaxError: Unexpected token '['
+general/async-generator-return-realm.js	fail	error	expected return to reject
+general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument must be undefined or an integer
+general/binary-global-descriptors-and-own-keys.js	fail	error	Values differ: actual=ArrayBuffer,Atomics,Uint8Array,Int8Array,Uint16Array,Int16Array,Uint32Array,Int32Array,BigUint64Array,BigInt64Array,Uint8ClampedArray,Float32Array,Float64Array,Float16Array,DataView,Map, expected=ArrayBuffer,SharedArrayBuffer,Int8Array,Uint8Array,Uint8ClampedArray,Int16Array,Uint16Array,Int32Array,Uint32Array,Float16Array,Float32Array,Float64Array,BigInt64Array,BigUint64Array,DataView,Atomics
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block block, expected=top block
+general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: Invalid regular expression: /qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq …
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	Values differ: actual=no error, expected=ReferenceError
+general/computed-super-property-evaluation-order.js	fail	error	Values differ: actual=key,get1,rhs,key,set2:10,key,get1,rhs,key,set2:11, expected=key,get1,rhs,key,set1:10,key,get1,rhs,set1:11
+general/cross-realm-join-cycle.js	fail	error	Values differ: actual=,x,x, expected=,x
+general/delete-of-a-super-property-before-super.js	fail	error	Values differ: actual=key,ReferenceError, expected=ReferenceError
+general/function-own-keys-after-a-definition.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Values differ: actual=length,name,prototype,x|length,name,prototype,x, expected=length,name,arguments,caller,prototype,x|length,name,prototype,x
+general/function-own-keys-after-an-assignment.js	fail	error	Values differ: actual=length,name,prototype,x, expected=length,name,arguments,caller,prototype,x
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Values differ: actual=length,prototype,x, expected=length,arguments,caller,prototype,x
+general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Unexpected token '['
+general/getter-of-caller.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: [1,2,3].values.chunks is not a function or its return value is not iterable
+general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
+general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	timeout	Test timed out
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	Values differ: actual=[object number], expected=[object object]
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object boolean], expected=[object object]
+general/order-of-the-constants-of-math.js	fail	error	Values differ: actual=abs,acos,acosh,asin,asinh,atan,atanh,atan2, expected=E,LN10,LN2,LOG10E,LOG2E,PI,SQRT1_2,SQRT2
+general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Values differ: actual=f true f true, expected=x,x,f,x,x true TypeError y false
+general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
+general/promise-reaction-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=second, expected=first
+general/regexp-legacy-static-property-order-and-identity.js	fail	error	Values differ: actual=input, expected=escape
+general/revoked-promise-handler-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: ShadowRealm is not defined
+general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444424000000000000000, expected=314404114120102000000000000000000000000
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	TypeError: Super constructor null of D is not a constructor
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=,,,undefined,1,2,3, expected=1,2,3,object,,,
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Values differ: actual=4, expected=3
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Values differ: actual=4, expected=3
+global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
+global-variables/delete-resolves-global-binding.js	fail	error	Values differ: actual=true, expected=false
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	Values differ: actual=has,get, expected=has
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Values differ: actual=1, expected=2
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=th-u-co-emoji, expected=th
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	Values differ: actual=00:00:00.0 – 00:00:00.0, expected=00:00:00.0
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=01 – 02, expected=01 – 02
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	Values differ: actual=startRange, expected=endRange
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/style-hour-cycle.js	fail	error	Values differ: actual=1970/1/1木曜日 午前12:00, expected=1970年1月1日木曜日 午前12:00
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
+intl-datetimeformat/week-year-range.js	fail	error	Error: #
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
+intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
+intl-locale/calendar-preferences-are-canonical.js	fail	error	Values differ: actual=gregory,islamic-umalqura,islamic,islamic-rgsa, expected=gregory,islamic-umalqura,islamic-civil
+intl-locale/region-overrides-without-region-data.js	fail	error	Values differ: actual=2, expected=1
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
+intl-locale/und-hour-cycles.js	fail	error	Values differ: actual=h12, expected=h23
+intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
+intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان
+intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=many, expected=one
+intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=two
+intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=many
+iteration-without-results/async-generator-await-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/borrowed-collection-entries.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/borrowed-helper-next.js	fail	error	TypeError: Iterator.zip is not a function
+iteration-without-results/borrowed-helper-return.js	fail	error	TypeError: Iterator.zip is not a function
+iteration-without-results/builtin-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Values differ: actual=key,value, expected=value,key
+proxy/for-in-over-a-proxy.js	fail	error	Values differ: actual=b,c,d ownKeys,getPrototypeOf,gopd:a,gopd:b,gopd:c,gopd:d,getPrototypeOf, expected=b,c,d ownKeys,gopd:a,gopd:b,gopd:c,getPrototypeOf
+proxy/global-assignment-around-getter.js	fail	error	Values differ: actual=get,set 2, expected=has,get,has,set 2
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Values differ: actual=has:inherited,get:inherited,has:missing,set:inherited,set:inherited, expected=has:inherited,has:inherited,get:inherited,has:missing,has:inherited,has:inherited,set:inherited,has:inherited,has:inherited,set:inherited
+reentry/objects.js	fail	error	Values differ: actual=1, expected=2
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/apply-with-a-typed-array.js	fail	error	Values differ: actual=3,1,2,3, expected=2,1,2
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/call-through-a-bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/spread-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=g is not a function, expected=1 is not a function
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RangeError: Maximum call stack size exceeded
+temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic, expected=islamic-tbla
+temporal-namespace/foreign-new-target.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+temporal-namespace/own-property-order.js	fail	error	Values differ: actual=PlainMonthDay,x, expected=Now,x
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	Error: Uncaught Error: Temporal error: Internal error: .
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: Temporal error: DateDuration and TimeDuration must agree if both are not zero.
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	Values differ: actual=-P1DT1H, expected=-PT1H
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	Values differ: actual=false, expected=true
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: (intermediate value).sliceToImmutable is not a function
+typed-array/immutable-element-descriptors.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+typed-array/immutable-element-store.js	fail	error	TypeError: (intermediate value).buffer.transferToImmutable is not a function
+typedarray-apply/apply-observables.js	fail	error	Values differ: actual=ABCD, expected=AB

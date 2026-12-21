@@ -1,0 +1,145 @@
+test/annexB/language/function-code/block-decl-func-skip-arguments.js	fail	error	Expected SameValue(«"object"», «"function"») to be true
+test/built-ins/Array/prototype/sort/precise-length-1-no-access.js	fail	error	index 0 must not be read or written Expected SameValue(«2», «0») to be true
+test/built-ins/ArrayIteratorPrototype/next/next-reads-index-before-length.js	fail	error	the outer call uses the index it read before getting the length Expected SameValue(«1», «0») to be true
+test/built-ins/Atomics/wait/bigint/cannot-suspend-throws.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/built-ins/Atomics/wait/cannot-suspend-throws.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/built-ins/Iterator/prototype/drop/does-not-get-value-of-dropped-results.js	fail	error	Actual [1, 2, 3] and expected [3] should have the same contents. only the value of the first non-dropped result is read
+test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-u-mode.js	fail	error	SyntaxError: invalid regular expression: /x\\z/: invalid escape \\z (test.js)
+test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-v-mode.js	fail	error	SyntaxError: invalid regular expression: /x\\z/: invalid escape \\z (test.js)
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-u-mode.js	fail	error	SyntaxError: invalid regular expression: /\\Ax/: invalid escape \\A (test.js)
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-v-mode.js	fail	error	SyntaxError: invalid regular expression: /\\Ax/: invalid escape \\A (test.js)
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-u-mode.js	fail	error	SyntaxError: invalid regular expression: /x\\Z/: invalid escape \\Z (test.js)
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-v-mode.js	fail	error	SyntaxError: invalid regular expression: /x\\Z/: invalid escape \\Z (test.js)
+test/built-ins/RegExp/buffer-boundaries/syntax/u-mode.js	fail	error	SyntaxError: invalid regular expression: /\\A/: invalid escape \\A (test.js)
+test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js	fail	error	SyntaxError: invalid regular expression: /\\A/: invalid escape \\A (test.js)
+test/built-ins/Temporal/Duration/from/argument-duration-out-of-range.js	fail	error	string with days = 2^64 - 1 is out of range Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/Duration/from/argument-string-invalid.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/Instant/from/argument-string-invalid.js	fail	error	"2025-01-01T00:00:00Z[Bad/IANA/00]" should not be a valid ISO string for an Instant Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDate/from/argument-string-invalid.js	fail	error	"2025-01-01[Bad/IANA/00]" should not be a valid ISO string for a PlainDate Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDate/prototype/toPlainDateTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainDate/prototype/toZonedDateTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainDateTime/from/argument-string-invalid.js	fail	error	invalid date-time string (2025-01-01[Bad/IANA/00]) Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDateTime/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/PlainDateTime/prototype/withPlainTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainMonthDay/from/fields-string.js	fail	error	"11-18[Bad/IANA/00]" not a valid PlainMonthDay string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainMonthDay/prototype/equals/argument-string-invalid.js	fail	error	"11-18[Bad/IANA/00]" is not a valid PlainMonthDay string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainTime/compare/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/from/argument-string-invalid.js	fail	error	"2025-01-01T00:00:00[Bad/IANA/00]" should not be a valid ISO string for a PlainTime Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainTime/from/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/equals/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/since/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/until/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainYearMonth/compare/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is invalid (first argument) Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/from/argument-string-invalid.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/PlainYearMonth/prototype/equals/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/prototype/since/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/prototype/until/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/ZonedDateTime/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/ZonedDateTime/prototype/withPlainTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/intl402/Locale/prototype/getNumberingSystems/selected-outputs.js	fail	error	'ar' has numbering system 'arab'
+test/intl402/PluralRules/prototype/select/bigint.js	fail	error	TypeError: cannot convert a BigInt to a number
+test/intl402/PluralRules/prototype/select/string-rounding-mode.js	fail	error	1.0000000000000001 as a String rounds up to 2 Expected SameValue(«"one"», «"other"») to be true
+test/intl402/PluralRules/prototype/selectRange/bigint.js	fail	error	TypeError: cannot convert a BigInt to a number
+test/intl402/Temporal/PlainDate/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDate/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainMonthDay/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainMonthDay/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainYearMonth/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainYearMonth/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/ZonedDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/ZonedDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/language/expressions/class/decorator/syntax/class-valid/decorator-member-expr-private-identifier.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-call-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/expressions/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected ';' but found identifier "$" (test.js)
+test/language/statements/class/decorator/syntax/class-valid/decorator-member-expr-private-identifier.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: expected an identifier but found punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: expected an identifier but found punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: expected an identifier but found punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: expected an identifier but found punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
+test/language/statements/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected ';' but found identifier "$" (test.js)
+test/staging/built-ins/RegExp/escape/surrogate-pair.js	fail	error	Unescaped surrogate pair Expected SameValue(«"\\\\ud800\\\\udc00"», «"𐀀"») to be true
+test/staging/decorators/private-auto-accessor.js	fail	error	SyntaxError: expected ';' but found private identifier "x" (test.js)
+test/staging/decorators/public-auto-accessor.js	fail	error	SyntaxError: expected ';' but found identifier "x0" (test.js)
+test/staging/sm/Array/species.js	fail	error	Expected SameValue(«"get:concat,get:length,get:constructor,c-get:Symbol(Symbol.species),get:Symbol(Symbol.isConcatSpreadable),get:length,get:0,define:0:1:true:true:true,get:1,define:1:2:true:true:true,get:2,define:2:3:true:true:true,get:3,define:3:4:true:true:true,get:4,define:4:5:true:true:true,set:length:5,"», «"get:concat,get:constructor,c-get:Symbol(Symbol.species),get:Symbol(Symbol.isConcatSpreadable),get:length,get:0,define:0:1:true:true:true,get:1,define:1:2:true:true:true,get:2,define:2:3:true:true:true,get:3,define:3:4:true:true:true,get:4,define:4:5:true:true:true,set:length:5,"») to be true
+test/staging/sm/ArrayBuffer/slice-species.js	fail	error	TypeError: the species is not a constructor
+test/staging/sm/BigInt/property-name.js	fail	error	SyntaxError: expected "," but found bigint "3" (test.js)
+test/staging/sm/Error/constructor-ordering.js	fail	error	Expected SameValue(«0», «1») to be true
+test/staging/sm/Function/arguments-extra-property.js	fail	error	Expected SameValue(«20», «30») to be true
+test/staging/sm/Function/bound-length-and-name.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+test/staging/sm/Function/bound-non-constructable.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+test/staging/sm/Function/constructor-binding.js	fail	error	Expected SameValue(«"function"», «"undefined"») to be true
+test/staging/sm/Function/function-bind.js	fail	error	Conforms to NativeFunction Syntax: "function bound unbound() { [native code] }"
+test/staging/sm/Function/function-caller-restrictions.js	fail	error	Expected SameValue(«function*() {
+test/staging/sm/Function/function-name-assignment.js	fail	error	Expected SameValue(«"inParen"», «""») to be true
+test/staging/sm/Function/function-name-for.js	fail	error	SyntaxError: expected ";" but found punctuator ")" (line 2, column 45)
+test/staging/sm/Function/function-toString-builtin-name.js	fail	error	Incorrect match for undefined Expected SameValue(«"bound"», «undefined») to be true
+test/staging/sm/Function/function-toString-builtin.js	fail	error	Conforms to NativeFunction Syntax: "function bound fn() { [native code] }"
+test/staging/sm/Function/invalid-parameter-list.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/Iterator/from/proxy-not-wrapped.js	fail	error	Expected SameValue(«"get: Symbol(Symbol.iterator)\\nget: next"», «"get: Symbol(Symbol.iterator)\\nget: next\\ngetPrototypeOf: undefined"») to be true
+test/staging/sm/Iterator/from/proxy-wrap-next.js	fail	error	Actual [get: Symbol(Symbol.iterator), get: next] and expected [get: Symbol(Symbol.iterator), get: next, getPrototypeOf: undefined] should have the same contents.
+test/staging/sm/Iterator/from/proxy-wrap-return.js	fail	error	Actual [get: Symbol(Symbol.iterator), get: next, get: return, get: return] and expected [get: Symbol(Symbol.iterator), get: next, getPrototypeOf: undefined, get: return, get: return] should have the same contents.
+test/staging/sm/Iterator/prototype/map/proxy-accesses.js	fail	error	Expected SameValue(«"get: map\\nget: next\\nget: value\\nget: value\\ngetOwnPropertyDescriptor: value\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\ndefineProperty: value\\nset: value,1\\nget: value\\nget: value\\ngetOwnPropertyDescriptor: value\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurabl …
+test/staging/sm/Reflect/apply.js	fail	error	Expected a TypeError but got a ReferenceError
+test/staging/sm/Reflect/defineProperty.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/RegExp/constructor-ordering-2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/RegExp/escape.js	fail	error	Expected SameValue(«"\\\\\\n"», «"\\\\n"») to be true
+test/staging/sm/RegExp/match-local-tolength-recompilation.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/RegExp/replace-local-tolength-recompilation.js	fail	error	Expected SameValue(«"b"», «"pass"») to be true
+test/staging/sm/RegExp/unicode-back-reference.js	fail	error	Expected SameValue(«foo���bar���,���», «null») to be true
+test/staging/sm/RegExp/unicode-braced.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: index out of range [-1]
+test/staging/sm/RegExp/unicode-class-braced.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: index out of range [-1]
+test/staging/sm/TypedArray/iterator.js	fail	error	Expected SameValue(«true», «false») to be true
+test/staging/sm/TypedArray/slice-bitwise-same.js	fail	error	Expected SameValue(«2143289344», «2139095041») to be true
+test/staging/sm/async-functions/async-contains-unicode-escape.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/class/boundFunctionSubclassing.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/class/innerBinding.js	fail	error	Expected a ReferenceError to be thrown but no exception was thrown at all
+test/staging/sm/class/strictExecution.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/staging/sm/class/superCallOrder.js	fail	error	TypeError: "super" is only valid in a derived constructor
+test/staging/sm/class/superPropOrdering.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/staging/sm/destructuring/iterator-primitive.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/staging/sm/expressions/destructuring-pattern-parenthesized.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/expressions/exponentiation-unparenthesised-unary.js	fail	error	AsyncFunction:await a ** 0 Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/expressions/optional-chain.js	fail	error	Expected a SyntaxError but got a TypeError
+test/staging/sm/extensions/arguments-property-access-in-function.js	fail	error	TypeError: this property may not be read or written
+test/staging/sm/extensions/function-properties.js	fail	error	TypeError: this property may not be read or written
+test/staging/sm/fields/await-identifier-script.js	fail	error	SyntaxError: "await" is reserved here (test.js)
+test/staging/sm/lexical-environment/block-scoped-functions-annex-b-arguments.js	fail	error	Expected SameValue(«"object"», «"function"») to be true
+test/staging/sm/lexical-environment/for-loop.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/lexical-environment/var-in-catch-body-annex-b-eval.js	fail	error	Expected SameValue(«"8g"», «"42g"») to be true
+test/staging/sm/misc/future-reserved-words.js	fail	error	implements: strict label Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/object/property-descriptor-order.js	fail	error	Actual [configurable, set] and expected [set, configurable] should have the same contents.
+test/staging/sm/regress/regress-602621.js	fail	error	function sub-statement must override arguments Expected SameValue(«"function"», «"object"») to be true
+test/staging/sm/statements/arrow-function-in-for-statement-head.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/statements/try-completion.js	fail	error	Expected SameValue(«"try"», «undefined») to be true
+test/staging/sm/strict/10.4.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/10.6.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/12.10.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.10.7.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.3.5.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.3.5.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.5.5.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.5.5.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.5.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.7-2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.7.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.7.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/eval-variable-environment.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/syntax/escaped-let-static-identifier.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/syntax/let-as-label.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/source-phase-imports/module-source-prototype-chain.js	fail	assert	Test262Error: The [[Prototype]] of the [[ModuleSource]] object's [[Prototype]] must be %AbstractModuleSource%.prototype Expected SameValue(«[object Object]», «[object Object]») to be true

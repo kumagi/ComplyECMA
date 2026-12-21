@@ -1,0 +1,40 @@
+/*---
+description: duk lex/test-lex-es2019-u2028-u2029-literal.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+<2028><66><6f><6f>
+<2029><66><6f><6f>
+<2028><66><6f><6f>
+<2029><66><6f><6f>
+===*/
+
+function dump(x) {
+    print(x.replace(/[\u0000-\uffff]/g, function (c) { return '<' + c.charCodeAt(0).toString(16) + '>'; }));
+}
+
+function test() {
+    var inp;
+
+    // In ES2019 U+2028 and U+2029 are allowed in string literals so that
+    // all JSON.stringify() output parses with eval().
+
+    inp = '"\u2028foo"';
+    dump(eval(inp));
+
+    inp = '"\u2029foo"';
+    dump(eval(inp));
+
+    inp = '\'\u2028foo\'';
+    dump(eval(inp));
+
+    inp = '\'\u2029foo\'';
+    dump(eval(inp));
+}
+
+test();
+
+
+;__ce.end("<2028><66><6f><6f>\n<2029><66><6f><6f>\n<2028><66><6f><6f>\n<2029><66><6f><6f>\n");

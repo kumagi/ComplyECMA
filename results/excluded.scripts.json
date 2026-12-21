@@ -1,0 +1,394 @@
+{
+"arguments/eval-non-simple-parameters.js": {
+"detail": "t.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"arguments/legacy-non-simple-parameters.js": {
+"detail": "n.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"arguments/surplus-arguments-of-calls-from-one-function-reach-the-arguments-of-each-callee.js": {
+"detail": "f.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"array-methods/flat-depth-limit.js": {
+"detail": "ekuma/limits/array-flat-depth-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"array-methods/join-overflow-order.js": {
+"detail": "ekuma/limits/array-join-overflow-order.js",
+"reason": "Ekuma's own implementation choices"
+},
+"assignment/a-variable-assigned-a-store-keeps-its-value-until-the-store-is-done.js": {
+"detail": "r.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"bigint-large-bits/negative-value-too-large.js": {
+"detail": "ekuma/limits/bigint-asuintn-negative-value-too-large.js",
+"reason": "Ekuma's own implementation choices"
+},
+"bigint/powers-beyond-the-size-limit.js": {
+"detail": "ekuma/limits/bigint-powers-beyond-the-size-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"bigint/powers-within-the-size-limit.js": {
+"detail": "ekuma/limits/bigint-powers-within-the-size-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"bigint/results-beyond-the-size-limit.js": {
+"detail": "ekuma/limits/bigint-results-beyond-the-size-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"decorator-metadata/fresh-object-per-evaluation.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/inheritance.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/nonextensible-class.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/one-object-for-all-decorators-of-a-class.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/order.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/parent-metadata-inheritance.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/parent-metadata.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/properties.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/symbol-metadata.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorator-metadata/undecorated-class.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/a-parenthesized-assignment-target-does-not-name-a-decorated-class.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/access-functions.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/access.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/add-initializer-after-a-throw.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/auto-accessors.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/class-decorators-are-strict-mode-code.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/class-numeric-name.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/class-symbol-name.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/computed-decorator-receivers.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/context-name-key-order-and-builtin-names.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/context-objects.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/decorated-methods-and-accessors.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/decorator-after-get.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/decorator-after-set.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/decorator-after-static.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/direct-eval-in-decorator-expressions.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/field-named-static-get-or-set-before-a-decorator.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/initializers-of-fields-and-auto-accessors-run-from-the-outer-decorator.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/invalid-results-and-late-initializers.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/order.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/receivers.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/replaced-class-static-private-elements.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/replaced-class.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"decorators/replaced-nonextensible-class-static-private-methods.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"general/a-generator-resumed-at-the-depth-limit-is-not-left-running.js": {
+"detail": "ekuma/limits/a-generator-resumed-at-the-depth-limit-is-not-left-running.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/a-leaf-call-at-the-depth-limit-throws-a-rangeerror.js": {
+"detail": "ekuma/limits/a-leaf-call-at-the-depth-limit-throws-a-rangeerror.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/a-numeric-next-method-throws-a-typeerror-when-called.js": {
+"detail": "ekuma/stack-traces/a-numeric-next-method-throws-a-typeerror-when-called.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/arguments-of-a-sloppy-function.js": {
+"detail": "f.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"general/async-generator-resume-at-the-depth-limit.js": {
+"detail": "ekuma/limits/async-generator-resume-at-the-depth-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/bigint-exponentiation-by-a-huge-exponent.js": {
+"detail": "ekuma/limits/bigint-exponentiation-by-a-huge-exponent.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/caller-hidden-from-a-sloppy-function.js": {
+"detail": "f.caller",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"general/caller-of-a-sloppy-function.js": {
+"detail": "f.caller",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"general/caller-skips-eval-code.js": {
+"detail": "f.caller",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"general/duplicate-proto-error.js": {
+"detail": "ekuma/error-messages/duplicate-proto-error.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/generator-default-param-recursion-throws-rangeerror.js": {
+"detail": "ekuma/limits/generator-default-param-recursion-throws-rangeerror.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/iterator-helpers-nested-too-deeply.js": {
+"detail": "ekuma/limits/iterator-helpers-nested-too-deeply.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/join-and-includes-across-runs-of-holes.js": {
+"detail": "ekuma/limits/join-and-includes-across-runs-of-holes.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/native-function-calls-nested-too-deeply.js": {
+"detail": "ekuma/limits/native-function-calls-nested-too-deeply.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/padstart-of-a-string-too-long-in-bytes-throws-a-rangeerror.js": {
+"detail": "ekuma/limits/padstart-of-a-string-too-long-in-bytes-throws-a-rangeerror.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/recursion-stops-below-the-frame-limit.js": {
+"detail": "ekuma/limits/recursion-stops-below-the-frame-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"general/sloppy-constructors-that-forward-their-arguments-keep-their-arguments-property.js": {
+"detail": "0.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"global-variables/stores-of-local-variables-throw-at-the-assignment.js": {
+"detail": "ekuma/stack-traces/stores-of-local-variables-throw-at-the-assignment.js",
+"reason": "Ekuma's own implementation choices"
+},
+"iteration-without-results/native-next-frame.js": {
+"detail": ".stack",
+"reason": "Engine-specific stack trace or error text"
+},
+"json/deep-nesting-parses-and-a-deep-reviver-walk-or-stringify-throws-a-rangeerror.js": {
+"detail": "ekuma/limits/json-deep-nesting-throws-rangeerror.js",
+"reason": "Ekuma's own implementation choices"
+},
+"native-calls/bigint-of-one-argument.js": {
+"detail": "ekuma/stack-traces/bigint-of-one-argument.js",
+"reason": "Ekuma's own implementation choices"
+},
+"native-calls/char-code-at-of-other-receivers-and-indices.js": {
+"detail": "ekuma/stack-traces/char-code-at-of-other-receivers-and-indices.js",
+"reason": "Ekuma's own implementation choices"
+},
+"native-calls/object-and-array-queries-on-other-receivers.js": {
+"detail": "ekuma/stack-traces/object-and-array-queries-on-other-receivers.js",
+"reason": "Ekuma's own implementation choices"
+},
+"native-calls/string-methods-with-other-arguments.js": {
+"detail": "ekuma/stack-traces/string-methods-with-other-arguments.js",
+"reason": "Ekuma's own implementation choices"
+},
+"native-calls/string-of-one-argument.js": {
+"detail": "ekuma/stack-traces/string-of-one-argument.js",
+"reason": "Ekuma's own implementation choices"
+},
+"non-tail-calls-overflow/async-generator-return.js": {
+"detail": "ekuma/limits/non-tail-call-overflow-async-generator-return.js",
+"reason": "Ekuma's own implementation choices"
+},
+"non-tail-calls-overflow/sloppy-code.js": {
+"detail": "ekuma/limits/non-tail-call-overflow-sloppy-code.js",
+"reason": "Ekuma's own implementation choices"
+},
+"non-tail-calls-overflow/try-block.js": {
+"detail": "ekuma/limits/non-tail-call-overflow-try-block.js",
+"reason": "Ekuma's own implementation choices"
+},
+"proxy-deep-chains/a-chain-of-callable-proxies.js": {
+"detail": "ekuma/limits/proxy-chain-of-callable-proxies.js",
+"reason": "Ekuma's own implementation choices"
+},
+"proxy-deep-chains/a-chain-of-proxies.js": {
+"detail": "ekuma/limits/proxy-chain-of-proxies.js",
+"reason": "Ekuma's own implementation choices"
+},
+"proxy-deep-chains/a-proxy-on-the-prototype-chain-of-its-target.js": {
+"detail": "ekuma/limits/proxy-on-prototype-chain-of-target.js",
+"reason": "Ekuma's own implementation choices"
+},
+"proxy/a-call-through-a-proxy-adds-no-line-to-stack-traces.js": {
+"detail": "ekuma/stack-traces/a-call-through-a-proxy-adds-no-line-to-stack-traces.js",
+"reason": "Ekuma's own implementation choices"
+},
+"proxy/a-call-through-a-proxy-keeps-the-caller.js": {
+"detail": "f.caller",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"stack-traces/async-generator-return.js": {
+"detail": "ekuma/stack-traces/async-generator-return.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/await-and-async-returns-show-the-async-function.js": {
+"detail": "ekuma/stack-traces/await-and-async-returns-show-the-async-function.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/call-apply-and-reflect-show-no-frame.js": {
+"detail": "ekuma/stack-traces/call-apply-and-reflect-show-no-frame.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/do-while-conditions-and-for-updates-throw-where-they-are.js": {
+"detail": "ekuma/stack-traces/do-while-conditions-and-for-updates-throw-where-they-are.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/error-stack-setter.js": {
+"detail": "ekuma/stack-traces/error-stack-setter.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/increment-index-reads-throw-at-the-statement-or-the-key.js": {
+"detail": "ekuma/stack-traces/increment-index-reads-throw-at-the-statement-or-the-key.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/instanceof-bound-method-selection.js": {
+"detail": "ekuma/stack-traces/instanceof-bound-method-selection.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/instanceof-shows-the-default-method.js": {
+"detail": "ekuma/stack-traces/instanceof-shows-the-default-method.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/long-names-are-cut.js": {
+"detail": "ekuma/stack-traces/long-names-are-cut.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/loop-conditions-throw-at-the-loop-on-every-iteration.js": {
+"detail": "ekuma/stack-traces/loop-conditions-throw-at-the-loop-on-every-iteration.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/names-are-those-at-creation.js": {
+"detail": "ekuma/stack-traces/names-are-those-at-creation.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/native-calls-and-constructions.js": {
+"detail": "ekuma/stack-traces/native-calls-and-constructions.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/promise-combinators-show-the-resolving-function.js": {
+"detail": "ekuma/stack-traces/promise-combinators-show-the-resolving-function.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/regexp-exec-lastindex.js": {
+"detail": "ekuma/stack-traces/regexp-exec-lastindex.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/regexp-stack-overflow-realm-and-frame.js": {
+"detail": "ekuma/stack-traces/regexp-stack-overflow-realm-and-frame.js",
+"reason": "Ekuma's own implementation choices"
+},
+"stack-traces/string-replace-shows-the-regexp-method-under-replacements.js": {
+"detail": "ekuma/stack-traces/string-replace-shows-the-regexp-method-under-replacements.js",
+"reason": "Ekuma's own implementation choices"
+},
+"string-appends/function-arguments-keep-their-values.js": {
+"detail": "w.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"tail-calls/caller-of-a-sloppy-function-called-in-tail-position.js": {
+"detail": "f.caller",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"temporal-calendars/unknown-era-clipped.js": {
+"detail": "ekuma/error-messages/temporal-unknown-era-clipped.js",
+"reason": "Ekuma's own implementation choices"
+},
+"typed-array/allocation-limit.js": {
+"detail": "ekuma/limits/typed-array-allocation-limit.js",
+"reason": "Ekuma's own implementation choices"
+},
+"typed-array/large-maxbytelength.js": {
+"detail": "ekuma/limits/typed-array-large-maxbytelength.js",
+"reason": "Ekuma's own implementation choices"
+}
+}

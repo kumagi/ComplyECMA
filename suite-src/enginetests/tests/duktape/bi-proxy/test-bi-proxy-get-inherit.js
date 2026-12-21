@@ -1,0 +1,69 @@
+/*---
+description: duk bi-proxy/test-bi-proxy-get-inherit.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+Proxy get called
+this: object [object Object]
+targ: object [object Object]
+key: string 123
+recv: object [object Object] undefined
+recv is O: false
+dummy
+Proxy get called
+this: object [object Object]
+targ: object [object Object]
+key: string foo
+recv: object [object Object] undefined
+recv is O: false
+dummy
+set O.myName
+Proxy get called
+this: object [object Object]
+targ: object [object Object]
+key: string 123
+recv: object [object Object] O
+recv is O: true
+dummy
+Proxy get called
+this: object [object Object]
+targ: object [object Object]
+key: string foo
+recv: object [object Object] O
+recv is O: true
+dummy
+===*/
+
+function test() {
+    var P = new Proxy({}, {
+        get: function (targ, key, recv) {
+            if (key === '123' || key === 'foo') {
+                print('Proxy get called');
+                print('this:', typeof this, this);
+                print('targ:', typeof targ, targ);
+                print('key:', typeof key, key);
+                print('recv:', typeof recv, recv, recv.myName);
+                print('recv is O:', recv === O);
+                return 'dummy';
+            } else {
+                return targ[key];
+            }
+        }
+    });
+
+    print(P[123]);
+    print(P.foo);
+
+    var O = Object.create(P);
+    print('set O.myName');
+    O.myName = 'O';
+    print(O[123]);
+    print(O.foo);
+}
+
+test();
+
+
+;__ce.end("Proxy get called\nthis: object [object Object]\ntarg: object [object Object]\nkey: string 123\nrecv: object [object Object] undefined\nrecv is O: false\ndummy\nProxy get called\nthis: object [object Object]\ntarg: object [object Object]\nkey: string foo\nrecv: object [object Object] undefined\nrecv is O: false\ndummy\nset O.myName\nProxy get called\nthis: object [object Object]\ntarg: object [object Object]\nkey: string 123\nrecv: object [object Object] O\nrecv is O: true\ndummy\nProxy get called\nthis: object [object Object]\ntarg: object [object Object]\nkey: string foo\nrecv: object [object Object] O\nrecv is O: true\ndummy\n");

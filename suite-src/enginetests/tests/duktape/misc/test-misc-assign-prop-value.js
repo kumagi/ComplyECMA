@@ -1,0 +1,27 @@
+/*---
+description: duk misc/test-misc-assign-prop-value.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+string bar
+string quux
+===*/
+
+var obj, val;
+
+obj = {};
+val = (obj.foo = 'bar');
+print(typeof val, val);
+
+/* The fact that the assignment fails should have no effect on the
+ * value of the assignment expression.  V8 3.7.12.22 evaluates the
+ * assignment to 'undefined' if the property write fails.
+ */
+Object.preventExtensions(obj);
+val = (obj.bar = 'quux');
+print(typeof val, val);
+
+
+;__ce.end("string bar\nstring quux\n");

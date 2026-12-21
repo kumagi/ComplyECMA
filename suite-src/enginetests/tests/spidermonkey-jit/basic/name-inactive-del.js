@@ -1,0 +1,36 @@
+/*---
+description: jit basic/name-inactive-del.js
+info: source=spidermonkey-jit-test license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, jit-prologue.js, sm-shell.js]
+flags: [noStrict]
+---*/
+function mp(g) {
+  var ans = '';
+  for (var i = 0; i < 5; ++i) {
+    ans += g();
+  }
+
+  return ans;
+}
+
+function f() {
+  var k = 5;
+
+  function g() {
+    return k;
+  }
+
+  ans = '';
+
+  k = 6;
+  ans += mp(g);
+
+  delete k;
+  ans += mp(g);
+
+  return ans;
+}
+
+assertEq(f(), '6666666666');
+
+;__ce.end(undefined);

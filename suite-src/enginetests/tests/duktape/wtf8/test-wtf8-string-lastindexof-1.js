@@ -1,0 +1,33 @@
+/*---
+description: duk wtf8/test-wtf8-string-lastindexof-1.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*===
+14
+14
+15
+19
+3
+19
+0
+===*/
+
+function test() {
+    var fox = '\u{1f98a}';  // U+D83E U+DD8A
+    var str = 'foo' + fox + 'bar' + fox + 'quux' + fox + 'baz';
+
+    print(str.lastIndexOf(fox));
+    print(str.lastIndexOf('\ud83e'));
+    print(str.lastIndexOf('\udd8a'));
+    print(str.lastIndexOf(''));
+    print(str.lastIndexOf('', 3));
+    print(str.lastIndexOf('', 999));
+    print(str.lastIndexOf('', -999));
+}
+
+test();
+
+
+;__ce.end("14\n14\n15\n19\n3\n19\n0\n");

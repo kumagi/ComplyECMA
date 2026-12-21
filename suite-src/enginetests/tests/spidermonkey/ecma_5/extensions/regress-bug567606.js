@@ -1,0 +1,27 @@
+/*---
+description: sm ecma_5/extensions/regress-bug567606.js
+info: source=spidermonkey-mozjs-45.0.2 license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, sm-root-shell.js, sm-ecma_5-shell.js, sm-shell.js]
+flags: [noStrict]
+---*/
+// Any copyright is dedicated to the Public Domain.
+// http://creativecommons.org/licenses/publicdomain/
+
+var global = this;
+
+(function() {
+    function f() {
+        this.b = function() {};
+        Object.defineProperty(this, "b", ({
+            configurable: global.__defineSetter__("", function() {})
+        }));
+    }
+    for (y of [0]) {
+        _ = new f();
+    }
+})();
+uneval(this);
+
+reportCompare(true, true);
+
+;__ce.end(undefined);

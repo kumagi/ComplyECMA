@@ -1,0 +1,58 @@
+/*---
+description: duk spec/test-spec-bound-constructor.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  Making a constructor call to a bound constructor function differs from
+ *  ordinary bound function handling slightly.  The "this" binding value
+ *  provided by the bound functions is essentially ignored when making a
+ *  constructor call.  That is, the final function gets as its 'this'
+ *  binding the fresh ECMAScript object as usual for constructors.
+ */
+
+function func1(v1, v2, v3) {
+    print('func1 this', typeof this, this);
+    print('func1 args', v1, v2, v3);
+    if (typeof this === 'object') {
+        this.value1 = v1;
+        this.value2 = v2;
+        this.value3 = v3;
+    }
+}
+
+var func2 = func1.bind('func2_this', 'foo');
+
+var func3 = func2.bind('func3_this', 'bar');
+
+/*===
+normal function call to func3
+func1 this object func2_this
+func1 args foo bar quux
+===*/
+
+// Calling func3 as a normal function causes 'func2_this' to be the effective
+// this binding.
+print('normal function call to func3');
+func3('quux');
+
+/*===
+constructor call to func3
+func1 this object [object Object]
+func1 args foo bar quux
+res.value1 foo
+res.value2 bar
+res.value3 quux
+===*/
+
+// Constructor call causes the fresh ECMAScript object (created in E5.1
+// Section 13.2.2 step 1) to the effective this binding.
+print('constructor call to func3');
+var res = new func3('quux');
+print('res.value1', res.value1);
+print('res.value2', res.value2);
+print('res.value3', res.value3);
+
+
+;__ce.end("normal function call to func3\nfunc1 this object func2_this\nfunc1 args foo bar quux\nconstructor call to func3\nfunc1 this object [object Object]\nfunc1 args foo bar quux\nres.value1 foo\nres.value2 bar\nres.value3 quux\n");

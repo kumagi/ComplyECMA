@@ -1,0 +1,547 @@
+# ComplyECMA engine registry.
+#
+# Each entry describes one ECMAScript engine to measure with test262.
+# All paths (`binary`, `workdir`) are relative to the remote root $JSE
+# (= ~/develop/jsengines, see scripts/env.sh).
+#
+# runner:
+#   harness  - run through test262-harness + eshost (host_type selects the agent)
+#   jstest   - engine's own test262 integration invoked via `go test` (ekuma)
+#
+# host_type:
+#   harness runner: eshost agent name. Built-in agents live in eshost/lib/agents/;
+#   our custom agents are the files in agents/ (installed into eshost/lib/agents/).
+#
+# variant: optional subtitle in the report (default: parenthesised part of name)
+# variant_note: optional caveat shown on the engine's page
+#
+# version: what the site shows. source/commit: what install_engine.sh builds, for
+#   engines built from a repository; the others are releases, fetched by version.
+# embeds: the engine inside a runtime, where it has a version of its own
+#
+# status: planned | installing | ready | broken | deferred
+#   deferred = known interesting but intentionally not attempted yet (see note).
+
+- id: node
+  name: Node.js (V8)
+  homepage: https://nodejs.org/
+  version: "26.15.1"
+  embeds: V8 14.6.202.34
+  about: >-
+    Node.js is the most widely deployed server-side JavaScript runtime. It runs
+    on Google's V8, the engine in Chrome, so its results here stand in for V8.
+  family: v8
+  runner: harness
+  host_type: node
+  binary: node/bin/node
+  install: node
+  status: ready
+  note: V8 via Node.js LTS. d8 itself is deferred (full V8 build is heavy).
+
+- id: bun
+  name: Bun (JavaScriptCore)
+  homepage: https://bun.com/
+  version: "1.5.0 (9749a871a)"
+  embeds: WebKit 98ba51559772
+  about: >-
+    Bun is an all-in-one JavaScript runtime with a bundler, test runner and
+    npm-compatible package manager built in. It runs on its own fork of
+    JavaScriptCore, Safari's engine.
+  family: jsc
+  runner: harness
+  host_type: bun
+  binary: bun/bun
+  install: bun
+  status: ready
+  note: Bun embeds a fork of JavaScriptCore. Custom eshost agent (agents/bun.js).
+
+- id: ekuma
+  name: Ekuma (pure Go)
+  homepage: https://github.com/hajimehoshi/ekuma
+  version: "development version"
+  source: https://github.com/hajimehoshi/ekuma
+  commit: b0275bc747ad91d189e39ec5fbf8722d517dbe99
+  commit_date: "2026-12-20"
+  about: >-
+    Ekuma is a JavaScript engine in pure Go by Hajime Hoshi. It needs no cgo, so
+    it builds and embeds anywhere Go does.
+  family: go
+  runner: jstest
+  install: ekuma
+  status: ready
+  note: >-
+    github.com/hajimehoshi/ekuma. Uses its own internal/jstest test262 runner:
+    EKUMA_TEST262=<test262> go test -run '^TestTest262$' with an emptied
+    test262-failures.txt so every failure is reported raw.
+    Requires Go >= 1.27 (go.mod).
+
+- id: goja
+  name: Goja (Go)
+  homepage: https://github.com/dop251/goja
+  version: "development version"
+  source: https://github.com/dop251/goja
+  commit: 9cb56fad7b3796ad6fd8a766c8633df24557e1c0
+  commit_date: "2026-12-18"
+  about: >-
+    Goja is an ECMAScript engine in pure Go for embedding in Go programs. It
+    implements ES5.1 in full and much of ES2015 and later.
+  family: go
+  runner: harness
+  host_type: goja
+  binary: goja/bin/goja
+  install: goja
+  status: ready
+  note: dop251/goja, the other major pure-Go engine. ES5.1 + parts of ES2015+.
+    Custom eshost agent (agents/goja.js).
+
+- id: goquickjs
+  name: go-quickjs (pure Go)
+  homepage: https://github.com/go-quickjs/go-quickjs
+  version: "development version"
+  source: https://github.com/go-quickjs/go-quickjs
+  commit: 68e0be234b68d399a0a9e87ea8e32e63a4b80656
+  commit_date: "2026-12-21"
+  about: >-
+    go-quickjs is a JavaScript engine for embedding in Go programs, written in
+    pure Go without cgo. It began as a reimplementation of QuickJS-NG but runs
+    code its own way, on a register-based interpreter with an optional JIT.
+  family: go
+  runner: harness
+  host_type: goquickjs
+  binary: go-quickjs/bin/goquickjs-run
+  install: goquickjs
+  status: ready
+  variant_note: Measured with its default interpreter; the experimental JIT is off.
+  note: >-
+    go-quickjs/go-quickjs, not one of the cgo bindings with similar names. Run
+    through tools/goquickjs-run, which gives it the $262 of its own test262
+    runner. Custom agent (agents/goquickjs.js).
+
+- id: quickjs
+  name: QuickJS-NG
+  homepage: https://quickjs-ng.github.io/quickjs/
+  version: "0.18.0"
+  source: https://github.com/quickjs-ng/quickjs
+  commit: 39a6f2e4de51be053328c2b54faf710b7f49ca79
+  commit_date: "2026-12-18"
+  about: >-
+    QuickJS-NG is a community-maintained fork of Fabrice Bellard's QuickJS. It
+    keeps the small, embeddable C engine and adds newer ECMAScript features at a
+    faster pace.
+  variant: maintained QuickJS fork
+  family: quickjs
+  runner: harness
+  host_type: qjs
+  binary: quickjs/build/qjs
+  install: quickjs
+  status: ready
+  note: Maintained QuickJS fork. eshost's built-in qjs agent (-N test262 mode).
+
+- id: spidermonkey
+  name: SpiderMonkey
+  homepage: https://spidermonkey.dev/
+  version: "45.0.2"
+  about: >-
+    SpiderMonkey is Mozilla's JavaScript and WebAssembly engine, used in Firefox
+    and Servo. It is written in C++ and Rust.
+  variant: mozjs 45.0.2, 2016
+  variant_note: This is SpiderMonkey 45.0.2 from 2016, not current Firefox. Read its scores as a snapshot of that era.
+  family: spidermonkey
+  runner: harness
+  host_type: spidermonkey
+  binary: spidermonkey/bin/js
+  install: spidermonkey
+  status: ready
+  note: Mozilla mozjs-45.0.2 js shell (ES2017-era). Built with --disable-jemalloc
+    (bundled jemalloc needs removed sys/sysctl.h). Binary copied from
+    js/src/obj/js/src/shell/js to spidermonkey/bin/js.
+
+- id: hermes
+  name: Hermes
+  homepage: https://github.com/meta/hermes
+  version: "1.0.0"
+  source: https://github.com/facebook/hermes
+  commit: 52d6dce79baaf16e97acff951c3d040ea0c48c5d
+  commit_date: "2026-12-19"
+  about: >-
+    Hermes is Meta's JavaScript engine optimized for React Native. It compiles
+    JavaScript to bytecode ahead of time for fast startup and low memory use on
+    phones.
+  variant: Meta, for React Native
+  family: hermes
+  runner: harness
+  host_type: hermes
+  binary: hermes/build/bin/hermes
+  install: hermes
+  status: ready
+  note: Meta's engine (React Native). eshost agent expects the `hermes` CLI
+    built from source with test262 flags (-Xintl -enable-eval ...).
+
+- id: boa
+  name: Boa (Rust)
+  homepage: https://boajs.dev/
+  version: "0.22.0"
+  source: https://github.com/boa-dev/boa
+  commit: a16783b107ffe5836a7900260995a01d53601271
+  commit_date: "2026-12-17"
+  about: >-
+    Boa is an ECMAScript engine written in Rust that brings Rust's memory-safety
+    guarantees to a spec-compliant engine. It can be embedded in Rust programs
+    and powers Temporal through its temporal_rs library.
+  family: rust
+  runner: harness
+  host_type: boa
+  binary: boa/target/release/boa
+  install: boa
+  status: ready
+  note: boa-dev/boa. eshost agent passes --test262-object.
+
+- id: kiesel
+  name: Kiesel (Zig)
+  homepage: https://kiesel.dev/
+  version: "0.5.0"
+  source: https://codeberg.org/kiesel-js/kiesel
+  commit: fe04b0e2f0517a64c2a63e33a547bd00971a38fd
+  commit_date: "2026-12-18"
+  about: >-
+    Kiesel is a JavaScript engine written from scratch in Zig by Linus Groh. It
+    follows the structure of the ECMAScript specification closely.
+  family: zig
+  runner: harness
+  host_type: kiesel
+  binary: kiesel/zig-out/bin/kiesel
+  install: kiesel
+  status: ready
+  note: linusg/kiesel. Needs a Zig toolchain (installed to $JSE/zig).
+
+- id: engine262
+  name: engine262 (JS on Node)
+  family: js-on-js
+  runner: harness
+  host_type: engine262
+  binary: tools/node_modules/.bin/engine262
+  install: engine262
+  status: deferred
+  note: >-
+    ECMAScript engine implemented in JavaScript, run on Node. Fun meta-entry
+    but ~100x slower than native engines; full test262 would take days.
+    Excluded from comparison per user direction; partial results kept in
+    results/raw/engine262.* if present.
+
+- id: nashorn
+  name: Nashorn (Java, legacy)
+  homepage: https://github.com/openjdk/nashorn
+  version: "15.7"
+  about: >-
+    Nashorn is the JavaScript engine that shipped with the JDK from Java 8 until
+    Java 15. It continues as a standalone OpenJDK project and targets ECMAScript
+    5.1 with some ES2015 features.
+  family: java
+  runner: harness
+  host_type: nashorn
+  binary: nashorn/jjs
+  install: nashorn
+  status: ready
+  note: Standalone org.openjdk.nashorn:nashorn-core jar + jjs wrapper script.
+    Runs on Temurin 21.
+
+- id: rhino
+  name: Rhino (Java)
+  homepage: https://rhino.github.io/
+  version: "1.7.15.1"
+  about: >-
+    Rhino is an open-source JavaScript engine written entirely in Java,
+    originally developed at Mozilla. It runs scripts inside Java applications
+    and can compile them to Java bytecode.
+  family: java
+  runner: harness
+  host_type: rhino
+  binary: rhino/run.sh
+  install: rhino
+  status: ready
+  note: Mozilla's Java JS engine. Wrapper script execs
+    java -cp rhino.jar org.mozilla.javascript.tools.shell.Main.
+    Custom eshost agent (agents/rhino.js).
+
+- id: graaljs
+  name: GraalJS (Java)
+  homepage: https://www.graalvm.org/javascript/
+  version: "25.6.5.1"
+  about: >-
+    GraalJS is a JavaScript engine written in Java on top of GraalVM. It aims
+    for full compatibility with the latest ECMAScript specification and works
+    closely with Java code; it is also an upgrade path from Nashorn and Rhino.
+  family: java
+  runner: harness
+  host_type: graaljs
+  binary: graaljs/bin/js
+  install: graaljs
+  status: ready
+  variant_note: >-
+    Measured with the staged features that its own test262 runner turns on, such
+    as Temporal and ShadowRealm; they are off by default.
+  note: >-
+    Native standalone of the Community edition. Options in agents/graaljs.js are
+    those of upstream's Test262Runnable.java; test262-mode gives a native $262.
+
+- id: nova
+  name: Nova (Rust)
+  homepage: https://trynova.dev/
+  version: "1.0.0"
+  source: https://github.com/trynova/nova
+  commit: 726b174175abf2382c3d119fa768057553e69fab
+  commit_date: "2026-12-13"
+  about: >-
+    Nova is a JavaScript and WebAssembly engine written in Rust. Its heap
+    follows data-oriented design principles, storing values of each kind
+    together for cache efficiency.
+  family: rust
+  runner: harness
+  host_type: nova
+  binary: nova/target/release/nova_cli
+  host_args: eval -n
+  install: nova
+  status: ready
+  note: >-
+    trynova/nova. `nova_cli eval` defaults to strict mode, so host_args passes
+    -n (sloppy); "use strict" directives in tests still apply. Custom agent
+    (agents/nova.js) inserts -m for module tests.
+
+- id: lumen
+  name: Lumen (Rust)
+  homepage: https://lumenjs.org/
+  version: "0.1.8"
+  source: https://github.com/lucid-softworks/lumen
+  commit: e77da3afbfa25b17a82f64f9845715607fb3dfe5
+  commit_date: "2026-12-21"
+  about: >-
+    Lumen is a JavaScript engine and runtime written from scratch in Rust using
+    only the standard library, with an interpreter, a bytecode VM and a native
+    JIT. The standalone engine is measured here, not the Node-style runtime.
+  family: rust
+  runner: harness
+  host_type: lumen
+  binary: lumen/target/release/lumen
+  install: lumen
+  status: ready
+  note: >-
+    lucid-softworks/lumen. The standalone engine binary (crates/lumen, Rust std
+    only, default intl + temporal features), not the lumen-cli runtime. Native
+    $262 and print; default JIT tier. Custom agent (agents/lumen.js).
+
+- id: beastjs
+  name: beastjs (pure Go, QuickJS-derived)
+  homepage: https://github.com/liustack/beastjs
+  version: "0.36.0"
+  about: >-
+    beastjs is a pure Go JavaScript engine translated from QuickJS, aimed at
+    rendering React on the server. It runs without cgo.
+  family: quickjs
+  runner: harness
+  host_type: beastjs
+  binary: beastjs/beastjs
+  install: beastjs
+  status: ready
+  note: >-
+    github.com/liustack/beastjs v0.36.0. QuickJS-2026-06-04 translated to Go;
+    claims faster than C QuickJS. Prebuilt static binary (CGO_ENABLED=0).
+    No modules/timers/REPL by design -> module tests fail honestly.
+    Has print/console/Intl/Temporal. Custom agent (agents/beastjs.js).
+    License: MIT + MPL-2.0 (QuickJS lineage).
+
+- id: quickjsorig
+  name: QuickJS (Bellard, original)
+  homepage: https://bellard.org/quickjs/
+  version: "2026-06-04"
+  about: >-
+    QuickJS is Fabrice Bellard's small, embeddable JavaScript engine: a few C
+    files with no external dependencies. This is the original release, not the
+    QuickJS-NG fork.
+  family: quickjs
+  runner: harness
+  host_type: qjsorig
+  binary: quickjs-orig/qjs
+  install: quickjsorig
+  status: ready
+  note: >-
+    bellard.org quickjs-2026-06-04 reference implementation, distinct from
+    the quickjs-ng fork above. `make` build. Custom agent (agents/qjsorig.js).
+
+- id: llrt
+  name: LLRT (AWS, QuickJS fork)
+  homepage: https://github.com/awslabs/llrt
+  version: "0.9.0-beta"
+  about: >-
+    LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript
+    runtime from AWS for fast serverless functions. It is written in Rust and
+    runs JavaScript on QuickJS.
+  family: quickjs
+  runner: harness
+  host_type: llrt
+  binary: llrt/llrt
+  install: llrt
+  status: ready
+  note: >-
+    awslabs/llrt v0.9.0-beta prebuilt binary. QuickJS-derived, Node-ish APIs.
+    .js files run in script mode (sloppy default) - good for test262.
+    Custom agent (agents/llrt.js).
+
+- id: duktape
+  name: Duktape (C)
+  homepage: https://duktape.org/
+  version: "2.99.99"
+  source: https://github.com/svaarala/duktape
+  commit: 3afa016bbe6eb13418fba6eaca003c660bc4c241
+  commit_date: "2026-09-05"
+  about: >-
+    Duktape is an embeddable JavaScript engine focused on portability and a
+    compact footprint: it runs with 160 kB of flash and 64 kB of RAM. It
+    implements ES5.1 with parts of ES2015 and ES2016.
+  family: c
+  runner: harness
+  host_type: duk
+  binary: duktape/duk
+  install: duktape
+  status: ready
+  note: svaarala/duktape `make`. ES5.1 + partial ES6. Custom agent (agents/duk.js).
+
+- id: jerryscript
+  name: JerryScript (C)
+  homepage: https://jerryscript.net/
+  version: "3.0.0"
+  source: https://github.com/jerryscript-project/jerryscript
+  commit: b7069350c2e52e7dc721dfb75f067147bd79b39b
+  commit_date: "2025-10-08"
+  about: >-
+    JerryScript is an ultra-lightweight JavaScript engine for the Internet of
+    Things, started by Samsung. It can run on microcontrollers with very little
+    RAM.
+  family: c
+  runner: harness
+  host_type: jerry
+  binary: jerryscript/build/bin/jerry
+  install: jerryscript
+  status: ready
+  note: Samsung's engine for embedded. Built with the project's own test262 options (20 MB heap instead of 512 KB). Custom agent.
+
+- id: mujs
+  name: MuJS (C)
+  homepage: https://mujs.com/
+  version: "1.3.12"
+  source: https://codeberg.org/ccxvii/mujs
+  commit: a968144dcf3516635e3cb02d1849ccb4401d3668
+  commit_date: "2026-11-23"
+  about: >-
+    MuJS is a lightweight JavaScript interpreter in portable C from Artifex, the
+    makers of MuPDF. It is designed for embedding, with a focus on small size,
+    correctness and simplicity, and a C API modelled on Lua's.
+  family: c
+  runner: harness
+  host_type: mujs
+  binary: mujs/build/release/mujs
+  install: mujs
+  status: ready
+  note: ccxvii/mujs, tiny ES5 engine. Custom agent (agents/mujs.js).
+
+- id: mjs
+  name: mJS (Cesanta, C)
+  source: https://github.com/cesanta/mjs
+  commit: 57bea562f0f4a042fd32827f20b9620abd1f426b
+  family: c
+  runner: harness
+  host_type: mjs
+  binary: mjs/build/mjs
+  install: mjs
+  status: deferred
+  note: >-
+    cesanta/mjs is a config-language subset, not a real ES engine: no `var`,
+    no eval/Function. test262 files cannot even parse -> deferred.
+    Custom agent kept at agents/mjs.js for completeness.
+
+- id: v7
+  name: V7 (Cesanta, C)
+  homepage: https://github.com/cesanta/v7
+  version: "1.0"
+  source: https://github.com/cesanta/v7
+  commit: 2ca7db690493abe2e92639f3573da0f97ca4be1c
+  commit_date: "2020-11-30"
+  about: >-
+    V7 is Cesanta's embedded JavaScript engine for C/C++, targeting ES5 on small
+    devices. It is deprecated; Cesanta now develops mJS instead.
+  family: c
+  runner: harness
+  host_type: v7
+  binary: v7/v7
+  install: v7
+  status: ready
+  note: cesanta/v7, ES5 engine. Custom agent (agents/v7.js).
+
+# ---------------------------------------------------------------------------
+# Deferred / not attempted yet. Kept here so the registry shows the full
+# interesting landscape; flip status when we get to them.
+# ---------------------------------------------------------------------------
+- id: d8
+  name: V8 via d8
+  family: v8
+  runner: harness
+  host_type: v8
+  binary: d8/d8
+  install: d8
+  status: deferred
+  note: Canonical V8 shell. Requires a full V8 checkout + ninja build
+    (depot_tools, ~100+ GB). Node.js row covers V8 semantics meanwhile.
+
+- id: javascriptcore
+  name: JavaScriptCore (jsc)
+  family: jsc
+  runner: harness
+  host_type: javascriptcore
+  binary: jsc/jsc
+  install: jsc
+  status: deferred
+  note: Needs a WebKit build (very heavy). Bun's embedded JSC fork is the
+    practical proxy for JSC coverage.
+
+- id: libjs
+  name: LibJS (SerenityOS)
+  family: c++
+  runner: harness
+  host_type: libjs
+  binary: libjs/Build/lagom/LibJS
+  install: libjs
+  status: deferred
+  note: SerenityOS engine; Lagom build is heavy and fiddly.
+
+- id: xs
+  name: Moddable XS
+  family: c
+  runner: harness
+  host_type: xs
+  binary: xs/xs
+  install: xs
+  status: deferred
+  note: Moddable SDK build; medium effort.
+
+- id: deno
+  name: Deno (V8)
+  family: v8
+  runner: harness
+  status: deferred
+  note: >-
+    Deno treats every .js as an ES module (always strict), so classic-script
+    test262 cases cannot run faithfully. Not a good fit; skipped.
+
+- id: chakra
+  name: ChakraCore
+  family: chakra
+  runner: harness
+  status: deferred
+  note: Microsoft engine, archived 2021. Historical interest only; build is
+    heavy and toolchain is dated.
+
+- id: tamarin
+  name: Tamarin (AVM+)
+  family: historical
+  runner: harness
+  status: deferred
+  note: Adobe's ECMAScript-4-draft engine. Dead; painful build. Historical only.

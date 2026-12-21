@@ -1,0 +1,37 @@
+/*---
+description: duk dev/test-dev-bind-call-apply.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+/*
+ *  Use bind() indirectly with call() or apply().
+ */
+
+/*===
+apply
+foo this: boundthis args: argx argy argz undefined
+call
+foo this: boundthis args: argx argy argz undefined
+===*/
+
+function foo(x,y,z,w) {
+    print('foo', 'this:', this, 'args:', x, y, z, w);
+}
+
+function test() {
+    var f1, f2;
+
+    print('apply');
+    f1 = foo.bind.apply(foo, [ 'boundthis', 'argx', 'argy', 'argz' ]);
+    f1();
+
+    print('call');
+    f2 = foo.bind.call(foo, 'boundthis', 'argx', 'argy', 'argz');
+    f2();
+}
+
+test();
+
+
+;__ce.end("apply\nfoo this: boundthis args: argx argy argz undefined\ncall\nfoo this: boundthis args: argx argy argz undefined\n");

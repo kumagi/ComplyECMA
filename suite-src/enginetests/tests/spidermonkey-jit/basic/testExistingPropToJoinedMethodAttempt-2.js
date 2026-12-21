@@ -1,0 +1,16 @@
+/*---
+description: jit basic/testExistingPropToJoinedMethodAttempt-2.js
+info: source=spidermonkey-jit-test license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, jit-prologue.js, sm-shell.js]
+flags: [noStrict]
+---*/
+function f() {
+    var a = [], i, N = 10;
+    for (i = 0; i < N; i++)
+        a[i] = {m: i, m: function() { return 0; }};
+    assertEq(a[N - 2].m === a[N - 1].m, false);
+}
+f();
+f();
+
+;__ce.end(undefined);

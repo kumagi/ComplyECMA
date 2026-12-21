@@ -1,0 +1,34 @@
+/*---
+description: sm js1_5/Regress/regress-295052.js
+info: source=spidermonkey-mozjs-45.0.2 license=MPL-2.0 rev=mozjs-45.0.2
+includes: [host.js, sm-prelude.js, sm-root-shell.js, sm-shell.js]
+flags: [noStrict]
+---*/
+/* -*- indent-tabs-mode: nil; js-indent-level: 2 -*- */
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+//-----------------------------------------------------------------------------
+var BUGNUMBER = 295052;
+var summary = 'Do not crash when apply method is called on String.prototype.match';
+var actual = 'No Crash';
+var expect = 'No Crash';
+
+printBugNumber(BUGNUMBER);
+printStatus (summary);
+
+try
+{
+  "".match.apply();
+  throw new Error("should have thrown for undefined this");
+}
+catch (e)
+{
+  assertEq(e instanceof TypeError, true,
+           "No TypeError for String.prototype.match");
+}
+ 
+reportCompare(expect, actual, summary);
+
+;__ce.end(undefined);

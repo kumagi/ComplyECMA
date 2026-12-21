@@ -1,0 +1,1252 @@
+test/annexB/built-ins/Date/prototype/setYear/date-value-read-before-tonumber-time-part-correct-when-set-to-invalid.js	fail	error	hours value still intact Expected SameValue(«0», «1») to be true
+test/annexB/built-ins/Date/prototype/setYear/date-value-read-before-tonumber-time-part-correct-when-set-to-valid.js	fail	error	hours value still intact Expected SameValue(«4», «1») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/index/prop-desc.js	fail	error	$1 setter Expected SameValue(«function set $1() { [native code] }», «undefined») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/index/this-cross-realm-constructor.js	fail	error	RegExp.$1 getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/index/this-not-regexp-constructor.js	fail	error	RegExp.$1 getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/index/this-subclass-constructor.js	fail	error	RegExp.$1 getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/input/this-cross-realm-constructor.js	fail	error	RegExp.input getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/input/this-not-regexp-constructor.js	fail	error	RegExp.input getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/input/this-subclass-constructor.js	fail	error	RegExp.input getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastMatch/prop-desc.js	fail	error	`set` property Expected SameValue(«function set lastMatch() { [native code] }», «undefined») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/lastMatch/this-cross-realm-constructor.js	fail	error	RegExp.lastMatch getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastMatch/this-not-regexp-constructor.js	fail	error	RegExp.lastMatch getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastMatch/this-subclass-constructor.js	fail	error	RegExp.lastMatch getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastParen/prop-desc.js	fail	error	`set` property Expected SameValue(«function set lastParen() { [native code] }», «undefined») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/lastParen/this-cross-realm-constructor.js	fail	error	RegExp.lastParen getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastParen/this-not-regexp-constructor.js	fail	error	RegExp.lastParen getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/lastParen/this-subclass-constructor.js	fail	error	RegExp.lastParen getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/leftContext/prop-desc.js	fail	error	`set` property Expected SameValue(«function set leftContext() { [native code] }», «undefined») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/leftContext/this-cross-realm-constructor.js	fail	error	RegExp.leftContext getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/leftContext/this-not-regexp-constructor.js	fail	error	RegExp.leftContext getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/leftContext/this-subclass-constructor.js	fail	error	RegExp.leftContext getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/rightContext/prop-desc.js	fail	error	`set` property Expected SameValue(«function set rightContext() { [native code] }», «undefined») to be true
+test/annexB/built-ins/RegExp/legacy-accessors/rightContext/this-cross-realm-constructor.js	fail	error	RegExp.rightContext getter throws for cross-realm receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/rightContext/this-not-regexp-constructor.js	fail	error	RegExp.rightContext getter throws for property descriptor receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/legacy-accessors/rightContext/this-subclass-constructor.js	fail	error	RegExp.rightContext getter throws for subclass receiver Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/prototype/compile/this-cross-realm-instance.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/built-ins/RegExp/prototype/compile/this-subclass-instance.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/annexB/language/function-code/block-decl-nested-blocks-with-fun-decl.js	fail	error	Expected SameValue(«2», «1») to be true
+test/built-ins/AbstractModuleSource/length.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/name.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/proto.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/prototype.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/prototype/Symbol.toStringTag.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/prototype/constructor.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/prototype/proto.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/AbstractModuleSource/throw-from-constructor.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Array/fromAsync/mapfn-throws-close-rejection-not-masked.js	fail	timeout	Test timed out
+test/built-ins/Array/prototype/concat/arg-length-near-integer-limit.js	fail	assert	[].concat(spreadableHasPoisonedIndex) throws a Test262Error exception Expected a Test262Error to be thrown but no exception was thrown at all
+test/built-ins/ArrayBuffer/prototype/immutable/prop-desc.js	fail	error	ArrayBuffer.prototype.immutable getter should be a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/immutable/return-immutable.js	fail	error	Expected SameValue(«undefined», «false») to be true
+test/built-ins/ArrayBuffer/prototype/immutable/this-has-no-arraybufferdata-internal.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/ArrayBuffer/prototype/immutable/this-is-not-object.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/ArrayBuffer/prototype/immutable/this-is-sharedarraybuffer.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/ArrayBuffer/prototype/resize/this-is-immutable-arraybuffer-object.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/argument-coercion.js	fail	error	TypeError: ab.sliceToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/modify-source-after-return.js	fail	error	TypeError: source.sliceToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/prop-desc.js	fail	error	sliceToImmutable should be a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-becomes-detached.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-grows.js	fail	error	TypeError: source.sliceToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-has-no-arraybufferdata-internal.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-is-not-object.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-is-sharedarraybuffer.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/sliceToImmutable/this-shrinks.js	fail	error	TypeError: source.sliceToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transfer/this-is-immutable-arraybuffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transferToFixedLength/this-is-immutable-arraybuffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/new-length-coercion.js	fail	error	TypeError: ab.transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/prop-desc.js	fail	error	transferToImmutable should be a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/this-has-no-arraybufferdata-internal.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/this-is-not-detachable.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/this-is-not-object.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/this-is-sharedarraybuffer.js	fail	error	Method must exist. Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/to-larger.js	fail	error	TypeError: source.transferToImmutable is not a function
+test/built-ins/ArrayBuffer/prototype/transferToImmutable/to-same-or-smaller.js	fail	error	TypeError: source.transferToImmutable is not a function
+test/built-ins/AsyncIteratorPrototype/Symbol.asyncDispose/invokes-return.js	fail	assert	Test262Error: Expected SameValue(«1», «0») to be true
+test/built-ins/Atomics/add/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/add/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/and/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/and/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/compareExchange/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/compareExchange/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/exchange/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/exchange/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/isLockFree/corner-cases.js	fail	error	Atomics.isLockFree(2.1) returns Atomics.isLockFree(2) Expected SameValue(«false», «true») to be true
+test/built-ins/Atomics/load/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/notify/immutable-buffer-returns-0.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/notify/retrieve-length-before-index-coercion-non-shared-detached.js	fail	error	RangeError: Invalid atomic access index
+test/built-ins/Atomics/notify/retrieve-length-before-index-coercion-non-shared-resize-to-zero.js	fail	error	RangeError: Invalid atomic access index
+test/built-ins/Atomics/notify/retrieve-length-before-index-coercion-non-shared.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Atomics/notify/retrieve-length-before-index-coercion.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Atomics/or/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/or/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/store/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/store/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/sub/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/sub/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/Atomics/wait/bigint/cannot-suspend-throws.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/built-ins/Atomics/wait/cannot-suspend-throws.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/built-ins/Atomics/wait/retrieve-length-before-index-coercion.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Atomics/waitAsync/bigint/nan-for-timeout-agent.js	fail	assert	Test262Error: Atomics.notify(new BigInt64Array(new SharedArrayBuffer(BigInt64Array.BYTES_PER_ELEMENT * 4)), 0) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-no-operation.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-add.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-and.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-compareExchange.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-exchange.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-or.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-store.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-sub.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/no-spurious-wakeup-on-xor.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/true-for-timeout-agent.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/bigint/undefined-for-timeout-agent.js	fail	assert	Test262Error: Atomics.notify(new BigInt64Array(new SharedArrayBuffer(BigInt64Array.BYTES_PER_ELEMENT * 4)), 0, 2) must return the value of NOTIFYCOUNT Expected SameValue(«0», «2») to be true
+test/built-ins/Atomics/waitAsync/bigint/undefined-index-defaults-to-zero-agent.js	fail	assert	Test262Error: Atomics.notify(new BigInt64Array(new SharedArrayBuffer(BigInt64Array.BYTES_PER_ELEMENT * 4)), 0, 2) must return the value of NOTIFYCOUNT Expected SameValue(«0», «2») to be true
+test/built-ins/Atomics/waitAsync/bigint/waiterlist-block-indexedposition-wake.js	fail	assert	Test262Error: Atomics.notify(new BigInt64Array(new SharedArrayBuffer(BigInt64Array.BYTES_PER_ELEMENT * 5)), 2) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/waitAsync/bigint/was-woken-before-timeout.js	fail	assert	Test262Error: Atomics.notify(new BigInt64Array(new SharedArrayBuffer(BigInt64Array.BYTES_PER_ELEMENT * 4)), 0) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/waitAsync/nan-for-timeout-agent.js	fail	assert	Test262Error: Atomics.notify(new Int32Array(new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 4)), 0) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-no-operation.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-add.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-and.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-compareExchange.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-exchange.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-or.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-store.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-sub.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/no-spurious-wakeup-on-xor.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/retrieve-length-before-index-coercion.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Atomics/waitAsync/true-for-timeout-agent.js	fail	timeout	Test timed out
+test/built-ins/Atomics/waitAsync/undefined-for-timeout-agent.js	fail	assert	Test262Error: Atomics.notify(new Int32Array(new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 4)), 0, 2) must return the value of NOTIFYCOUNT Expected SameValue(«0», «2») to be true
+test/built-ins/Atomics/waitAsync/undefined-index-defaults-to-zero-agent.js	fail	assert	Test262Error: Atomics.notify(new Int32Array(new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 4)), 0, 2) must return the value of NOTIFYCOUNT Expected SameValue(«0», «2») to be true
+test/built-ins/Atomics/waitAsync/waiterlist-block-indexedposition-wake.js	fail	assert	Test262Error: Atomics.notify(new Int32Array(new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 5)), 2) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/waitAsync/was-woken-before-timeout.js	fail	assert	Test262Error: Atomics.notify(new Int32Array(new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 4)), 0) must return 1 Expected SameValue(«0», «1») to be true
+test/built-ins/Atomics/xor/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Atomics/xor/revalidate-range.js	fail	error	shrink auto-length TypedArray buffer to just under 2 elements Expected a RangeError but got a TypeError (Testing with Int32Array and makePassthrough.)
+test/built-ins/DataView/prototype/byteLength/detached-buffer.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteLength on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/byteLength/resizable-array-buffer-auto.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteLength on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/byteLength/resizable-array-buffer-fixed.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteLength on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/byteOffset/detached-buffer.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteOffset on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/byteOffset/resizable-array-buffer-auto.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteOffset on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/byteOffset/resizable-array-buffer-fixed.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteOffset on a detached or out-of-bounds ArrayBuffer
+test/built-ins/DataView/prototype/setBigInt64/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setBigUint64/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setFloat16/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setFloat32/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setFloat64/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setInt16/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setInt32/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setInt8/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setUint16/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setUint32/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/DataView/prototype/setUint8/immutable-buffer.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+test/built-ins/Date/prototype/setFullYear/date-value-read-before-tonumber-time-part-correct-when-set-to-invalid.js	fail	error	hours value still intact Expected SameValue(«0», «1») to be true
+test/built-ins/Date/prototype/setFullYear/date-value-read-before-tonumber-time-part-correct-when-set-to-valid.js	fail	error	hours value still intact Expected SameValue(«4», «1») to be true
+test/built-ins/Date/prototype/setUTCFullYear/date-value-read-before-tonumber-time-part-correct-when-set-to-invalid.js	fail	error	hours value still intact Expected SameValue(«0», «1») to be true
+test/built-ins/Date/prototype/setUTCFullYear/date-value-read-before-tonumber-time-part-correct-when-set-to-valid.js	fail	error	hours value still intact Expected SameValue(«12», «1») to be true
+test/built-ins/Error/prototype/stack/getter-cross-realm.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-data-property-shadows.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-error-as-prototype.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-error-instance.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-error-prototype.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-foreign-new-target.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-no-error-data.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-not-a-constructor.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-receiver-is-proxy.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-subclass.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/getter-this-not-object.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/instance-no-own-stack.js	fail	error	Error: hasOwnProperty("stack") is false Expected SameValue(«true», «false») to be true
+test/built-ins/Error/prototype/stack/instance-not-enumerable.js	fail	error	Error: getOwnPropertyNames does not include "stack" Expected SameValue(«0», «-1») to be true
+test/built-ins/Error/prototype/stack/prop-desc.js	fail	error	Error.prototype.stack getter should be a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Error/prototype/stack/setter-creates-own-property.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-cross-realm.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-delete-round-trip.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Error/prototype/stack/setter-empty-string.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-existing-own-property.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-no-argument.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-non-error-receiver.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-non-extensible-receiver.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-non-string-value.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-non-writable-stack.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-not-a-constructor.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-own-accessor.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-proxy-trap-rejects.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-proxy-trap-throws.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-proxy-wrapping-prototype.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-receiver-is-null-proto.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-receiver-is-other-prototype.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-receiver-is-prototype.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-receiver-is-proxy.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-this-not-object.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/built-ins/Error/prototype/stack/setter-via-assignment.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/built-ins/Function/internals/Construct/derived-this-uninitialized-realm.js	fail	error	Expected a ReferenceError but got a different error constructor with the same name
+test/built-ins/Function/prototype/arguments/prop-desc.js	fail	error	Function.prototype.arguments property getter/setter are the same function Expected SameValue(«function get arguments() { [native code] }», «function set arguments() { [native code] }») to be true
+test/built-ins/Function/prototype/caller-arguments/accessor-properties.js	fail	error	Function.prototype.arguments and Function.prototype.caller accessor functions should match (%ThrowTypeError%) Expected SameValue(«function get caller() { [native code] }», «function get arguments() { [native code] }») to be true
+test/built-ins/Function/prototype/caller/prop-desc.js	fail	error	Caller property getter/setter are the same function Expected SameValue(«function get caller() { [native code] }», «function set caller() { [native code] }») to be true
+test/built-ins/Function/prototype/toString/built-in-function-object.js	fail	error	Conforms to NativeFunction Syntax: "function ErrorPrepareStackTrace(error, trace) {\\n  return internalPrepareStackTrace(error, trace);\\n}" (%Error%.prepareStackTrace)
+test/built-ins/Iterator/concat/underlying-iterator-not-closed-when-step-throws.js	fail	error	return is not called on the underlying iterator Expected SameValue(«1», «0») to be true
+test/built-ins/Iterator/prototype/chunks/argument-effect-order.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/chunks/argument-validation-failure-close-throws.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/chunks/argument-validation-failure-closes-underlying.js	fail	error	iterator closed when chunkSize is undefined Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/chunks/callable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/chunks/chunkSize-out-of-range.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/chunks/chunks-evenly-divisible.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/chunks-last-chunk-partial.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/chunks-size-1.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/chunks-size-larger-than-iterator.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/completed-after-abrupt-completion.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/exhaustion-does-not-call-return.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/get-next-method-only-once.js	fail	error	TypeError: iterator.chunks is not a function or its return value is not iterable
+test/built-ins/Iterator/prototype/chunks/get-next-method-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/chunks/get-return-method-throws.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/is-function.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Iterator/prototype/chunks/iterator-already-exhausted.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/iterator-return-method-throws.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/chunks/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/chunks/next-method-returns-non-object.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/next-method-returns-throwing-done.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/next-method-returns-throwing-value-done.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/next-method-returns-throwing-value.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/next-method-throws.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/prop-desc.js	fail	error	chunks should be an own property
+test/built-ins/Iterator/prototype/chunks/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/chunks/result-is-iterator.js	fail	error	TypeError: (intermediate value)(...).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/return-is-forwarded-to-underlying-iterator.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/return-is-not-forwarded-after-exhaustion.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/this-non-callable-next.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/chunks/this-plain-iterator.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/chunks/throws-typeerror-when-generator-is-running.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/chunks/underlying-iterator-advanced-in-parallel.js	fail	error	TypeError: iterator.chunks is not a function
+test/built-ins/Iterator/prototype/chunks/underlying-iterator-closed-in-parallel.js	fail	error	TypeError: iterator.chunks is not a function
+test/built-ins/Iterator/prototype/chunks/underlying-iterator-not-closed-when-step-throws.js	fail	error	TypeError: (intermediate value).chunks is not a function
+test/built-ins/Iterator/prototype/chunks/yields-distinct-arrays.js	fail	error	TypeError: g(...).chunks is not a function
+test/built-ins/Iterator/prototype/drop/argument-effect-order.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Iterator/prototype/drop/argument-validation-failure-closes-underlying.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Iterator/prototype/drop/limit-rangeerror.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Iterator/prototype/includes/argument-effect-order.js	fail	error	Actual [] and expected [return] should have the same contents.
+test/built-ins/Iterator/prototype/includes/argument-validation-failure-closes-underlying.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/includes/basic-match-and-miss.js	fail	error	TypeError: arr.values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/callable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/includes/closes-on-match.js	fail	error	TypeError: iter.includes is not a function
+test/built-ins/Iterator/prototype/includes/exhaustion-does-not-call-return.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/get-next-method-only-once.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/get-next-method-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/includes/get-return-method-throws.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/infinite-iterator.js	fail	error	TypeError: gen(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/is-function.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Iterator/prototype/includes/iterator-already-exhausted.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/iterator-has-no-return.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/iterator-return-method-throws.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/includes/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/includes/next-method-returns-throwing-done.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/includes/next-method-returns-throwing-value-done.js	fail	error	TypeError: iterator.includes is not a function
+test/built-ins/Iterator/prototype/includes/next-method-returns-throwing-value.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/includes/next-method-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/includes/object-identity.js	fail	error	TypeError: arr.values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/prop-desc.js	fail	error	includes should be an own property
+test/built-ins/Iterator/prototype/includes/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/includes/result-is-boolean.js	fail	error	TypeError: iter.includes is not a function
+test/built-ins/Iterator/prototype/includes/samevaluezero-nan.js	fail	error	TypeError: arr.values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/samevaluezero-zeroes.js	fail	error	TypeError: positive.values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/skipped-elements-default.js	fail	error	TypeError: [4,5,6,7].values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/skipped-elements-max-safe-integer.js	fail	error	TypeError: iter.includes is not a function
+test/built-ins/Iterator/prototype/includes/skipped-elements-nan-typeerror.js	fail	error	Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/includes/skipped-elements-negative-infinity-rangeerror.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/includes/skipped-elements-negative-integral-rangeerror.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/includes/skipped-elements-no-coercion.js	fail	error	iterator closed when skippedElements validation fails Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/includes/skipped-elements-non-integral-typeerror.js	fail	error	closed on -0.1 Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/includes/skipped-elements-not-a-number.js	fail	error	boolean: iterator closed Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/includes/skipped-elements-positive-infinity.js	fail	error	TypeError: iter.includes is not a function
+test/built-ins/Iterator/prototype/includes/skipped-elements-positive-integral.js	fail	error	TypeError: [4,5,6,7].values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/skipped-elements-too-large-rangeerror.js	fail	error	Number.MAX_SAFE_INTEGER + 1: throws RangeError Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/includes/skipped-elements-zero-and-negative-zero.js	fail	error	TypeError: [4,5,6,7].values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/symbol-identity.js	fail	error	TypeError: arr.values(...).includes is not a function
+test/built-ins/Iterator/prototype/includes/this-plain-iterator.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/join/closes-on-contents-coercion-exception.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/join/closes-on-separator-coercion-exception.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/join/contents-nullish.js	fail	error	TypeError: ["one",null,"two",undefined].values(...).join is not a function
+test/built-ins/Iterator/prototype/join/contents-tostring.js	fail	error	TypeError: [coercible,0,true].values(...).join is not a function
+test/built-ins/Iterator/prototype/join/descriptor.js	fail	error	join should be an own property
+test/built-ins/Iterator/prototype/join/does-not-close-on-iterator-error.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/join/does-not-close-on-iterator-exhaustion.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/join/does-not-close-on-next-getter-error.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/join/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/join/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/join/next-lookup-after-separator-tostring.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/join/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/Iterator/prototype/join/results-empty-separator.js	fail	error	TypeError: [].values(...).join is not a function
+test/built-ins/Iterator/prototype/join/results-no-separator.js	fail	error	TypeError: [].values(...).join is not a function
+test/built-ins/Iterator/prototype/join/results-nonempty-separator.js	fail	error	TypeError: [].values(...).join is not a function
+test/built-ins/Iterator/prototype/join/separator-tostring.js	fail	error	TypeError: ["one","two","three"].values(...).join is not a function
+test/built-ins/Iterator/prototype/take/argument-effect-order.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Iterator/prototype/take/argument-validation-failure-closes-underlying.js	fail	assert	Expected a RangeError but got a Test262Error
+test/built-ins/Iterator/prototype/take/limit-rangeerror.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Iterator/prototype/windows/argument-effect-order.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/windows/argument-validation-failure-close-throws.js	fail	error	return getter is still consulted Expected SameValue(«0», «1») to be true
+test/built-ins/Iterator/prototype/windows/argument-validation-failure-closes-underlying.js	fail	error	iterator closed when windowSize is undefined Expected SameValue(«false», «true») to be true
+test/built-ins/Iterator/prototype/windows/callable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/windows/completed-after-abrupt-completion.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/exhaustion-does-not-call-return.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/get-next-method-only-once.js	fail	error	TypeError: iterator.windows is not a function or its return value is not iterable
+test/built-ins/Iterator/prototype/windows/get-next-method-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Iterator/prototype/windows/get-return-method-throws.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/is-function.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Iterator/prototype/windows/iterator-already-exhausted.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/iterator-return-method-throws.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/windows/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/windows/next-method-returns-non-object.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/next-method-returns-throwing-done.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/next-method-returns-throwing-value-done.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/next-method-returns-throwing-value.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/next-method-throws.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/prop-desc.js	fail	error	windows should be an own property
+test/built-ins/Iterator/prototype/windows/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/prototype/windows/result-is-iterator.js	fail	error	TypeError: (intermediate value)(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/return-is-forwarded-to-underlying-iterator.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/return-is-not-forwarded-after-exhaustion.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/this-non-callable-next.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/windows/this-plain-iterator.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/windows/throws-typeerror-when-generator-is-running.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Iterator/prototype/windows/underlying-iterator-advanced-in-parallel.js	fail	error	TypeError: iterator.windows is not a function
+test/built-ins/Iterator/prototype/windows/underlying-iterator-closed-in-parallel.js	fail	error	TypeError: iterator.windows is not a function
+test/built-ins/Iterator/prototype/windows/underlying-iterator-not-closed-when-step-throws.js	fail	error	TypeError: (intermediate value).windows is not a function
+test/built-ins/Iterator/prototype/windows/undersized-default.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/windowSize-out-of-range.js	fail	error	Expected a RangeError but got a TypeError
+test/built-ins/Iterator/prototype/windows/windows-allow-partial.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/windows-basic.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/windows-size-1.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/windows-size-3.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/prototype/windows/yields-distinct-arrays.js	fail	error	TypeError: g(...).windows is not a function
+test/built-ins/Iterator/zip/basic-longest.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/basic-shortest.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/basic-strict.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/is-function.js	fail	error	The value of `typeof Iterator.zip` is 'function' Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Iterator/zip/iterables-containing-string-objects.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterables-iteration-after-reading-options.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterables-iteration-get-iterator-flattenable-abrupt-completion.js	fail	error	Actual [] and expected [call next, call next, call next, close second iterator, close first iterator, close iterables iterator] should have the same contents.
+test/built-ins/Iterator/zip/iterables-iteration-iterator-step-value-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zip/iterables-iteration.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-iterator-step-value-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-longest-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-shortest-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-strict-checks-remaining-done.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-strict-iterator-close-i-is-not-zero-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-strict-iterator-close-i-is-zero-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration-strict-iterator-step-abrupt-completion.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/iterator-zip-iteration.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zip/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zip/options-mode.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/options-padding.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/options.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/padding-iteration-get-iterator-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zip/padding-iteration-iterator-close-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zip/padding-iteration-iterator-step-value-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zip/padding-iteration.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/prop-desc.js	fail	error	zip should be an own property
+test/built-ins/Iterator/zip/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zip/result-arrays-are-fresh.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/result-is-iterator.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/suspended-start-iterator-close-calls-next.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/suspended-start-iterator-close-calls-return.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/suspended-yield-iterator-close-calls-next.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zip/suspended-yield-iterator-close-calls-return.js	fail	error	TypeError: Iterator.zip is not a function
+test/built-ins/Iterator/zipKeyed/basic-longest.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/basic-shortest.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/basic-strict.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/is-function.js	fail	error	The value of `typeof Iterator.zipKeyed` is 'function' Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/Iterator/zipKeyed/iterables-containing-string-objects.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-after-reading-options.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-deleted.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-enumerable.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-get-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zipKeyed/iterables-iteration-get-iterator-flattenable-abrupt-completion.js	fail	error	Actual [] and expected [close second iterator, close first iterator] should have the same contents.
+test/built-ins/Iterator/zipKeyed/iterables-iteration-get-own-property-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zipKeyed/iterables-iteration-inherited.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-symbol-key.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration-undefined.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterables-iteration.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-iterator-step-value-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-longest-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-shortest-iterator-close-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-strict-checks-remaining-done.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-strict-iterator-close-i-is-not-zero-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-strict-iterator-close-i-is-zero-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration-strict-iterator-step-abrupt-completion.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/iterator-zip-iteration.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zipKeyed/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zipKeyed/options-mode.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/options-padding.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/options.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/padding-iteration-get-abrupt-completion.js	fail	error	Expected a ExpectedError but got a TypeError
+test/built-ins/Iterator/zipKeyed/padding-iteration.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/prop-desc.js	fail	error	zipKeyed should be an own property
+test/built-ins/Iterator/zipKeyed/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Iterator/zipKeyed/result-is-iterator.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/result-objects-are-fresh.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/results-object-from-array.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/results-object-has-default-attributes.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/results-object-has-no-undefined-iterables-properties.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/suspended-start-iterator-close-calls-next.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/suspended-start-iterator-close-calls-return.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/suspended-yield-iterator-close-calls-next.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Iterator/zipKeyed/suspended-yield-iterator-close-calls-return.js	fail	error	TypeError: Iterator.zipKeyed is not a function
+test/built-ins/Math/sumPrecise/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Math/sumPrecise/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Math/sumPrecise/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/Math/sumPrecise/prop-desc.js	fail	error	sumPrecise should be an own property
+test/built-ins/Math/sumPrecise/sum-is-NaN.js	fail	error	TypeError: Math.sumPrecise is not a function
+test/built-ins/Math/sumPrecise/sum-is-infinite.js	fail	error	TypeError: Math.sumPrecise is not a function
+test/built-ins/Math/sumPrecise/sum-is-minus-zero.js	fail	error	TypeError: Math.sumPrecise is not a function
+test/built-ins/Math/sumPrecise/sum.js	fail	error	TypeError: Math.sumPrecise is not a function
+test/built-ins/Math/sumPrecise/takes-iterable.js	fail	error	TypeError: Math.sumPrecise is not a function
+test/built-ins/Math/sumPrecise/throws-on-non-number.js	fail	error	Expected SameValue(«0», «1») to be true
+test/built-ins/Promise/allKeyed/arg-is-function.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/arg-not-object-reject-bigint.js	fail	assert	Test262Error: BigInt Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allKeyed/arg-not-object-reject.js	fail	assert	Test262Error: undefined Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allKeyed/capability-executor-not-callable.js	fail	error	executor not called at all Expected SameValue(«""», «"a"») to be true
+test/built-ins/Promise/allKeyed/capability-resolve-throws-reject.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/ctx-ctor-constructed.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/ctx-ctor-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Promise/allKeyed/extensible.js	fail	error	Expected true but got false
+test/built-ins/Promise/allKeyed/get-value-not-called-for-non-enumerable.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/get-value-throws-reject.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/getownproperty-not-enumerable.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/getownproperty-returns-undefined.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/getownproperty-throws.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-resolve-custom.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/invoke-resolve-error-reject.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-resolve-get-error-reject.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-resolve-get-once.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-resolve-return.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/invoke-then-error-reject.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-then-get-error-reject.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/invoke-then-not-callable-reject.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allKeyed/key-order-preserved.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allKeyed/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allKeyed/non-enumerable-properties-ignored.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/non-enumerable-properties-only.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/Promise/allKeyed/ownkeys-throws.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/prop-desc.js	fail	error	allKeyed should be an own property
+test/built-ins/Promise/allKeyed/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allKeyed/prototype-keys-ignored.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/reject-deferred.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/reject-first.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/reject-immed.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/reject-last.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/reject-second.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/resolve-before-loop-exit.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/resolve-element-function-properties.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/resolve-from-same-thenable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allKeyed/resolve-missing-reject-with-typeerror.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allKeyed/resolve-not-callable-reject-with-typeerror.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allKeyed/resolves-empty-object.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/result-property-descriptors.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allKeyed/symbol-keys.js	fail	error	TypeError: Promise.allKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/arg-is-function.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/arg-not-object-reject-bigint.js	fail	assert	Test262Error: BigInt Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allSettledKeyed/arg-not-object-reject.js	fail	assert	Test262Error: undefined Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allSettledKeyed/capability-executor-not-callable.js	fail	error	executor not called at all Expected SameValue(«""», «"a"») to be true
+test/built-ins/Promise/allSettledKeyed/capability-resolve-throws-reject.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/ctx-ctor-constructed.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/ctx-ctor-throws.js	fail	assert	Expected a Test262Error but got a TypeError
+test/built-ins/Promise/allSettledKeyed/element-function-properties.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/extensible.js	fail	error	Expected true but got false
+test/built-ins/Promise/allSettledKeyed/get-value-not-called-for-non-enumerable.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/get-value-throws-reject.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/getownproperty-not-enumerable.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/getownproperty-returns-undefined.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/getownproperty-throws.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-resolve-custom.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/invoke-resolve-error-reject.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-resolve-get-error-reject.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-resolve-get-once.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-resolve-return.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/invoke-then-error-reject.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-then-get-error-reject.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/invoke-then-not-callable-reject.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allSettledKeyed/key-order-preserved.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/length.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allSettledKeyed/name.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allSettledKeyed/non-enumerable-properties-ignored.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/non-enumerable-properties-only.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/not-a-constructor.js	fail	error	isConstructor invoked with a non-function value
+test/built-ins/Promise/allSettledKeyed/ownkeys-throws.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/prop-desc.js	fail	error	allSettledKeyed should be an own property
+test/built-ins/Promise/allSettledKeyed/proto.js	fail	error	TypeError: Cannot convert undefined or null to object
+test/built-ins/Promise/allSettledKeyed/prototype-keys-ignored.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/reject-from-same-thenable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/resolve-before-loop-exit.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/resolve-from-same-thenable.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+test/built-ins/Promise/allSettledKeyed/resolve-missing-reject-with-typeerror.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allSettledKeyed/resolve-not-callable-reject-with-typeerror.js	fail	assert	Test262Error: Expected a TypeError to be thrown asynchronously but the function threw synchronously
+test/built-ins/Promise/allSettledKeyed/resolved-all-fulfilled.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/resolved-all-mixed.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/resolved-all-rejected.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/resolves-empty-object.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/result-property-descriptors.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/allSettledKeyed/symbol-keys.js	fail	error	TypeError: Promise.allSettledKeyed is not a function
+test/built-ins/Promise/try/avoids-wrap-for-subclass.js	fail	error	Expected SameValue(«[object Promise]», «[object Promise]») to be true
+test/built-ins/Promise/try/avoids-wrap.js	fail	error	Expected SameValue(«[object Promise]», «[object Promise]») to be true
+test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression: /x\\z/u: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression: /x\\z/v: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression: /\\Ax/u: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression: /\\Ax/v: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression: /x\\Z/u: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression: /x\\Z/v: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/syntax/u-mode.js	fail	error	SyntaxError: Invalid regular expression: /\\A/u: Invalid escape
+test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js	fail	error	SyntaxError: Invalid regular expression: /\\A/v: Invalid escape
+test/built-ins/RegExp/unicodeSets/character-class-complement-ignorecase.js	fail	error	U+017F LATIN SMALL LETTER LONG S folds to s Expected SameValue(«true», «false») to be true
+test/built-ins/RegExp/unicodeSets/class-string-disjunction-ignorecase.js	fail	error	A folds to a Expected SameValue(«false», «true») to be true
+test/built-ins/RegExp/unicodeSets/property-escape-complement-ignorecase.js	fail	error	U+017F LATIN SMALL LETTER LONG S folds to s Expected SameValue(«true», «false») to be true
+test/built-ins/RegExp/unicodeSets/property-escape-ignorecase-simple-case-folding.js	fail	error	U+017F LATIN SMALL LETTER LONG S folds to s Expected SameValue(«false», «true») to be true
+test/built-ins/ShadowRealm/WrappedFunction/length-throws-typeerror.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/WrappedFunction/length.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/WrappedFunction/name-throws-typeerror.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/WrappedFunction/name.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/WrappedFunction/throws-typeerror-on-revoked-proxy.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/constructor.js	fail	error	This test must fail if ShadowRealm is not a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ShadowRealm/descriptor.js	fail	error	ShadowRealm should be an own property
+test/built-ins/ShadowRealm/extensibility.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/instance-extensibility.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/instance.js	fail	error	This test must fail if ShadowRealm is not a function Expected SameValue(«"undefined"», «"function"») to be true
+test/built-ins/ShadowRealm/length.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/name.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/proto.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/Symbol.toStringTag.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/descriptor.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/errors-from-the-other-realm-is-wrapped-into-a-typeerror.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/globalthis-available-properties.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/globalthis-config-only-properties.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/globalthis-ordinary-object.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/length.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/name.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/nested-realms.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/no-conditional-strict-mode.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/not-constructor.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/proto.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/returns-primitive-values.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/returns-proxy-callable-object.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/returns-symbol-values.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/throws-error-from-ctor-realm.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/throws-syntaxerror-on-bad-syntax.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/throws-typeerror-if-evaluation-resolves-to-non-primitive.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/throws-typeerror-wrap-throwing.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/throws-when-argument-is-not-a-string.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/validates-realm-object.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-arguments-are-wrapped-into-the-inner-realm-extended.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-arguments-are-wrapped-into-the-inner-realm.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-from-return-values-share-no-identity.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-multiple-different-realms-nested.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-multiple-different-realms.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-observing-their-scopes.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-proto-from-caller-realm.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-proxied-observes-boundary.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-throws-typeerror-from-caller-realm.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-throws-typeerror-on-exceptional-exit.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-throws-typeerror-on-non-primitive-arguments.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-function-throws-typeerror-on-non-primitive-returns.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-functions-accepts-callable-objects.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-functions-can-resolve-callable-returns.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-functions-new-wrapping-on-each-evaluation.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-functions-share-no-properties-extended.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/evaluate/wrapped-functions-share-no-properties.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/descriptor.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/import-value.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/length.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/name.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/not-constructor.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/proto.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/specifier-tostring.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/throws-if-exportname-not-string.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/throws-if-import-value-does-not-exist.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/throws-typeerror-import-syntax-error.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/throws-typeerror-import-throws.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/importValue/validates-realm-object.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/ShadowRealm/prototype/proto.js	fail	error	ReferenceError: ShadowRealm is not defined
+test/built-ins/SharedArrayBuffer/prototype/slice/zero-length-buffer.js	fail	error	TypeError: SharedArrayBuffer subclass returned this from species constructor
+test/built-ins/Temporal/Duration/from/argument-duration-out-of-range.js	fail	error	string with days = 2^64 - 1 is out of range Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/Duration/from/argument-string-invalid.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/Instant/from/argument-string-invalid.js	fail	error	"2025-01-01T00:00:00Z[Bad/IANA/00]" should not be a valid ISO string for an Instant Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDate/from/argument-string-invalid.js	fail	error	"2025-01-01[Bad/IANA/00]" should not be a valid ISO string for a PlainDate Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDate/prototype/toPlainDateTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainDate/prototype/toZonedDateTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainDateTime/from/argument-string-invalid.js	fail	error	invalid date-time string (2025-01-01[Bad/IANA/00]) Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainDateTime/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/PlainDateTime/prototype/withPlainTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainMonthDay/from/fields-string.js	fail	error	"11-18[Bad/IANA/00]" not a valid PlainMonthDay string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainMonthDay/from/iso-year-used-only-for-overflow.js	fail	error	ISO year 1000000000000004 is used to check leap year status: day result: Expected SameValue(«28», «29») to be true
+test/built-ins/Temporal/PlainMonthDay/prototype/equals/argument-string-invalid.js	fail	error	"11-18[Bad/IANA/00]" is not a valid PlainMonthDay string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainTime/compare/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/from/argument-string-invalid.js	fail	error	"2025-01-01T00:00:00[Bad/IANA/00]" should not be a valid ISO string for a PlainTime Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainTime/from/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/equals/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/since/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainTime/prototype/until/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/Temporal/PlainYearMonth/compare/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is invalid (first argument) Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/from/argument-string-invalid.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/PlainYearMonth/prototype/equals/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/prototype/since/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/PlainYearMonth/prototype/until/argument-string-invalid.js	fail	error	"1976-11[Bad/IANA/00]" is not a valid PlainYearMonth string Expected a RangeError to be thrown but no exception was thrown at all
+test/built-ins/Temporal/ZonedDateTime/from/calendarresolvefields-error-ordering.js	fail	error	Missing month throws TypeError before out-of-range year throws RangeError Expected a TypeError but got a RangeError
+test/built-ins/Temporal/ZonedDateTime/prototype/withPlainTime/argument-string-time-designator-required-for-disambiguation.js	fail	error	RangeError: Temporal error: Time is ambiguous with MonthDay
+test/built-ins/ThrowTypeError/unique-per-realm-function-proto.js	fail	error	arguments.get Expected SameValue(«function () { [native code] }», «function get arguments() { [native code] }») to be true
+test/built-ins/TypedArray/prototype/copyWithin/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArray/prototype/fill/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArray/prototype/filter/speciesctor-destination-backed-by-immutable-buffer.js	fail	error	TypeError: (intermediate value).buffer.transferToImmutable is not a function (Testing with Float64Array and makePassthrough.)
+test/built-ins/TypedArray/prototype/map/speciesctor-destination-backed-by-immutable-buffer.js	fail	error	TypeError: (intermediate value).buffer.transferToImmutable is not a function (Testing with Float64Array and makePassthrough.)
+test/built-ins/TypedArray/prototype/reverse/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArray/prototype/set/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArray/prototype/slice/speciesctor-destination-backed-by-immutable-buffer.js	fail	error	TypeError: (intermediate value).buffer.transferToImmutable is not a function (Testing with Float64Array and makePassthrough.)
+test/built-ins/TypedArray/prototype/sort/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArray/prototype/sort/sort-tonumber.js	fail	error	DOMException: Cannot transfer object of unsupported type.
+test/built-ins/TypedArray/prototype/subarray/BigInt/speciesctor-get-species-custom-ctor-invocation.js	fail	error	Actual [[object ArrayBuffer], 8, undefined] and expected [[object ArrayBuffer], 8] should have the same contents. Constructor called with arguments (Testing with BigInt64Array and makeResizableArrayBuffer.)
+test/built-ins/TypedArray/prototype/subarray/speciesctor-get-species-custom-ctor-invocation.js	fail	error	Actual [[object ArrayBuffer], 8, undefined] and expected [[object ArrayBuffer], 8] should have the same contents. Constructor called with arguments (Testing with Float64Array and makeResizableArrayBuffer.)
+test/built-ins/TypedArray/prototype/with/BigInt/negative-index-resize-to-out-of-bounds.js	fail	error	Expected a RangeError but got a TypeError (Testing with BigInt64Array and makePassthrough.)
+test/built-ins/TypedArray/prototype/with/negative-index-resize-to-in-bounds.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all (Testing with Float64Array and makePassthrough.)
+test/built-ins/TypedArray/prototype/with/negative-index-resize-to-out-of-bounds.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all (Testing with Float64Array and makePassthrough.)
+test/built-ins/TypedArrayConstructors/from/custom-ctor-returns-immutable-arraybuffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/DefineOwnProperty/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/GetOwnProperty/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/Set/immutable-buffer-key-is-canonical-non-strict.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/Set/immutable-buffer-key-is-canonical-prototype-chain-non-strict.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/Set/immutable-buffer-key-is-canonical-prototype-chain-strict.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/internals/Set/immutable-buffer-key-is-canonical-strict.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/TypedArrayConstructors/of/custom-ctor-returns-immutable-arraybuffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Uint8Array/prototype/setFromBase64/throws-when-target-is-backed-by-immutable-arraybuffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/built-ins/Uint8Array/prototype/setFromBase64/trailing-garbage.js	fail	error	SyntaxError: Found a character that cannot be part of a valid base64 string.
+test/built-ins/Uint8Array/prototype/setFromHex/throws-when-target-is-backed-by-immutable-arraybuffer.js	fail	error	no arg factories match include immutable and exclude undefined
+test/intl402/DateTimeFormat/canonicalize-timezone.js	fail	error	Time zone name Australia/Canberra should be preserved and not canonicalized to Australia/Sydney Expected SameValue(«"Australia/Sydney"», «"Australia/Canberra"») to be true
+test/intl402/DateTimeFormat/canonicalize-utc-timezone.js	fail	error	Time zone name Etc/GMT should be preserved and not canonicalized to 'UTC' Expected SameValue(«"UTC"», «"Etc/GMT"») to be true
+test/intl402/DateTimeFormat/constructor-options-calendar-islamic-fallback.js	fail	error	no valid fallback for 'islamic' calendar option Expected SameValue(«false», «true») to be true
+test/intl402/DateTimeFormat/offset-timezone-no-unicode-minus-sign.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/DateTimeFormat/prototype/format/temporal-objects-format-with-era.js	fail	error	formatting a PlainDate should work
+test/intl402/DateTimeFormat/prototype/format/temporal-objects-ignore-timezone.js	fail	error	day is calculated correctly, ignoring the Pacific/Apia timezone
+test/intl402/DateTimeFormat/prototype/format/temporal-objects-no-time-clip-non-latin-numerals.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/format/temporal-objects-no-time-clip-weekday.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/format/temporal-objects-no-time-clip.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/format/timedatestyle-en.js	fail	error	Result for full with {"hour12":true} Expected SameValue(«"02:12:47 PM Coordinated Universal Time"», «"2:12:47 PM Coordinated Universal Time"») to be true
+test/intl402/DateTimeFormat/prototype/formatRange/temporal-objects-format-with-era.js	fail	error	formatting a PlainDate should work
+test/intl402/DateTimeFormat/prototype/formatRange/temporal-objects-ignore-timezone.js	fail	error	day is calculated correctly, ignoring the Pacific/Apia timezone
+test/intl402/DateTimeFormat/prototype/formatRange/temporal-objects-no-time-clip-weekday.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/formatRange/temporal-objects-no-time-clip.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/formatRangeToParts/temporal-objects-ignore-timezone.js	fail	error	day is calculated correctly, ignoring the Pacific/Apia timezone Expected SameValue(«"31"», «"30"») to be true
+test/intl402/DateTimeFormat/prototype/formatRangeToParts/temporal-objects-no-time-clip-weekday.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/formatRangeToParts/temporal-objects-no-time-clip.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/formatToParts/compare-to-temporal-lunisolar.js	fail	error	date = 2030-03-03[u-ca=chinese], day Expected SameValue(«30», «29») to be true
+test/intl402/DateTimeFormat/prototype/formatToParts/era.js	fail	error	islamic-civil eras (Anno Hegirae,Anno Hegirae) should be unique Expected SameValue(«1», «2») to be true
+test/intl402/DateTimeFormat/prototype/formatToParts/temporal-objects-ignore-timezone.js	fail	error	day is calculated correctly, ignoring the Pacific/Apia timezone Expected SameValue(«"31"», «"30"») to be true
+test/intl402/DateTimeFormat/prototype/formatToParts/temporal-objects-no-time-clip-weekday.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/formatToParts/temporal-objects-no-time-clip.js	fail	error	RangeError: Temporal error: Instant nanoseconds are not within a valid epoch range.
+test/intl402/DateTimeFormat/prototype/resolvedOptions/hourCycle-default.js	fail	error	Expected SameValue(«"h12"», «"h11"») to be true
+test/intl402/DateTimeFormat/timezone-case-insensitive.js	fail	error	Time zone created from string "America/Argentina/Buenos_Aires" Expected SameValue(«"America/Buenos_Aires"», «"America/Argentina/Buenos_Aires"») to be true
+test/intl402/DateTimeFormat/timezone-legacy-non-iana.js	fail	error	Time zone: ACT Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/DateTimeFormat/timezone-not-canonicalized.js	fail	error	Expected SameValue(«"Asia/Calcutta"», «"Asia/Kolkata"») to be true
+test/intl402/DurationFormat/prototype/format/digital-style-with-hours-display-auto-with-zero-hour.js	fail	error	Duration is {"days":1,"hours":0,"minutes":1,"seconds":2} Expected SameValue(«"1 day:01:02"», «"1 day, 01:02"») to be true
+test/intl402/DurationFormat/prototype/format/precision-exact-mathematical-values.js	fail	error	Duration is {"seconds":1,"milliseconds":2,"microseconds":3,"nanoseconds":9007199254740991} Expected SameValue(«"0:00:9007200.256743992"», «"0:00:9007200.256743991"») to be true
+test/intl402/FallbackSymbol/per-realm.js	fail	error	%Intl%.[[FallbackSymbol]] should be different per-realm Expected SameValue(«Symbol(IntlLegacyConstructedSymbol)», «Symbol(IntlLegacyConstructedSymbol)») to be false
+test/intl402/Intl/getCanonicalLocales/unicode-ext-canonicalize-yes-to-true.js	fail	error	Expected SameValue(«"und-u-ka"», «"und-u-ka-yes"») to be true
+test/intl402/Intl/supportedValuesOf/calendars-required-by-intl-era-monthcode.js	fail	error	Actual [buddhist, chinese, coptic, dangi, ethioaa, ethiopic, gregory, hebrew, indian, islamic, islamic-civil, islamic-rgsa, islamic-tbla, islamic-umalqura, iso8601, japanese, persian, roc] and expected [buddhist, chinese, coptic, dangi, ethioaa, ethiopic, gregory, hebrew, indian, islamic-civil, islamic-tbla, islamic-umalqura, iso8601, japanese, persian, roc] should have the same contents. only the required calendars are supported
+test/intl402/Intl/supportedValuesOf/currencies-accepted-by-DisplayNames.js	fail	error	ADP supported but not returned by supportedValuesOf
+test/intl402/Intl/supportedValuesOf/timeZones-include-non-continental.js	fail	error	non-continental timezone Etc/GMT+1 is not supported
+test/intl402/Locale/constructor-getter-order.js	fail	error	Actual [tag toString, get language, toString language, get script, toString script, get region, toString region, get calendar, toString calendar, get collation, toString collation, get hourCycle, toString hourCycle, get caseFirst, toString caseFirst, get numeric, get numberingSystem, toString numberingSystem] and expected [tag toString, get language, toString language, get script, toString script, get region, toString region, get variants, toString variants, get calendar, toString calendar, get collation, toString collation, get hourCycle, toString hourCycle, get caseFirst, toString caseFirst, get numeric, get numberingSystem, toString numberingSystem] should have the same contents.
+test/intl402/Locale/constructor-options-firstDayOfWeek-valid.js	fail	error	new Intl.Locale("en", { firstDayOfWeek: yes }).toString() returns "en-u-fw-yes" Expected SameValue(«"en-u-fw"», «"en-u-fw-yes"») to be true
+test/intl402/Locale/constructor-options-throwing-getters.js	fail	error	new Intl.Locale("en", {get variants() {throw new CustomError();}}) throws CustomError Expected a CustomError to be thrown but no exception was thrown at all
+test/intl402/Locale/constructor-options-variants-invalid.js	fail	error	new Intl.Locale("en", {variants: ""}) throws RangeError Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Locale/constructor-options-variants-valid.js	fail	error	new Intl.Locale("en", {variants: "spanglis"}).toString() returns "en-spanglis" Expected SameValue(«"en"», «"en-spanglis"») to be true
+test/intl402/Locale/constructor-unicode-extension-uvalue-yes.js	fail	error	new Intl.Locale("en-u-aa-yes").toString() must be "en-u-aa-yes" Expected SameValue(«"en-u-aa"», «"en-u-aa-yes"») to be true
+test/intl402/Locale/getters-grandfathered.js	fail	error	Expected SameValue(«"cel"», «"xtg"») to be true
+test/intl402/Locale/getters-missing.js	fail	error	Expected SameValue(«undefined», «"1901"») to be true
+test/intl402/Locale/getters.js	fail	error	Expected SameValue(«undefined», «"1996-fonipa"») to be true
+test/intl402/Locale/prototype/calendar/canonicalize-case.js	fail	error	new Intl.Locale("de", {calendar: "UNKNOWN"}).calendar Expected SameValue(«"UNKNOWN"», «"unknown"») to be true
+test/intl402/Locale/prototype/collation/canonicalize-case.js	fail	error	new Intl.Locale("de", {collation: "UNKNOWN"}).collation Expected SameValue(«"UNKNOWN"», «"unknown"») to be true
+test/intl402/Locale/prototype/firstDayOfWeek/valid-id.js	fail	error	new Intl.Locale("en-u-fw").firstDayOfWeek returns "" Expected SameValue(«"true"», «""») to be true
+test/intl402/Locale/prototype/firstDayOfWeek/valid-options.js	fail	error	new Intl.Locale("en", { firstDayOfWeek: NaN }).firstDayOfWeek returns "nan" Expected SameValue(«"NaN"», «"nan"») to be true
+test/intl402/Locale/prototype/getCollations/preferred-from-unicode-extension-true-empty.js	fail	error	collation with locale "und-u-co" Expected SameValue(«"true"», «""») to be true
+test/intl402/Locale/prototype/getHourCycles/region-priority.js	fail	error	Actual [h12] and expected [h23] should have the same contents. getHourCycles() for "en-u-sd-gbeng" should use the "sd" subdivision, like "en-GB"
+test/intl402/Locale/prototype/getHourCycles/subdivision-region.js	fail	error	Actual [h12] and expected [h23] should have the same contents. getHourCycles() for "en-u-sd-gbeng" should equal getHourCycles() for the subdivision's region
+test/intl402/Locale/prototype/getNumberingSystems/preferred-from-unicode-extension-true-empty.js	fail	error	numberingSystem with locale "und-u-nu" Expected SameValue(«"true"», «""») to be true
+test/intl402/Locale/prototype/getNumberingSystems/selected-outputs.js	fail	error	'ar' has numbering system 'arab'
+test/intl402/Locale/prototype/getTextInfo/language-subtag-with-more-than-three-letters.js	fail	error	with locale "abcdefgh" Expected SameValue(«"ltr"», «undefined») to be true
+test/intl402/Locale/prototype/getTextInfo/script-metadata-rtl-is-unknown.js	fail	error	with locale "und-Zyyy" Expected SameValue(«"ltr"», «undefined») to be true
+test/intl402/Locale/prototype/getTextInfo/script-metadata-unlisted-language-script-is-rtl.js	fail	error	with locale 'ar-Zxxx'
+test/intl402/Locale/prototype/getTextInfo/script-subtag-missing.js	fail	error	maximized script is undefined for locale "tlh" Expected SameValue(«"ltr"», «undefined») to be true
+test/intl402/Locale/prototype/getTextInfo/script-unregistered-or-privateuse.js	fail	error	with locale "und-Aaaa" Expected SameValue(«"ltr"», «undefined») to be true
+test/intl402/Locale/prototype/numberingSystem/canonicalize-case.js	fail	error	new Intl.Locale("de", {numberingSystem: "UNKNOWN"}).numberingSystem Expected SameValue(«"UNKNOWN"», «"unknown"») to be true
+test/intl402/Locale/prototype/variants/name.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+test/intl402/Locale/prototype/variants/prop-desc.js	fail	error	TypeError: Cannot read properties of undefined (reading 'set')
+test/intl402/NumberFormat/prototype/format/intl-mathematical-bounds.js	fail	error	giant hexadecimal string values round to infinity Expected SameValue(«"179,769,313,486,231,580,793,728,971,405,303,415,079,934,132,710,037,826,936,173,778,980,444,968,292,764,750,946,649,017,977,587,207,096,330,286,416,692,887,910,946,555,547,851,940,402,630,657,488,671,505,820,681,908,902,000,708,383,676,273,854,845,817,711,531,764,475,730,270,069,855,571,366,959,622,842,914,819,860,834,936,475,292,719,074,168,444,365,510,704,342,711,559,699,508,093,042,880,177,904,174,497,792"», «"∞"») to be true
+test/intl402/PluralRules/prototype/select/bigint.js	fail	error	TypeError: Cannot convert a BigInt value to a number
+test/intl402/PluralRules/prototype/select/string-rounding-mode.js	fail	error	1.0000000000000001 as a String rounds up to 2 Expected SameValue(«"one"», «"other"») to be true
+test/intl402/PluralRules/prototype/selectRange/bigint.js	fail	error	TypeError: Cannot convert a BigInt value to a number
+test/intl402/String/prototype/toLocaleLowerCase/validates-all-locale-identifiers.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/String/prototype/toLocaleUpperCase/validates-all-locale-identifiers.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/Instant/prototype/toLocaleString/datestyle-not-adjusted-when-no-conflicting-options.js	fail	error	Expected SameValue(«"1969年12月31日水曜日"», «"1969/12/31水曜日"») to be true
+test/intl402/Temporal/Instant/prototype/toLocaleString/era.js	fail	error	toLocaleString on an Instant with era option should return the same results as toLocaleString on the same Date with the same options Expected SameValue(«"A"», «"12/31/1969 A, 4:00:00 PM"») to be true
+test/intl402/Temporal/Instant/prototype/toLocaleString/hourcycle.js	fail	error	output for hour12: false should include 00:00:00 Expected SameValue(«false», «true») to be true
+test/intl402/Temporal/Instant/prototype/toLocaleString/respect-timezone-after-formatting-plaindatetime.js	fail	error	Expected SameValue(«"A"», «"12/31/1969 A, 4:00:00 PM"») to be true
+test/intl402/Temporal/PlainDate/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDate/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDate/prototype/toLocaleString/datestyle-not-adjusted-when-no-conflicting-options.js	fail	error	Expected SameValue(«"1970年1月1日木曜日"», «"1970/1/1木曜日"») to be true
+test/intl402/Temporal/PlainDate/prototype/toLocaleString/era.js	fail	error	toLocaleString on a PlainDate with era option should work
+test/intl402/Temporal/PlainDate/prototype/toLocaleString/ignore-timezone.js	fail	error	Expected true but got false
+test/intl402/Temporal/PlainDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/datestyle-not-adjusted-when-no-conflicting-options.js	fail	error	Expected SameValue(«"1970年1月1日木曜日"», «"1970/1/1木曜日"») to be true
+test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/era.js	fail	error	toLocaleString on a PlainDateTime with era option should work
+test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/hourcycle.js	fail	error	output for hour12: false should include 00:00:00 Expected SameValue(«false», «true») to be true
+test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/ignore-timezone.js	fail	error	Expected true but got false
+test/intl402/Temporal/PlainMonthDay/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainMonthDay/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainTime/prototype/toLocaleString/hourcycle.js	fail	error	output for hour12: false should include 00:00:00 Expected SameValue(«false», «true») to be true
+test/intl402/Temporal/PlainYearMonth/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainYearMonth/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/era.js	fail	error	toLocaleString on a PlainYearMonth with era option should work
+test/intl402/Temporal/ZonedDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/ZonedDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
+test/intl402/Temporal/ZonedDateTime/prototype/equals/equal-time-zones-matching-offsets.js	fail	error	America/New_York and EST5EDT are equal but have different offsets at 1966-07-01T00:00Z Expected SameValue(«"-05:00"», «"-04:00"») to be true
+test/intl402/Temporal/ZonedDateTime/prototype/since/equal-time-zones-matching-durations.js	fail	error	America/New_York and EST5EDT are equal but give different durations from 1966-04-23T18:00Z: hours result: Expected SameValue(«0», «-1») to be true
+test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/datestyle-not-adjusted-when-no-conflicting-options.js	fail	error	Expected SameValue(«"1970年1月1日木曜日"», «"1970/1/1木曜日"») to be true
+test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/era.js	fail	error	toLocaleString on a ZonedDateTime with era option should work
+test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/hourcycle.js	fail	error	output for hour12: false should include 00:00:00 Expected SameValue(«false», «true») to be true
+test/intl402/Temporal/ZonedDateTime/prototype/until/equal-time-zones-matching-durations.js	fail	error	America/New_York and EST5EDT are equal but give different durations from 1966-04-23T18:00Z: hours result: Expected SameValue(«0», «1») to be true
+test/language/destructuring/binding/keyed-destructuring-property-reference-target-evaluation-order-with-bindings.js	fail	error	Actual [binding::source, binding::sourceKey, sourceKey, get source, binding::defaultValue, binding::varTarget] and expected [binding::source, binding::sourceKey, sourceKey, binding::varTarget, get source, binding::defaultValue] should have the same contents.
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-meth-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/async-gen-named-func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/func-expr-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-decl-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-named-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-func-expr-nameless-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/gen-meth-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-func-decl-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-func-decl-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-lex-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-lex-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-var-bind-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-fn-body-cntns-arguments-var-bind-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-no-pre-existing-arguments-bindings-are-present-declare-arguments-and-assign.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/meth-no-pre-existing-arguments-bindings-are-present-declare-arguments.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/language/eval-code/direct/non-definable-function-with-function.js	fail	error	Expected SameValue(«[object Object]», «undefined») to be true
+test/language/eval-code/direct/non-definable-function-with-variable.js	fail	error	Expected SameValue(«[object Object]», «undefined») to be true
+test/language/eval-code/indirect/non-definable-function-with-function.js	fail	error	declaration preceding Expected SameValue(«[object Object]», «undefined») to be true
+test/language/eval-code/indirect/non-definable-function-with-variable.js	fail	error	declaration preceding Expected SameValue(«[object Object]», «undefined») to be true
+test/language/expressions/assignment/S11.13.1_A5_T1.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/assignment/S11.13.1_A5_T2.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/assignment/S11.13.1_A5_T3.js	fail	error	#1: innerScope.x === 2. Actual: undefined
+test/language/expressions/assignment/S11.13.1_A6_T1.js	fail	error	#1: innerX === undefined. Actual: 1
+test/language/expressions/assignment/S11.13.1_A6_T2.js	fail	error	#1: innerX === 2. Actual: 1
+test/language/expressions/assignment/S11.13.1_A6_T3.js	fail	error	#1: scope.x === 2. Actual: 1
+test/language/expressions/assignmenttargettype/direct-callexpression-as-for-in-lhs.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/direct-callexpression-as-for-of-lhs.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/direct-callexpression-in-compound-assignment.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/direct-callexpression-in-postfix-update.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/direct-callexpression-in-prefix-update.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/direct-callexpression.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/parenthesized-callexpression-in-compound-assignment.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/assignmenttargettype/parenthesized-callexpression.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/call/tco-call-args.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/call/tco-member-args.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/call/tco-non-eval-function-dynamic.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/call/tco-non-eval-function.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/call/tco-non-eval-global.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/call/tco-non-eval-with.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/class/decorator/syntax/class-valid/decorator-member-expr-private-identifier.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-call-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/expressions/class/elements/escaped-get-field-asi-before-comment.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-get-field-asi-before-computed-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-get-field-asi-before-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-get-field-asi-before-method.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-get-field-asi-before-private-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-set-field-asi-before-comment.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-set-field-asi-before-computed-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-set-field-asi-before-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-set-field-asi-before-method.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/escaped-set-field-asi-before-private-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/expressions/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: Unexpected identifier '$'
+test/language/expressions/coalesce/tco-pos-null.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/coalesce/tco-pos-undefined.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/comma/tco-final.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/compound-assignment/S11.13.2_A5.10_T1.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.10_T2.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.10_T3.js	fail	error	#1: innerScope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.11_T1.js	fail	error	#1: scope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.11_T2.js	fail	error	#1: scope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.11_T3.js	fail	error	#1: innerScope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.1_T1.js	fail	error	#1: scope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.1_T2.js	fail	error	#1: scope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.1_T3.js	fail	error	#1: innerScope.x === 6. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.2_T1.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.2_T2.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.2_T3.js	fail	error	#1: innerScope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.3_T1.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.3_T2.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.3_T3.js	fail	error	#1: innerScope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.4_T1.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.4_T2.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.4_T3.js	fail	error	#1: innerScope.x === 3. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.5_T1.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.5_T2.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.5_T3.js	fail	error	#1: innerScope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.6_T1.js	fail	error	#1: scope.x === 16. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.6_T2.js	fail	error	#1: scope.x === 16. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.6_T3.js	fail	error	#1: innerScope.x === 16. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.7_T1.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.7_T2.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.7_T3.js	fail	error	#1: innerScope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.8_T1.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.8_T2.js	fail	error	#1: scope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.8_T3.js	fail	error	#1: innerScope.x === 2. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.9_T1.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.9_T2.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A5.9_T3.js	fail	error	#1: innerScope.x === 1. Actual: undefined
+test/language/expressions/compound-assignment/S11.13.2_A6.10_T1.js	fail	error	#1: innerX === 2. Actual: 5
+test/language/expressions/compound-assignment/S11.13.2_A6.11_T1.js	fail	error	#1: innerX === 2. Actual: 5
+test/language/expressions/compound-assignment/S11.13.2_A6.1_T1.js	fail	error	#1: innerX === 2. Actual: 12
+test/language/expressions/compound-assignment/S11.13.2_A6.2_T1.js	fail	error	#1: innerX === 2. Actual: 5
+test/language/expressions/compound-assignment/S11.13.2_A6.3_T1.js	fail	error	#1: innerX === 2. Actual: 3
+test/language/expressions/compound-assignment/S11.13.2_A6.4_T1.js	fail	error	#1: innerX === 2. Actual: 4
+test/language/expressions/compound-assignment/S11.13.2_A6.5_T1.js	fail	error	#1: innerX === 2. Actual: 4
+test/language/expressions/compound-assignment/S11.13.2_A6.6_T1.js	fail	error	#1: innerX === 2. Actual: 8
+test/language/expressions/compound-assignment/S11.13.2_A6.7_T1.js	fail	error	#1: innerX === 2. Actual: 4
+test/language/expressions/compound-assignment/S11.13.2_A6.8_T1.js	fail	error	#1: innerX === 2. Actual: 4
+test/language/expressions/compound-assignment/S11.13.2_A6.9_T1.js	fail	error	#1: innerX === 2. Actual: 1
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-add.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-bitand.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-bitor.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-bitxor.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-div.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-exp.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-lshift.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-mod.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-mult.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-rshift.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-srshift.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/compound-assignment/left-hand-side-property-reference-topropertykey-once-sub.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/conditional/tco-cond.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/conditional/tco-pos.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/delete/super-property-uninitialized-this.js	fail	assert	Expected a ReferenceError but got a Test262Error
+test/language/expressions/dynamic-import/catch/nested-arrow-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-arrow-function-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-arrow-function-return-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-function-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-function-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-function-return-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-gen-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-async-gen-return-await-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-block-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-block-labeled-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-do-while-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-else-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-function-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-if-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/nested-while-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/catch/top-level-import-catch-import-defer-specifier-tostring-abrupt-rejects.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-attributes/2nd-param-with-type-text.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in 2nd-param_FIXTURE.json
+test/language/expressions/dynamic-import/import-defer/import-defer-async-module/main.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-defer/import-defer-transitive-async-module/main.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-defer/import-defer-transitive-async-module/promise-prototype-then-not-called.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-defer/sync-dependency-of-deferred-async-module/main.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-defer/sync/main.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/import-fulfilled-member-of-errored-cycle.js	fail	assert	Test262Error: The import of C should reject Expected SameValue(«null», «null») to be false
+test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-assignment-expression-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-assignment-expression-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-arrow-function-await-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-arrow-function-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-arrow-function-return-await-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-arrow-function-return-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-await-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-return-await-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-function-return-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-gen-await-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-async-gen-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-block-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-block-labeled-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-block-labeled-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-block-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-do-while-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-do-while-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-else-braceless-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-else-braceless-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-else-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-else-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-function-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-function-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-function-return-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-function-return-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-if-braceless-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-if-braceless-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-if-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-if-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-while-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-while-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-with-expression-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-with-expression-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-with-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/nested-with-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/top-level-import-source-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/invalid/top-level-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/expressions/dynamic-import/syntax/valid/nested-arrow-assignment-expression-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-arrow-assignment-expression-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-arrow-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-arrow-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-arrow-function-await-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-arrow-function-await-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-arrow-function-return-await-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-arrow-function-return-await-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-await-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-await-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-return-await-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-function-return-await-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-gen-await-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-async-gen-await-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-block-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-block-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-block-labeled-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-block-labeled-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-do-while-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-do-while-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-else-braceless-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-else-braceless-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-else-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-else-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-function-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-function-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-function-return-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-function-return-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-if-braceless-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-if-braceless-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-if-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-if-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-while-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-while-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-with-expression-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-with-expression-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-with-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/nested-with-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/top-level-import-defer-empty-str-is-valid-assign-expr.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/dynamic-import/syntax/valid/top-level-import-defer-script-code-valid.js	fail	error	SyntaxError: Unexpected identifier 'defer'
+test/language/expressions/logical-and/tco-right.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/logical-assignment/lgcl-and-assignment-operator-topropertykey-once.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/logical-assignment/lgcl-nullish-assignment-operator-topropertykey-once.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/logical-assignment/lgcl-or-assignment-operator-topropertykey-once.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
+test/language/expressions/logical-or/tco-right.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/postfix-decrement/S11.3.2_A5_T1.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/postfix-decrement/S11.3.2_A5_T2.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/postfix-decrement/S11.3.2_A5_T3.js	fail	error	#1: innerScope.x === 1. Actual: undefined
+test/language/expressions/postfix-decrement/S11.3.2_A6_T3.js	fail	error	Expected true but got false
+test/language/expressions/postfix-increment/S11.3.1_A5_T1.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/postfix-increment/S11.3.1_A5_T2.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/postfix-increment/S11.3.1_A5_T3.js	fail	error	#1: innerScope.x === 3. Actual: undefined
+test/language/expressions/postfix-increment/S11.3.1_A6_T3.js	fail	error	Expected true but got false
+test/language/expressions/prefix-decrement/S11.4.5_A5_T1.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/prefix-decrement/S11.4.5_A5_T2.js	fail	error	#1: scope.x === 1. Actual: undefined
+test/language/expressions/prefix-decrement/S11.4.5_A5_T3.js	fail	error	#1: innerScope.x === 1. Actual: undefined
+test/language/expressions/prefix-decrement/S11.4.5_A6_T3.js	fail	error	Expected true but got false
+test/language/expressions/prefix-increment/S11.4.4_A5_T1.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/prefix-increment/S11.4.4_A5_T2.js	fail	error	#1: scope.x === 3. Actual: undefined
+test/language/expressions/prefix-increment/S11.4.4_A5_T3.js	fail	error	#1: innerScope.x === 3. Actual: undefined
+test/language/expressions/prefix-increment/S11.4.4_A6_T3.js	fail	error	Expected true but got false
+test/language/expressions/tagged-template/tco-call.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/tagged-template/tco-member.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/expressions/tco-pos.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/global-code/script-decl-func-err-non-configurable.js	fail	error	writable, non-enumerable data property Expected a TypeError but got a SyntaxError
+test/language/global-code/script-decl-var-collision.js	fail	error	no bindings created (script declaring a `var` on a `let` binding) Expected a ReferenceError to be thrown but no exception was thrown at all
+test/language/identifier-resolution/assign-to-global-undefined.js	fail	error	Expected test to throw error of type ReferenceError, but did not throw error
+test/language/import/import-attributes/text-empty.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in text-empty_FIXTURE
+test/language/import/import-attributes/text-javascript.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in text-javascript_FIXTURE.js
+test/language/import/import-attributes/text-self.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in text-self.js
+test/language/import/import-attributes/text-string.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in text-string_FIXTURE
+test/language/import/import-attributes/text-via-namespace.js	fail	error	TypeError: Import attribute "type" with value "text" is not supported in text-via-namespace_FIXTURE
+test/language/import/import-bytes/bytes-from-empty.js	fail	error	TypeError: Unknown file extension ".bin" for bytes-from-empty_FIXTURE.bin
+test/language/import/import-bytes/bytes-from-js.js	fail	error	TypeError: Import attribute "type" with value "bytes" is not supported in bytes-from-js_FIXTURE.js
+test/language/import/import-bytes/bytes-from-json.js	fail	error	TypeError: Import attribute "type" with value "bytes" is not supported in bytes-from-json_FIXTURE.json
+test/language/import/import-bytes/bytes-from-png.js	fail	error	TypeError: Unknown file extension ".png" for bytes-from-png_FIXTURE.png
+test/language/import/import-bytes/bytes-from-txt.js	fail	error	TypeError: Unknown file extension ".txt" for bytes-from-txt_FIXTURE.txt
+test/language/import/import-defer/deferred-namespace-object/exotic-object-behavior.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/deferred-namespace-object/identity.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/deferred-namespace-object/json-module.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/deferred-namespace-object/reexport-deferred-ns-evaluation.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/deferred-namespace-object/to-string-tag.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-other-while-dep-evaluating-async/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-other-while-dep-evaluating/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-other-while-evaluating-async/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-other-while-evaluating/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-self-while-defer-evaluating/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-self-while-evaluating-async/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/get-self-while-evaluating.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/module-throws/defer-import-after-evaluation.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/module-throws/third-party-evaluation-after-defer-import.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/errors/module-throws/trigger-evaluation.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-sync/import-defer-does-not-evaluate.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-sync/module-imported-defer-and-eager.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-top-level-await/async-cycle-dependency-of-deferred-module/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-top-level-await/flattening-order/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-top-level-await/import-defer-async-module/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-top-level-await/import-defer-transitive-async-module/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-top-level-await/sync-dependency-of-deferred-async-module/main.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-getPrototypeOf.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-isExtensible.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-preventExtensions.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-private-name-access.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-set-string-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-set-string-not-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-setPrototypeOf.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-delete.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-get-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-getOwnProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-hasProperty.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-get.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-define.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKey-names.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys-symbols.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/syntax/import-attributes.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/import/import-defer/syntax/valid-defer-namespace.js	fail	error	SyntaxError: Unexpected token '*'
+test/language/module-code/ambiguous-export-bindings/namespace-unambiguous-if-import-source-and-export.js	fail	error	Error: Uncaught Error: Cannot find package '<module source>' imported from namespace-import-source-and-export-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-key-identifiername.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "if" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-key-string-double.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262x" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-key-string-single.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262x" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-many.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262_1" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-newlines.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-trlng-comma.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262" with value "" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-value-string-double.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262" with value "x" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/import-attributes/import-attribute-value-string-single.js	fail	error	Expected test to throw error of type SyntaxError, got TypeError: Import attribute "test262" with value "x" is not supported in import-attribute-1_FIXTURE.js
+test/language/module-code/instn-star-iee-multi-cycle-same-name.js	fail	error	SyntaxError: Detected cycle while resolving name 'foo' in './instn-star-iee-multi-cycle-same-name-a_FIXTURE.js'
+test/language/module-code/namespace/internals/super-access-to-tdz-binding.js	fail	error	Expected a ReferenceError but got a TypeError
+test/language/module-code/source-phase-import/reexport-source-binding-named-import.js	fail	error	Error: Uncaught Error: Cannot find package '<module source>' imported from reexport-source-binding_FIXTURE.js
+test/language/module-code/source-phase-import/reexport-source-binding-namespace-get.js	fail	error	Error: Uncaught Error: Cannot find package '<module source>' imported from reexport-source-binding_FIXTURE.js
+test/language/statements/await-using/initializer-Symbol.asyncDispose-disposed-at-end-of-imported-module.js	fail	error	resource should be disposed once imported module evaluation finishes
+test/language/statements/await-using/initializer-Symbol.dispose-disposed-at-end-of-imported-module.js	fail	error	resource should be disposed once imported module evaluation finishes
+test/language/statements/await-using/syntax/escaped-await.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/statements/await-using/syntax/escaped-using.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/statements/block/tco-stmt-list.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/block/tco-stmt.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/class/decorator/syntax/class-valid/decorator-member-expr-private-identifier.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference-yield.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: Invalid or unexpected token
+test/language/statements/class/elements/arrow-body-arguments-label.js	fail	error	SyntaxError: 'arguments' is not allowed in class field initializer or static initialization block
+test/language/statements/class/elements/escaped-get-field-asi-before-comment.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-get-field-asi-before-computed-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-get-field-asi-before-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-get-field-asi-before-method.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-get-field-asi-before-private-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-set-field-asi-before-comment.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-set-field-asi-before-computed-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-set-field-asi-before-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-set-field-asi-before-method.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/escaped-set-field-asi-before-private-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters
+test/language/statements/class/elements/private-class-field-on-nonextensible-objects.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/language/statements/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: Unexpected identifier '$'
+test/language/statements/class/static-init-arguments-label.js	fail	error	SyntaxError: 'arguments' is not allowed in class field initializer or static initialization block
+test/language/statements/class/subclass/private-class-field-on-nonextensible-return-override.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/language/statements/do-while/tco-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/for-of/head-using-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/statements/for/head-using-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/statements/for/tco-const-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/for/tco-let-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/for/tco-lhs-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/for/tco-var-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/if/tco-else-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/if/tco-if-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/labeled/tco.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/return/tco.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/switch/tco-case-body-dflt.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/switch/tco-case-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/switch/tco-dftl-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/try/tco-catch-finally.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/try/tco-catch.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/try/tco-finally.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/using/initializer-disposed-at-end-of-imported-module.js	fail	error	resource should be disposed once imported module evaluation finishes
+test/language/statements/using/syntax/escaped-using.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught String: Test262: This statement should not be evaluated.
+test/language/statements/variable/binding-resolution.js	fail	error	Expected SameValue(«undefined», «true») to be true
+test/language/statements/while/tco-body.js	fail	error	RangeError: Maximum call stack size exceeded
+test/language/statements/with/get-binding-value-call-with-proxy-env.js	fail	error	Actual [has:Object, get:Symbol(Symbol.unscopables), get:Object] and expected [has:Object, get:Symbol(Symbol.unscopables), has:Object, get:Object] should have the same contents.
+test/language/statements/with/get-binding-value-idref-with-proxy-env.js	fail	error	Actual [has:Object, get:Symbol(Symbol.unscopables), get:Object] and expected [has:Object, get:Symbol(Symbol.unscopables), has:Object, get:Object] should have the same contents.
+test/language/statements/with/get-mutable-binding-binding-deleted-in-get-unscopables-strict-mode.js	fail	error	Expected a ReferenceError to be thrown but no exception was thrown at all
+test/language/statements/with/set-mutable-binding-binding-deleted-in-get-unscopables-strict-mode.js	fail	error	Expected a ReferenceError to be thrown but no exception was thrown at all
+test/language/statements/with/set-mutable-binding-binding-deleted-with-typed-array-in-proto-chain-strict-mode.js	fail	error	Expected a ReferenceError but got a TypeError
+test/language/statements/with/set-mutable-binding-idref-compound-assign-with-proxy-env.js	fail	error	Actual [has:p, get:Symbol(Symbol.unscopables), get:p, has:p, get:Symbol(Symbol.unscopables), set:p, getOwnPropertyDescriptor:p, defineProperty:p] and expected [has:p, get:Symbol(Symbol.unscopables), has:p, get:p, has:p, set:p, getOwnPropertyDescriptor:p, defineProperty:p] should have the same contents.
+test/language/statements/with/set-mutable-binding-idref-with-proxy-env.js	fail	error	Actual [has:p, get:Symbol(Symbol.unscopables), set:p, getOwnPropertyDescriptor:p, defineProperty:p] and expected [has:p, get:Symbol(Symbol.unscopables), has:p, set:p, getOwnPropertyDescriptor:p, defineProperty:p] should have the same contents.
+test/language/statements/with/unscopables-inc-dec.js	fail	error	Expected SameValue(«2», «1») to be true
+test/staging/decorators/private-auto-accessor.js	fail	error	SyntaxError: Unexpected identifier '#x'
+test/staging/decorators/public-auto-accessor.js	fail	error	SyntaxError: Unexpected identifier 'x0'
+test/staging/sm/Function/function-caller-restrictions.js	fail	error	Expected SameValue(«function*() {
+test/staging/sm/PrivateName/modify-non-extensible.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+test/staging/sm/TypedArray/seal-and-freeze.js	fail	error	Expected SameValue(«true», «false») to be true
+test/staging/sm/TypedArray/test-integrity-level-detached.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/TypedArray/test-integrity-level.js	fail	error	Expected SameValue(«true», «false») to be true
+test/staging/sm/class/superCallOrder.js	fail	error	TypeError: Super constructor null of beforeSwizzle is not a constructor
+test/staging/sm/class/superPropOrdering.js	fail	error	TypeError: Cannot set properties of null (setting 'prop')
+test/staging/sm/eval/redeclared-arguments-in-param-expression-eval.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+test/staging/sm/expressions/short-circuit-compound-assignment-property-key-evaluation.js	fail	error	Expected SameValue(«2», «1») to be true
+test/staging/sm/statements/property-reference-self-assignment.js	fail	error	toString calls for obj[p]++ Expected SameValue(«2», «1») to be true
+test/staging/sm/strict/10.4.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/10.6.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/12.10.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.10.7.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.3.5.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.3.5.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.5.5.1.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/15.5.5.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.5.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.7-2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.12.7.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/8.7.2.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/sm/strict/eval-variable-environment.js	fail	error	Expected SameValue(«false», «true») to be true
+test/staging/source-phase-imports/module-source-prototype-chain.js	fail	error	Error: Cannot find package '<module source>' imported from test.js

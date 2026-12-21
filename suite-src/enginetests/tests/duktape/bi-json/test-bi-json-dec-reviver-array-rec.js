@@ -1,0 +1,27 @@
+/*---
+description: duk bi-json/test-bi-json-dec-reviver-array-rec.js
+info: source=duktape license=MIT rev=3afa016 kind=output-compare
+includes: [host.js, duktape.js]
+flags: [noStrict]
+---*/
+// When we revive array index 0 (and 1), array index 2 is always replaced
+// with a new array.  When we walk that array, the same happens, without
+// limit.
+
+/*===
+RangeError
+===*/
+
+function revive(key, value) {
+    this[2] = [ 0, 0, 0 ];
+    return value;
+}
+
+try {
+    print(JSON.parse('[1, 2, 3]', revive));
+} catch (e) {
+    print(e.name);
+}
+
+
+;__ce.end("RangeError\n");
