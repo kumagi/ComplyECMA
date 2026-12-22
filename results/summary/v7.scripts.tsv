@@ -111,7 +111,6 @@ captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	Synta
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: Syntax error
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: Syntax error
 class-fields/literal-initializers.js	fail	error	SyntaxError: Syntax error
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Syntax error
 class-inline-new/inline-new.js	fail	error	SyntaxError: Syntax error
 concatenation-deque/deque.js	fail	error	TypeError: paired.codePointAt is not a function
 concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: Syntax error
@@ -121,7 +120,6 @@ constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-litera
 date/make-day-large-year.js	fail	error	Error: Date.now() called on object
 date/make-day-month-rounding-order.js	fail	error	SyntaxError: Syntax error
 date/month-carry-is-exact.js	fail	error	SyntaxError: Syntax error
-date/parse-24h-submillisecond.js	fail	error	SyntaxError: Syntax error
 date/parse-compact-utc-offset.js	fail	error	SyntaxError: Syntax error
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: Syntax error
 destructuring/duplicate-proto.js	fail	error	SyntaxError: Syntax error
@@ -130,7 +128,6 @@ destructuring/plain-array-step-throws.js	fail	error	SyntaxError: Syntax error
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Error: Values differ: actual=undefined, expected=function
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Syntax error
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	SyntaxError: Syntax error
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Syntax error
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: Syntax error
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: Syntax error
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: Syntax error
@@ -224,7 +221,6 @@ general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError:
 general/bigint.js	fail	error	SyntaxError: Syntax error
 general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	SyntaxError: Syntax error
 general/binary-first-use-after-global-mutations.js	fail	error	SyntaxError: Syntax error
-general/binary-global-descriptors-and-own-keys.js	fail	error	SyntaxError: Syntax error
 general/bitand-shl-add-fusion.js	fail	error	SyntaxError: Syntax error
 general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js	fail	error	Error: Values differ: actual=5, expected=-559939579
 general/bitwise-operations-on-elements-of-integer-fractional-and-int32-arrays-agree.js	fail	error	ReferenceError: [Int32Array] is not defined
@@ -300,7 +296,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: Syntax error
 general/function-own-keys-after-an-assignment.js	fail	error	Error: Array length: actual=2, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Array length: actual=2, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Syntax error
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: Syntax error
 general/generator-nested-return.js	fail	error	SyntaxError: Syntax error
 general/generator-return-runs-finally.js	fail	error	SyntaxError: Syntax error
@@ -324,7 +319,6 @@ general/joining-two-prepended-strings.js	fail	error	SyntaxError: Syntax error
 general/joins-of-arrays-of-strings.js	fail	error	Error: not implemented
 general/joins-of-long-arrays-of-short-strings.js	fail	error	SyntaxError: Syntax error
 general/labelled-continue.js	fail	error	Error: not implemented
-general/lazy-globals-and-prototypes.js	fail	error	SyntaxError: Syntax error
 general/left-nested-addition-chains-with-assignments-strings-and-objects.js	fail	error	SyntaxError: Syntax error
 general/lengths-of-objects-read-at-a-warm-site.js	fail	error	Error: not implemented
 general/let-per-iteration-and-closures.js	fail	error	SyntaxError: Syntax error
@@ -398,7 +392,6 @@ general/prepending-in-template-literals.js	fail	error	SyntaxError: Syntax error
 general/prepending-non-ascii-strings-while-reading-the-length.js	fail	error	Error: Values differ: actual=240, expected=120
 general/prepending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: Syntax error
 general/prepending-to-a-string-that-another-variable-holds.js	fail	error	TypeError: u.repeat is not a function
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: Syntax error
 general/products-and-sums-of-products-stored-into-elements.js	fail	error	SyntaxError: Syntax error
 general/promise-combinator-element-settlement-return-value.js	fail	error	SyntaxError: Syntax error
 general/promise-job-realm-after-revocation.js	fail	error	SyntaxError: Syntax error
@@ -758,7 +751,6 @@ string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: Syntax error
 string-mappings/unicode-17-casing.js	fail	error	Error: Values differ: actual=￾{16EBB}, expected=￾{16ea0}
 string-mappings/uppercase-ascii.js	fail	error	TypeError: sameValue.repeat is not a function
 string-mappings/uppercase-expansion.js	fail	error	TypeError: sameValue.repeat is not a function
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Syntax error
 super-inline/super-observables.js	fail	error	SyntaxError: Syntax error
 tagged-template/member-receiver.js	fail	error	SyntaxError: Syntax error
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: Syntax error

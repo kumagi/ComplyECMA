@@ -35,15 +35,12 @@ captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Error
 captured-variables/per-iteration-bindings.js	fail	error	Error: Error: Array[0]: actual=22, expected=11
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: using declarations are not yet supported
 class-fields/literal-initializers.js	fail	error	Error: Error: Values differ: actual=undefined, expected=6
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: ';' expected after class property
 date/make-day-large-year.js	fail	error	Error: Error: Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	Error: Error: Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Error: Error: Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Error: Error: Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: invalid assignment left-hand side
 destructuring/plain-array-close.js	fail	error	Error: Error: Values differ: actual=undefined, expected=20
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Error: Error: Values differ: actual=��, expected=😀
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: decorators are not supported
 direct-eval/arguments-in-class-static-block.js	fail	error	Error: Error: Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Error: Error: Values differ: actual=ok, expected=SyntaxError
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Error: Error: Values differ: actual=string, expected=function
@@ -94,7 +91,6 @@ general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	
 general/atomics-pause-arguments.js	fail	error	ReferenceError: Property 'Atomics' doesn't exist
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/binary-global-descriptors-and-own-keys.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/built-in-constructors-take-the-prototype-of-new-target.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	SyntaxError: with statement is not supported
@@ -122,13 +118,11 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Error: Error: Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Error: Error: Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Error: Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: ';' expected after class property
 general/getter-of-caller.js	fail	error	TypeError: Cannot read property 'get' of undefined
 general/global-declaration-error-order.js	fail	assert	Error: Error: Values differ: actual=function Test262Error(a0) { [bytecode] }, expected=function SyntaxError() { [native code] }
 general/global-lexical-bindings-throw-before-initialization-on-every-access.js	fail	error	Error: Error: the first read: actual=false, expected=true
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: undefined is not a function
 general/iterator-includes-non-number-skip.js	fail	error	Error: Error: Values differ: actual=false, expected=true
-general/lazy-globals-and-prototypes.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/let-per-iteration-and-closures.js	fail	error	Error: Error: Array[0]: actual=3, expected=0
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
@@ -139,7 +133,6 @@ general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Erro
 general/order-of-the-constants-of-math.js	fail	error	Error: Error: Array[3]: actual=LOG2E, expected=LOG10E
 general/packed-array-elements.js	fail	error	TypeError: Object.defineProperty() Attributes argument is not an object
 general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Error: Error: Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Error: Error: Values differ: actual=undefined, expected=[object Object]
 general/promise-job-realm-after-revocation.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -291,7 +284,6 @@ spread-arguments/lone-spread.js	fail	error	SyntaxError: Invalid expression encou
 string-appends/hidden-readers-see-every-append.js	fail	error	ReferenceError: Property 'r' doesn't exist
 string-mappings/html-attribute-quotes.js	fail	error	TypeError: undefined is not a function
 string-mappings/locale-case.js	fail	error	Error: Error: Values differ: actual=I, expected=İ
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: decorators are not supported
 tagged-template/optional-member-receiver.js	fail	error	Error: Error: Values differ: actual=[object global], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	SyntaxError: with statement is not supported
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded

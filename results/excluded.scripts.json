@@ -15,6 +15,14 @@
 "detail": "r.arguments",
 "reason": "Legacy Function.arguments / Function.caller"
 },
+"class-fields/private-is-extensible-order.js": {
+"detail": "decorators, private names on non-extensible objects",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"date/parse-24h-submillisecond.js": {
+"detail": "Date.parse of strings outside the standard format",
+"reason": "Ekuma's own implementation choices"
+},
 "decorator-metadata/fresh-object-per-evaluation.js": {
 "detail": "decorators",
 "reason": "Proposal that is not part of ECMAScript"
@@ -148,6 +156,10 @@
 "reason": "Proposal that is not part of ECMAScript"
 },
 "decorators/replaced-nonextensible-class-static-private-methods.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js": {
 "detail": "decorators",
 "reason": "Proposal that is not part of ECMAScript"
 },
@@ -383,6 +395,10 @@
 "detail": "f.arguments",
 "reason": "Legacy Function.arguments / Function.caller"
 },
+"general/binary-global-descriptors-and-own-keys.js": {
+"detail": "order of the global properties",
+"reason": "Ekuma's own implementation choices"
+},
 "general/caller-hidden-from-a-sloppy-function.js": {
 "detail": "f.caller",
 "reason": "Legacy Function.arguments / Function.caller"
@@ -394,6 +410,18 @@
 "general/caller-skips-eval-code.js": {
 "detail": "f.caller",
 "reason": "Legacy Function.arguments / Function.caller"
+},
+"general/function-prototype-tostring-native-accessor-names.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"general/lazy-globals-and-prototypes.js": {
+"detail": "order of the global properties",
+"reason": "Ekuma's own implementation choices"
+},
+"general/private-elements-consult-a-proxy-s-isextensible-trap.js": {
+"detail": "private names on non-extensible objects",
+"reason": "Proposal that is not part of ECMAScript"
 },
 "general/sloppy-constructors-that-forward-their-arguments-keep-their-arguments-property.js": {
 "detail": "0.arguments",
@@ -418,6 +446,10 @@
 "string-appends/function-arguments-keep-their-values.js": {
 "detail": "w.arguments",
 "reason": "Legacy Function.arguments / Function.caller"
+},
+"super-inline/home-object-super-eval.js": {
+"detail": "decorators",
+"reason": "Proposal that is not part of ECMAScript"
 },
 "tail-calls/caller-of-a-sloppy-function-called-in-tail-position.js": {
 "detail": "f.caller",

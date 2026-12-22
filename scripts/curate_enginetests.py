@@ -486,6 +486,23 @@ def convert(key, src, rel, info, body, scan, parses=True):
     return "\n".join(fm) + "\n" + body + tail, None
 
 
+# Scripts read one by one and found to ask for more than ECMAScript does. That only Ekuma
+# passes a test is no reason by itself: many of those show real bugs of the others.
+SCRIPTS_OUT = {
+    "temporal-namespace/string-and-json.js": (EK, "order of the properties of Temporal"),
+    "general/binary-global-descriptors-and-own-keys.js": (EK, "order of the global properties"),
+    "general/lazy-globals-and-prototypes.js": (EK, "order of the global properties"),
+    "date/parse-24h-submillisecond.js": (EK, "Date.parse of strings outside the standard format"),
+    "class-fields/private-is-extensible-order.js":
+        (PROP, "decorators, private names on non-extensible objects"),
+    "general/private-elements-consult-a-proxy-s-isextensible-trap.js":
+        (PROP, "private names on non-extensible objects"),
+    "general/function-prototype-tostring-native-accessor-names.js": (PROP, "decorators"),
+    "direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js": (PROP, "decorators"),
+    "super-inline/home-object-super-eval.js": (PROP, "decorators"),
+}
+
+
 def curate_scripts(portable):
     """ekuma's testdata/scripts, minus the non-ECMAScript part, with an ES5 harness.
 
@@ -507,8 +524,8 @@ def curate_scripts(portable):
                     why = (PROP, "decorators")
                 elif rel.startswith("regexp-buffer-boundaries/"):
                     why = (PROP, "RegExp buffer boundaries")
-                elif rel == "temporal-namespace/string-and-json.js":
-                    why = (EK, "order of the properties of Temporal")
+                elif rel in SCRIPTS_OUT:
+                    why = SCRIPTS_OUT[rel]
                 else:
                     m = dict((r, q) for r, q in PATTERNS if r in (MSG, FN))
                     code = COMMENT.sub("", read(p))

@@ -4,11 +4,9 @@ arguments/super-call-from-an-async-arrow.js	fail	error	Values differ: actual=und
 arguments/uses-other-than-reads-see-the-object.js	fail	error	TypeError: cannot read property 'length' of undefined
 array-methods/to-locale-string-cross-realm.js	fail	error	RangeError: Maximum call stack size exceeded
 class-fields/literal-initializers.js	fail	error	Values differ: actual=undefined, expected=5
-class-fields/private-is-extensible-order.js	fail	error	Values differ: actual=0, expected=1
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Identifier 'h' has already been declared
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Values differ: actual=􏠽􏸀, expected=😀
@@ -34,7 +32,6 @@ general/async-generator-return-realm.js	fail	error	expected return to reject
 general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed method.Object.prototype
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause iterationNumber must be an integer
 general/await-captures-then-before-running-its-job.js	fail	error	Array length: actual=3, expected=4
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=Int8Array, expected=SharedArrayBuffer
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=4, expected=5
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a global binding that is gone: actual=no error, expected=ReferenceError
@@ -49,12 +46,10 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	Values differ: actual=function () { [native code] }, expected=function get [ok]() { [native code] }
 general/getter-of-caller.js	fail	error	TypeError: cannot read property 'get' of undefined
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: (intermediate value).chunks is not a function
 general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	TypeError: cannot read property 'get' of undefined
 general/lengths-of-objects-read-at-a-warm-site.js	fail	error	Values differ: actual=undefined, expected=0
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 411418-411419-411420-411421-411422-411423-411424-411425-411426-411427-411428-411429-411430-411431-411432-411433-411434-411435-411436-411437-411438-411439-411440-411441-411442-411443-411444-411445-411446-411447-411448-411449-411450-411451-411452-411453-411454-411455-411456-411457-411458-411459-411460
 general/long-runs-of-holes.js	fail	timeout	Test timed out
@@ -65,7 +60,6 @@ general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js
 general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object boolean], expected=[object object]
 general/padstart-and-padend-of-short-strings.js	fail	error	Values differ: actual=abc􏠽􏸀, expected=abc😀
 general/pending-revoked-promise-handler-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true

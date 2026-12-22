@@ -5,13 +5,10 @@ assignment/destructuring-resolves-global-before-getter.js	fail	error	Values diff
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
 captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	direct: let o; const f = () => { o = {y: 10}; }; o = {get y() { f(); return 1; }, set y(v) { this.z = v; }}; const orig = o; o.y++; orig.z: actual=undefined, expected=2
 captured-variables/operand-before-global-getter.js	fail	error	Values differ: actual=5, expected=4
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000
 date/month-carry-is-exact.js	fail	error	RangeError: Invalid time value
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01 24:00:00.0001Z): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: "h" has already been declared
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: expected an identifier but found punctuator "@" (test.js)
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ok, expected=SyntaxError
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: "arguments" is already bound by the parameter list (line 1, column 1)
 direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=number, expected=function
@@ -35,7 +32,6 @@ general/assignment-result-survives-a-setter.js	fail	error	Values differ: actual=
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed method.Object.prototype
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause requires an integral count
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[2]: actual=Atomics, expected=Int8Array
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/decimal-numbers-with-more-than-800-digits.js	fail	error	numeric literal: actual=900719925.4740993, expected=9007199254740994
@@ -45,14 +41,11 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=5, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=5, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=4, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: expected ';' but found punctuator "[" (test.js)
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
-general/lazy-globals-and-prototypes.js	fail	error	caller set: actual=function set caller() { [native code] }, expected=undefined
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: killed by SIGKILL
 general/nested-bound-function-calls.js	fail	error	Error: fatal error: runtime: out of memory
 general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=abs, expected=E
 general/prefix-update-result-survives-a-setter.js	fail	error	Values differ: actual=9, expected=2
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 general/promise-job-realm-after-revocation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Values differ: actual=false, expected=true
@@ -122,7 +115,6 @@ reentry/array-elements.js	fail	error	Values differ: actual=b, expected=a
 reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
 sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot assign to read-only property "0"
 string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: maximum call stack size exceeded

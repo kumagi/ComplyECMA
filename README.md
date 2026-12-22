@@ -9,7 +9,7 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 | suite | what | tests |
 |---|---|---|
 | `test262` | the official conformance suite, at a [pinned revision](results/test262-revision.txt) | 54,110 |
-| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 897 |
+| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 889 |
 | `enginetests` | regression tests of twelve engine projects, [curated](enginetests/SOURCES.md) | 13,631 |
 
 The site shows the last two together as "stress tests", sorted into 16 categories by what

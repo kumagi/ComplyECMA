@@ -23,19 +23,16 @@ captured-variables/parameter-assigned-through-arguments.js	fail	error	Values dif
 class-fields/cached-definition-receivers.js	fail	error	Error: Uncaught exception: Error: can't access private field or method: proxy private fields are not supported yet
 class-fields/define-on-returned-objects.js	fail	error	Values differ: actual=undefined, expected=1
 class-fields/literal-initializers.js	fail	error	SyntaxError:
-class-fields/private-is-extensible-order.js	fail	error	Error: thread 'main' (2398023) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
 class-inline-new/inline-new.js	fail	error	Error: thread 'main' (2398061) has overflowed its stack
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	Error: thread 'main' (2398069) panicked at nova_vm/src/ecmascript/execution/agent.rs:252:32:
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 destructuring/duplicate-proto.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Values differ: actual=��, expected=😀
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	an element store in a heritage: actual=42, expected=99
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
 direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: Redeclaration of variable 'e'
@@ -59,7 +56,6 @@ general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	
 general/atomics-pause-arguments.js	fail	error	TypeError: Not a callable object
 general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=9223372036854775807, expected=-1
 general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	TypeError: Expected this to be TypedArray
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=BigInt, expected=SharedArrayBuffer
 general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js	fail	error	Values differ: actual=-2147483648, expected=-123456789
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	a built-in constructor of another realm: actual=[object Map], expected=[object Map]
@@ -85,14 +81,12 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	Error: thread 'main' (2443835) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:303:21:
 general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
 general/getter-of-caller.js	fail	error	TypeError: Cannot read property 'get' of undefined.
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [ native code ] }, expected=function SyntaxError() { [ native code ] }
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: Not a callable object
 general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 general/lone-surrogates-join-into-a-pair.js	fail	error	Values differ: actual=false, expected=true
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught exception: Error: $262.IsHTMLDDA is not supported by this engine
@@ -108,7 +102,6 @@ general/object-destructuring-assignment-evaluates-property-targets-first.js	fail
 general/object-prototype-is-immutable-across-realms.js	fail	error	Values differ: actual=true, expected=false
 general/padstart-and-padend-of-short-strings.js	fail	error	Values differ: actual=abc��, expected=abc😀
 general/pending-revoked-promise-handler-realm.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Error: Uncaught exception: Error: can't access private field or method: proxy private fields are not supported yet
 general/promise-combinator-element-settlement-return-value.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
 general/promise-job-realm-after-revocation.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
 general/promise-try-callback-order-and-promise-identity.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
@@ -293,7 +286,6 @@ string-appends/text-of-appends.js	fail	error	string of case 4: actual=0123456789
 string-appends/text-of-prepends.js	fail	error	string of case 4: actual=�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀0123456789abcdefghijklmnopqrstuvwxyz, expected=���������������������������������������������������������������������������������0123456789abcdefghijklmnopqrstuvwxyz
 string-mappings/html-attribute-quotes.js	fail	error	Values differ: actual=<a href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa …
 string-mappings/locale-case.js	fail	error	Values differ: actual=I, expected=İ
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid eval source text: 'super' can only be referenced in members of derived classes or object literal expressions.
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	ReferenceError: Cannot access undeclared variable 'tag'.
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded

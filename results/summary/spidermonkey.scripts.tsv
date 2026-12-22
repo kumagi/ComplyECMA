@@ -60,19 +60,16 @@ captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	Synta
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: missing : after property id:
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: missing : after property id:
 class-fields/literal-initializers.js	fail	error	SyntaxError: missing : after property id:
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: illegal character:
 class-inline-new/inline-new.js	fail	error	SyntaxError: illegal character:
 concatenation-deque/deque.js	fail	error	TypeError: pe.padEnd is not a function
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	TypeError: f.at is not a function
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	SyntaxError: expected expression, got '*':
 date/month-carry-is-exact.js	fail	error	SyntaxError: expected expression, got '*':
-date/parse-24h-submillisecond.js	fail	error	SyntaxError: invalid for/in left-hand side:
 date/parse-compact-utc-offset.js	fail	error	SyntaxError: invalid for/in left-hand side:
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: missing ( before catch:
 destructuring/duplicate-proto.js	fail	error	SyntaxError: property name __proto__ appears more than once in object literal:
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: illegal character:
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: invalid property id:
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=ok, expected=SyntaxError
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=function blocked() { return 3; }, expected=outer
@@ -128,7 +125,6 @@ general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError:
 general/bigint.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	Values differ: actual=[object Uint8ArrayPrototype], expected=[object Uint8ArrayPrototype]
 general/binary-first-use-after-global-mutations.js	fail	error	Values differ: actual=function toString() {
-general/binary-global-descriptors-and-own-keys.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=3, expected=5
 general/builtin-namespace-first-use-in-another-realm.js	fail	error	TypeError: Object.hasOwn is not a function
 general/calls-of-one-line-functions-return-their-values-and-update-captured-variables.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
@@ -171,7 +167,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: missing : after property id:
 general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
 general/generator-return-runs-finally.js	fail	error	Array length: actual=1, expected=2
 general/getter-of-caller.js	fail	error	TypeError: Object.getOwnPropertyDescriptor(...) is undefined
@@ -185,7 +180,6 @@ general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constr
 general/instanceof-sees-changes-after-a-cached-check.js	fail	error	an own @@hasInstance: actual=true, expected=false
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: invalid for/in left-hand side:
 general/iterator-includes-non-number-skip.js	fail	error	SyntaxError: invalid for/in left-hand side:
-general/lazy-globals-and-prototypes.js	fail	error	TypeError: Object.hasOwn is not a function
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	timeout	Test timed out
 general/logical-not-of-each-kind-of-value.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/long-runs-of-holes.js	fail	error	TypeError: a.flat is not a function
@@ -215,7 +209,6 @@ general/pending-revoked-promise-handler-realm.js	fail	error	ReferenceError: Prom
 general/postfix-updates-of-local-variables-convert-once.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/prefix-update-operands-convert-once.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
 general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: illegal character:
 general/promise-combinator-element-settlement-return-value.js	fail	error	ReferenceError: Promise is not defined
 general/promise-job-realm-after-revocation.js	fail	error	ReferenceError: Promise is not defined
 general/promise-reaction-self-resolution-realm.js	fail	error	ReferenceError: Promise is not defined
@@ -438,7 +431,6 @@ string-mappings/pad-paths.js	fail	error	TypeError: "a".padStart is not a functio
 string-mappings/repeated-fill-alignment.js	fail	error	TypeError: "\\xE9".padEnd is not a function
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
 string-mappings/uppercase-expansion.js	fail	error	Values differ: actual=false, expected=true
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: missing : after property id:
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: expected expression, got '.':
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	InternalError: too much recursion
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	InternalError: too much recursion

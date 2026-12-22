@@ -16,14 +16,11 @@ assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: 
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: Maximum BigInt size exceeded (test.js)
 bigint/int64-boundaries.js	fail	error	RangeError: Maximum BigInt size exceeded (test.js)
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 54, col 7
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unexpected '@' at line 217, col 2
 class-inline-new/inline-new.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: unexpected '@' at line 82, col 3
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: variable declaration e in eval function already exists as a lexical variable (test.js)
 direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=undefined, expected=2
@@ -42,7 +39,6 @@ general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Val
 general/array-iterator-reentrant-length.js	fail	error	BorrowError:
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	timeout	Test timed out
 general/atomics-pause-arguments.js	fail	error	TypeError: `iterationNumber` must be an integral Number (test.js)
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[2]: actual=BigInt, expected=Int8Array
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/cross-realm-join-cycle.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -53,17 +49,14 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: expected token ';', got '[' in expected semicolon at line 62, col 11
 general/getter-of-caller.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: not a callable function (test.js)
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
 general/left-nested-addition-chains-with-assignments-strings-and-objects.js	fail	error	a chain with an assignment to a term: actual=25, expected=16
 general/nested-bound-function-calls.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=\\\\uD800é�, expected=\\\\uD800é\\\\uDC00
 general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Array[3]: actual=get b, expected=target rest
 general/postfix-updates-of-local-variables-convert-once.js	fail	error	Values differ: actual=[object Object], expected=5
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=6, expected=5
 general/regexp-captures-of-a-short-string.js	fail	error	Values differ: actual=undefined, expected=12345678
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
@@ -168,7 +161,6 @@ regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, exp
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	Error: The application panicked (crashed).
 sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot set non-writable property: 0 (test.js)
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected '@' at line 172, col 1
 super-inline/super-observables.js	fail	error	Error: EnginePanic: function object must have prototype
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]

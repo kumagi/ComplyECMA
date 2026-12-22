@@ -83,7 +83,6 @@ captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	Synta
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: Expected ( but found =
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: Expected ( but found =
 class-fields/literal-initializers.js	fail	error	SyntaxError: Expected ( but found =
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Expected ident but found error
 class-inline-new/inline-new.js	fail	error	SyntaxError: Expected ident but found error
 concatenation-deque/deque.js	fail	error	TypeError: pe.padEnd is not a function
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: Invalid hex digit
@@ -91,7 +90,6 @@ constant-array-literals/array-methods.js	fail	error	Error: ES6 spread operator i
 constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-literal-unchanged.js	fail	error	Error: ES6 spread operator is not yet implemented
 date/make-day-month-rounding-order.js	fail	error	SyntaxError: Expected an operand but found *
 date/month-carry-is-exact.js	fail	error	SyntaxError: Expected an operand but found *
-date/parse-24h-submillisecond.js	fail	error	TypeError: Number.isNaN is not a function
 date/parse-compact-utc-offset.js	fail	error	Error: ES6 destructuring is not yet implemented
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: Expected ( but found {
 destructuring/duplicate-proto.js	fail	error	Error: ES6 destructuring is not yet implemented
@@ -99,7 +97,6 @@ destructuring/plain-array-close.js	fail	error	Error: ES6 destructuring is not ye
 destructuring/plain-array-step-throws.js	fail	error	Error: ES6 destructuring is not yet implemented
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	SyntaxError: Invalid hex digit
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Expected ident but found error
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: Expected ident but found {
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Error: ES6 destructuring is not yet implemented
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
@@ -168,7 +165,6 @@ general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError:
 general/bigint.js	fail	error	SyntaxError: Missing space after numeric literal
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
-general/binary-global-descriptors-and-own-keys.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: "Reflect" is not defined
 general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=2, expected=5
@@ -221,7 +217,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Error: ES6 generator is not yet implemented
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=4, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Expected ( but found [
 general/generator-delegated-return-destructuring.js	fail	error	Error: ES6 generator is not yet implemented
 general/generator-nested-return.js	fail	error	Error: ES6 generator is not yet implemented
 general/generator-return-runs-finally.js	fail	error	Error: ES6 generator is not yet implemented
@@ -238,7 +233,6 @@ general/instanceof-sees-changes-after-a-cached-check.js	fail	error	Error: ES6 cl
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: Expected an operand but found *
 general/iterator-includes-non-number-skip.js	fail	error	ReferenceError: "Iterator" is not defined
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: "Intl" is not defined
 general/logical-not-of-each-kind-of-value.js	fail	error	SyntaxError: Missing space after numeric literal
 general/lone-surrogates-join-into-a-pair.js	fail	error	SyntaxError: Invalid hex digit
@@ -286,7 +280,6 @@ general/prefix-update-operands-convert-once.js	fail	error	SyntaxError: Missing s
 general/prefix-update-result-survives-destructuring.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: Missing space after numeric literal
 general/prepending-non-ascii-strings-while-reading-the-length.js	fail	error	SyntaxError: Invalid hex digit
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: Expected ident but found error
 general/promise-combinator-element-settlement-return-value.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/promise-job-realm-after-revocation.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
@@ -571,7 +564,6 @@ string-mappings/normalize-combining-marks.js	fail	error	TypeError: "é".repeat(
 string-mappings/pad-paths.js	fail	error	SyntaxError: Invalid hex digit
 string-mappings/repeated-fill-alignment.js	fail	error	Error: ES6 spread operator is not yet implemented
 string-mappings/unicode-17-casing.js	fail	error	SyntaxError: Invalid hex digit
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Expected ( but found =
 super-inline/super-observables.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: Expected an operand but found .
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Exception in thread "main" java.lang.StackOverflowError

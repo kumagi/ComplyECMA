@@ -5,12 +5,9 @@ assignment/destructuring-resolves-global-before-getter.js	fail	error	Values diff
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=5, expected=3
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Invalid or unexpected token
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000
 date/month-carry-is-exact.js	fail	error	RangeError: Invalid time value
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01 24:00:00.0001Z): actual=false, expected=true
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Invalid or unexpected token
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=ok, expected=SyntaxError
 direct-eval/private-name-in-class-heritage.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 for-in/array-keys-and-two-prototypes.js	fail	error	Array[2]: actual=2, expected=a
@@ -24,7 +21,6 @@ general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-e
 general/accessor-import-meta.js	fail	error	SyntaxError: Unexpected token '['
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument must be undefined or an integer
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=Atomics, expected=SharedArrayBuffer
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: Invalid regular expression: /qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq …
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
 general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
@@ -35,17 +31,14 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Unexpected token '['
 general/getter-of-caller.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: [1,2,3].values.chunks is not a function or its return value is not iterable
 general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	timeout	Test timed out
 general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	Values differ: actual=[object number], expected=[object object]
 general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object boolean], expected=[object object]
 general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=abs, expected=E
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 general/promise-reaction-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
@@ -104,7 +97,6 @@ proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=7, expected=5
 proxy/global-assignment-around-getter.js	fail	error	Array length: actual=2, expected=4
 proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=5, expected=10
 reentry/objects.js	fail	error	Values differ: actual=1, expected=2
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid or unexpected token
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-with-a-typed-array.js	fail	error	Array length: actual=3, expected=2

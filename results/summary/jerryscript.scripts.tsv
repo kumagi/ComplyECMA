@@ -23,14 +23,11 @@ bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: act
 bigint/int64-boundaries.js	fail	error	Values differ: actual=0, expected=-92233720368547
 bigint/literals-across-word-boundaries.js	fail	error	Values differ: actual=, expected=16
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Expected ';' token [test.js
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Invalid (unexpected) character [test.js
 class-inline-new/inline-new.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=147
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, e
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Property identifier expected [test.js
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=TypeError, expected=SyntaxE
 direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception
 direct-eval/generator-arguments.js	fail	error	SyntaxError: Maximum number of function arguments reached [<eva
@@ -55,7 +52,6 @@ general/async-generator-throw-during-return-unwrap.js	fail	error	Array length: a
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	TypeError: Expected a function
 general/atomics-pause-arguments.js	fail	error	TypeError: Expected a function
 general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=2147483643, expected=429496
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[4]: actual=Int16Array, expected=Uint8Clampe
 general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=4, expected=5
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scop
 general/computed-super-property-evaluation-order.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
@@ -70,7 +66,6 @@ general/fill-through-a-setter-on-the-prototype.js	fail	error	Values differ: actu
 general/fill-with-a-start-that-shrinks-the-array.js	fail	error	Array length: actual=1, expected=4
 general/flatmap-reentry-during-abrupt-close.js	fail	error	ReferenceError: Iterator is not defined
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=6, expected=4
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Expected ';' token [test.js
 general/getter-of-caller.js	fail	error	Values differ: actual=undefined, expected=functio
 general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	TypeError: Expected a function
 general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	the trap called by the stores: actual=0, expected
@@ -78,7 +73,6 @@ general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	th
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: Expected a function
 general/iterator-includes-non-number-skip.js	fail	error	ReferenceError: Iterator is not defined
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: Intl is not defined
 general/long-runs-of-holes.js	fail	timeout	Test timed out
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Unhandled exception: Error: $262.IsHTMLDDA is not supported by this engine
@@ -91,7 +85,6 @@ general/object-prototype-is-immutable-across-realms.js	fail	error	Values differ:
 general/order-of-the-constants-of-math.js	fail	error	Array[3]: actual=LOG2E, expected=LOG10E
 general/packed-array-elements.js	fail	error	Values differ: actual=undefined, expected=71
 general/pending-revoked-promise-handler-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=12345, expected=undefined
 general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/promise-try-callback-order-and-promise-identity.js	fail	error	TypeError: Expected a function
@@ -249,7 +242,6 @@ string-mappings/lowercase-final-sigma.js	fail	error	Values differ: actual=false,
 string-mappings/normalize-combining-marks.js	fail	error	TypeError: Expected a function
 string-mappings/repeated-fill-alignment.js	fail	timeout	Test timed out
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid (unexpected) character [test.js
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: Invalid tagged template on optional chain [test.js
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV

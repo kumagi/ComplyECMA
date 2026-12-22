@@ -103,7 +103,6 @@ captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	Synta
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: parse error
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: parse error
 class-fields/literal-initializers.js	fail	error	SyntaxError: parse error
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unterminated statement
 class-inline-new/inline-new.js	fail	error	SyntaxError: parse error
 concatenation-deque/deque.js	fail	error	TypeError: undefined not callable (property 'padEnd' of '')
 concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: invalid token
@@ -113,7 +112,6 @@ constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-litera
 date/make-day-large-year.js	fail	error	Error: Error: Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Error: Error: Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Error: Error: Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	SyntaxError: parse error
 date/parse-compact-utc-offset.js	fail	error	SyntaxError: parse error
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: parse error
 destructuring/duplicate-proto.js	fail	error	SyntaxError: unterminated statement
@@ -121,7 +119,6 @@ destructuring/plain-array-close.js	fail	error	SyntaxError: invalid object litera
 destructuring/plain-array-step-throws.js	fail	error	SyntaxError: unterminated statement
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: unterminated statement
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	SyntaxError: empty expression not allowed
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: unterminated statement
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: empty expression not allowed
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: parse error
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: unterminated statement
@@ -204,7 +201,6 @@ general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError:
 general/bigint.js	fail	error	SyntaxError: invalid number literal
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	fail	error	SyntaxError: invalid object literal
-general/binary-global-descriptors-and-own-keys.js	fail	error	SyntaxError: parse error
 general/bitand-shl-add-fusion.js	fail	error	SyntaxError: unterminated statement
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	SyntaxError: parse error
 general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: identifier 'Map' undefined
@@ -270,7 +266,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: function name required
 general/function-own-keys-after-an-assignment.js	fail	error	Error: Error: Array length: actual=5, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Error: Array length: actual=4, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: unterminated statement
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: parse error
 general/generator-nested-return.js	fail	error	SyntaxError: function name required
 general/generator-return-runs-finally.js	fail	error	SyntaxError: function name required
@@ -292,7 +287,6 @@ general/joining-an-appended-string-and-a-prepended-string.js	fail	error	SyntaxEr
 general/joining-two-prepended-strings.js	fail	error	SyntaxError: unterminated statement
 general/joins-of-arrays-of-strings.js	fail	error	Error: Error: Values differ: actual=a-a+b, expected=a-
 general/joins-of-long-arrays-of-short-strings.js	fail	error	SyntaxError: parse error
-general/lazy-globals-and-prototypes.js	fail	error	SyntaxError: invalid token
 general/left-nested-addition-chains-with-assignments-strings-and-objects.js	fail	error	SyntaxError: unterminated statement
 general/lengths-of-objects-read-at-a-warm-site.js	fail	error	SyntaxError: invalid object literal
 general/let-per-iteration-and-closures.js	fail	error	SyntaxError: parse error
@@ -349,7 +343,6 @@ general/prepending-a-lead-surrogate-twice-in-a-template-literal.js	fail	error	Sy
 general/prepending-a-short-string-twice-in-a-template-literal.js	fail	error	SyntaxError: unterminated statement
 general/prepending-in-template-literals.js	fail	error	SyntaxError: invalid token
 general/prepending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: unterminated statement
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: parse error
 general/products-and-sums-of-products-stored-into-elements.js	fail	error	SyntaxError: unterminated statement
 general/promise-combinator-element-settlement-return-value.js	fail	error	SyntaxError: invalid variable declaration
 general/promise-job-realm-after-revocation.js	fail	error	SyntaxError: invalid variable declaration
@@ -648,7 +641,6 @@ string-mappings/normalize-combining-marks.js	fail	error	TypeError: undefined not
 string-mappings/pad-paths.js	fail	error	TypeError: undefined not callable (property 'padStart' of 'a')
 string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: parse error
 string-mappings/unicode-17-casing.js	fail	error	Error: Error: Values differ: actual=𖺻, expected=𖺠
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: empty expression not allowed
 super-inline/super-observables.js	fail	error	SyntaxError: parse error
 tagged-template/member-receiver.js	fail	error	SyntaxError: unterminated statement
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: parse error

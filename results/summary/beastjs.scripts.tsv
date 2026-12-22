@@ -10,15 +10,12 @@ assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: 
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: actual=false, expected=true
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unexpected token in expression: '@'
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23-0700): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: redeclaration of 'h'
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: invalid property name
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: redeclaration of 'arguments'
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: redeclaration of 'blocked'
 direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=function e() { return 99; }, expected=2
@@ -45,7 +42,6 @@ general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	
 general/atomics-pause-arguments.js	fail	error	TypeError: not an integral number
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/binary-global-descriptors-and-own-keys.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/built-in-constructors-take-the-prototype-of-new-target.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -61,14 +57,12 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: expecting ';'
 general/getter-of-caller.js	fail	error	TypeError: cannot read property 'get' of undefined
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() {
 general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	Error: 2
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: not a function
 general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	RangeError: locale tag is longer than 16384 characters
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 general/math-functions-near-the-ends-of-the-double-range.js	fail	error	Values differ: actual=1.1169973830808555e+308, expected=1.1169973830808557e+308
@@ -76,7 +70,6 @@ general/nested-bound-function-calls.js	fail	error	RangeError: Maximum call stack
 general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=min, expected=E
 general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 general/promise-job-realm-after-revocation.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -164,7 +157,6 @@ regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undef
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
 sort/short-length-returns-without-element-access.js	fail	error	TypeError: '0' is read-only
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected token in expression: '@'
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded

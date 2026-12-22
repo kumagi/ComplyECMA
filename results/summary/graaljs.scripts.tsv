@@ -1,13 +1,10 @@
 array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=,x,x, expected=,x
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14
-class-fields/private-is-extensible-order.js	fail	error	Values differ: actual=false, expected=true
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-07): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Variable "h" has already been declared
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	ReferenceError: arguments is not defined
 direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=function e() { return 99; }, expected=2
 direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	SyntaxError: <eval>:1:4 Variable "f" has already been declared
 direct-eval/private-name-in-class-heritage.js	fail	error	Expected test to throw error of type SyntaxError, got Error: org.graalvm.polyglot.PolyglotException: java.lang.NullPointerException
@@ -18,19 +15,15 @@ general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-objec
 general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Variable "f" has already been declared
 general/a-long-chain-of-bound-functions.js	fail	error	RangeError: Maximum call stack size exceeded
 general/accessor-import-meta.js	fail	error	Values differ: actual=function get() { [native code] }, expected=function () { [native code] }
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=Int8Array, expected=SharedArrayBuffer
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: regular expression not supported
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a global binding that is gone: actual=no error, expected=ReferenceError
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 general/cross-realm-join-cycle.js	fail	error	Values differ: actual=,x,x, expected=,x
-general/function-prototype-tostring-native-accessor-names.js	fail	error	Values differ: actual=function get() { [native code] }, expected=function () { [native code] }
 general/getter-of-caller.js	fail	error	Values differ: actual=undefined, expected=function
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	RangeError: Maximum call stack size exceeded
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 general/order-of-the-constants-of-math.js	fail	error	Array[1]: actual=PI, expected=LN10
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=4, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=12345, expected=undefined
 general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Values differ: actual=false, expected=true

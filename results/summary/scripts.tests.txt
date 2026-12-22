@@ -118,7 +118,6 @@ captured-variables/variables-of-a-finally-region-that-throws.js
 class-fields/cached-definition-receivers.js
 class-fields/define-on-returned-objects.js
 class-fields/literal-initializers.js
-class-fields/private-is-extensible-order.js
 class-inline-new/inline-new.js
 concatenation-deque/deque.js
 concatenation-deque/wrapped-index-access.js
@@ -130,7 +129,6 @@ constant-array-literals/stores-into-elements.js
 date/make-day-large-year.js
 date/make-day-month-rounding-order.js
 date/month-carry-is-exact.js
-date/parse-24h-submillisecond.js
 date/parse-compact-utc-offset.js
 destructuring/bindings-written-once-by-each-step.js
 destructuring/duplicate-proto.js
@@ -140,7 +138,6 @@ direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-paramete
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js
 direct-eval/a-call-does-not-see-the-eval-scope-of-an-earlier-call.js
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js
 direct-eval/arguments-in-class-static-block.js
 direct-eval/arguments-in-parameter-defaults.js
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js
@@ -241,7 +238,6 @@ general/bigint-steps-retain-prefix-and-postfix-values.js
 general/bigint.js
 general/binary-constructor-prototype-falls-back-to-another-realm.js
 general/binary-first-use-after-global-mutations.js
-general/binary-global-descriptors-and-own-keys.js
 general/bitand-shl-add-fusion.js
 general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js
 general/bitwise-operations-on-elements-of-integer-fractional-and-int32-arrays-agree.js
@@ -321,7 +317,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js
 general/function-own-keys-after-an-assignment.js
 general/function-own-keys-after-deleting-an-initial-property.js
-general/function-prototype-tostring-native-accessor-names.js
 general/generator-delegated-return-destructuring.js
 general/generator-nested-return.js
 general/generator-return-runs-finally.js
@@ -345,7 +340,6 @@ general/joining-two-prepended-strings.js
 general/joins-of-arrays-of-strings.js
 general/joins-of-long-arrays-of-short-strings.js
 general/labelled-continue.js
-general/lazy-globals-and-prototypes.js
 general/left-nested-addition-chains-with-assignments-strings-and-objects.js
 general/lengths-of-objects-read-at-a-warm-site.js
 general/let-per-iteration-and-closures.js
@@ -424,7 +418,6 @@ general/prepending-in-template-literals.js
 general/prepending-non-ascii-strings-while-reading-the-length.js
 general/prepending-non-ascii-strings-while-saving-each-result.js
 general/prepending-to-a-string-that-another-variable-holds.js
-general/private-elements-consult-a-proxy-s-isextensible-trap.js
 general/products-and-sums-of-products-stored-into-elements.js
 general/promise-combinator-element-settlement-return-value.js
 general/promise-job-realm-after-revocation.js
@@ -798,7 +791,6 @@ string-mappings/repeated-fill-alignment.js
 string-mappings/unicode-17-casing.js
 string-mappings/uppercase-ascii.js
 string-mappings/uppercase-expansion.js
-super-inline/home-object-super-eval.js
 super-inline/super-observables.js
 tagged-template/member-receiver.js
 tagged-template/optional-member-receiver.js

@@ -6,12 +6,9 @@ assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-b
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Error: ============================================================
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Invalid character: '@'
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1577836800000, expected=1588291200000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0000-05-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01 24:00:00.0001Z): actual=false, expected=true
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Invalid character: '@'
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ok, expected=SyntaxError
 for-in/array-keys-and-two-prototypes.js	fail	error	Array[2]: actual=2, expected=a
 for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
@@ -25,7 +22,6 @@ general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterato
 general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=a
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument needs to be either undefined or integer number
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=EvalError, expected=SharedArrayBuffer
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
 general/cross-realm-join-cycle.js	fail	error	Values differ: actual=1,2,two, expected=,two
@@ -34,15 +30,12 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Unexpected token '['. Expected a ';' following a class field.
 general/getter-of-caller.js	fail	error	TypeError: undefined is not an object (evaluating 'Object.getOwnPropertyDescriptor(f, "caller").get')
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 1-425102-425103-425104-425105-425106-425107-425108-425109-425110-425111-425112-425113-425114-425115-425116-425117-425118-425119-425120-425121-425122-425123-425124-425125-425126-425127-425128-425129-425130-425131-425132-425133-425134-425135-425136-425137-425138-425139-425140-425141-425142-425143-4251
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
 general/nested-bound-function-calls.js	fail	error	RangeError: Maximum call stack size exceeded.
 general/order-of-the-constants-of-math.js	fail	error	Array[1]: actual=LN2, expected=LN10
 general/pending-revoked-promise-handler-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
 general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
@@ -109,7 +102,6 @@ reentry/objects.js	fail	error	Values differ: actual=1, expected=2
 regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=3, expected=4
 regexp-modified/length-of-the-result-of-exec.js	fail	error	Values differ: actual=RangeError: Out of memory, expected=stop
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid character: '@'
 tail-calls/indirect-and-proxy-tail-calls.js	fail	error	RangeError: Maximum call stack size exceeded.
 tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	Reflect.apply: actual=false, expected=true
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=g is not a function. (In 'g(...a)', 'g' is 1), expected=1 is not a function

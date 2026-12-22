@@ -18,15 +18,12 @@ captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail
 captured-variables/generator-loop-and-outer-cells.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/per-iteration-bindings.js	fail	error	Array[2]: actual=102, expected=100
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Unexpected token '{' (test.js)
 class-inline-new/inline-new.js	fail	error	Values differ: actual=false, expected=true
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
 date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Unexpected token 'function' (test.js)
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
@@ -48,7 +45,6 @@ general/async-generator-throw-during-return-unwrap.js	fail	error	Array length: a
 general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed method.Object.prototype
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	a count of two: actual=0, expected=2
 general/await-captures-then-before-running-its-job.js	fail	error	Array[0]: actual=then, expected=returned
-general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=AsyncDisposableStack, expected=SharedArrayBuffer
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	Array[0]: actual=3, expected=0
@@ -66,14 +62,12 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Unexpected token 'class' (test.js)
 general/generator-delegated-return-destructuring.js	fail	error	Values differ: actual=3, expected=2
 general/generator-nested-return.js	fail	error	Values differ: actual=first, expected=2
 general/generator-return-runs-finally.js	fail	error	Array length: actual=1, expected=2
 general/getter-of-caller.js	fail	error	TypeError: Cannot convert undefined to Object
 general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	the trap called by push: actual=23, expected=234
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/let-per-iteration-and-closures.js	fail	error	Array[0]: actual=3, expected=0
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 557-415558-415559-415560-415561-415562-415563-415564-415565-415566-415567-415568-415569-415570-415571-415572-415573-415574-415575-415576-415577-415578-415579-415580-415581-415582-415583-415584-415585-415586-415587-415588-415589-415590-415591-415592-415593-415594-415595-415596-415597-415598-415599-41
 general/lone-surrogates-join-into-a-pair.js	fail	error	Values differ: actual=false, expected=true
@@ -84,7 +78,6 @@ general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	erro
 general/number-formatting.js	fail	error	Values differ: actual=1.01, expected=1.00
 general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 general/padstart-and-padend-of-short-strings.js	fail	error	RangeError: Maximum string length exceeded
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=4, expected=5
 general/regexp-captures-of-a-short-string.js	fail	error	Values differ: actual=undefined, expected=12345678
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=undefined, expected=first
@@ -190,7 +183,6 @@ regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undef
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 string-mappings/html-attribute-quotes.js	fail	error	Values differ: actual=<a href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa …
 string-mappings/locale-case.js	fail	error	Error: killed by SIGKILL
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid character '@' (test.js)
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Uncaught exception: Error: Stack overflow

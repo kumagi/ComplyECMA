@@ -67,7 +67,6 @@ captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	Synta
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-fields/literal-initializers.js	fail	error	SyntaxError: identifier is a reserved word: class
-class-fields/private-is-extensible-order.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-inline-new/inline-new.js	fail	error	SyntaxError: identifier is a reserved word: class
 concatenation-deque/wrapped-index-access.js	fail	error	Values differ: actual=false, expected=true
 constant-array-literals/array-methods.js	fail	error	SyntaxError: syntax error
@@ -75,13 +74,11 @@ constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-litera
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
-date/parse-24h-submillisecond.js	fail	error	SyntaxError: syntax error
 date/parse-compact-utc-offset.js	fail	error	SyntaxError: syntax error
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: missing ( before function parameters.
 destructuring/duplicate-proto.js	fail	error	SyntaxError: Property "__proto__" already defined in this object literal.
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	Values differ: actual=
-direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: identifier is a reserved word: class
 direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: identifier is a reserved word: class
 direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: missing ) after formal parameters
 direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=
@@ -140,7 +137,6 @@ general/await-captures-then-before-running-its-job.js	fail	error	SyntaxError: mi
 general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	TypeError: Cannot convert BigInt to a number
 general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/binary-global-descriptors-and-own-keys.js	fail	error	SyntaxError: syntax error
 general/bitand-shl-add-fusion.js	fail	error	fast numeric loop sum: actual=1280, expected=80128
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	SyntaxError: missing ) after formal parameters
 general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: "Reflect" is not defined.
@@ -186,7 +182,6 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array[0]: actual=x, expected=length
 general/function-own-keys-after-an-assignment.js	fail	error	Array[0]: actual=x, expected=length
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array[0]: actual=x, expected=length
-general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: identifier is a reserved word: class
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: invalid property id
 general/generator-nested-return.js	fail	error	Values differ: actual=undefined, expected=first
 general/generator-return-runs-finally.js	fail	error	Array length: actual=1, expected=2
@@ -203,7 +198,6 @@ general/instanceof-sees-changes-after-a-cached-check.js	fail	error	SyntaxError: 
 general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: syntax error
 general/iterator-includes-non-number-skip.js	fail	error	SyntaxError: syntax error
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
-general/lazy-globals-and-prototypes.js	fail	error	SyntaxError: TypeError: redeclaration of const g.
 general/let-per-iteration-and-closures.js	fail	error	Array[0]: actual=3, expected=0
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: "Intl" is not defined.
 general/loop-conditions-of-each-kind.js	fail	error	TypeError: Cannot convert BigInt to a number
@@ -235,7 +229,6 @@ general/packed-array-iteration-override.js	fail	error	SyntaxError: syntax error
 general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/plain-calls-pass-undefined-as-this-after-a-method-call.js	fail	error	SyntaxError: syntax error
 general/pop-with-holes.js	fail	error	Values differ: actual=org.mozilla.javascript.UniqueTag@497470ed: NOT_FOUND, expected=p
-general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	SyntaxError: identifier is a reserved word: class
 general/promise-combinator-element-settlement-return-value.js	fail	error	SyntaxError: TypeError: redeclaration of const sentinel.
 general/promise-job-realm-after-revocation.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -482,7 +475,6 @@ string-mappings/html-attribute-quotes.js	fail	error	SyntaxError: syntax error
 string-mappings/locale-case.js	fail	error	SyntaxError: syntax error
 string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: syntax error
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
-super-inline/home-object-super-eval.js	fail	error	SyntaxError: identifier is a reserved word: super
 super-inline/super-observables.js	fail	error	SyntaxError: identifier is a reserved word: class
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: syntax error
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: java.lang.StackOverflowError
