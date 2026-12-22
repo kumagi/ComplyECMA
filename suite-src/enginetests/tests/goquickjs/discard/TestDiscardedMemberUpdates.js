@@ -126,7 +126,7 @@ var o = {x: 0}; for (var i = 0; i < 3; i++) o.x ||= i; checkEval(o.x, "1");
 });
 
 testCase(27, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  var o = Object.freeze({x: 1})\n\t\t  try { o.x += 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"\n\t\t  var o = Object.freeze({x: 1})\n\t\t  try { o.x += 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(28, function () {

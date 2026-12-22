@@ -1,3 +1,4 @@
+array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=,x,x, expected=,x
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=13, expected=14
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
@@ -24,7 +25,6 @@ general/accessor-import-meta.js	fail	error	SyntaxError: Unexpected token '['
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument must be undefined or an integer
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=Atomics, expected=SharedArrayBuffer
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: Invalid regular expression: /qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq …
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
 general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
@@ -70,9 +70,13 @@ intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: a
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前12:00, expected=1970年1月1日木曜日 午前12:00
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
-intl-datetimeformat/week-year-range.js	fail	error	Error: #
+intl-datetimeformat/week-year-pattern.js	fail	error	Error: #
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
 intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
@@ -80,7 +84,9 @@ intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actua
 intl-locale/region-overrides-without-region-data.js	fail	error	Array length: actual=2, expected=1
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
 intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
+intl-locale/variant-length.js	fail	error	Values differ: actual=undefined, expected=12345678
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان

@@ -25,23 +25,23 @@ var d = new Date(0); checkEval((d < new Date(1)), "true");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { if ({valueOf() { throw new RangeError() }} < 1) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { if ({valueOf() { throw new RangeError() }} < 1) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { while ({valueOf() { throw new RangeError() }} > 1) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { while ({valueOf() { throw new RangeError() }} > 1) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { for (; 1 < {valueOf() { throw new RangeError() }};) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { for (; 1 < {valueOf() { throw new RangeError() }};) ; }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { var x = ({valueOf() { throw new RangeError() }} == 1) ? 1 : 2 }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { var x = ({valueOf() { throw new RangeError() }} == 1) ? 1 : 2 }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { if (1n < Symbol()) ; } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { if (1n < Symbol()) ; } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {

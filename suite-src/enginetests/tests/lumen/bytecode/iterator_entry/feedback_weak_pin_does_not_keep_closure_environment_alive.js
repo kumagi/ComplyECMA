@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("\n            function make(seed){return function(){return {value:seed,done:false};};}\n            var first=make(7),second=make(11);\n            var iterator={next:first};\n            var thrown=function(){throw 19;},bad=function(){return 1;};\n        "), "undefined");
+checkEval(evalText("\n            function make(seed){return function(){return {value:seed,done:false};};}\n            var first=make(7),second=make(11);\n            var iterator={next:first};\n            var thrown=function(){throw 19;},bad=function(){return 1;};\n        "), "undefined");
 });
 
 testCase(1, function () {

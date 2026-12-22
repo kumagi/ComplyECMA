@@ -53,7 +53,7 @@ checkEval(typeof Date(1970, 0), "string");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { new Date()[Symbol.toPrimitive](\"bad\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Date()[Symbol.toPrimitive](\"bad\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {

@@ -40,7 +40,7 @@ var log = []
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var it = {next() { return {done: false, value: undefined} },\n\t\t            return() { return null }}\n\t\t  var able = {[Symbol.iterator]() { return it }}\n\t\t  function* g() { var a; [a = yield] = able }\n\t\t  var i = g(); i.next()\n\t\t  try { i.throw(new RangeError()) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var it = {next() { return {done: false, value: undefined} },\n\t\t            return() { return null }}\n\t\t  var able = {[Symbol.iterator]() { return it }}\n\t\t  function* g() { var a; [a = yield] = able }\n\t\t  var i = g(); i.next()\n\t\t  try { i.throw(new RangeError()) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 ;__ce.end(undefined);

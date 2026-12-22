@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("if (1 < 2) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (1 < 2) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(1, function () {
@@ -25,7 +25,7 @@ checkEval((function () { do { if (1 < 2) return "yes"; return "no" } while (fals
 });
 
 testCase(5, function () {
-checkEval((0, eval)("if (2 < 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (2 < 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(6, function () {
@@ -45,7 +45,7 @@ checkEval((function () { do { if (2 < 1) return "yes"; return "no" } while (fals
 });
 
 testCase(10, function () {
-checkEval((0, eval)("if (1 <= 1) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (1 <= 1) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(11, function () {
@@ -65,7 +65,7 @@ checkEval((function () { do { if (1 <= 1) return "yes"; return "no" } while (fal
 });
 
 testCase(15, function () {
-checkEval((0, eval)("if (2 >= 3) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (2 >= 3) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(16, function () {
@@ -85,7 +85,7 @@ checkEval((function () { do { if (2 >= 3) return "yes"; return "no" } while (fal
 });
 
 testCase(20, function () {
-checkEval((0, eval)("if (3 > 2) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (3 > 2) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(21, function () {
@@ -105,7 +105,7 @@ checkEval((function () { do { if (3 > 2) return "yes"; return "no" } while (fals
 });
 
 testCase(25, function () {
-checkEval((0, eval)("if (-0 < 0) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (-0 < 0) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(26, function () {
@@ -125,7 +125,7 @@ checkEval((function () { do { if (-0 < 0) return "yes"; return "no" } while (fal
 });
 
 testCase(30, function () {
-checkEval((0, eval)("if (0 <= -0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (0 <= -0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(31, function () {
@@ -145,7 +145,7 @@ checkEval((function () { do { if (0 <= -0) return "yes"; return "no" } while (fa
 });
 
 testCase(35, function () {
-checkEval((0, eval)("if (NaN < 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (NaN < 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(36, function () {
@@ -165,7 +165,7 @@ checkEval((function () { do { if (NaN < 1) return "yes"; return "no" } while (fa
 });
 
 testCase(40, function () {
-checkEval((0, eval)("if (NaN > 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (NaN > 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(41, function () {
@@ -185,7 +185,7 @@ checkEval((function () { do { if (NaN > 1) return "yes"; return "no" } while (fa
 });
 
 testCase(45, function () {
-checkEval((0, eval)("if (NaN <= NaN) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (NaN <= NaN) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(46, function () {
@@ -205,7 +205,7 @@ checkEval((function () { do { if (NaN <= NaN) return "yes"; return "no" } while 
 });
 
 testCase(50, function () {
-checkEval((0, eval)("if (NaN >= NaN) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (NaN >= NaN) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(51, function () {
@@ -225,7 +225,7 @@ checkEval((function () { do { if (NaN >= NaN) return "yes"; return "no" } while 
 });
 
 testCase(55, function () {
-checkEval((0, eval)("if (NaN == NaN) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (NaN == NaN) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(56, function () {
@@ -245,7 +245,7 @@ checkEval((function () { do { if (NaN == NaN) return "yes"; return "no" } while 
 });
 
 testCase(60, function () {
-checkEval((0, eval)("if (NaN != NaN) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (NaN != NaN) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(61, function () {
@@ -265,7 +265,7 @@ checkEval((function () { do { if (NaN != NaN) return "yes"; return "no" } while 
 });
 
 testCase(65, function () {
-checkEval((0, eval)("if (Infinity > 1e308) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (Infinity > 1e308) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(66, function () {
@@ -285,7 +285,7 @@ checkEval((function () { do { if (Infinity > 1e308) return "yes"; return "no" } 
 });
 
 testCase(70, function () {
-checkEval((0, eval)("if (-Infinity < -1e308) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (-Infinity < -1e308) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(71, function () {
@@ -305,7 +305,7 @@ checkEval((function () { do { if (-Infinity < -1e308) return "yes"; return "no" 
 });
 
 testCase(75, function () {
-checkEval((0, eval)("if (\"a\" < \"b\") { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"a\" < \"b\") { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(76, function () {
@@ -325,7 +325,7 @@ checkEval((function () { do { if ("a" < "b") return "yes"; return "no" } while (
 });
 
 testCase(80, function () {
-checkEval((0, eval)("if (\"10\" < \"9\") { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"10\" < \"9\") { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(81, function () {
@@ -345,7 +345,7 @@ checkEval((function () { do { if ("10" < "9") return "yes"; return "no" } while 
 });
 
 testCase(85, function () {
-checkEval((0, eval)("if (\"10\" < 9) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (\"10\" < 9) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(86, function () {
@@ -365,7 +365,7 @@ checkEval((function () { do { if ("10" < 9) return "yes"; return "no" } while (f
 });
 
 testCase(90, function () {
-checkEval((0, eval)("if (\"abc\" >= \"abc\") { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"abc\" >= \"abc\") { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(91, function () {
@@ -385,7 +385,7 @@ checkEval((function () { do { if ("abc" >= "abc") return "yes"; return "no" } wh
 });
 
 testCase(95, function () {
-checkEval((0, eval)("if (\"\\uD800\" < \"￿\") { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"\\uD800\" < \"￿\") { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(96, function () {
@@ -405,7 +405,7 @@ checkEval((function () { do { if ("\uD800" < "￿") return "yes"; return "no" } 
 });
 
 testCase(100, function () {
-checkEval((0, eval)("if (null <= 0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (null <= 0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(101, function () {
@@ -425,7 +425,7 @@ checkEval((function () { do { if (null <= 0) return "yes"; return "no" } while (
 });
 
 testCase(105, function () {
-checkEval((0, eval)("if (undefined < 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (undefined < 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(106, function () {
@@ -445,7 +445,7 @@ checkEval((function () { do { if (undefined < 1) return "yes"; return "no" } whi
 });
 
 testCase(110, function () {
-checkEval((0, eval)("if (undefined >= undefined) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (undefined >= undefined) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(111, function () {
@@ -465,7 +465,7 @@ checkEval((function () { do { if (undefined >= undefined) return "yes"; return "
 });
 
 testCase(115, function () {
-checkEval((0, eval)("if (true > 0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (true > 0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(116, function () {
@@ -485,7 +485,7 @@ checkEval((function () { do { if (true > 0) return "yes"; return "no" } while (f
 });
 
 testCase(120, function () {
-checkEval((0, eval)("if ([] < 1) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if ([] < 1) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(121, function () {
@@ -505,7 +505,7 @@ checkEval((function () { do { if ([] < 1) return "yes"; return "no" } while (fal
 });
 
 testCase(125, function () {
-checkEval((0, eval)("if ([2] > [1]) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if ([2] > [1]) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(126, function () {
@@ -525,7 +525,7 @@ checkEval((function () { do { if ([2] > [1]) return "yes"; return "no" } while (
 });
 
 testCase(130, function () {
-checkEval((0, eval)("if (({}) < 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (({}) < 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(131, function () {
@@ -545,7 +545,7 @@ checkEval((function () { do { if (({}) < 1) return "yes"; return "no" } while (f
 });
 
 testCase(135, function () {
-checkEval((0, eval)("if (1n < 2) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (1n < 2) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(136, function () {
@@ -565,7 +565,7 @@ checkEval((function () { do { if (1n < 2) return "yes"; return "no" } while (fal
 });
 
 testCase(140, function () {
-checkEval((0, eval)("if (2n > 3n) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (2n > 3n) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(141, function () {
@@ -585,7 +585,7 @@ checkEval((function () { do { if (2n > 3n) return "yes"; return "no" } while (fa
 });
 
 testCase(145, function () {
-checkEval((0, eval)("if (1n == 1) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (1n == 1) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(146, function () {
@@ -605,7 +605,7 @@ checkEval((function () { do { if (1n == 1) return "yes"; return "no" } while (fa
 });
 
 testCase(150, function () {
-checkEval((0, eval)("if (1n === 1) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (1n === 1) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(151, function () {
@@ -625,7 +625,7 @@ checkEval((function () { do { if (1n === 1) return "yes"; return "no" } while (f
 });
 
 testCase(155, function () {
-checkEval((0, eval)("if (1 == \"1\") { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (1 == \"1\") { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(156, function () {
@@ -645,7 +645,7 @@ checkEval((function () { do { if (1 == "1") return "yes"; return "no" } while (f
 });
 
 testCase(160, function () {
-checkEval((0, eval)("if (1 === \"1\") { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (1 === \"1\") { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(161, function () {
@@ -665,7 +665,7 @@ checkEval((function () { do { if (1 === "1") return "yes"; return "no" } while (
 });
 
 testCase(165, function () {
-checkEval((0, eval)("if (null == undefined) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (null == undefined) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(166, function () {
@@ -685,7 +685,7 @@ checkEval((function () { do { if (null == undefined) return "yes"; return "no" }
 });
 
 testCase(170, function () {
-checkEval((0, eval)("if (null === undefined) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (null === undefined) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(171, function () {
@@ -705,7 +705,7 @@ checkEval((function () { do { if (null === undefined) return "yes"; return "no" 
 });
 
 testCase(175, function () {
-checkEval((0, eval)("if (null != 0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (null != 0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(176, function () {
@@ -725,7 +725,7 @@ checkEval((function () { do { if (null != 0) return "yes"; return "no" } while (
 });
 
 testCase(180, function () {
-checkEval((0, eval)("if (\"\" == 0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"\" == 0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(181, function () {
@@ -745,7 +745,7 @@ checkEval((function () { do { if ("" == 0) return "yes"; return "no" } while (fa
 });
 
 testCase(185, function () {
-checkEval((0, eval)("if (\"\" !== 0) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"\" !== 0) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(186, function () {
@@ -765,7 +765,7 @@ checkEval((function () { do { if ("" !== 0) return "yes"; return "no" } while (f
 });
 
 testCase(190, function () {
-checkEval((0, eval)("if (Symbol.iterator === Symbol.iterator) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (Symbol.iterator === Symbol.iterator) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(191, function () {
@@ -785,7 +785,7 @@ checkEval((function () { do { if (Symbol.iterator === Symbol.iterator) return "y
 });
 
 testCase(195, function () {
-checkEval((0, eval)("if (Symbol() === Symbol()) { \"yes\" } else { \"no\" }"), "no");
+checkEval(evalText("if (Symbol() === Symbol()) { \"yes\" } else { \"no\" }"), "no");
 });
 
 testCase(196, function () {
@@ -805,7 +805,7 @@ checkEval((function () { do { if (Symbol() === Symbol()) return "yes"; return "n
 });
 
 testCase(200, function () {
-checkEval((0, eval)("if (({valueOf() { return 5 }}) < 6) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (({valueOf() { return 5 }}) < 6) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(201, function () {
@@ -825,7 +825,7 @@ checkEval((function () { do { if (({valueOf() { return 5 }}) < 6) return "yes"; 
 });
 
 testCase(205, function () {
-checkEval((0, eval)("if (({valueOf() { return 5 }}) == 5) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (({valueOf() { return 5 }}) == 5) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(206, function () {
@@ -845,7 +845,7 @@ checkEval((function () { do { if (({valueOf() { return 5 }}) == 5) return "yes";
 });
 
 testCase(210, function () {
-checkEval((0, eval)("if (\"a\" in {a: 1}) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (\"a\" in {a: 1}) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(211, function () {
@@ -865,7 +865,7 @@ checkEval((function () { do { if ("a" in {a: 1}) return "yes"; return "no" } whi
 });
 
 testCase(215, function () {
-checkEval((0, eval)("if ([] instanceof Array) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if ([] instanceof Array) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(216, function () {
@@ -885,7 +885,7 @@ checkEval((function () { do { if ([] instanceof Array) return "yes"; return "no"
 });
 
 testCase(220, function () {
-checkEval((0, eval)("if (!(1 < 2) === false) { \"yes\" } else { \"no\" }"), "yes");
+checkEval(evalText("if (!(1 < 2) === false) { \"yes\" } else { \"no\" }"), "yes");
 });
 
 testCase(221, function () {

@@ -11,7 +11,7 @@ var o = Object.preventExtensions({})
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var o = Object.preventExtensions({})\n\t\t  var p = new Proxy(new Proxy(o, {}), {})\n\t\t  try { Object.defineProperty(p, \"foo\", {value: 5}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var o = Object.preventExtensions({})\n\t\t  var p = new Proxy(new Proxy(o, {}), {})\n\t\t  try { Object.defineProperty(p, \"foo\", {value: 5}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
@@ -28,11 +28,11 @@ var o = {}
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var o = {}\n\t\t  var p = new Proxy(new Proxy(o, {}), {setPrototypeOf: null})\n\t\t  try { Object.setPrototypeOf(p, Object.create(o)) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var o = {}\n\t\t  var p = new Proxy(new Proxy(o, {}), {setPrototypeOf: null})\n\t\t  try { Object.setPrototypeOf(p, Object.create(o)) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var t = new Proxy({}, {deleteProperty: function () { return false }})\n\t\t  var p = new Proxy(t, {deleteProperty: undefined})\n\t\t  try { (function () { \"use strict\"; delete p.bar })() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var t = new Proxy({}, {deleteProperty: function () { return false }})\n\t\t  var p = new Proxy(t, {deleteProperty: undefined})\n\t\t  try { (function () { \"use strict\"; delete p.bar })() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {

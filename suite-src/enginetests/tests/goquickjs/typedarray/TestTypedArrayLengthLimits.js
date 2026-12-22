@@ -5,23 +5,23 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { new Uint8Array(4294967296) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Uint8Array(4294967296) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { new Uint8Array(-1) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Uint8Array(-1) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { new Float64Array(2 ** 53) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Float64Array(2 ** 53) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { new Uint8Array({length: 4294967296}) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Uint8Array({length: 4294967296}) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { new Float64Array({length: 4294967296}) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Float64Array({length: 4294967296}) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(5, function () {

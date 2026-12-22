@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(2, function () {
-checkEval((0, eval)("var p = Proxy.revocable(function () {}, {}); p.proxy.prototype = null; var pr = p.proxy; p.revoke();\ntry { Reflect.construct(Map, [], pr) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var p = Proxy.revocable(function () {}, {}); p.proxy.prototype = null; var pr = p.proxy; p.revoke();\ntry { Reflect.construct(Map, [], pr) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

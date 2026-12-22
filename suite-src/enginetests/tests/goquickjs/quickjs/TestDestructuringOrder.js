@@ -26,7 +26,7 @@ var n = 0, rc = 0, r;
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var it = {next: function () { return {done: false, value: 1} },\n\t\t            \"return\": function () { return null }};\n\t\t  var iterable = {}; iterable[Symbol.iterator] = function () { return it };\n\t\t  try { var [a] = iterable } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var it = {next: function () { return {done: false, value: 1} },\n\t\t            \"return\": function () { return null }};\n\t\t  var iterable = {}; iterable[Symbol.iterator] = function () { return it };\n\t\t  try { var [a] = iterable } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

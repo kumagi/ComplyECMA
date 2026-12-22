@@ -1,6 +1,7 @@
 arguments/a-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=1, expected=9
 arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	Values differ: actual=1, expected=9
 arguments/alias-shadowed-in-a-block.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
+arguments/annex-b-block-function-arguments.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 arguments/apply-with-spread-this.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	Error: ES6 spread operator is not yet implemented
 arguments/forwarded-object-writes.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -8,11 +9,13 @@ arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	Error: 
 arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: Expected ; but found function
 arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Array[2]: actual=2, expected=7
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Expected ; but found arguments
+arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=3, expected=34
 arguments/optional-apply.js	fail	error	SyntaxError: Expected an operand but found .
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Values differ: actual=y, expected=written
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: expected arrow function parameter list
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Expected an operand but found .
 arguments/with-binding-in-forwarding-call.js	fail	error	Error: ES6 spread operator is not yet implemented
+array-length/indices-around-int32-limit.js	fail	error	Error: ES6 destructuring is not yet implemented
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: Expected an operand but found *
 array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: Expected an operand but found *
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Array length: actual=1, expected=3
@@ -29,6 +32,8 @@ array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	TypeError:
 array-methods/shift-on-sparse-private-arrays.js	fail	error	Values differ: actual=false, expected=true
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Array.from is not a function
 array-methods/spread-string-fast-path.js	fail	error	Error: ES6 spread operator is not yet implemented
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	SyntaxError: Missing space after numeric literal
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	ReferenceError: "globalThis" is not defined
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -55,10 +60,13 @@ bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	SyntaxError: Missi
 bigint/comparisons-with-numbers.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/int64-boundaries.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: Missing space after numeric literal
+bigint/map-and-set-keys.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/multiplication-results.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: Missing space after numeric literal
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: Expected ( but found {
 captured-variables/catch-parameter-declared-again-by-var.js	fail	error	Error: ES6 destructuring is not yet implemented
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
 captured-variables/default-values-that-refer-to-later-bindings.js	fail	error	Error: ES6 destructuring is not yet implemented
 captured-variables/discarded-updates.js	fail	error	SyntaxError: Missing space after numeric literal
 captured-variables/generator-loop-and-outer-cells.js	fail	error	Error: ES6 generator is not yet implemented
@@ -73,6 +81,7 @@ captured-variables/shared-cells-captured-out-of-order.js	fail	error	Error: ES6 d
 captured-variables/this-before-and-after-super.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Expected ; but found x
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: Expected ( but found =
+class-fields/define-on-returned-objects.js	fail	error	SyntaxError: Expected ( but found =
 class-fields/literal-initializers.js	fail	error	SyntaxError: Expected ( but found =
 class-fields/private-is-extensible-order.js	fail	error	SyntaxError: Expected ident but found error
 class-inline-new/inline-new.js	fail	error	SyntaxError: Expected ident but found error
@@ -83,6 +92,7 @@ constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-litera
 date/make-day-month-rounding-order.js	fail	error	SyntaxError: Expected an operand but found *
 date/month-carry-is-exact.js	fail	error	SyntaxError: Expected an operand but found *
 date/parse-24h-submillisecond.js	fail	error	TypeError: Number.isNaN is not a function
+date/parse-compact-utc-offset.js	fail	error	Error: ES6 destructuring is not yet implemented
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: Expected ( but found {
 destructuring/duplicate-proto.js	fail	error	Error: ES6 destructuring is not yet implemented
 destructuring/plain-array-close.js	fail	error	Error: ES6 destructuring is not yet implemented
@@ -309,7 +319,7 @@ general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fa
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: "ShadowRealm" is not defined
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444424112323232234233, expected=314404114120102000000000000000000000000
 general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	ReferenceError: "Proxy" is not defined
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/spread-and-rest.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Values differ: actual=1, expected=0
 general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Values differ: actual=6, expected=5
@@ -380,7 +390,9 @@ increment-index-reads/reads-other-than-elements.js	fail	error	SyntaxError: Expec
 intl-collator-cache/cache-observables.js	fail	error	Error: ES6 spread operator is not yet implemented
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: "Intl" is not defined
+intl-collator/long-runs.js	fail	error	Values differ: actual=-1, expected=1
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: "Intl" is not defined
+intl-collator/numeric-order.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/search-collation.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: "Intl" is not defined
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: "Intl" is not defined
@@ -388,35 +400,47 @@ intl-datetimeformat/format-matches-formattoparts.js	fail	error	Error: ES6 destru
 intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: "Intl" is not defined
-intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: "Intl" is not defined
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	SyntaxError: Expected ident but found ...
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	SyntaxError: Expected ident but found ...
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: "Intl" is not defined
+intl-datetimeformat/partial-date-ranges.js	fail	error	SyntaxError: Expected ident but found ...
+intl-datetimeformat/range-field-letters.js	fail	error	Error: ES6 destructuring is not yet implemented
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/style-hour-cycle.js	fail	error	SyntaxError: Expected ident but found ...
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	ReferenceError: "Intl" is not defined
-intl-datetimeformat/week-year-range.js	fail	error	ReferenceError: "Intl" is not defined
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: "Intl" is not defined
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Error: ES6 destructuring is not yet implemented
 intl-datetimeformat/zone-name-through-alias.js	fail	error	ReferenceError: "Intl" is not defined
+intl-displaynames/localized-codes.js	fail	error	Error: ES6 destructuring is not yet implemented
 intl-displaynames/non-ascii-codes.js	fail	error	Error: ES6 destructuring is not yet implemented
 intl-durationformat/format-matches-formattoparts.js	fail	error	ReferenceError: "Intl" is not defined
+intl-durationformat/localized-units.js	fail	error	ReferenceError: "Intl" is not defined
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: "Intl" is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: "Intl" is not defined
 intl-listformat/format-matches-formattoparts.js	fail	error	ReferenceError: "Intl" is not defined
+intl-listformat/long-list.js	fail	error	ReferenceError: "Intl" is not defined
 intl-listformat/surrogate-pair.js	fail	error	ReferenceError: "Intl" is not defined
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: "Intl" is not defined
 intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: "Intl" is not defined
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	Error: ES6 spread operator is not yet implemented
-intl-locale/region-overrides-without-region-data.js	fail	error	ReferenceError: "Intl" is not defined
+intl-locale/region-overrides-without-region-data.js	fail	error	Error: ES6 destructuring is not yet implemented
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: "Intl" is not defined
+intl-locale/supported-time-zones.js	fail	error	ReferenceError: "Intl" is not defined
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: "Intl" is not defined
 intl-locale/und-hour-cycles.js	fail	error	ReferenceError: "Intl" is not defined
+intl-locale/variant-length.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: "Intl" is not defined
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/exponent-directional-rounding.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/format-matches-formattoparts.js	fail	error	SyntaxError: Missing space after numeric literal
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: "Intl" is not defined
+intl-numberformat/plural-forms.js	fail	error	SyntaxError: Expected ident but found ...
 intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: "Intl" is not defined
 intl-numberformat/unit-pattern-without-digits.js	fail	error	SyntaxError: Expected ident but found ...
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	SyntaxError: Expected ident but found ...
@@ -426,7 +450,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	ReferenceError: "Intl" is not defined
 intl-pluralrules/values-rounded-to-zero.js	fail	error	Error: ES6 destructuring is not yet implemented
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: "Intl" is not defined
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: "Intl" is not defined
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	ReferenceError: "Intl" is not defined
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Error: ES6 spread operator is not yet implemented
 intl-segmenter/word-like-rule-status.js	fail	error	SyntaxError: Invalid hex digit
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 iteration-without-results/async-generator-await-realm.js	fail	error	SyntaxError: Expected ) but found function
@@ -462,9 +488,11 @@ object-assign/proto-key.js	fail	error	TypeError: Object.assign is not a function
 object-assign/target-and-source-without-prototypes.js	fail	error	TypeError: Object.assign is not a function
 object-freeze-private/freeze-private.js	fail	error	SyntaxError: Expected ident but found error
 promises/allsettled-custom-resolve.js	fail	error	ReferenceError: "Promise" is not defined
+promises/any-unrelated-resolve.js	fail	error	ReferenceError: "Promise" is not defined
 promises/combinator-then.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 promises/saved-capability-executor.js	fail	error	ReferenceError: "Promise" is not defined
 promises/split-capability.js	fail	error	ReferenceError: "Promise" is not defined
+prototype-reads/indexed-property-of-this.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 prototype-reads/megamorphic-read-mutations.js	fail	error	ReferenceError: "Proxy" is not defined
 prototype-reads/primitive-prototype-mutations.js	fail	error	SyntaxError: Missing space after numeric literal
 prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
@@ -516,6 +544,7 @@ regexp-modified/prototype-modified-during-split.js	fail	error	Error: ES6 spread 
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	SyntaxError: Unsupported RegExp flag: y
 regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: (?<first>a) near index 1
 regexp-modified/redefined-flag-getter.js	fail	error	Error: ES6 spread operator is not yet implemented
+regexp-modified/reentrant-match-all.js	fail	error	TypeError: Cannot read property "call" from undefined
 regexp-modified/species-constructor.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/species-getter-of-regexp.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/subclass.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -525,6 +554,7 @@ regexp-result-storage/1-captures.js	fail	error	SyntaxError: Unsupported RegExp f
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	TypeError: [b, a, b][method] is not a function
+sort/short-length-returns-without-element-access.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 spread-arguments/lone-spread.js	fail	error	Error: ES6 spread operator is not yet implemented
 string-appends/ascii-buffer-boundaries.js	fail	error	Error: ES6 destructuring is not yet implemented
 string-appends/assignments-between-appends.js	fail	error	Error: ES6 destructuring is not yet implemented
@@ -535,6 +565,8 @@ string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: Invalid he
 string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: Invalid hex digit
 string-appends/text-of-appends.js	fail	error	SyntaxError: Invalid hex digit
 string-appends/text-of-prepends.js	fail	error	SyntaxError: Invalid hex digit
+string-mappings/html-attribute-quotes.js	fail	error	Error: ES6 destructuring is not yet implemented
+string-mappings/locale-case.js	fail	error	SyntaxError: Expected an operand but found *
 string-mappings/normalize-combining-marks.js	fail	error	TypeError: "é".repeat(50000).normalize is not a function
 string-mappings/pad-paths.js	fail	error	SyntaxError: Invalid hex digit
 string-mappings/repeated-fill-alignment.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -561,6 +593,7 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Error:
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 temporal-calendars/date-add-large-deltas.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: "Temporal" is not defined
+temporal-calendars/field-access-order.js	fail	error	Error: ES6 spread operator is not yet implemented
 temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: "Temporal" is not defined
@@ -575,10 +608,11 @@ temporal-namespace/delete-now.js	fail	error	ReferenceError: "Temporal" is not de
 temporal-namespace/enumerable-property.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/foreign-new-target.js	fail	error	SyntaxError: Missing space after numeric literal
 temporal-namespace/freeze.js	fail	error	ReferenceError: "Temporal" is not defined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	SyntaxError: Missing space after numeric literal
+temporal-namespace/locale-string.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/own-property-order.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: "Temporal" is not defined
-temporal-namespace/string-and-json.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: "Temporal" is not defined
@@ -589,6 +623,8 @@ temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	S
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: "Temporal" is not defined
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: Uint8Array.fromBase64 is not a function
+typed-array/base64-and-hex-round-trip.js	fail	error	TypeError: Uint8Array.fromBase64 is not a function
+typed-array/base64-options.js	fail	error	Error: ES6 destructuring is not yet implemented
 typed-array/constant-index-fast-path.js	fail	error	TypeError: Number.isNaN is not a function
 typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	TypeError: Int16Array.from is not a function
 typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined
@@ -607,6 +643,7 @@ typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeErro
 typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: new Int8Array([127, -128, 0, -1, 1, -128, 127, 42, -42]).sort is not a function
+typed-array/sort-shared-and-ordinary.js	fail	error	SyntaxError: Expected an operand but found *
 typedarray-apply/apply-observables.js	fail	error	TypeError: Cannot redefine property "length" of [object Uint8Array]
 typedarray-subarray/subarray-observables.js	fail	error	Array length: actual=0, expected=2
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined

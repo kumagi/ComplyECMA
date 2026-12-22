@@ -28,6 +28,6 @@ try { new Date(NaN).toTemporalInstant() } catch (e) { e.name }
 ;
 try { Date.prototype.toTemporalInstant.call({}) } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { new Temporal.Instant(0n).valueOf() } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try { new Temporal.Instant(0n).valueOf() } catch (e) { e.name }"), "TypeError");
 
 ;__ce.end(undefined);

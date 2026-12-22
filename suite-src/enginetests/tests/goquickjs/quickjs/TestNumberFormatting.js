@@ -157,11 +157,11 @@ checkEval((4.5).toExponential(0), "5e+0");
 });
 
 testCase(38, function () {
-checkEval((0, eval)("try { NaN.toExponential(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { NaN.toExponential(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(39, function () {
-checkEval((0, eval)("try { NaN.toPrecision(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { NaN.toPrecision(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(40, function () {

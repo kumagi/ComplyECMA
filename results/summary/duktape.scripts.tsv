@@ -2,6 +2,7 @@ arguments/a-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: in
 arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: invalid object literal
 arguments/alias-reads-before-the-declaration.js	fail	error	SyntaxError: unterminated statement
 arguments/alias-shadowed-in-a-block.js	fail	error	SyntaxError: parse error
+arguments/annex-b-block-function-arguments.js	fail	error	SyntaxError: expected identifier
 arguments/apply-with-spread-this.js	fail	error	SyntaxError: parse error
 arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	SyntaxError: parse error
 arguments/forwarded-object-writes.js	fail	error	SyntaxError: parse error
@@ -9,11 +10,13 @@ arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	SyntaxE
 arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: function name required
 arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	SyntaxError: invalid object literal
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: unterminated statement
+arguments/mapped-unmap-and-delete.js	fail	error	SyntaxError: unterminated statement
 arguments/optional-apply.js	fail	error	SyntaxError: unterminated statement
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	SyntaxError: invalid object literal
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: parse error
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: invalid token
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: parse error
+array-length/indices-around-int32-limit.js	fail	error	SyntaxError: parse error
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: parse error
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	SyntaxError: empty expression not allowed
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	SyntaxError: parse error
@@ -28,6 +31,8 @@ array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	S
 array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: parse error
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: undefined not callable (property 'from' of [object Function])
 array-methods/spread-string-fast-path.js	fail	error	SyntaxError: parse error
+array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: unterminated statement
+array-methods/to-locale-string.js	fail	error	SyntaxError: invalid number literal
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: unterminated statement
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: unterminated statement
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: invalid object literal
@@ -60,19 +65,22 @@ bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	SyntaxError: inval
 bigint/comparisons-with-numbers.js	fail	error	SyntaxError: invalid number literal
 bigint/int64-boundaries.js	fail	error	SyntaxError: invalid number literal
 bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: invalid number literal
+bigint/map-and-set-keys.js	fail	error	SyntaxError: parse error
 bigint/multiplication-results.js	fail	error	SyntaxError: parse error
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: invalid number literal
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: unterminated statement
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: parse error
 captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: unterminated statement
 captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: unterminated statement
 captured-variables/catch-parameter-declared-again-by-var.js	fail	error	SyntaxError: empty expression not allowed
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	SyntaxError: empty expression not allowed
 captured-variables/default-values-that-refer-to-later-bindings.js	fail	error	SyntaxError: parse error
 captured-variables/discarded-updates.js	fail	error	SyntaxError: unterminated statement
 captured-variables/generator-loop-and-outer-cells.js	fail	error	SyntaxError: function name required
 captured-variables/generator-suspended-across-an-assignment.js	fail	error	SyntaxError: function name required
 captured-variables/let-read-before-its-initialization.js	fail	error	SyntaxError: empty expression not allowed
 captured-variables/let-whose-initialization-a-switch-skips.js	fail	error	SyntaxError: unterminated statement
-captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: unterminated statement
+captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: parse error
 captured-variables/locals-of-a-script-assigned-by-a-closure.js	fail	error	SyntaxError: unterminated statement
 captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	SyntaxError: invalid variable declaration
 captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	SyntaxError: unterminated statement
@@ -93,6 +101,7 @@ captured-variables/shared-cells-captured-out-of-order.js	fail	error	SyntaxError:
 captured-variables/this-before-and-after-super.js	fail	error	SyntaxError: parse error
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: parse error
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: parse error
+class-fields/define-on-returned-objects.js	fail	error	SyntaxError: parse error
 class-fields/literal-initializers.js	fail	error	SyntaxError: parse error
 class-fields/private-is-extensible-order.js	fail	error	SyntaxError: unterminated statement
 class-inline-new/inline-new.js	fail	error	SyntaxError: parse error
@@ -105,6 +114,7 @@ date/make-day-large-year.js	fail	error	Error: Error: Values differ: actual=NaN, 
 date/make-day-month-rounding-order.js	fail	error	Error: Error: Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Error: Error: Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	SyntaxError: parse error
+date/parse-compact-utc-offset.js	fail	error	SyntaxError: parse error
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: parse error
 destructuring/duplicate-proto.js	fail	error	SyntaxError: unterminated statement
 destructuring/plain-array-close.js	fail	error	SyntaxError: invalid object literal
@@ -376,8 +386,8 @@ general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fa
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	SyntaxError: invalid token
 general/shortest-nondecimal-number-strings.js	fail	error	Error: Error: Values differ: actual=0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 general/sloppy-deletes-of-non-configurable-properties-of-arrays-and-string-objects-return-false.js	fail	error	SyntaxError: unterminated statement
-general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Error: Error: Array[0]: actual=2, expected=1
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Error: Error: Values differ: actual=\\ , expected=\\u2028
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Error: Error: Array length: actual=4, expected=2
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: parse error
 general/spread-and-rest.js	fail	error	SyntaxError: expected identifier
 general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	SyntaxError: invalid object literal
 general/stores-at-the-length-of-an-array-with-room.js	fail	error	SyntaxError: invalid object literal
@@ -443,7 +453,9 @@ increment-index-reads/the-read-sees-the-updated-counter.js	fail	error	SyntaxErro
 intl-collator-cache/cache-observables.js	fail	error	SyntaxError: parse error
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	SyntaxError: parse error
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: identifier 'Intl' undefined
+intl-collator/long-runs.js	fail	error	SyntaxError: parse error
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: identifier 'Intl' undefined
+intl-collator/numeric-order.js	fail	error	SyntaxError: parse error
 intl-collator/search-collation.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	SyntaxError: invalid object literal
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: identifier 'Intl' undefined
@@ -452,34 +464,46 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	SyntaxError: p
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	SyntaxError: parse error
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	SyntaxError: parse error
+intl-datetimeformat/partial-date-ranges.js	fail	error	SyntaxError: unterminated statement
+intl-datetimeformat/range-field-letters.js	fail	error	SyntaxError: parse error
+intl-datetimeformat/regional-day-numbering.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/style-hour-cycle.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	SyntaxError: parse error
-intl-datetimeformat/week-year-range.js	fail	error	SyntaxError: parse error
+intl-datetimeformat/week-year-pattern.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	SyntaxError: parse error
 intl-datetimeformat/zone-name-through-alias.js	fail	error	SyntaxError: parse error
+intl-displaynames/localized-codes.js	fail	error	SyntaxError: parse error
 intl-displaynames/non-ascii-codes.js	fail	error	SyntaxError: parse error
 intl-durationformat/format-matches-formattoparts.js	fail	error	SyntaxError: parse error
+intl-durationformat/localized-units.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: identifier 'Intl' undefined
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-listformat/format-matches-formattoparts.js	fail	error	SyntaxError: parse error
+intl-listformat/long-list.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-listformat/surrogate-pair.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	SyntaxError: parse error
 intl-locale/region-overrides-without-region-data.js	fail	error	SyntaxError: parse error
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: identifier 'Intl' undefined
+intl-locale/supported-time-zones.js	fail	error	SyntaxError: parse error
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-locale/und-hour-cycles.js	fail	error	SyntaxError: parse error
+intl-locale/variant-length.js	fail	error	SyntaxError: parse error
 intl-numberformat/accounting-approximately-sign.js	fail	error	SyntaxError: parse error
 intl-numberformat/ascii-inputs.js	fail	error	SyntaxError: unterminated statement
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	SyntaxError: parse error
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-numberformat/exponent-directional-rounding.js	fail	error	SyntaxError: parse error
 intl-numberformat/format-matches-formattoparts.js	fail	error	SyntaxError: invalid number literal
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: identifier 'Intl' undefined
+intl-numberformat/plural-forms.js	fail	error	SyntaxError: invalid object literal
 intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-numberformat/unit-pattern-without-digits.js	fail	error	SyntaxError: parse error
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	SyntaxError: parse error
@@ -489,7 +513,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-pluralrules/values-rounded-to-zero.js	fail	error	SyntaxError: parse error
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: parse error
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: identifier 'Intl' undefined
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	SyntaxError: parse error
+intl-segmenter/word-and-grapheme-indices.js	fail	error	SyntaxError: parse error
 intl-segmenter/word-like-rule-status.js	fail	error	SyntaxError: parse error
 intl-tolocalestring-cache/cache-observables.js	fail	error	RangeError: number outside range
 iteration-without-results/async-generator-await-realm.js	fail	error	SyntaxError: invalid object literal
@@ -527,9 +553,11 @@ object-assign/key-order.js	fail	error	Error: Error: Array length: actual=4, expe
 object-assign/proto-key.js	fail	error	TypeError: undefined not callable (property 'hasOwn' of [object Function])
 object-freeze-private/freeze-private.js	fail	error	SyntaxError: parse error
 promises/allsettled-custom-resolve.js	fail	error	SyntaxError: empty expression not allowed
+promises/any-unrelated-resolve.js	fail	error	SyntaxError: unterminated statement
 promises/combinator-then.js	fail	error	SyntaxError: empty expression not allowed
 promises/saved-capability-executor.js	fail	error	SyntaxError: unterminated statement
 promises/split-capability.js	fail	error	SyntaxError: empty expression not allowed
+prototype-reads/indexed-property-of-this.js	fail	error	SyntaxError: parse error
 prototype-reads/indices-past-the-end-of-shared-strings-are-inherited.js	fail	error	SyntaxError: invalid object literal
 prototype-reads/megamorphic-read-mutations.js	fail	error	SyntaxError: parse error
 prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	SyntaxError: parse error
@@ -586,6 +614,7 @@ regexp-modified/prototype-modified-during-split.js	fail	error	SyntaxError: parse
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	SyntaxError: parse error
 regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: invalid regexp group
 regexp-modified/redefined-flag-getter.js	fail	error	SyntaxError: parse error
+regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: unterminated statement
 regexp-modified/species-constructor.js	fail	error	SyntaxError: parse error
 regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: parse error
 regexp-modified/subclass.js	fail	error	SyntaxError: parse error
@@ -598,6 +627,7 @@ regexp-result-storage/16-captures.js	fail	error	SyntaxError: parse error
 regexp-result-storage/legacy-statics-groups.js	fail	error	SyntaxError: parse error
 sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	SyntaxError: empty expression not allowed
 sort/default-comparison-coercion.js	fail	error	SyntaxError: parse error
+sort/short-length-returns-without-element-access.js	fail	error	SyntaxError: empty expression not allowed
 sort/stable-in-the-default-order.js	fail	error	SyntaxError: parse error
 sort/stable-with-a-comparison-function.js	fail	error	SyntaxError: parse error
 sort/untouched-by-a-throwing-comparison-function.js	fail	error	SyntaxError: parse error
@@ -612,6 +642,8 @@ string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: unterminat
 string-appends/reads-before-appends.js	fail	error	SyntaxError: unterminated statement
 string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: invalid token
 string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: unterminated statement
+string-mappings/html-attribute-quotes.js	fail	error	SyntaxError: parse error
+string-mappings/locale-case.js	fail	error	SyntaxError: parse error
 string-mappings/normalize-combining-marks.js	fail	error	TypeError: undefined not callable (property 'normalize' of 'éééééééééééééééé...')
 string-mappings/pad-paths.js	fail	error	TypeError: undefined not callable (property 'padStart' of 'a')
 string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: parse error
@@ -639,6 +671,7 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Syntax
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	SyntaxError: expected identifier
 temporal-calendars/date-add-large-deltas.js	fail	error	SyntaxError: parse error
 temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: identifier 'Temporal' undefined
+temporal-calendars/field-access-order.js	fail	error	SyntaxError: invalid object literal
 temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: identifier 'Temporal' undefined
@@ -653,10 +686,11 @@ temporal-namespace/delete-now.js	fail	error	ReferenceError: identifier 'Temporal
 temporal-namespace/enumerable-property.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-namespace/foreign-new-target.js	fail	error	SyntaxError: invalid number literal
 temporal-namespace/freeze.js	fail	error	ReferenceError: identifier 'Temporal' undefined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	SyntaxError: parse error
+temporal-namespace/locale-string.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-namespace/own-property-order.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: identifier 'Temporal' undefined
-temporal-namespace/string-and-json.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-time-zones/boundary-date-time-limits.js	fail	error	SyntaxError: empty expression not allowed
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: identifier 'Temporal' undefined
@@ -667,6 +701,8 @@ temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	S
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: unterminated statement
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	SyntaxError: empty expression not allowed
+typed-array/base64-and-hex-round-trip.js	fail	error	SyntaxError: parse error
+typed-array/base64-options.js	fail	error	SyntaxError: parse error
 typed-array/constant-index-fast-path.js	fail	error	TypeError: undefined not callable (property 'transfer' of [object ArrayBuffer])
 typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	SyntaxError: parse error
 typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	ReferenceError: identifier 'SharedArrayBuffer' undefined
@@ -685,11 +721,13 @@ typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeErro
 typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Error: Error: Values differ: actual=false, expected=true
 typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Error: Error: Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: undefined not callable (property 'sort' of [object Int8Array])
+typed-array/sort-shared-and-ordinary.js	fail	error	SyntaxError: parse error
 typedarray-apply/apply-observables.js	fail	error	TypeError: cannot (re)define property 'length' of [object Uint8Array]
 typedarray-subarray/subarray-observables.js	fail	error	Error: Error: Array length: actual=0, expected=2
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: identifier 'SharedArrayBuffer' undefined
 uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Error: Error: Array length: actual=1, expected=3
 uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	SyntaxError: unterminated statement
+uri/decoding-across-chunks.js	fail	error	SyntaxError: parse error
 uri/encodeuri-safe-prefix.js	fail	error	SyntaxError: parse error
 uri/encodeuricomponent-safe-prefix.js	fail	error	SyntaxError: parse error
 using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: parse error

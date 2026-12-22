@@ -24,15 +24,15 @@ var o = {0: "a", length: 1}; Array.prototype.unshift.call(o, "z");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var o = {length: 2 ** 53 - 1};\n\t\t  try { Array.prototype.push.call(o, \"x\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var o = {length: 2 ** 53 - 1};\n\t\t  try { Array.prototype.push.call(o, \"x\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var a = [1, 2]; Object.freeze(a);\n\t\t  try { a.push(3) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2]; Object.freeze(a);\n\t\t  try { a.push(3) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var a = [1, 2]; Object.freeze(a);\n\t\t  try { a.pop() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2]; Object.freeze(a);\n\t\t  try { a.pop() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

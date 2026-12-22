@@ -11,7 +11,7 @@ function f(){ var o={a:1}; with(o){ return a; } } checkEval(f(), "1");
 var o={x:1}; with(o){ x = 5; } checkEval(o.x, "5");
 var a=99; var o={a:1}; with(o){ a; }
 ;
-checkEval((0, eval)("var a=99; var o={b:1}; with(o){ a; }"), "99");
+checkEval(evalText("var a=99; var o={b:1}; with(o){ a; }"), "99");
 });
 
 testCase(1, function () {

@@ -21,6 +21,6 @@ flags: [noStrict]
     var data=[1,2,4,8,16,32,64,128],w=[0.5,-0.25];
     if(sum(data,w,2,2).join()!=="-28,-3.5,-14,-7")throw 1;
 ;
-checkEval((0, eval)("\n    data.pop();\n    if(sum(data,w,1,2).join()!==\"NaN,-3.5,-14,-7\")throw 2;\n    if(sum(data,w,0,2).join()!==\",,,\")throw 3;\n    "), "undefined");
+checkEval(evalText("\n    data.pop();\n    if(sum(data,w,1,2).join()!==\"NaN,-3.5,-14,-7\")throw 2;\n    if(sum(data,w,0,2).join()!==\",,,\")throw 3;\n    "), "undefined");
 
 ;__ce.end(undefined);

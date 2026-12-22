@@ -24,6 +24,6 @@ flags: [noStrict]
         for(var j=0;j<60;j++)query(j);
         query(4)
 ;
-checkEval((0, eval)("try{query(-1)}catch(e){if(e instanceof TypeError)writes}"), "62");
+checkEval(evalText("try{query(-1)}catch(e){if(e instanceof TypeError)writes}"), "62");
 
 ;__ce.end(undefined);

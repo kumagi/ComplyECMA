@@ -25,6 +25,6 @@ flags: [noStrict]
  if(mix(a,a,4,4)!==10||a.join()!=="7,8,9,10")throw 2;
  if(mix(a,b,0,4)!==undefined)throw 3;
 ;
-checkEval((0, eval)("\n // Late failure must leave the original input untouched on restart.\n if(mix(a,a,2,5)!==1||a.join()!==\"8,9,10,11,1\")throw 4;\n let reads=0;\n Object.defineProperty(a,1,{get:function(){++reads;return 9}});\n if(mix(a,b,2,4)!==12||reads!==2)throw 5;\n "), "undefined");
+checkEval(evalText("\n // Late failure must leave the original input untouched on restart.\n if(mix(a,a,2,5)!==1||a.join()!==\"8,9,10,11,1\")throw 4;\n let reads=0;\n Object.defineProperty(a,1,{get:function(){++reads;return 9}});\n if(mix(a,b,2,4)!==12||reads!==2)throw 5;\n "), "undefined");
 
 ;__ce.end(undefined);

@@ -29,7 +29,7 @@ var a = {b: function () { return this._b }, _b: {c: 42}};checkEval(String((a?.b)
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var a = null\n\t\t  try { (a?.b)(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = null\n\t\t  try { (a?.b)(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

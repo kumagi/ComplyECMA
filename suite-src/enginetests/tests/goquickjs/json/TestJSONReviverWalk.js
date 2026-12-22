@@ -26,11 +26,11 @@ var arr = JSON.parse("[1, 2]", function (k, v) {
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var bad = new Proxy({a: 1}, {deleteProperty() { throw new RangeError() }})\n\t\t  try {\n\t\t    JSON.parse(\"[0,0]\", function () { this[1] = bad })\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var bad = new Proxy({a: 1}, {deleteProperty() { throw new RangeError() }})\n\t\t  try {\n\t\t    JSON.parse(\"[0,0]\", function () { this[1] = bad })\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var bad = new Proxy({0: null}, {defineProperty() { throw new RangeError() }})\n\t\t  try {\n\t\t    JSON.parse('[\"first\", null]', function (_, value) {\n\t\t      if (value === \"first\") this[1] = bad\n\t\t      return value\n\t\t    })\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var bad = new Proxy({0: null}, {defineProperty() { throw new RangeError() }})\n\t\t  try {\n\t\t    JSON.parse('[\"first\", null]', function (_, value) {\n\t\t      if (value === \"first\") this[1] = bad\n\t\t      return value\n\t\t    })\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 ;__ce.end(undefined);

@@ -87,7 +87,7 @@ duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expec
 graaljs/GR-33634.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 graaljs/GR-35146.js	fail	error	not the same: expected [2], got [0]
 graaljs/GR-54098.js	fail	error	expected TypeError, got Error: @@toPrimitive should not be called
-graaljs/GR-56689.js	fail	error	Error: killed by SIGKILL
+graaljs/GR-56689.js	fail	timeout	Test timed out
 graaljs/GR-56690.js	fail	error	RangeError: Maximum BigInt size exceeded
 graaljs/GR-58180.js	fail	error	expected TypeError, got Error: broadcast requires a SharedArrayBuffer
 graaljs/array_constructor.js	fail	error	TypeError: the species is not a constructor
@@ -644,7 +644,7 @@ spidermonkey/js1_8_5/regress/regress-642247.js	fail	assert	assertEq: got undefin
 spidermonkey/js1_8_5/regress/regress-665355.js	fail	assert	assertEq: got false, expected true
 v8/array-concat.js	fail	timeout	Test timed out
 v8/array-isarray.js	fail	error	Did not throw exception, expected RangeError
-v8/array-join.js	fail	error	Error: killed by SIGKILL
+v8/array-join.js	fail	timeout	Test timed out
 v8/array-tostring.js	fail	error	Failure: expected <42> found <42>
 v8/async-stack-traces-prepare-stacktrace-2.js	fail	assert	Test262Error: in timer: cannot read property "getFunction" of undefined
 v8/big-array-literal.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError>
@@ -683,7 +683,7 @@ v8/es6/proxies-apply.js	fail	assert	Object <{"message":"unreachable"}> is not an
 v8/es6/proxies-bind.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 v8/es6/proxies-for.js	fail	error	Failure: expected <["t1","t2","p1","p2"]> found <["t1","t2"]>
 v8/es6/proxies-get-own-property-descriptor.js	fail	error	Failure: expected <{"value":345,"configurable":true,"enumerable":false,"writable":false}> found <{"value":345,"configurable":true}>
-v8/es6/proxies-json.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+v8/es6/proxies-json.js	fail	error	Error: killed by SIGKILL
 v8/es6/proxies-ownkeys.js	fail	error	Did not throw exception, expected TypeError
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"Reflect.construct requires a constructor">
@@ -709,13 +709,12 @@ v8/global-prototypes.js	fail	error	Failure: expected <null> found <{}>
 v8/harmony/aggregate-error.js	fail	error	Failure: expected <1> found <3>
 v8/harmony/async-for-of-non-iterable.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	Failure: expected <5> found <4>
-v8/harmony/bigint/regressions.js	fail	error	Error: fatal error: runtime: out of memory
 v8/harmony/bigint/tostring-toolong.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/class-static-blocks.js	fail	error	Did not throw exception while parsing
 v8/harmony/eval-param-scoping.js	fail	error	SyntaxError: "b" is already bound by the parameter list (line 1, column 1)
 v8/harmony/function-tostring.js	fail	error	Failure: expected <"function f() { [native code] }"> found <"function …
 v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0>
-v8/harmony/modules-import-attributes-4.js	fail	assert	SyntaxError: unsupported import attribute "notARealAssertion" (modules-import-attributes-4.js:609:79)
+v8/harmony/modules-import-attributes-4.js	fail	assert	SyntaxError: unsupported import attribute "notARealAssertion" (modules-import-attributes-4.js:610:79)
 v8/harmony/modules-import-meta.js	fail	error	TypeError: cannot read property "match" of undefined
 v8/harmony/modules-import-top-level-await-8.js	fail	error	Test did not run to completion
 v8/harmony/optional-chaining.js	fail	error	Error: Uncaught Error: Expected SyntaxError!
@@ -731,7 +730,7 @@ v8/indexed-value-properties.js	fail	error	Failure: expected <0> found <undefined
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"unterminated string in JSON">
 v8/json-stringify-recursive.js	fail	error	Did not throw exception, expected RangeError
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.7329985274126409>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.3535824227661827>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not a function
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
@@ -755,23 +754,23 @@ v8/regress/regress-1006670.js	fail	error	Did not throw exception, expected Range
 v8/regress/regress-1018871.js	fail	error	RangeError: maximum call stack size exceeded
 v8/regress/regress-10931.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-1122.js	fail	error	Error: Uncaught Error: internal error: f has no register code
-v8/regress/regress-1132.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-1132.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-1158124.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1170.js	fail	error	unreachable
 v8/regress/regress-1176504.js	fail	error	Did not throw exception
-v8/regress/regress-1185072.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
 v8/regress/regress-1215653.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-136048.js	fail	error	Failure: expected <"SyntaxError: Invalid regular expression flags"> found <"SyntaxError: a regular expression's flags cannot use an escape sequence (line 1, column 6)">
-v8/regress/regress-1432470.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-1432470.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-1494164.js	fail	error	TypeError: cannot read property "measureMemory" of undefined
 v8/regress/regress-1980.js	fail	error	Failure: expected <"Method Error.prototype.toString called on incompatible receiver invalid"> found <"Error.prototype.toString requires an object">
 v8/regress/regress-2470.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-2686.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-3159.js	fail	error	Failure: expected <"start offset of Uint32Array should be a multiple of 4"> found <"the byte offset must be a multiple of 4">
-v8/regress/regress-331074427.js	fail	error	Error: SIGSEGV: segmentation violation
+v8/regress/regress-331074427.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-3404.js	fail	error	TypeError: cannot read property "get" of undefined
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-380416869.js	fail	error	Did not throw exception
@@ -790,22 +789,22 @@ v8/regress/regress-540.js	fail	error	Failure: expected <5> found <4>
 v8/regress/regress-5454.js	fail	error	Did not throw exception, expected ReferenceError
 v8/regress/regress-5566.js	fail	error	Failure (lastMatch): expected <true> found <false>
 v8/regress/regress-557076207.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-566974791.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-566974791.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-567827593.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-573037572.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-573263262.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-574222006.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-575418457.js	fail	error	Failure: expected <[42,42]> found <[42,null]>
 v8/regress/regress-575419542.js	fail	error	SyntaxError: "arguments" is already bound by the parameter list (line 1, column 1)
-v8/regress/regress-576897250.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-576897250.js	fail	timeout	Test timed out
 v8/regress/regress-577171066.js	fail	error	TypeError: "super" is only valid in a derived constructor
 v8/regress/regress-577318603.js	fail	error	TypeError: cannot add Symbol(#p) to a non-extensible object
 v8/regress/regress-578481635.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-578775.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-581.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-581.js	fail	timeout	Test timed out
 v8/regress/regress-586878505.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-5927.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
 v8/regress/regress-610633.js	fail	error	Failure: expected <42> found <3>
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"\\"a\\" does not label an iteration statement (line 1, column 15)">
 v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"en-US">
@@ -820,7 +819,7 @@ v8/regress/regress-900966.js	fail	error	Failure: expected <undefined> found <"x"
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
 v8/regress/regress-crbug-1018611-2.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <161> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <160> found <-1>
 v8/regress/regress-crbug-1216261.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: cannot add Symbol(#privateField) to a non-extensible object
 v8/regress/regress-crbug-1321899-2.js	fail	error	TypeError: undefined is not a function
@@ -835,11 +834,11 @@ v8/regress/regress-crbug-1440685.js	fail	error	TypeError: Error.prototype.stack 
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: converting a circular structure to JSON
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
-v8/regress/regress-crbug-387031.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-482998.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
+v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
-v8/regress/regress-crbug-516592.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-592340.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
+v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-621611.js	fail	error	Failure: expected <0.43429448190325176> found <0.4342944819032518>
 v8/regress/regress-crbug-663410.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-669540.js	fail	error	Did not throw exception, expected ReferenceError

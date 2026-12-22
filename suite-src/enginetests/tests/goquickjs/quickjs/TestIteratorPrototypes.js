@@ -28,11 +28,11 @@ checkEval(Object.getPrototypeOf("".matchAll(/a/g))[Symbol.toStringTag], "RegExp 
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { [].values().next.call({}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { [].values().next.call({}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { new Map().keys().next.call([]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Map().keys().next.call([]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

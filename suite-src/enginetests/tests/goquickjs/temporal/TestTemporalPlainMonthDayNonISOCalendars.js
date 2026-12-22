@@ -23,6 +23,6 @@ try { Temporal.PlainMonthDay.from({ calendar: "hebrew",
 try { Temporal.PlainMonthDay.from({ calendar: "gregory", era: "ce",
 			eraYear: 2024, year: 2023, monthCode: "M01", day: 1 }) } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { Temporal.PlainMonthDay.from({ calendar: \"chinese\",\n\t\t\tmonthCode: \"M01L\", day: 29 }, { overflow: \"reject\" }) } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { Temporal.PlainMonthDay.from({ calendar: \"chinese\",\n\t\t\tmonthCode: \"M01L\", day: 29 }, { overflow: \"reject\" }) } catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

@@ -52,7 +52,7 @@ var re = /a/g; re.lastIndex = 3; var same = re.compile("b", "i") === re;
 });
 
 testCase(8, function () {
-checkEval((0, eval)("class R extends RegExp {} try { new R(\"a\").compile(\"b\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class R extends RegExp {} try { new R(\"a\").compile(\"b\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {

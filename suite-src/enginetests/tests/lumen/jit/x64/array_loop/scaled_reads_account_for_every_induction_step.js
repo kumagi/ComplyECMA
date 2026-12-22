@@ -19,6 +19,6 @@ flags: [noStrict]
 ;
 if(gather({data:a},2,127)!==8064)throw 1;
 ;
-checkEval((0, eval)("\n        if(!Number.isNaN(gather({data:a},2,129)))throw 2;\n        if(gather({data:new Uint16Array(a)},2,127)!==8064)throw 3;\n        if(gather({data:[1,2,3,4,5]},2,3)!==6)throw 4;\n        "), "undefined");
+checkEval(evalText("\n        if(!Number.isNaN(gather({data:a},2,129)))throw 2;\n        if(gather({data:new Uint16Array(a)},2,127)!==8064)throw 3;\n        if(gather({data:[1,2,3,4,5]},2,3)!==6)throw 4;\n        "), "undefined");
 
 ;__ce.end(undefined);

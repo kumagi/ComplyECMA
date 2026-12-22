@@ -53,7 +53,7 @@ function S(a) { this.r = a } for (var i = 0; i < 4; i++) new S(i);
 });
 
 testCase(9, function () {
-checkEval((0, eval)("\"use strict\"; function S(a) { this.r = a } for (var i = 0; i < 4; i++) new S(i);\n\t\t\tObject.defineProperty(S.prototype, \"r\", { value: 0, writable: false });\n\t\t\ttry { new S(5); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"; function S(a) { this.r = a } for (var i = 0; i < 4; i++) new S(i);\n\t\t\tObject.defineProperty(S.prototype, \"r\", { value: 0, writable: false });\n\t\t\ttry { new S(5); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {
@@ -62,7 +62,7 @@ function init(a, b) { this.a = a; this.b = b } var o = {}; for (var i = 0; i < 4
 });
 
 testCase(11, function () {
-checkEval((0, eval)("\"use strict\"; function init(a) { this.a = a } var o = {}; for (var i = 0; i < 4; i++) init.call(o, i);\n\t\t\tObject.freeze(o); try { init.call(o, 9); \"no error\" } catch (e) { e.constructor.name + \" \" + o.a }"), "TypeError 3");
+checkEval(evalText("\"use strict\"; function init(a) { this.a = a } var o = {}; for (var i = 0; i < 4; i++) init.call(o, i);\n\t\t\tObject.freeze(o); try { init.call(o, 9); \"no error\" } catch (e) { e.constructor.name + \" \" + o.a }"), "TypeError 3");
 });
 
 testCase(12, function () {

@@ -20,15 +20,15 @@ var log = []; var res = n => ({[Symbol.dispose]() { log.push(n) }});
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { { using a = {[Symbol.dispose]() { throw 1 }}; throw 2 } } catch (e) { [e.error, e.suppressed].join() }"), "1,2");
+checkEval(evalText("try { { using a = {[Symbol.dispose]() { throw 1 }}; throw 2 } } catch (e) { [e.error, e.suppressed].join() }"), "1,2");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("function f() { using a = {[Symbol.dispose]() { throw \"disposed\" }}; return \"returned\" }\n\t\t  try { f() } catch (e) { e }"), "disposed");
+checkEval(evalText("function f() { using a = {[Symbol.dispose]() { throw \"disposed\" }}; return \"returned\" }\n\t\t  try { f() } catch (e) { e }"), "disposed");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("{ using a = null, b = undefined } try { { using c = {} } } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("{ using a = null, b = undefined } try { { using c = {} } } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {

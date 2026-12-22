@@ -1,4 +1,6 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=function, expected=object
 arguments/lexical-declarations-named-arguments.js	fail	error	an eval before a let declaration: actual=ok, expected=ReferenceError
+array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=1,2, expected=
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=12, expected=14
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
@@ -24,7 +26,6 @@ general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Val
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument needs to be either undefined or integer number
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=EvalError, expected=SharedArrayBuffer
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
 general/cross-realm-join-cycle.js	fail	error	Values differ: actual=1,2,two, expected=,two
@@ -36,7 +37,7 @@ general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array
 general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: Unexpected token '['. Expected a ';' following a class field.
 general/getter-of-caller.js	fail	error	TypeError: undefined is not an object (evaluating 'Object.getOwnPropertyDescriptor(f, "caller").get')
 general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
-general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 15559-415560-415561-415562-415563-415564-415565-415566-415567-415568-415569-415570-415571-415572-415573-415574-415575-415576-415577-415578-415579-415580-415581-415582-415583-415584-415585-415586-415587-415588-415589-415590-415591-415592-415593-415594-415595-415596-415597-415598-415599-415600-415601-
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 1-425102-425103-425104-425105-425106-425107-425108-425109-425110-425111-425112-425113-425114-425115-425116-425117-425118-425119-425120-425121-425122-425123-425124-425125-425126-425127-425128-425129-425130-425131-425132-425133-425134-425135-425136-425137-425138-425139-425140-425141-425142-425143-4251
 general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
 general/nested-bound-function-calls.js	fail	error	RangeError: Maximum call stack size exceeded.
 general/order-of-the-constants-of-math.js	fail	error	Array[1]: actual=LN2, expected=LN10
@@ -64,20 +65,27 @@ intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: a
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=西暦元年6月17日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=Mon, Jan 1 – Thu, Jan 4, expected=2, 1 Xbʼeen Po - ROʼ,4 Xbʼeen Po
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前0:00, expected=1970年1月1日木曜日 午前0:00
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
-intl-datetimeformat/week-year-range.js	fail	error	TypeError: undefined is not an object (evaluating 'format.formatToParts(end).find(p => p.type === "year").value')
+intl-datetimeformat/week-year-pattern.js	fail	error	TypeError: undefined is not an object (evaluating 'format.formatToParts(date).find(p => p.type === "year").value')
 intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=GMT+00:00, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
 intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
 intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=4, expected=3
 intl-locale/region-overrides-without-region-data.js	fail	error	Array length: actual=2, expected=1
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
+intl-locale/supported-time-zones.js	fail	error	Europe/Kiev: actual=false, expected=true
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-b0-zzz-a0-foo-b0-aaa, expected=en-t-a0-foo-b0-aaa-b0-zzz
 intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
+intl-locale/variant-length.js	fail	error	RangeError: invalid language tag: en-v0000-v0001-v0002-v0003-v0004-v0005-v0006-v0007-v0008-v0009-v000a-v000b-v000c-v000d-v000e-v000f-v000g-v000h-v000i-v000j-v000k-v000l-v000m-v000n-v000o-v000p-v000q-v000r-v000s-v000t-v000u-v000v-v000w-v000x-v000y-v000z-v0010-v0011-v0012-v0013-v0014-v0015-v0016-v0017-v0018-v0019-v001a-v001b-v001c-v001d-v001e-v001f-v001g-v001h-v001i-v001j-v001k-v001l-v001m-v001n-v001o-v001p-v001q-v001r-v001s-v001t-v001u-v001v-v001w-v001x-v001y-v001z-v0020-v0021-v0022-v0023-v0024-v0025-v0026-v0027-v0028-v0029-v002a-v002b-v002c-v002d-v002e-v002f-v002g-v002h-v002i-v002j-v002k-v002l-v002m-v002n-v002o-v002p-v002q-v002r-v002s-v002t-v002u-v002v-v002w-v002x-v002y-v002z-v0030-v0031-v00 …
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان

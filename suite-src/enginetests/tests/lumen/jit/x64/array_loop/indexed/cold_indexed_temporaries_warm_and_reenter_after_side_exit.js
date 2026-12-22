@@ -30,6 +30,6 @@ flags: [noStrict]
         filter(a, a, 12, 2.5);
         if(seen!==1 || a[1]!==7 || a[2]!==5.5 || a[10]!==25) throw 3;
 ;
-checkEval((0, eval)("\n        var marker={}, conversions=0;\n        a=[]; for (var j=0; j<96; ++j) a.push(j);\n        a[6]={valueOf:function(){++conversions; throw marker}};\n        try { filter(a, out, 30, 2); throw 4 } catch(e) { if(e!==marker) throw e }\n        if(conversions!==1 || out[2]!==4.5 || out[3]!==9.5) throw 5;\n    "), "undefined");
+checkEval(evalText("\n        var marker={}, conversions=0;\n        a=[]; for (var j=0; j<96; ++j) a.push(j);\n        a[6]={valueOf:function(){++conversions; throw marker}};\n        try { filter(a, out, 30, 2); throw 4 } catch(e) { if(e!==marker) throw e }\n        if(conversions!==1 || out[2]!==4.5 || out[3]!==9.5) throw 5;\n    "), "undefined");
 
 ;__ce.end(undefined);

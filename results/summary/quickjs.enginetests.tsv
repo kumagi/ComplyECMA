@@ -1461,7 +1461,7 @@ v8/invalid-lhs.js	fail	error	Object <{}> is not an instance of <ReferenceError> 
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"Unexpected end of JSON input">
 v8/json-parser-recursive.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.21530734200776003>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.0764336253504112>
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/modules-init1.js	fail	error	TypeError: not a function
 v8/modules-namespace-getownproperty1.js	fail	error	Failure: expected <{"a":1}> found <{}>
@@ -1587,7 +1587,7 @@ v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
 v8/regress/regress-crbug-1052647.js	fail	error	ReferenceError: Intl is not defined
 v8/regress/regress-crbug-1055138-2.js	fail	error	Failure: expected <1> found <2>
 v8/regress/regress-crbug-1055138-3.js	fail	error	Failure: expected <[42,153,42]> found <[42,42,42]>
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <165> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <164> found <-1>
 v8/regress/regress-crbug-1216261.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: object is not extensible
 v8/regress/regress-crbug-1321899-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine

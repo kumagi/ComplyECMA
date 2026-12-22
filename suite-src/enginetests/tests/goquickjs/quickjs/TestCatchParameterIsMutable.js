@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { throw 1 } catch (e) { e = 2; String(e) }"), "2");
+checkEval(evalText("try { throw 1 } catch (e) { e = 2; String(e) }"), "2");
 });
 
 testCase(1, function () {
@@ -20,7 +20,7 @@ checkEval((function () {
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { throw {e: 1} } catch ({e}) { e = 2; String(e) }"), "2");
+checkEval(evalText("try { throw {e: 1} } catch ({e}) { e = 2; String(e) }"), "2");
 });
 
 testCase(4, function () {

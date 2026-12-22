@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("function make() { return class { #x = 1; static read(o) { return o.#x } } }\n\t\t  var A = make(), B = make();\n\t\t  try { A.read(new B()) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("function make() { return class { #x = 1; static read(o) { return o.#x } } }\n\t\t  var A = make(), B = make();\n\t\t  try { A.read(new B()) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {

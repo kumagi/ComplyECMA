@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("function f() {\n\t\t    for (;;) { try { break } catch (e) { return \"caught by a dead handler\" } }\n\t\t    throw new RangeError(\"late\")\n\t\t  }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("function f() {\n\t\t    for (;;) { try { break } catch (e) { return \"caught by a dead handler\" } }\n\t\t    throw new RangeError(\"late\")\n\t\t  }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(1, function () {

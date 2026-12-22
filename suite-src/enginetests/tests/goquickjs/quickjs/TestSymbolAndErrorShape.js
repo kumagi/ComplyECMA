@@ -13,7 +13,7 @@ var s = Symbol("a"); checkEval(String(Object(s).valueOf() === s), "true");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { Symbol.prototype.valueOf.call(1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Symbol.prototype.valueOf.call(1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
@@ -48,7 +48,7 @@ function F() {}
 });
 
 testCase(9, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(4); b.transfer()\n\t\t  try { b.slice() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(4); b.transfer()\n\t\t  try { b.slice() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

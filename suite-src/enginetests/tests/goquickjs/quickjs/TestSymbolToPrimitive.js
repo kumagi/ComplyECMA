@@ -29,11 +29,11 @@ var d = Object.getOwnPropertyDescriptor(Symbol.prototype, Symbol.toPrimitive);
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var f = Symbol.prototype[Symbol.toPrimitive]\n\t\t  try { f.call(1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var f = Symbol.prototype[Symbol.toPrimitive]\n\t\t  try { f.call(1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var s = Symbol(\"a\"); try { Object(s) + \"\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var s = Symbol(\"a\"); try { Object(s) + \"\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

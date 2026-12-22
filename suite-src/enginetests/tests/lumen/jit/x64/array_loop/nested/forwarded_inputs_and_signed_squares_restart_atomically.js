@@ -40,6 +40,6 @@ flags: [noStrict]
         s.run(a,b,t,2);
         if(b.join()!=="22,17,44,60" || t.join()!=="13,34") throw 1;
 ;
-checkEval((0, eval)("\n        // Overflow in the final square must not replay earlier aliased stores.\n        a[3]=70000;\n        s.run(a,a,t,2);\n        if(a[0]!==22 || a[1]!==17 || t[1]!==9+69997*69997) throw 2;\n        var effects=0, marker={};\n        a[1]={valueOf:function(){ ++effects; return 1.5 }};\n        Object.defineProperty(a,3,{get:function(){++effects;throw marker}});\n        try { s.run(a,b,t,2); throw 3 } catch(e) { if(e!==marker) throw e }\n        if(effects!==2 || b[0]!==484 || b[1]!==420.25) throw 4;\n        s.energy=function(a,b,i,n){b[i]=n;return 7};\n        s.run(a,b,t,2);\n        if(t.join()!==\"7,7\" || b[0]!==9 || b[2]!==9 || effects!==2) throw 5;\n    "), "undefined");
+checkEval(evalText("\n        // Overflow in the final square must not replay earlier aliased stores.\n        a[3]=70000;\n        s.run(a,a,t,2);\n        if(a[0]!==22 || a[1]!==17 || t[1]!==9+69997*69997) throw 2;\n        var effects=0, marker={};\n        a[1]={valueOf:function(){ ++effects; return 1.5 }};\n        Object.defineProperty(a,3,{get:function(){++effects;throw marker}});\n        try { s.run(a,b,t,2); throw 3 } catch(e) { if(e!==marker) throw e }\n        if(effects!==2 || b[0]!==484 || b[1]!==420.25) throw 4;\n        s.energy=function(a,b,i,n){b[i]=n;return 7};\n        s.run(a,b,t,2);\n        if(t.join()!==\"7,7\" || b[0]!==9 || b[2]!==9 || effects!==2) throw 5;\n    "), "undefined");
 
 ;__ce.end(undefined);

@@ -72,7 +72,7 @@ function f() { try { for (;;) { break } } finally { } return 42 }
 });
 
 testCase(8, function () {
-checkEval((0, eval)("function f() {\n\t\t    try { for (;;) { break } } finally { }\n\t\t    throw new SyntaxError(\"after\")\n\t\t  }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("function f() {\n\t\t    try { for (;;) { break } } finally { }\n\t\t    throw new SyntaxError(\"after\")\n\t\t  }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

@@ -21,19 +21,19 @@ class C { x = () => { let await = 1; return await } }; checkEval(String(new C().
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { eval(\"class C { static { var await = 1 } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C { static { var await = 1 } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { eval(\"class C { static { try {} catch (await) {} } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C { static { try {} catch (await) {} } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { eval(\"class C { static { await: 1 } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C { static { await: 1 } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { eval(\"class C { static { await } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C { static { await } }\"); \"no error\" }\n\t\t\t catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

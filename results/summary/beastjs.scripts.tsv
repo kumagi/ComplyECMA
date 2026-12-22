@@ -1,6 +1,8 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: expecting ';'
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
@@ -13,6 +15,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23-0700): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: redeclaration of 'h'
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: invalid property name
@@ -111,9 +114,14 @@ intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: a
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前12:00, expected=1970年1月1日木曜日 午前12:00
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() {
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=2026, expected=2568
 intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=GMT+00:00, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
 intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
@@ -121,7 +129,9 @@ intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actua
 intl-locale/region-overrides-without-region-data.js	fail	error	Array length: actual=2, expected=1
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
 intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
+intl-locale/variant-length.js	fail	error	RangeError: locale tag is longer than 16384 characters
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان
@@ -153,6 +163,7 @@ regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: ac
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: '0' is read-only
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected token in expression: '@'
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded

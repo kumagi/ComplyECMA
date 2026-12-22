@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var iter = {};\n\t\t  iter[Symbol.iterator] = function () { throw new TypeError(\"boom\"); };\n\t\t  function* g([x]) {}\n\t\t  try { g(iter); \"no error\" } catch (e) { e.message }"), "boom");
+checkEval(evalText("var iter = {};\n\t\t  iter[Symbol.iterator] = function () { throw new TypeError(\"boom\"); };\n\t\t  function* g([x]) {}\n\t\t  try { g(iter); \"no error\" } catch (e) { e.message }"), "boom");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var iter = {};\n\t\t  iter[Symbol.iterator] = function () { throw new TypeError(\"boom\"); };\n\t\t  async function* g([x]) {}\n\t\t  try { g(iter); \"no error\" } catch (e) { e.message }"), "boom");
+checkEval(evalText("var iter = {};\n\t\t  iter[Symbol.iterator] = function () { throw new TypeError(\"boom\"); };\n\t\t  async function* g([x]) {}\n\t\t  try { g(iter); \"no error\" } catch (e) { e.message }"), "boom");
 });
 
 testCase(2, function () {

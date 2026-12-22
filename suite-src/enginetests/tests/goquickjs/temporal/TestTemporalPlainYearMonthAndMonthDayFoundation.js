@@ -53,6 +53,6 @@ try { new Temporal.PlainYearMonth(2019, 2, "iso8601", 29) } catch (e) { e.name }
 ;
 try { new Temporal.PlainMonthDay(9, 14, "iso8601", 275760) } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { Temporal.PlainMonthDay.from({month: 2, day: 29, year: 2023}, {overflow: \"reject\"}) } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { Temporal.PlainMonthDay.from({month: 2, day: 29, year: 2023}, {overflow: \"reject\"}) } catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

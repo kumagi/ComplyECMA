@@ -18,6 +18,6 @@ flags: [noStrict]
             Object.setPrototypeOf(a, {1: 'inherited'});
             checkEval(JSON.stringify({a, b: {z: 0, 8: 'eight', 2: 'two'}, raw: JSON.rawJSON('1.20')}), "{\"a\":[1,\"inherited\",3],\"b\":{\"2\":\"two\",\"8\":\"eight\",\"z\":0},\"raw\":1.20}");
         
-checkEval((0, eval)("const a = [{}]; a[0].self = a; try { JSON.stringify(a) } catch(e) { e.name }"), "TypeError");
+checkEval(evalText("const a = [{}]; a[0].self = a; try { JSON.stringify(a) } catch(e) { e.name }"), "TypeError");
 
 ;__ce.end(undefined);

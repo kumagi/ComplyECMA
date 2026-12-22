@@ -24,6 +24,6 @@ flags: [noStrict]
     row[1]=0;
     if(blend(data,rows,3,2)[2]!==13)throw 3;
 ;
-checkEval((0, eval)("\n    var old=Math.abs,seen=0;\n    Math.abs=function(n){seen++;return old(n)};\n    blend(data,rows,3,2);\n    if(seen!==7)throw 4;\n    Math.abs=old;\n    var alias=[1,2];\n    blend(alias,[alias,alias],2,2);\n    if(alias.join()!==\"5,20\")throw 5;\n    var reads=0;\n    Object.defineProperty(row,1,{get:function(){reads++;return 0}});\n    blend(data,rows,3,2);\n    if(reads!==4)throw 6;\n    "), "undefined");
+checkEval(evalText("\n    var old=Math.abs,seen=0;\n    Math.abs=function(n){seen++;return old(n)};\n    blend(data,rows,3,2);\n    if(seen!==7)throw 4;\n    Math.abs=old;\n    var alias=[1,2];\n    blend(alias,[alias,alias],2,2);\n    if(alias.join()!==\"5,20\")throw 5;\n    var reads=0;\n    Object.defineProperty(row,1,{get:function(){reads++;return 0}});\n    blend(data,rows,3,2);\n    if(reads!==4)throw 6;\n    "), "undefined");
 
 ;__ce.end(undefined);

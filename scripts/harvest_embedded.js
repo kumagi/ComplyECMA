@@ -164,7 +164,7 @@ function convert(c, wrapped) {
     } else {
       const t = checked(last.src, (x) => `checkEval(${x}, ${lit(last.out)});`, wrapped);
       // A completion value that is not an expression's: evaluate the text.
-      out.push(t || `checkEval((0, eval)(${lit(last.src)}), ${lit(last.out)});`);
+      out.push(t || `checkEval(evalText(${lit(last.src)}), ${lit(last.out)});`);
     }
     const body = out.join('\n');
     const ast = parse(wrapped ? '(function () {\n' + body + '\n})();' : body);

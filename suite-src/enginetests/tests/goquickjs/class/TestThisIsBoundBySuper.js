@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("class B {} class D extends B { constructor() { this.x; super(); } }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class B {} class D extends B { constructor() { this.x; super(); } }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("class B {} class D extends B { constructor() { super(); super(); } }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class B {} class D extends B { constructor() { super(); super(); } }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("class B {} class D extends B { constructor() {} }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class B {} class D extends B { constructor() {} }\n\t\t  try { new D() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(3, function () {

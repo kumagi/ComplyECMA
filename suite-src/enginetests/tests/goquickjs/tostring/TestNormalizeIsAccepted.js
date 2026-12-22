@@ -21,7 +21,7 @@ checkEval("abc".normalize(), "abc");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { \"a\".normalize(\"NFX\") } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { \"a\".normalize(\"NFX\") } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(5, function () {
@@ -29,7 +29,7 @@ var f = {toString: function () { return "NFC" }}; checkEval("a".normalize(f), "a
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { \"a\".normalize(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { \"a\".normalize(Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

@@ -27,15 +27,15 @@ var a = new Int8Array([1, 2]); checkEval([...a.values()].join(","), "1,2");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var a = new Int8Array(5)\n\t\t  var i = 0\n\t\t  try {\n\t\t    for (var k of a.keys()) { i++; a.buffer.transfer() }\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name + \",\" + i }"), "TypeError,1");
+checkEval(evalText("var a = new Int8Array(5)\n\t\t  var i = 0\n\t\t  try {\n\t\t    for (var k of a.keys()) { i++; a.buffer.transfer() }\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name + \",\" + i }"), "TypeError,1");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { Int8Array.prototype.values.call([]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Int8Array.prototype.values.call([]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { Int8Array.prototype.keys.call([]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Int8Array.prototype.keys.call([]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

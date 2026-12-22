@@ -25,11 +25,11 @@ checkEval(/(?<a>x)(?<b>y)/.exec("xy").groups.b, "y");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { eval(\"/(?<a>x)(?<a>y)/\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/(?<a>x)(?<a>y)/\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { eval(\"/(?<\\\\x41>a)/\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/(?<\\\\x41>a)/\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

@@ -13,7 +13,7 @@ var i = 2; checkEval(h + i, "3");
 testCase(9, function () {
 let j = 1
 ;
-checkEval((0, eval)("{ let j = 2 }"), "undefined");
+checkEval(evalText("{ let j = 2 }"), "undefined");
 });
 
 testCase(10, function () {

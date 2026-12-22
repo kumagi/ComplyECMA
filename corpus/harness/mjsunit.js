@@ -352,9 +352,10 @@
     shared: undefined
   };
   function share(i) {
-    Object.defineProperty(realms[i].global, "Realm", { configurable: true, value: {
-      get shared() { return g.Realm.shared; }, set shared(v) { g.Realm.shared = v; },
-      current: function () { return i; }, global: g.Realm.global, eval: g.Realm.eval
-    } });
+    var R = { current: function () { return i; }, global: g.Realm.global, eval: g.Realm.eval };
+    // not `get shared()` in the literal: V7 cannot parse that, and so failed every test
+    Object.defineProperty(R, "shared", { enumerable: true, configurable: true,
+      get: function () { return g.Realm.shared; }, set: function (v) { g.Realm.shared = v; } });
+    Object.defineProperty(realms[i].global, "Realm", { configurable: true, value: R });
   }
 })();

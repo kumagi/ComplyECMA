@@ -65,11 +65,11 @@ var d = new Date(NaN); d.setMonth(3); checkEval(String(d.valueOf()), "NaN");
 });
 
 testCase(14, function () {
-checkEval((0, eval)("try { new Date()[Symbol.toPrimitive](Object(\"number\")) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Date()[Symbol.toPrimitive](Object(\"number\")) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(15, function () {
-checkEval((0, eval)("try { new Date()[Symbol.toPrimitive](\"String\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Date()[Symbol.toPrimitive](\"String\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(16, function () {

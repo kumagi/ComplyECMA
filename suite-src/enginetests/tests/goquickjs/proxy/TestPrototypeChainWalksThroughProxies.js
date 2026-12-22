@@ -31,7 +31,7 @@ function C() {}
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { Object.prototype.isPrototypeOf.call(null, {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.prototype.isPrototypeOf.call(null, {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {

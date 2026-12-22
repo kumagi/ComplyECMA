@@ -5,23 +5,23 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { eval(\"/a/\\\\u0067\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/a/\\\\u0067\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { eval(\"/a/\\\\u0069\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/a/\\\\u0069\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { eval(\"/(?\\u003c=a)?/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/(?\\u003c=a)?/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { eval(\"/(?\\u003c!a)*/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/(?\\u003c!a)*/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { eval(\"/(?\\u003c=a){2}/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"/(?\\u003c=a){2}/\"); \"no throw\" }\n\t\t              catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(5, function () {

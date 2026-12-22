@@ -1,12 +1,15 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/indices-in-generators-and-async-functions.js	fail	error	TypeError: cannot read property of null or undefined
 arguments/super-call-from-an-async-arrow.js	fail	error	Values differ: actual=undefined, expected=class Derived extends Base {
 arguments/uses-other-than-reads-see-the-object.js	fail	error	TypeError: cannot read property 'length' of undefined
+array-methods/to-locale-string-cross-realm.js	fail	error	RangeError: Maximum call stack size exceeded
 class-fields/literal-initializers.js	fail	error	Values differ: actual=undefined, expected=5
 class-fields/private-is-extensible-order.js	fail	error	Values differ: actual=0, expected=1
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Identifier 'h' has already been declared
 direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Values differ: actual=􏠽􏸀, expected=😀
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
@@ -23,7 +26,7 @@ for-in/proxy-get-prototype-of-not-replayed.js	fail	error	non-enumerable mid key 
 general/10-to-an-integer-power.js	fail	error	Values differ: actual=1.0000000000000001e+23, expected=1e+23
 general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	TypeError: cannot declare global variable 'g'
 general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Identifier 'f' has already been declared
-general/a-long-chain-of-bound-functions.js	fail	error	Error: thread 'main' (2029184) panicked at crates/lumen/src/lstr.rs:65:37:
+general/a-long-chain-of-bound-functions.js	fail	error	Error: thread 'main' (3021424) panicked at crates/lumen/src/lstr.rs:65:37:
 general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	Array[0]: actual=undefined, expected=1
 general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3
 general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=128
@@ -53,7 +56,7 @@ general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=fa
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
 general/lazy-globals-and-prototypes.js	fail	error	TypeError: cannot read property 'get' of undefined
 general/lengths-of-objects-read-at-a-warm-site.js	fail	error	Values differ: actual=undefined, expected=0
-general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 9-415560-415561-415562-415563-415564-415565-415566-415567-415568-415569-415570-415571-415572-415573-415574-415575-415576-415577-415578-415579-415580-415581-415582-415583-415584-415585-415586-415587-415588-415589-415590-415591-415592-415593-415594-415595-415596-415597-415598-415599-415600-415601-4156
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 411418-411419-411420-411421-411422-411423-411424-411425-411426-411427-411428-411429-411430-411431-411432-411433-411434-411435-411436-411437-411438-411439-411440-411441-411442-411443-411444-411445-411446-411447-411448-411449-411450-411451-411452-411453-411454-411455-411456-411457-411458-411459-411460
 general/long-runs-of-holes.js	fail	timeout	Test timed out
 general/nested-bound-function-calls.js	fail	error	RangeError: Maximum call stack size exceeded
 general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Array[3]: actual=get b, expected=target rest
@@ -89,6 +92,7 @@ global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-d
 global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
 global-variables/delete-resolves-global-binding.js	fail	error	Values differ: actual=0, expected=1
 global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	read/found property vanishes (strict, cold): result: actual=undefined, expected=ReferenceError
+intl-collator/long-runs.js	fail	error	Values differ: actual=-1, expected=1
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, but did not throw error
 intl-collator/search-collation.js	fail	error	Values differ: actual=en-US-u-co-emoji-kn, expected=en-US-u-kn
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=true, expected=false
@@ -100,12 +104,17 @@ intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=st
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=6月 15, 1, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=Wednesday, ٥月 ١, ١, expected=令和元年٥月١日水曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=43, expected=-57 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=March – May, 2024, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=Thursday, 1月 1, 1970, 0:00 AM, expected=1970年1月1日木曜日 0:00 AM
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=true, expected=false
-intl-datetimeformat/week-year-range.js	fail	error	Values differ: actual=2025, expected=2026
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=2025, expected=2568
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Values differ: actual=1/1/1970 GMT, expected=1/1/1970, GMT
 intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=Europe/Guernsey, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=zh-Hant-TW, expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=سنة, ٢ شهر, expected=سنة وشهران
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=1 hr, 2 min, 3 sec, expected=1 val. 2 min. 3 sek.
+intl-listformat/contextual-conjunctions.js	fail	error	Values differ: actual=agua y iglesia, expected=agua e iglesia
 intl-listformat/surrogate-pair.js	fail	error	Values differ: actual=􏠽  􏸀, expected=😀
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-Latn-AT-u-nu-thai, expected=de-AT-u-nu-thai
 intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=1, expected=3
@@ -114,13 +123,16 @@ intl-locale/region-overrides-without-region-data.js	fail	error	Array length: act
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-a0-foo-b0-zzz-b0-aaa, expected=en-t-a0-foo-b0-aaa-b0-zzz
 intl-locale/und-hour-cycles.js	fail	error	und[0]: actual=h23, expected=h12
+intl-locale/variant-length.js	fail	error	RangeError: Incorrect locale information provided: en-v0000-v0001-v0002-v0003-v0004-v0005-v0006-v0007-v0008-v0009-v000a-v000b-v000c-v000d-v000e-v000f-v000g-v000h-v000i-v000j-v000k-v000l-v000m-v000n-v000o-v000p-v000q-v000r-v000s-v000t-v000u-v000v-v000w-v000x-v000y-v000z-v0010-v0011-v0012-v0013-v0014-v0015-v0016-v0017-v0018-v0019-v001a-v001b-v001c-v001d-v001e-v001f-v001g-v001h-v001i-v001j-v001k-v001l-v001m-v001n-v001o-v001p-v001q-v001r-v001s-v001t-v001u-v001v-v001w-v001x-v001y-v001z-v0020-v0021-v0022-v0023-v0024-v0025-v0026-v0027-v0028-v0029-v002a-v002b-v002c-v002d-v002e-v002f-v002g-v002h-v002i-v002j-v002k-v002l-v002m-v002n-v002o-v002p-v002q-v002r-v002s-v002t-v002u-v002v-v002w-v002x-v002y-v002 …
 intl-numberformat/ascii-inputs.js	fail	error	Values differ: actual=false, expected=true
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=12K, expected=elfu 12
 intl-numberformat/compact-pattern-without-digits.js	fail	error	Values differ: actual=1 thousand, expected=mille
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44K–100K, expected=44 тыс. – 100 тыс.
 intl-numberformat/exponent-directional-rounding.js	fail	error	Values differ: actual=-10E0, expected=-1E1
 intl-numberformat/format-matches-formattoparts.js	fail	error	Values differ: actual=1E21 meter meters, expected=1E21 meter
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3 thousand–5 thousand, expected=3 thousand – 5 thousand
+intl-numberformat/plural-forms.js	fail	error	Values differ: actual=1E3 метр, expected=1E3 метров
 intl-numberformat/trailing-zero-display.js	fail	error	Values differ: actual=1.00, expected=1
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=-٢ سنة, expected=‎-سنتان
 intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=other, expected=one
@@ -128,6 +140,8 @@ intl-pluralrules/exponent-directional-rounding.js	fail	error	Values differ: actu
 intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	Values differ: actual=one, expected=other
 intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=two
 intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=many
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	Values differ: actual=yesterday, expected=昨日
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Array length: actual=1, expected=10
 intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=4, expected=2
 iteration-without-results/async-generator-await-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
@@ -156,19 +170,20 @@ regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Values differ: actu
 regexp-result-storage/1-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, expected=true
 spread-arguments/lone-spread.js	fail	error	own iterator[0]: actual=1, expected=7
+string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
 string-mappings/pad-paths.js	fail	error	Values differ: actual=a􏠽􏸀b, expected=a😀b
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
-tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: thread 'main' (2033707) has overflowed its stack
-tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: thread 'main' (2033714) has overflowed its stack
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: thread 'main' (3029313) has overflowed its stack
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: thread 'main' (3029385) has overflowed its stack
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
-tail-calls/bound-function.js	fail	error	Error: thread 'main' (2033719) has overflowed its stack
+tail-calls/bound-function.js	fail	error	Error: thread 'main' (3029417) has overflowed its stack
 tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/call-through-a-bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
-tail-calls/indirect-and-proxy-tail-calls.js	fail	error	Error: thread 'main' (2033783) has overflowed its stack
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	Error: thread 'main' (3029487) has overflowed its stack
 tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/mutual-recursion-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
-tail-calls/spread-arguments-a-million-deep.js	fail	error	Error: thread 'main' (2033826) has overflowed its stack
+tail-calls/spread-arguments-a-million-deep.js	fail	error	Error: thread 'main' (3029529) has overflowed its stack
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=g is not a function, expected=1 is not a function
 temporal-calendars/date-add-large-deltas.js	fail	timeout	Test timed out
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic-civil, expected=islamic-tbla
@@ -183,6 +198,7 @@ typed-array/immutable-element-descriptors.js	fail	error	Values differ: actual=tr
 typed-array/iteration-over-shared-buffers.js	fail	error	Array[2]: actual=undefined, expected=9
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	Array[1]: actual=0, expected=4
 uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	Array[1]: actual=0, expected=1
+uri/decoding-across-chunks.js	fail	error	Values differ: actual=55296, expected=65536
 using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	Array[1]: actual=undefined, expected=boom
 using/async-dispose-sync-between-nulls.js	fail	error	Array[3]: actual=using-done, expected=t1:2
 using/async-generator-return.js	fail	error	Array length: actual=3, expected=4

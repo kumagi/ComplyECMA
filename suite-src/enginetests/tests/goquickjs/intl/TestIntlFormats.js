@@ -286,7 +286,7 @@ checkEval(new Intl.DateTimeFormat("en", {timeZone: "america/new_york"}).resolved
 });
 
 testCase(106, function () {
-checkEval((0, eval)("try { new Intl.DateTimeFormat(\"en\", {timeZone: \"Mars/Olympus\"}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Intl.DateTimeFormat(\"en\", {timeZone: \"Mars/Olympus\"}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(107, function () {
@@ -440,7 +440,7 @@ checkEval(["cnckg", "eire", "est", "gmt0", "uct", "zulu"].map(tz =>
 });
 
 testCase(143, function () {
-checkEval((0, eval)("try { Intl.getCanonicalLocales(\"de_de\") } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { Intl.getCanonicalLocales(\"de_de\") } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(144, function () {

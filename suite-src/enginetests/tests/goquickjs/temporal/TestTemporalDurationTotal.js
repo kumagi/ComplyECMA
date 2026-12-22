@@ -11,6 +11,6 @@ checkEval(new Temporal.Duration(0, 1, 0, 0, 10).total({ unit: "months", relative
 checkEval(new Temporal.Duration(0, 0, 1, 0, 1).total({ unit: "days", relativeTo: new Temporal.ZonedDateTime(0n, "UTC") }), "7.041666666666667");
 checkEval(new Temporal.Duration(0, 0, 0, 1).total({ unit: "seconds",
 			relativeTo: "1952-10-15T23:59:59-11:20[Pacific/Niue]" }), "86420");
-checkEval((0, eval)("try {\n\t\tnew Temporal.Duration(0, 0, 0, 0, 0, 0, 0, 0, 0, 1).total({\n\t\t\tunit: \"nanoseconds\",\n\t\t\trelativeTo: new Temporal.ZonedDateTime(8640000000000000000000n, \"UTC\")\n\t\t});\n\t} catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try {\n\t\tnew Temporal.Duration(0, 0, 0, 0, 0, 0, 0, 0, 0, 1).total({\n\t\t\tunit: \"nanoseconds\",\n\t\t\trelativeTo: new Temporal.ZonedDateTime(8640000000000000000000n, \"UTC\")\n\t\t});\n\t} catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

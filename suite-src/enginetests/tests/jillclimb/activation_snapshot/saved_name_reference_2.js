@@ -4,6 +4,6 @@ info: source=jillclimb license=Apache-2.0 rev=0ebfe1c
 includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
-checkEval((0, eval)("\"y\";\n"), "y");
+checkEval(evalText("\"y\";\n"), "y");
 
 ;__ce.end(undefined);

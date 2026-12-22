@@ -22,6 +22,6 @@ flags: [noStrict]
 checkEval(options.off=1, "1");
 options.off={valueOf:function(){throw 42}}
 ;
-checkEval((0, eval)("try{compute(19)}catch(e){e}"), "42");
+checkEval(evalText("try{compute(19)}catch(e){e}"), "42");
 
 ;__ce.end(undefined);

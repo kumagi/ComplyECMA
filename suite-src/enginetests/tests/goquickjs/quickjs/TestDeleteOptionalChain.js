@@ -25,11 +25,11 @@ var o = Object.freeze({b: 1}); checkEval([delete o?.b, "b" in o].join(), "false,
 });
 
 testCase(5, function () {
-checkEval((0, eval)("\"use strict\"; var o = Object.freeze({b: 1}); try { delete o?.b; \"none\" } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("\"use strict\"; var o = Object.freeze({b: 1}); try { delete o?.b; \"none\" } catch (e) { e.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var o = {}; try { delete o?.b.c; \"none\" } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("var o = {}; try { delete o?.b.c; \"none\" } catch (e) { e.name }"), "TypeError");
 });
 
 testCase(7, function () {

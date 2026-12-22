@@ -5,19 +5,19 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { String.prototype.toString.call(1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { String.prototype.toString.call(1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { String.prototype.valueOf.call(1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { String.prototype.valueOf.call(1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { String.prototype.toString.call({}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { String.prototype.toString.call({}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { String.prototype.valueOf.call(null) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { String.prototype.valueOf.call(null) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {

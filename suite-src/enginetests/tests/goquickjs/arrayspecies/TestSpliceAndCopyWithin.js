@@ -35,7 +35,7 @@ var o = {0: "a", 1: "b", length: 2};
 });
 
 testCase(7, function () {
-checkEval((0, eval)("var a = [1, 2, 3]; Object.freeze(a);\n\t\t  try { a.splice(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2, 3]; Object.freeze(a);\n\t\t  try { a.splice(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {
@@ -61,7 +61,7 @@ var o = {0: "a", 1: "b", 2: "c", length: 3};
 });
 
 testCase(13, function () {
-checkEval((0, eval)("var a = [1, 2, 3]; Object.freeze(a);\n\t\t  try { a.copyWithin(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2, 3]; Object.freeze(a);\n\t\t  try { a.copyWithin(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

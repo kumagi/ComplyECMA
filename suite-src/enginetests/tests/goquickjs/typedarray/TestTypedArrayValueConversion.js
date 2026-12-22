@@ -55,11 +55,11 @@ checkEval(BigInt64Array.from([1n, 2n]).join(","), "1,2");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8);\n\t\t  try { new Uint8Array(b, {valueOf: function () {\n\t\t    if (typeof structuredClone === \"undefined\") { b.transfer() } return 0\n\t\t  }}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8);\n\t\t  try { new Uint8Array(b, {valueOf: function () {\n\t\t    if (typeof structuredClone === \"undefined\") { b.transfer() } return 0\n\t\t  }}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("try { new Uint32Array(new ArrayBuffer(8), 3) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Uint32Array(new ArrayBuffer(8), 3) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 ;__ce.end(undefined);

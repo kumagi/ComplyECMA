@@ -13,7 +13,7 @@ checkThrows("ReferenceError", function () {
 testCase(1, function () {
 typeof undeclaredXYZ
 ;
-checkEval((0, eval)("{ let a=1; typeof a }"), "number");
+checkEval(evalText("{ let a=1; typeof a }"), "number");
 });
 
 ;__ce.end(undefined);

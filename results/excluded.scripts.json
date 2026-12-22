@@ -159,6 +159,10 @@
 "detail": "ekuma/limits/a-leaf-call-at-the-depth-limit-throws-a-rangeerror.js",
 "reason": "Ekuma's own implementation choices"
 },
+"ekuma/limits/apply-index-zero.js": {
+"detail": "ekuma/limits/apply-index-zero.js",
+"reason": "Ekuma's own implementation choices"
+},
 "ekuma/limits/array-flat-depth-limit.js": {
 "detail": "ekuma/limits/array-flat-depth-limit.js",
 "reason": "Ekuma's own implementation choices"
@@ -205,6 +209,10 @@
 },
 "ekuma/limits/json-deep-nesting-throws-rangeerror.js": {
 "detail": "ekuma/limits/json-deep-nesting-throws-rangeerror.js",
+"reason": "Ekuma's own implementation choices"
+},
+"ekuma/limits/locale-string-length.js": {
+"detail": "ekuma/limits/locale-string-length.js",
 "reason": "Ekuma's own implementation choices"
 },
 "ekuma/limits/native-function-calls-nested-too-deeply.js": {
@@ -291,6 +299,10 @@
 "detail": "ekuma/stack-traces/computed-accessor-stack-trace.js",
 "reason": "Ekuma's own implementation choices"
 },
+"ekuma/stack-traces/computed-field-initializers.js": {
+"detail": "ekuma/stack-traces/computed-field-initializers.js",
+"reason": "Ekuma's own implementation choices"
+},
 "ekuma/stack-traces/do-while-conditions-and-for-updates-throw-where-they-are.js": {
 "detail": "ekuma/stack-traces/do-while-conditions-and-for-updates-throw-where-they-are.js",
 "reason": "Ekuma's own implementation choices"
@@ -317,6 +329,10 @@
 },
 "ekuma/stack-traces/loop-conditions-throw-at-the-loop-on-every-iteration.js": {
 "detail": "ekuma/stack-traces/loop-conditions-throw-at-the-loop-on-every-iteration.js",
+"reason": "Ekuma's own implementation choices"
+},
+"ekuma/stack-traces/message-surrogate.js": {
+"detail": "ekuma/stack-traces/message-surrogate.js",
 "reason": "Ekuma's own implementation choices"
 },
 "ekuma/stack-traces/names-are-those-at-creation.js": {
@@ -391,6 +407,14 @@
 "detail": "f.caller",
 "reason": "Legacy Function.arguments / Function.caller"
 },
+"regexp-buffer-boundaries/matching.js": {
+"detail": "RegExp buffer boundaries",
+"reason": "Proposal that is not part of ECMAScript"
+},
+"regexp-buffer-boundaries/syntax-and-legacy.js": {
+"detail": "RegExp buffer boundaries",
+"reason": "Proposal that is not part of ECMAScript"
+},
 "string-appends/function-arguments-keep-their-values.js": {
 "detail": "w.arguments",
 "reason": "Legacy Function.arguments / Function.caller"
@@ -398,5 +422,9 @@
 "tail-calls/caller-of-a-sloppy-function-called-in-tail-position.js": {
 "detail": "f.caller",
 "reason": "Legacy Function.arguments / Function.caller"
+},
+"temporal-namespace/string-and-json.js": {
+"detail": "order of the properties of Temporal",
+"reason": "Ekuma's own implementation choices"
 }
 }

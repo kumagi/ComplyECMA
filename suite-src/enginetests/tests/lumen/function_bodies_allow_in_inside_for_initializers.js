@@ -6,6 +6,6 @@ flags: [noStrict]
 ---*/
 for (var f = function (e) { return 'x' in e; };;) { f({x:1}); break; }
 ;
-checkEval((0, eval)("for (let f = e => { return 'x' in e; };;) { f({}); break; }"), "false");
+checkEval(evalText("for (let f = e => { return 'x' in e; };;) { f({}); break; }"), "false");
 
 ;__ce.end(undefined);

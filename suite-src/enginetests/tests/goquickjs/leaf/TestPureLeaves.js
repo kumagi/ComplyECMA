@@ -58,7 +58,7 @@ function readTdz() { return later } var r; try { readTdz() } catch (e) { r = e.c
 });
 
 testCase(12, function () {
-checkEval((0, eval)("function readUndeclared() { return nope + 1 } try { readUndeclared() } catch (e) { e.constructor.name + \": \" + e.message }"), "ReferenceError: nope is not defined");
+checkEval(evalText("function readUndeclared() { return nope + 1 } try { readUndeclared() } catch (e) { e.constructor.name + \": \" + e.message }"), "ReferenceError: nope is not defined");
 });
 
 testCase(13, function () {

@@ -1,3 +1,4 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=function, expected=object
 arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Error: Received unexpected signal: SIGSEGV
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Expected ';' token [test.js
 arguments/super-call-from-an-async-arrow.js	fail	error	TypeError: Super binding must be a constructor
@@ -9,6 +10,8 @@ array-methods/copies-read-holes-through-the-prototype-and-keep-the-length-read-f
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	Values differ: actual=0, expected=1
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	Values differ: actual=0, expected=-1
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Expected a function
+array-methods/to-locale-string-cross-realm.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[1]: actual=expr target, expected=key sourc
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=11, expected=14
@@ -26,6 +29,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=147
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, e
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Property identifier expected [test.js
 direct-eval/arguments-in-parameter-defaults.js	fail	error	Values differ: actual=TypeError, expected=SyntaxE
 direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception
@@ -52,7 +56,6 @@ general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	
 general/atomics-pause-arguments.js	fail	error	TypeError: Expected a function
 general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=2147483643, expected=429496
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[4]: actual=Int16Array, expected=Uint8Clampe
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
 general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Array length: actual=4, expected=5
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scop
 general/computed-super-property-evaluation-order.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
@@ -140,7 +143,9 @@ global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialize
 intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: Intl is not defined
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/long-runs.js	fail	error	Values differ: actual=1, expected=-1
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: Intl is not defined
+intl-collator/numeric-order.js	fail	error	ReferenceError: Intl is not defined
 intl-collator/search-collation.js	fail	error	ReferenceError: Intl is not defined
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: Intl is not defined
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: Intl is not defined
@@ -149,34 +154,46 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/partial-date-ranges.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/range-field-letters.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/style-hour-cycle.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	ReferenceError: Intl is not defined
-intl-datetimeformat/week-year-range.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	ReferenceError: Intl is not defined
 intl-datetimeformat/zone-name-through-alias.js	fail	error	ReferenceError: Intl is not defined
+intl-displaynames/localized-codes.js	fail	error	ReferenceError: Intl is not defined
 intl-displaynames/non-ascii-codes.js	fail	error	ReferenceError: Intl is not defined
 intl-durationformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-durationformat/localized-units.js	fail	error	ReferenceError: Intl is not defined
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: Intl is not defined
 intl-listformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/long-list.js	fail	error	ReferenceError: Intl is not defined
 intl-listformat/surrogate-pair.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/region-overrides-without-region-data.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/supported-time-zones.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: Intl is not defined
 intl-locale/und-hour-cycles.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/variant-length.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/exponent-directional-rounding.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/plural-forms.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: Intl is not defined
 intl-numberformat/unit-pattern-without-digits.js	fail	error	ReferenceError: Intl is not defined
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	ReferenceError: Intl is not defined
@@ -186,7 +203,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	ReferenceError: Intl is not defined
 intl-pluralrules/values-rounded-to-zero.js	fail	error	ReferenceError: Intl is not defined
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: Intl is not defined
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	ReferenceError: Intl is not defined
+intl-segmenter/word-and-grapheme-indices.js	fail	error	ReferenceError: Intl is not defined
 intl-segmenter/word-like-rule-status.js	fail	error	ReferenceError: Intl is not defined
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 iteration-without-results/async-generator-await-realm.js	fail	error	Values differ: actual=[object Promise], expected=42
@@ -200,6 +219,7 @@ iteration-without-results/generator-result-realm.js	fail	error	Values differ: ac
 iteration-without-results/skipped-step-error-realm.js	fail	error	Values differ: actual=false, expected=true
 native-calls/push-and-pop-on-other-receivers.js	fail	error	Values differ: actual=undefined, expected=7
 promises/allsettled-custom-resolve.js	fail	error	TypeError: Expected a function
+promises/any-unrelated-resolve.js	fail	error	TypeError: Expected a function
 promises/combinator-then.js	fail	error	TypeError: Expected a function
 promises/saved-capability-executor.js	fail	error	TypeError: Cannot read property 'call' of undefined
 promises/split-capability.js	fail	error	TypeError: Expected a function
@@ -222,8 +242,12 @@ regexp-result-storage/1-captures.js	fail	error	SyntaxError: Invalid RegExp flags
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Invalid RegExp flags
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	TypeError: Expected a function
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: Cannot assign to read only property '0'
+string-mappings/html-attribute-quotes.js	fail	error	TypeError: Expected a function
+string-mappings/locale-case.js	fail	error	Values differ: actual=I, expected=İ
 string-mappings/lowercase-final-sigma.js	fail	error	Values differ: actual=false, expected=true
 string-mappings/normalize-combining-marks.js	fail	error	TypeError: Expected a function
+string-mappings/repeated-fill-alignment.js	fail	timeout	Test timed out
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid (unexpected) character [test.js
 tagged-template/optional-member-receiver.js	fail	error	SyntaxError: Invalid tagged template on optional chain [test.js
@@ -242,6 +266,7 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 temporal-calendars/date-add-large-deltas.js	fail	error	ReferenceError: Temporal is not defined
 temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/field-access-order.js	fail	error	ReferenceError: Temporal is not defined
 temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: Temporal is not defined
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: Temporal is not defined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: Temporal is not defined
@@ -256,10 +281,11 @@ temporal-namespace/delete-now.js	fail	error	ReferenceError: Temporal is not defi
 temporal-namespace/enumerable-property.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/foreign-new-target.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/freeze.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/locale-string.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/own-property-order.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: Temporal is not defined
 temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: Temporal is not defined
-temporal-namespace/string-and-json.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: Temporal is not defined
@@ -270,6 +296,8 @@ temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	R
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Temporal is not defined
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: Expected a function
+typed-array/base64-and-hex-round-trip.js	fail	error	TypeError: Expected a function
+typed-array/base64-options.js	fail	error	TypeError: Expected a function
 typed-array/constant-index-fast-path.js	fail	error	TypeError: Expected a function
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: Expected a function
 typed-array/element-access.js	fail	error	ReferenceError: Float16Array is not defined
@@ -283,6 +311,7 @@ typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeErro
 typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: Expected a function
+typed-array/sort-shared-and-ordinary.js	fail	error	TypeError: Expected a function
 typedarray-apply/apply-observables.js	fail	error	TypeError: Expected a function
 typedarray-subarray/subarray-observables.js	fail	error	Values differ: actual=false, expected=true
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	TypeError: Expected a function

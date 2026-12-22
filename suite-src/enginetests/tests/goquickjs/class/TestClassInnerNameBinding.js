@@ -5,19 +5,19 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("class C { m() { C = 42 } }\n\t\t  try { new C().m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C { m() { C = 42 } }\n\t\t  try { new C().m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { new (class C { constructor() { C = 42 } }); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new (class C { constructor() { C = 42 } }); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("class C { get x() { C = 42 } }\n\t\t  try { new C().x; \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C { get x() { C = 42 } }\n\t\t  try { new C().x; \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("class C { static m() { C = 42 } }\n\t\t  try { C.m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C { static m() { C = 42 } }\n\t\t  try { C.m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
@@ -36,7 +36,7 @@ class C { m() { return C } }
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { var x = (class x extends x {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { var x = (class x extends x {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(8, function () {

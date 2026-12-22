@@ -24,7 +24,7 @@ var log = [], H = { [Symbol.hasInstance](v) { log.push(typeof v); return v === 1
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { 1 instanceof {} } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { 1 instanceof {} } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {

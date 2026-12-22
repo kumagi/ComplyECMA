@@ -21,11 +21,11 @@ var e = new Error("x", {cause: undefined}); checkEval(["cause" in e, String(e.ca
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { new Error(\"x\", {get cause() { throw new RangeError() }}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Error(\"x\", {get cause() { throw new RangeError() }}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { new Error(\"x\", new Proxy({}, {has: function () { throw new RangeError() }})) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Error(\"x\", new Proxy({}, {has: function () { throw new RangeError() }})) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(6, function () {

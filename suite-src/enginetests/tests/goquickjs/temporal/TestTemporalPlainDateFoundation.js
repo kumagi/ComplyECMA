@@ -51,6 +51,6 @@ try { Temporal.PlainDate.from({year: 2021, month: 2, day: 31}, {overflow: "rejec
 ;
 try { new Temporal.PlainDate(2000, 1, 1, "not-a-calendar") } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { new Temporal.PlainDate(2020, 1, 1).toZonedDateTime(\"2021-08-19T17:30-07:00:00\") } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { new Temporal.PlainDate(2020, 1, 1).toZonedDateTime(\"2021-08-19T17:30-07:00:00\") } catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

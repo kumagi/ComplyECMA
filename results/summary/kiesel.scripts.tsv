@@ -1,5 +1,8 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	Values differ: actual=true, expected=false
+array-methods/to-locale-string-cross-realm.js	fail	error	Error: Segmentation fault at address 0x7ffdf0007f00
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5, 1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[2]: actual=get, expected=expr target
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14
@@ -10,6 +13,8 @@ assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: 
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	Error: Out of memory
 bigint/int64-boundaries.js	fail	timeout	Test timed out
+bigint/map-and-set-keys.js	fail	error	Values differ: actual=undefined, expected=pos
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
 captured-variables/generator-loop-and-outer-cells.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/per-iteration-bindings.js	fail	error	Array[2]: actual=102, expected=100
@@ -19,6 +24,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: Unexpected token 'function' (test.js)
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
@@ -47,7 +53,7 @@ general/block-level-function-arguments-and-parameter-expressions.js	fail	error	V
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	Array[0]: actual=3, expected=0
 general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
-general/cross-realm-join-cycle.js	fail	error	Error: Segmentation fault at address 0x7ffc44effd48
+general/cross-realm-join-cycle.js	fail	error	Error: Segmentation fault at address 0x7fff66678b58
 general/delete-of-a-super-property-before-super.js	fail	error	Array length: actual=2, expected=1
 general/exact-ties-finer-than-one-ulp.js	fail	error	Values differ: actual=0.45000000000000000000000000000000000000000000000000000, expected=0.45000000000000001110223024625156540423631668090820313
 general/fill-through-a-setter-on-the-prototype.js	fail	error	Values differ: actual=true, expected=false
@@ -69,10 +75,10 @@ general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arr
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
 general/lazy-globals-and-prototypes.js	fail	error	Math before Date: actual=false, expected=true
 general/let-per-iteration-and-closures.js	fail	error	Array[0]: actual=3, expected=0
-general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 10163-410164-410165-410166-410167-410168-410169-410170-410171-410172-410173-410174-410175-410176-410177-410178-410179-410180-410181-410182-410183-410184-410185-410186-410187-410188-410189-410190-410191-410192-410193-410194-410195-410196-410197-410198-410199-410200-410201-410202-410203-410204-410205-
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 557-415558-415559-415560-415561-415562-415563-415564-415565-415566-415567-415568-415569-415570-415571-415572-415573-415574-415575-415576-415577-415578-415579-415580-415581-415582-415583-415584-415585-415586-415587-415588-415589-415590-415591-415592-415593-415594-415595-415596-415597-415598-415599-41
 general/lone-surrogates-join-into-a-pair.js	fail	error	Values differ: actual=false, expected=true
 general/many-top-level-declarations-and-private-names.js	fail	error	Values differ: actual=undefined, expected=function
-general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=71, expected=38
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=68, expected=38
 general/math-functions-near-the-ends-of-the-double-range.js	fail	error	Values differ: actual=1.1169973830808555e+308, expected=1.1169973830808557e+308
 general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=�é�, expected=�é�
 general/number-formatting.js	fail	error	Values differ: actual=1.01, expected=1.00
@@ -105,6 +111,8 @@ global-variables/operations-on-a-global-identifier-whose-bindings-change-during-
 global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Values differ: actual=1, expected=2
 intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/lone-surrogates.js	fail	error	Values differ: actual=0, expected=-1
+intl-collator/long-runs.js	fail	error	Values differ: actual=-1, expected=0
+intl-collator/numeric-order.js	fail	error	en: actual=false, expected=true
 intl-collator/search-collation.js	fail	error	Values differ: actual=en-US-u-co-emoji-kn, expected=en-US-u-kn
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/uppercase-collation.js	fail	error	Values differ: actual=default, expected=phonebk
@@ -113,16 +121,23 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	TypeError: und
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	fsd=1 sub-100ms collapsed: actual=1/1/1970, expected=00:00:00.0
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=1/5/2024 – 2/9/2024, expected=01 – 02
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	TypeError: undefined is not an Object
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	Values differ: actual=1/1/1970, expected=٠٠:٠٠٫١٢٣
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=西暦元年6月15日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=1/1/-57 BE, expected=-57 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	TypeError: undefined is not an Object
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳/۱/۱ تا ۱۴۰۳/۳/۱, expected=فروردین تا خرداد ۱۴۰۳
+intl-datetimeformat/regional-day-numbering.js	fail	error	TypeError: undefined is not an Object
 intl-datetimeformat/style-hour-cycle.js	fail	error	es-u-hc-h12: actual=jueves, 1 de enero de 1970 a las 12:00 a. m., expected=jueves, 1 de enero de 1970, 12:00 a. m.
-intl-datetimeformat/week-year-range.js	fail	error	TypeError: undefined is not an Object
+intl-datetimeformat/week-year-pattern.js	fail	error	TypeError: undefined is not an Object
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Values differ: actual=1/1/1970, expected=1/1/1970, GMT
 intl-datetimeformat/zone-name-through-alias.js	fail	error	TypeError: undefined is not an Object
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Traditional Mandarin Chinese (Taiwan), expected=Traditional Chinese (Taiwan)
 intl-displaynames/non-ascii-codes.js	fail	error	Values differ: actual=false, expected=true
 intl-durationformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not an Object
+intl-durationformat/localized-units.js	fail	error	Error: Uncaught exception: Error: Duration formatting not implemented
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Error: Uncaught exception: Error: Duration formatting not implemented
+intl-listformat/contextual-conjunctions.js	fail	error	Values differ: actual=שלום ו‑abc, expected=שלום ו-abc
 intl-listformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not an Object
 intl-listformat/surrogate-pair.js	fail	error	Values differ: actual=��, expected=😀
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=co-u-nu-arab, expected=de-AT-u-nu-thai
@@ -130,16 +145,19 @@ intl-locale/calendar-preferences-are-canonical.js	fail	error	TypeError: undefine
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=undefined
 intl-locale/region-overrides-without-region-data.js	fail	error	TypeError: undefined is not an Object
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	TypeError: undefined is not an Object
+intl-locale/supported-time-zones.js	fail	error	TypeError: undefined is not an Object
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-a0-foo-b0-zzz, expected=en-t-a0-foo-b0-aaa-b0-zzz
 intl-locale/und-hour-cycles.js	fail	error	TypeError: undefined is not an Object
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=-1.002–-1.001, expected=~($1.00)
 intl-numberformat/ascii-inputs.js	fail	error	Values differ: actual=NaN, expected=42
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007,199,254,740,991, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=12.345, expected=1,2 Mio. %
 intl-numberformat/compact-pattern-without-digits.js	fail	error	Values differ: actual=1000, expected=mille
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44 344,84–100 000, expected=44 тыс. – 100 тыс.
 intl-numberformat/exponent-directional-rounding.js	fail	error	Values differ: actual=-9.9, expected=-1E1
 intl-numberformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not an Object
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5000, expected=3–5 thousand
+intl-numberformat/plural-forms.js	fail	error	Values differ: actual=1 000, expected=1E3 метров
 intl-numberformat/trailing-zero-display.js	fail	error	Values differ: actual=1, expected=1.00
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=‎-2, expected=‎-سنتان
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	RangeError: Plural range start and end must be a number
@@ -147,6 +165,8 @@ intl-pluralrules/exponent-directional-rounding.js	fail	error	Values differ: actu
 intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=one
 intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=many
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not an Object
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	Error: Uncaught exception: Error: Duration formatting not implemented
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Array[2]: actual=6, expected=7
 intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 iteration-without-results/async-generator-await-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
@@ -168,6 +188,8 @@ regexp-modified/length-of-the-result-of-exec.js	fail	error	Error: Out of memory
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
+string-mappings/html-attribute-quotes.js	fail	error	Values differ: actual=<a href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa …
+string-mappings/locale-case.js	fail	error	Error: killed by SIGKILL
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: Invalid character '@' (test.js)
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
@@ -186,10 +208,12 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic, expected=islamic-tbla
 temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=false, expected=true
-temporal-time-zones/differences-across-a-dst-fallback.js	fail	assert	Error: thread 2161893 panic: temporal_rs assertion failed
+temporal-namespace/date-to-instant.js	fail	error	Values differ: actual=1970-01-01T00:00:00Z, expected=1/1/1970, 12:00:00 AM
+temporal-namespace/locale-string.js	fail	error	Values differ: actual=2024-03-01, expected=1.3.2024
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	assert	Error: thread 2436493 panic: temporal_rs assertion failed
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: DateDuration and TimeDuration must agree if both are not zero.
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H
-temporal-time-zones/nudge-across-skipped-day.js	fail	assert	Error: thread 2163003 panic: temporal_rs assertion failed
+temporal-time-zones/nudge-across-skipped-day.js	fail	assert	Error: thread 2439694 panic: temporal_rs assertion failed
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	Values differ: actual=8, expected=4
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: undefined is not an Object
 typed-array/immutable-element-descriptors.js	fail	error	TypeError: undefined is not an Object

@@ -23,7 +23,7 @@ testCase(1, function () {
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { Int8Array.prototype.sort.call({}, 5) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Int8Array.prototype.sort.call({}, 5) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

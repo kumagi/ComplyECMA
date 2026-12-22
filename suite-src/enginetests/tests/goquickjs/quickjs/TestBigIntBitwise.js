@@ -57,15 +57,15 @@ checkEval(String(1n >> {valueOf() { return 1n }}), "0");
 });
 
 testCase(13, function () {
-checkEval((0, eval)("try { 1n << 1 } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { 1n << 1 } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(14, function () {
-checkEval((0, eval)("try { 1 & 1n } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { 1 & 1n } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(15, function () {
-checkEval((0, eval)("try { 1n >>> 1n } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { 1n >>> 1n } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(16, function () {

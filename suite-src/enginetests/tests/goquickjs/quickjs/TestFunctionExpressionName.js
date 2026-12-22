@@ -17,15 +17,15 @@ var f = function g() { return eval("typeof g") }; checkEval(f(), "function");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var f = function g() { \"use strict\"; g = 1 }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var f = function g() { \"use strict\"; g = 1 }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var f = function g() { \"use strict\"; return (() => { g = 1 })() }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var f = function g() { \"use strict\"; return (() => { g = 1 })() }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var f = function g() { \"use strict\"; return eval(\"g = 1\") }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var f = function g() { \"use strict\"; return eval(\"g = 1\") }\n\t\t  try { f() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {

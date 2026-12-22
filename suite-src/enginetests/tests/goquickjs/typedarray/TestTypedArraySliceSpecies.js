@@ -35,11 +35,11 @@ var sample, counter = 0
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var sample = new Int8Array(4)\n\t\t  sample.constructor = {[Symbol.species]: function (count) {\n\t\t    sample.buffer.transfer(); return new Int8Array(count)\n\t\t  }}\n\t\t  try { sample.slice() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var sample = new Int8Array(4)\n\t\t  sample.constructor = {[Symbol.species]: function (count) {\n\t\t    sample.buffer.transfer(); return new Int8Array(count)\n\t\t  }}\n\t\t  try { sample.slice() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var sample = new BigInt64Array(4)\n\t\t  sample.constructor = {\n\t\t    [Symbol.species]: function (count) { return new Int8Array(count) },\n\t\t  }\n\t\t  try { sample.slice() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var sample = new BigInt64Array(4)\n\t\t  sample.constructor = {\n\t\t    [Symbol.species]: function (count) { return new Int8Array(count) },\n\t\t  }\n\t\t  try { sample.slice() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {

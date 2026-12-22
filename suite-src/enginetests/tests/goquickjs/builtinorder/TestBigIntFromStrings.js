@@ -11,23 +11,23 @@ checkEval([String(BigInt("0x10")), String(BigInt("0b101")), String(BigInt("0o17"
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { BigInt(\"0x1_0\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { BigInt(\"0x1_0\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { BigInt(\"1_0\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { BigInt(\"1_0\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { BigInt(\"-0x10\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { BigInt(\"-0x10\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { BigInt(\"1n\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { BigInt(\"1n\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { BigInt(\"0x\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { BigInt(\"0x\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
@@ -44,11 +44,11 @@ checkEval([1n == " 1 ", 1n == "0x1", 1n == "1_0", 10n == "1_0", 1n < " 2 ",
 });
 
 testCase(9, function () {
-checkEval((0, eval)("try { BigInt.asIntN(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { BigInt.asIntN(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { BigInt.asUintN(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { BigInt.asUintN(0, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {

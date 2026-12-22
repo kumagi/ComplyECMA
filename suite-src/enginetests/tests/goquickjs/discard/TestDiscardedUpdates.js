@@ -29,11 +29,11 @@ var o = {valueOf() { return 7 }}; o++; checkEval(o, "8");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { var x = Symbol(); x++; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { var x = Symbol(); x++; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { var x = {toString() { throw new RangeError() }, valueOf: null }; x++ }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { var x = {toString() { throw new RangeError() }, valueOf: null }; x++ }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(8, function () {
@@ -99,11 +99,11 @@ var i = 0; var a = [i++, i++]; checkEval([a.join(), i].join(":"), "0,1:2");
 });
 
 testCase(21, function () {
-checkEval((0, eval)("try { const c = 1; c++; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { const c = 1; c++; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(22, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  try { undeclaredName++; \"no throw\" } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("\"use strict\"\n\t\t  try { undeclaredName++; \"no throw\" } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 ;__ce.end(undefined);

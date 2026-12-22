@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { Object.setPrototypeOf(Object.prototype, {}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.setPrototypeOf(Object.prototype, {}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { Object.setPrototypeOf(Object.prototype, Object.create(null)) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.setPrototypeOf(Object.prototype, Object.create(null)) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
@@ -17,7 +17,7 @@ checkEval(String(Reflect.setPrototypeOf(Object.prototype, Object.create(null))),
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { Object.prototype.__proto__ = {} } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.prototype.__proto__ = {} } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {

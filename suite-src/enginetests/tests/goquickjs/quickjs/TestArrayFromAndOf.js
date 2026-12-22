@@ -25,7 +25,7 @@ var t = {}, got; Array.from([1], function () { got = this }, t); checkEval(Strin
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { Array.from([], null) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Array.from([], null) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
@@ -45,15 +45,15 @@ checkEval(Array.of(1, 2).join(","), "1,2");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("function C() { Object.preventExtensions(this) }\n\t\t  try { Array.of.call(C, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("function C() { Object.preventExtensions(this) }\n\t\t  try { Array.of.call(C, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("var A = function () { this.length = 0; Object.preventExtensions(this) };\n\t\t  var arr = []; arr.constructor = {}; arr.constructor[Symbol.species] = A;\n\t\t  try { arr.concat([1]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var A = function () { this.length = 0; Object.preventExtensions(this) };\n\t\t  var arr = []; arr.constructor = {}; arr.constructor[Symbol.species] = A;\n\t\t  try { arr.concat([1]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("var a = [1]; Object.freeze(a);\n\t\t  try { a.fill(2) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1]; Object.freeze(a);\n\t\t  try { a.fill(2) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {

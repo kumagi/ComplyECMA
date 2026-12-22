@@ -9,15 +9,15 @@ var r; switch (1) { case 0: let y = 1; break; case 1: try { y } catch (e) { r = 
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { (() => { switch (2) { case 1: let a = 5; case 2: return typeof a } })() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (() => { switch (2) { case 1: let a = 5; case 2: return typeof a } })() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { (() => { switch (2) { case 1: let a = 5; case 2: return (() => a)() } })() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (() => { switch (2) { case 1: let a = 5; case 2: return (() => a)() } })() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { (() => { switch (2) { case 1: let a = 5; case 2: a = 3; return a } })() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (() => { switch (2) { case 1: let a = 5; case 2: a = 3; return a } })() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(4, function () {
@@ -25,7 +25,7 @@ var r = []; for (var i = 0; i < 3; i++) switch (i) { case 0: let v = "zero"; r.p
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { (() => { switch (1) { case 0: class K {} case 1: return typeof K } })() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (() => { switch (1) { case 0: class K {} case 1: return typeof K } })() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(6, function () {

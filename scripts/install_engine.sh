@@ -161,6 +161,7 @@ goja)
 ekuma)
   # Requires Go >= 1.27 (go.mod).
   toolchain go go/bin/go
+  [ ! -d ekuma/.git ] || git -C ekuma checkout -q -- internal/jstest/testdata/test262-failures.txt   # emptied below
   checkout ekuma
   # Raw results: empty the curated expected-failure list so every failure is reported.
   : > "$JSE/ekuma/internal/jstest/testdata/test262-failures.txt"

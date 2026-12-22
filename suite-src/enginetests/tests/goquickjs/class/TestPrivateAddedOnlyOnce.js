@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("class B { constructor(o) { return o } }\n\t\t  class C extends B { #f = 1 }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class B { constructor(o) { return o } }\n\t\t  class C extends B { #f = 1 }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("class B { constructor(o) { return o } }\n\t\t  class C extends B { #m() {} }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class B { constructor(o) { return o } }\n\t\t  class C extends B { #m() {} }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("class B { constructor(o) { return o } }\n\t\t  class C extends B { get #x() { return 1 } set #x(v) {} }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class B { constructor(o) { return o } }\n\t\t  class C extends B { get #x() { return 1 } set #x(v) {} }\n\t\t  var o = {}; new C(o)\n\t\t  try { new C(o); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

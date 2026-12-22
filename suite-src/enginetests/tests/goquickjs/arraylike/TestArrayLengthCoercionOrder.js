@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { Object.defineProperty([], \"length\", {value: -1}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { Object.defineProperty([], \"length\", {value: -1}) }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { [].length = -1 } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { [].length = -1 } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(2, function () {

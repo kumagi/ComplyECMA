@@ -61,7 +61,7 @@ checkEval(Object.prototype.toString.call(new String("a")), "[object String]");
 });
 
 testCase(14, function () {
-checkEval((0, eval)("try { new Symbol(); \"no\" } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try { new Symbol(); \"no\" } catch (e) { e.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

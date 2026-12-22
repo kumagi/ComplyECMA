@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  try { undeclared = (globalThis.undeclared = 5); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("\"use strict\"\n\t\t  try { undeclared = (globalThis.undeclared = 5); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("\"use strict\"; try { missing = 1; \"no throw\" } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("\"use strict\"; try { missing = 1; \"no throw\" } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  try { s = (new Number(\"a\")).toFixed(Infinity); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("\"use strict\"\n\t\t  try { s = (new Number(\"a\")).toFixed(Infinity); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(3, function () {

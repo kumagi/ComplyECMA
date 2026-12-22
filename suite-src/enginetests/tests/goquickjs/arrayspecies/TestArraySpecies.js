@@ -50,15 +50,15 @@ var seen = [];
 });
 
 testCase(9, function () {
-checkEval((0, eval)("var o = {length: 4294967296, slice: Array.prototype.slice};\n\t\t  try { o.slice(0, 4294967296) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var o = {length: 4294967296, slice: Array.prototype.slice};\n\t\t  try { o.slice(0, 4294967296) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("var o = {length: 4294967296, map: Array.prototype.map};\n\t\t  try { o.map(x => x) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var o = {length: 4294967296, map: Array.prototype.map};\n\t\t  try { o.map(x => x) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { new Array(4294967296) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { new Array(4294967296) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(12, function () {

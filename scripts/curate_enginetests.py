@@ -505,6 +505,10 @@ def curate_scripts(portable):
                     why = (EK, rel)
                 elif rel.startswith("decorat"):
                     why = (PROP, "decorators")
+                elif rel.startswith("regexp-buffer-boundaries/"):
+                    why = (PROP, "RegExp buffer boundaries")
+                elif rel == "temporal-namespace/string-and-json.js":
+                    why = (EK, "order of the properties of Temporal")
                 else:
                     m = dict((r, q) for r, q in PATTERNS if r in (MSG, FN))
                     code = COMMENT.sub("", read(p))

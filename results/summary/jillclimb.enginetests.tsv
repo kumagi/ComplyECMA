@@ -605,7 +605,7 @@ v8/harmony/modules-import-top-level-await-8.js	fail	error	InternalError: module 
 v8/harmony/promise-any-overflow-1.js	fail	timeout	Test timed out
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
 v8/harmony/public-instance-class-fields.js	fail	error	InternalError: host failure
-v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: JavaScript syntax error at byte 35880: invalid RegExp pattern or flags
+v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: JavaScript syntax error at byte 36064: invalid RegExp pattern or flags
 v8/harmony/regress/regress-369010108.js	fail	error	InternalError: host failure
 v8/harmony/regress/regress-369652654.js	fail	timeout	Test timed out
 v8/instanceof-2.js	fail	error	Failure: expected <true> found <false>

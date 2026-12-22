@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(3, function () {
-checkEval((0, eval)("try { new Function(\"'use strict'; f() &&= 1\"); \"parsed\" } catch (e) { e.name }"), "SyntaxError");
+checkEval(evalText("try { new Function(\"'use strict'; f() &&= 1\"); \"parsed\" } catch (e) { e.name }"), "SyntaxError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { new Function(\"[f()] = []\"); \"parsed\" } catch (e) { e.name }"), "SyntaxError");
+checkEval(evalText("try { new Function(\"[f()] = []\"); \"parsed\" } catch (e) { e.name }"), "SyntaxError");
 });
 
 testCase(7, function () {

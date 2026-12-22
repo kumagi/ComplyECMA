@@ -26,7 +26,7 @@ function f() {}; delete f.prototype; checkEval(typeof f.prototype, "object");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  function f() {}\n\t\t  try { delete f.prototype; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"\n\t\t  function f() {}\n\t\t  try { delete f.prototype; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {
@@ -34,7 +34,7 @@ function f() {}; Object.defineProperty(f, "prototype", {value: 9}); checkEval(f.
 });
 
 testCase(8, function () {
-checkEval((0, eval)("function f() {}\n\t\t  try {\n\t\t    Object.defineProperty(f, \"prototype\", {configurable: true})\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("function f() {}\n\t\t  try {\n\t\t    Object.defineProperty(f, \"prototype\", {configurable: true})\n\t\t    \"no throw\"\n\t\t  } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {

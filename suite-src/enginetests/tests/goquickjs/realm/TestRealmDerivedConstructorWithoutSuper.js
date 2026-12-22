@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(1, function () {
-checkEval((0, eval)("var caught = false; class B extends Object { constructor() { try { return } catch (e) { caught = true } } }\ntry { new B() } catch (e) { e.constructor.name + \",\" + caught }"), "ReferenceError,false");
+checkEval(evalText("var caught = false; class B extends Object { constructor() { try { return } catch (e) { caught = true } } }\ntry { new B() } catch (e) { e.constructor.name + \",\" + caught }"), "ReferenceError,false");
 });
 
 testCase(2, function () {

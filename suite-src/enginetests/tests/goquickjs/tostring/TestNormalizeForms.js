@@ -105,11 +105,11 @@ checkEval("\u{113C2}\u{113C2}".normalize("NFC") === "\u{113C5}" ? "yes" : "no", 
 });
 
 testCase(25, function () {
-checkEval((0, eval)("try { \"a\".normalize(\"NFX\") } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { \"a\".normalize(\"NFX\") } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(26, function () {
-checkEval((0, eval)("try { \"a\".normalize(null) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("try { \"a\".normalize(null) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(27, function () {

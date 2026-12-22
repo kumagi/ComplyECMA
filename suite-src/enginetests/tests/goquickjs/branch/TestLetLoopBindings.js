@@ -33,11 +33,11 @@ var fs = []; for (let i = 0; i < 3; i++) { var o = { get v() { return i } }; fs.
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { for (let i = i; i < 1; i++) {} } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { for (let i = i; i < 1; i++) {} } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { for (let x of [x]) {} } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { for (let x of [x]) {} } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(9, function () {

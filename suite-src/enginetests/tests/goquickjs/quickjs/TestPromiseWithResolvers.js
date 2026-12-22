@@ -14,7 +14,7 @@ checkEval(String(Promise.withResolvers().promise.constructor === Promise), "true
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { Promise.withResolvers.call({}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Promise.withResolvers.call({}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

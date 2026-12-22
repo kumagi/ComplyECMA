@@ -1,3 +1,4 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/async-arrow-yield-parameter-in-async-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 arguments/async-arrow-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
@@ -48,7 +49,7 @@ general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxEr
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
 general/lazy-globals-and-prototypes.js	fail	error	caller set: actual=function set caller() { [native code] }, expected=undefined
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: killed by SIGKILL
-general/nested-bound-function-calls.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+general/nested-bound-function-calls.js	fail	error	Error: fatal error: runtime: out of memory
 general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=abs, expected=E
 general/prefix-update-result-survives-a-setter.js	fail	error	Values differ: actual=9, expected=2
 general/private-elements-consult-a-proxy-s-isextensible-trap.js	fail	error	Array length: actual=1, expected=5
@@ -81,7 +82,12 @@ intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: a
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前0:00, expected=1970年1月1日木曜日 午前0:00
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=2026, expected=2568
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
 intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=4, expected=3
@@ -90,6 +96,7 @@ intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Val
 intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
 intl-numberformat/ascii-inputs.js	fail	error	Values differ: actual=0, expected=1
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان
@@ -113,6 +120,8 @@ proxy/global-assignment-around-getter.js	fail	error	Array length: actual=2, expe
 proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=7, expected=10
 reentry/array-elements.js	fail	error	Values differ: actual=b, expected=a
 reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot assign to read-only property "0"
+string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected punctuator "@" (test.js)
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]

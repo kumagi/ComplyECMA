@@ -123,7 +123,7 @@ goquickjs/earlyerror/TestDirectivePrologueEndsWhereTheExpressionDoes.js	fail	err
 goquickjs/earlyerror/TestEscapedKeywordsAreNames.js	fail	error	case 6: expected a SyntaxError, got 0
 goquickjs/earlyerror/TestLegacySyntaxUnderStrict.js	fail	error	case 20: got 'no throw', expected 'SyntaxError'
 goquickjs/fold/TestUnaryFolds.js	fail	error	case 0: got 'shadowed: true,string,-2,undefined / false,string,-2,undefined', expected ''
-goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: thread 'main' (3705685) has overflowed its stack
+goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: thread 'main' (2899206) has overflowed its stack
 goquickjs/intl/TestIntlFormats.js	fail	error	case 3: got '1.234', expected '1234'
 goquickjs/intl/TestIntlLocale.js	fail	error	case 18: got 'RangeError', expected 'TypeError'
 goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 5: got 'false', expected 'true'
@@ -131,7 +131,7 @@ goquickjs/iterator/TestIteratorHelperLimits.js	fail	error	case 4: expected a Ran
 goquickjs/jit/TestJITTailCalls.js	fail	error	case 7: RangeError: Maximum call stack size exceeded
 goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	got ',,false,true', expected '1,2,true,true'
 goquickjs/lexical/TestForHeadLexicalScope.js	fail	error	case 3: got '', expected '1'
-goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (3706724) has overflowed its stack
+goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (2900931) has overflowed its stack
 goquickjs/numparse/TestNumberParsingMatchesV8.js	fail	error	got '0e+0,NaN,NaN,NaN,1152921504606847000,7.555786372591432e+22,18014398509481984,1.2345678901234568e+29', expected '0e+0,NaN,NaN,NaN,1152921504606847200,7.555786372591434e+22,18014398509481988,1.2345678901234568e+29'
 goquickjs/objcopy/TestObjectCopies.js	fail	error	case 1: got 'a=1,set 1 | {"c":30} | a,b,c', expected 'a=1,set 1 | {"c":30} | a,c'
 goquickjs/promise_subclass/TestPromiseCapabilityResolveThrows.js	fail	assert	Test262Error: got '', expected 'reject h'
@@ -156,10 +156,10 @@ goquickjs/quickjs/TestSurrogateHalvesMeetingAtAJoin.js	fail	error	got 'false', e
 goquickjs/setops/TestRecentBuiltins.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/sharedmem/TestSharedMemoryGrowth.js	fail	error	RangeError: SharedArrayBuffer allocation too large
 goquickjs/stringbuiltins/TestRepeatConvertsAWrapper.js	fail	error	got 'unusedunused|abab|unused|count', expected 'xyxy|abab|unused|string|count'
-goquickjs/tailcall/TestTailCalls.js	fail	error	Error: thread 'main' (3707829) has overflowed its stack
+goquickjs/tailcall/TestTailCalls.js	fail	error	Error: thread 'main' (2902947) has overflowed its stack
 goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	got '2024-08-19[u-ca=hebrew]', expected '2024-08-08[u-ca=hebrew]'
 goquickjs/tree/TestArgumentsReads.js	fail	error	case 1: got 'k | x2 | q2 | 0/undefined | 2 | z2 | 1 | d2 | e | 3 | 2 | 3 | NaN/undefined', expected 'k | x2 | q2 | 0/undefined | a2 | z2 | 1 | d2 | e | 3 | 2 | 3 | NaN/undefined'
-goquickjs/tree/TestArrayAppendThroughTheChain.js	fail	error	Error: thread 'main' (3707930) has overflowed its stack
+goquickjs/tree/TestArrayAppendThroughTheChain.js	fail	error	Error: thread 'main' (2903118) has overflowed its stack
 goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 9: TypeError: TypedArray is out of bounds
 goquickjs/typedarray/TestTypedArrayIterableSources.js	fail	error	RangeError: iterator produced too many values
 goquickjs/typedarray/TestTypedArrayMethods.js	fail	error	case 28: got '{}', expected '{"0":1,"1":2}'
@@ -237,7 +237,7 @@ jerryscript/promise-all-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-all-settled.js	fail	assert	assertion failed: false
 jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
-jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (1618339) has overflowed its stack
+jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (2989039) has overflowed its stack
 jerryscript/proxy_call.js	fail	assert	assertion failed: false
 jerryscript/proxy_get_own_property_descriptor.js	fail	error	TypeError: proxy can't report an existing non-configurable property 'configurable' as configurable
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
@@ -248,19 +248,19 @@ jerryscript/regression-test-issue-1556.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2105.js	fail	error	TypeError: cannot declare global binding 'b'
 jerryscript/regression-test-issue-2182.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2190.js	fail	error	SyntaxError: repetition count too large
-jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: thread 'main' (1618527) has overflowed its stack
+jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: thread 'main' (2989196) has overflowed its stack
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3636.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (1618806) has overflowed its stack
+jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (2989423) has overflowed its stack
 jerryscript/regression-test-issue-3815.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3820.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3836.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4149.js	fail	error	SyntaxError: Identifier 'x' has already been declared
 jerryscript/regression-test-issue-4441.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4466.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (1619004) has overflowed its stack
-jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (1619013) has overflowed its stack
+jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (2989547) has overflowed its stack
+jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (2989557) has overflowed its stack
 jerryscript/regression-test-issue-563.js	fail	assert	assertion failed: false
 jerryscript/string-prototype-replace.js	fail	assert	assertion failed: false
 jerryscript/string-raw.js	fail	error	TypeError: raw is not an object
@@ -444,7 +444,7 @@ jillclimb/relative_call/intercepted_inputs.js	fail	error	got 'false', expected '
 jillclimb/relative_call/prototype_before_locales.js	fail	error	got 'false', expected 'true'
 jillclimb/relative_call/revocable_target.js	fail	error	got 'false', expected 'true'
 jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	got 'false', expected 'true'
-jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	Error: thread 'main' (2817065) has overflowed its stack
+jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	Error: thread 'main' (2909028) has overflowed its stack
 jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/nested_replacement_windows.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/raw_nested_calls.js	fail	error	TypeError: raw is not an object
@@ -885,8 +885,8 @@ v8/es6/proxies-get.js	fail	error	Did not throw exception, expected Error
 v8/es6/proxies-integrity.js	fail	error	Failure: expected <6> found <10>
 v8/es6/proxies-json.js	fail	timeout	Test timed out
 v8/es6/proxies-ownkeys.js	fail	error	Error: memory allocation of 2147483648 bytes failed
-v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (1625431) has overflowed its stack
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (1625438) has overflowed its stack
+v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (2990761) has overflowed its stack
+v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (2990771) has overflowed its stack
 v8/es6/proxies-set.js	fail	error	Did not throw exception, expected TypeError
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"Reflect.construct target is not a constructor">
@@ -980,27 +980,27 @@ v8/regress/redeclaration-error-types.js	fail	error	Did not throw exception, expe
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006670.js	fail	error	SyntaxError: repetition count too large
-v8/regress/regress-1018871.js	fail	error	Error: thread 'main' (1625966) has overflowed its stack
+v8/regress/regress-1018871.js	fail	error	Error: thread 'main' (2991286) has overflowed its stack
 v8/regress/regress-1062422.js	fail	error	Failure: expected <undefined> found <0>
 v8/regress/regress-10931.js	fail	error	Error: memory allocation of 3200000000 bytes failed
 v8/regress/regress-1122.js	fail	error	Did not throw exception
-v8/regress/regress-1132.js	fail	error	Error: thread 'main' (1626019) has overflowed its stack
+v8/regress/regress-1132.js	fail	error	Error: thread 'main' (2991366) has overflowed its stack
 v8/regress/regress-1158124.js	fail	error	TypeError: (intermediate value).printErr is not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1170.js	fail	error	unreachable
 v8/regress/regress-1176504.js	fail	error	Did not throw exception
 v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
-v8/regress/regress-1207679.js	fail	error	Error: thread 'main' (1626085) has overflowed its stack
+v8/regress/regress-1207679.js	fail	error	Error: thread 'main' (2991486) has overflowed its stack
 v8/regress/regress-1215653.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false>
-v8/regress/regress-1236307.js	fail	error	Error: thread 'main' (1626109) has overflowed its stack
-v8/regress/regress-1236560.js	fail	error	Error: thread 'main' (1626116) has overflowed its stack
+v8/regress/regress-1236307.js	fail	error	Error: thread 'main' (2991556) has overflowed its stack
+v8/regress/regress-1236560.js	fail	error	Error: thread 'main' (2991570) has overflowed its stack
 v8/regress/regress-1238033.js	fail	error	TypeError: String.prototype.matchAll called with a non-global RegExp
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1262478.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-136048.js	fail	error	Failure: expected <"SyntaxError: Invalid regular expression flags"> found <"SyntaxError: expected ';'">
-v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (1626177) has overflowed its stack
+v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (2991623) has overflowed its stack
 v8/regress/regress-1432470.js	fail	error	RangeError: Invalid typed array length
 v8/regress/regress-1472.js	fail	error	SyntaxError: regular expression too large
 v8/regress/regress-1494164.js	fail	error	TypeError: cannot read property 'measureMemory' of undefined
@@ -1011,7 +1011,7 @@ v8/regress/regress-331074427.js	fail	error	RangeError: array length exceeds engi
 v8/regress/regress-336820.js	fail	error	Error: memory allocation of 2000001999 bytes failed
 v8/regress/regress-3404.js	fail	error	TypeError: cannot read property 'get' of undefined
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-353551.js	fail	error	Error: thread 'main' (1626398) has overflowed its stack
+v8/regress/regress-353551.js	fail	error	Error: thread 'main' (2991907) has overflowed its stack
 v8/regress/regress-380416869.js	fail	error	Did not throw exception
 v8/regress/regress-381216375.js	fail	error	Failure: expected <1> found <null>
 v8/regress/regress-396.js	fail	error	Failure: expected <"1995"> found <"NaN">
@@ -1051,23 +1051,23 @@ v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"en">
 v8/regress/regress-674232.js	fail	error	TypeError: cannot define accessor '__ai_target'
 v8/regress/regress-689016.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-693500.js	fail	error	TypeError: Error.prototype.stack getter called on a non-object
-v8/regress/regress-729671.js	fail	error	Error: thread 'main' (1627044) has overflowed its stack
-v8/regress/regress-744292.js	fail	error	Error: thread 'main' (1627059) has overflowed its stack
-v8/regress/regress-7716.js	fail	error	Error: thread 'main' (1627099) has overflowed its stack
+v8/regress/regress-729671.js	fail	error	Error: thread 'main' (2992481) has overflowed its stack
+v8/regress/regress-744292.js	fail	error	Error: thread 'main' (2992503) has overflowed its stack
+v8/regress/regress-7716.js	fail	error	Error: thread 'main' (2992611) has overflowed its stack
 v8/regress/regress-786573.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-791334.js	fail	error	Failure: expected <undefined> found <[object Object]>
 v8/regress/regress-804177.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-857.js	fail	error	Failure: expected <1283326536000> found <null>
-v8/regress/regress-8708.js	fail	error	Error: thread 'main' (1627178) has overflowed its stack
+v8/regress/regress-8708.js	fail	error	Error: thread 'main' (2992815) has overflowed its stack
 v8/regress/regress-896326.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-900966.js	fail	error	Failure: expected <undefined> found <"x">
-v8/regress/regress-904275.js	fail	error	Error: thread 'main' (1627235) has overflowed its stack
+v8/regress/regress-904275.js	fail	error	Error: thread 'main' (2992911) has overflowed its stack
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
-v8/regress/regress-923723.js	fail	error	Error: thread 'main' (1627265) has overflowed its stack
+v8/regress/regress-923723.js	fail	error	Error: thread 'main' (2992947) has overflowed its stack
 v8/regress/regress-builtinbust-6.js	fail	error	Failure: expected <77> found <77>
-v8/regress/regress-crbug-1031479.js	fail	error	Error: thread 'main' (1627362) has overflowed its stack
+v8/regress/regress-crbug-1031479.js	fail	error	Error: thread 'main' (2993050) has overflowed its stack
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <158> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <157> found <-1>
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: cannot add a private field to a non-extensible object
 v8/regress/regress-crbug-1321899-2.js	fail	error	TypeError: (intermediate value).detachGlobal is not a function
 v8/regress/regress-crbug-1321899-4.js	fail	error	ReferenceError: checkHasAccess is not defined
@@ -1078,30 +1078,30 @@ v8/regress/regress-crbug-1339722-6.js	fail	error	Object <{}> is not an instance 
 v8/regress/regress-crbug-1339722-8.js	fail	error	ReferenceError: checkHasAccess is not defined
 v8/regress/regress-crbug-1414292.js	fail	error	Failure: expected <"should match '/:\\\\d\\\\d:\\\\d\\\\d [AP]M$/'"> found <"Invalid Date">
 v8/regress/regress-crbug-1415249.js	fail	error	Did not throw exception, expected Error
-v8/regress/regress-crbug-1417495.js	fail	error	Error: thread 'main' (1627486) has overflowed its stack
+v8/regress/regress-crbug-1417495.js	fail	error	Error: thread 'main' (2993163) has overflowed its stack
 v8/regress/regress-crbug-1440685.js	fail	error	TypeError: Error.prototype.stack getter called on a non-object
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: regular expression nested too deeply
-v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (1627537) has overflowed its stack
+v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (2993217) has overflowed its stack
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: Converting circular structure to JSON
-v8/regress/regress-crbug-352586.js	fail	error	Error: thread 'main' (1627547) has overflowed its stack
+v8/regress/regress-crbug-352586.js	fail	error	Error: thread 'main' (2993237) has overflowed its stack
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
 v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <0> found <null>
 v8/regress/regress-crbug-482998.js	fail	error	RangeError: regular expression execution limit exceeded
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
 v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
-v8/regress/regress-crbug-522380.js	fail	error	Error: thread 'main' (1627738) has overflowed its stack
+v8/regress/regress-crbug-522380.js	fail	error	Error: thread 'main' (2993313) has overflowed its stack
 v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-688567.js	fail	error	Failure: expected <"a,b,c,d,e,f,g,h"> found <"g,f,e,d,c,h,b,a">
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: (intermediate value).defineProperty is not a function
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: undefined is not a constructor
-v8/regress/regress-crbug-808192.js	fail	error	Error: thread 'main' (1627937) has overflowed its stack
+v8/regress/regress-crbug-808192.js	fail	error	Error: thread 'main' (2993489) has overflowed its stack
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-902672.js	fail	error	Object <{}> is not an instance of <TypeError> but of <RangeError>
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: cannot access 'globalThis' before initialization
-v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (1628024) has overflowed its stack
+v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (2993549) has overflowed its stack
 v8/regress/regress-create-exception.js	fail	error	Failure (e: TypeError: cannot add property, object is not extensible): expected <true> found <false>
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object">
 v8/regress/regress-integer-indexed-element.js	fail	error	Failure: expected <undefined> found <10>

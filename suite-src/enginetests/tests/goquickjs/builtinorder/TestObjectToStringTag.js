@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var o = {}\n\t\t  Object.defineProperty(o, Symbol.toStringTag,\n\t\t    {get: function () { throw new RangeError() }})\n\t\t  try { Object.prototype.toString.call(o) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var o = {}\n\t\t  Object.defineProperty(o, Symbol.toStringTag,\n\t\t    {get: function () { throw new RangeError() }})\n\t\t  try { Object.prototype.toString.call(o) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(1, function () {

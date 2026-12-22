@@ -30,7 +30,7 @@ checkEval(String(Int8Array.from(new Set([3, 4]))), "3,4");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { Int8Array.from([1], 1); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Int8Array.from([1], 1); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

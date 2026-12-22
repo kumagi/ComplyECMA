@@ -26,11 +26,11 @@ var a = new Int8Array(3)
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var a = new Int8Array(2)\n\t\t  var read = false\n\t\t  var src = {length: 3}\n\t\t  Object.defineProperty(src, 0, {get() { read = true; return 1 }})\n\t\t  try { a.set(src) } catch (e) { e.constructor.name + \",\" + read }"), "RangeError,false");
+checkEval(evalText("var a = new Int8Array(2)\n\t\t  var read = false\n\t\t  var src = {length: 3}\n\t\t  Object.defineProperty(src, 0, {get() { read = true; return 1 }})\n\t\t  try { a.set(src) } catch (e) { e.constructor.name + \",\" + read }"), "RangeError,false");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { new Uint8Array(4).set(new BigInt64Array(0)); }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Uint8Array(4).set(new BigInt64Array(0)); }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
@@ -42,7 +42,7 @@ var buf = new ArrayBuffer(4)
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var a = new Uint8Array(8)\n\t\t  try { a.set(new Uint8Array(2), {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Uint8Array(8)\n\t\t  try { a.set(new Uint8Array(2), {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {

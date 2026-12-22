@@ -1278,7 +1278,7 @@ jillclimb/array_builtin/public/rejected_slice_length.js	fail	error	got 'false', 
 jillclimb/array_builtin/public/revoke_during_prototype_get.js	fail	error	got 'false', expected 'true'
 jillclimb/array_builtin/public/searches_2.js	fail	error	TypeError: a.at is not a function
 jillclimb/array_builtin/public/slice_abrupt_order.js	fail	error	SyntaxError: identifier starts immediately after numeric literal:
-jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
 jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	SyntaxError: expected expression, got ')':
 jillclimb/array_builtin/public/species.js	fail	error	got 'false', expected 'true'
 jillclimb/array_callback/public/dense_short_circuit.js	fail	error	TypeError: Array.prototype.findLastIndex is undefined
@@ -3894,7 +3894,7 @@ v8/json.js	fail	error	Failure: expected <"1979-01-11T08:00:00.000Z"> found <null
 v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: export declarations may only appear at top level of a module:
 v8/keyed-ic.js	fail	error	Failure: expected <undefined> found <99>
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.03191354575243166>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.717441573279887>
 v8/measure-memory-multiple-realms.js	fail	error	SyntaxError: invalid arrow-function arguments (parentheses around the arrow-function may help):
 v8/measure-memory.js	fail	error	SyntaxError: invalid arrow-function arguments (parentheses around the arrow-function may help):
 v8/mjsunit-test-async.js	fail	error	SyntaxError: invalid arrow-function arguments (parentheses around the arrow-function may help):

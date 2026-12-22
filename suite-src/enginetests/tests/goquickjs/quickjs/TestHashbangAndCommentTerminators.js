@@ -13,11 +13,11 @@ checkEval(String(eval('#!only')), "undefined");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { eval(' #!/x\\n1') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(' #!/x\\n1') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { eval('1\\n#!x') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval('1\\n#!x') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(4, function () {

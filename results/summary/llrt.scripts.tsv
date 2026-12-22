@@ -1,6 +1,9 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	Values differ: actual=20, expected=1
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[3]: actual=key target, expected=get
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=11, expected=14
@@ -17,6 +20,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-07): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: redeclaration of 'h'
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: invalid property name
@@ -132,7 +136,9 @@ global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialize
 intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	TypeError: not a function
 intl-collator/lone-surrogates.js	fail	error	TypeError: not a function
+intl-collator/long-runs.js	fail	error	Values differ: actual=1, expected=-1
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got TypeError: not a function
+intl-collator/numeric-order.js	fail	error	TypeError: not a function
 intl-collator/search-collation.js	fail	error	TypeError: not a function
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	TypeError: not a function
 intl-collator/uppercase-collation.js	fail	error	TypeError: not a function
@@ -141,34 +147,46 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	TypeError: not
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	TypeError: not a function
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	TypeError: not a function
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	TypeError: not a function
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	Values differ: actual=0:0, expected=٠٠:٠٠٫١٢٣
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=, expected=令和元年٥月١日水曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=00, expected=-57 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	TypeError: not a function
+intl-datetimeformat/range-field-letters.js	fail	error	TypeError: not a function
+intl-datetimeformat/regional-day-numbering.js	fail	error	TypeError: cannot read property 'value' of undefined
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=, expected=1970年1月1日木曜日
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=true, expected=false
-intl-datetimeformat/week-year-range.js	fail	error	Values differ: actual=2025, expected=2026
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=0, expected=1
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	RangeError: Invalid time zone: +00:00
 intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=Europe/London, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	TypeError: not a function
 intl-displaynames/non-ascii-codes.js	fail	error	TypeError: not a function
 intl-durationformat/format-matches-formattoparts.js	fail	error	TypeError: not a function
+intl-durationformat/localized-units.js	fail	error	TypeError: not a function
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	TypeError: not a function
+intl-listformat/contextual-conjunctions.js	fail	error	TypeError: not a function
 intl-listformat/format-matches-formattoparts.js	fail	error	TypeError: not a function
+intl-listformat/long-list.js	fail	error	TypeError: not a function
 intl-listformat/surrogate-pair.js	fail	error	TypeError: not a function
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	TypeError: not a function
 intl-locale/calendar-preferences-are-canonical.js	fail	error	TypeError: not a function
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	Values differ: actual=function TypeError() {
 intl-locale/region-overrides-without-region-data.js	fail	error	TypeError: not a function
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	TypeError: not a function
+intl-locale/supported-time-zones.js	fail	error	TypeError: not a function
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	TypeError: not a function
 intl-locale/und-hour-cycles.js	fail	error	TypeError: not a function
+intl-locale/variant-length.js	fail	error	TypeError: not a function
 intl-numberformat/accounting-approximately-sign.js	fail	error	TypeError: not a function
 intl-numberformat/ascii-inputs.js	fail	error	TypeError: not a function
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	TypeError: not a function
+intl-numberformat/compact-magnitudes.js	fail	error	TypeError: not a function
 intl-numberformat/compact-pattern-without-digits.js	fail	error	TypeError: not a function
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	TypeError: not a function
 intl-numberformat/exponent-directional-rounding.js	fail	error	TypeError: not a function
 intl-numberformat/format-matches-formattoparts.js	fail	error	TypeError: not a function
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	TypeError: not a function
+intl-numberformat/plural-forms.js	fail	error	TypeError: not a function
 intl-numberformat/trailing-zero-display.js	fail	error	TypeError: not a function
 intl-numberformat/unit-pattern-without-digits.js	fail	error	TypeError: not a function
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	TypeError: not a function
@@ -178,7 +196,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	TypeError: not a function
 intl-pluralrules/values-rounded-to-zero.js	fail	error	TypeError: not a function
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	TypeError: not a function
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	TypeError: not a function
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	TypeError: not a function
+intl-segmenter/word-and-grapheme-indices.js	fail	error	TypeError: not a function
 intl-segmenter/word-like-rule-status.js	fail	error	TypeError: not a function
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 iteration-without-results/async-generator-await-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
@@ -212,6 +232,8 @@ regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: ac
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
+sort/short-length-returns-without-element-access.js	fail	error	Array length: actual=3, expected=1
+string-mappings/locale-case.js	fail	error	Values differ: actual=I, expected=İ
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected token in expression: '@'
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -228,6 +250,7 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RangeError: Maximum call stack size exceeded
 temporal-calendars/date-add-large-deltas.js	fail	error	RangeError: failed to parse six digit integer as year: parameter 'year' is not in the required range of -9999..=9999
 temporal-calendars/era-replaces-year.js	fail	error	TypeError: Error converting from js 'string' into type 'PlainDate'
+temporal-calendars/field-access-order.js	fail	error	Array length: actual=9, expected=11
 temporal-calendars/gregory-bce-year.js	fail	error	RangeError: Error converting from js 'undefined' into type 'i32'
 temporal-calendars/hebrew-date-fields.js	fail	error	Values differ: actual=undefined, expected=am
 temporal-calendars/hebrew-month-day.js	fail	error	TypeError: cannot read property 'from' of undefined
@@ -238,7 +261,8 @@ temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=RangeEr
 temporal-namespace/date-to-instant.js	fail	error	TypeError: not a function
 temporal-namespace/enumerable-property.js	fail	error	Array length: actual=8, expected=1
 temporal-namespace/foreign-new-target.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-temporal-namespace/string-and-json.js	fail	error	Values differ: actual=[object Object], expected=[object Temporal]
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	Values differ: actual=-9223372036854775808, expected=9223372036854775808
+temporal-namespace/locale-string.js	fail	error	Values differ: actual=2024-03-01, expected=1.3.2024
 temporal-time-zones/boundary-date-time-limits.js	fail	error	RangeError: failed to parse six digit integer as year: parameter 'year' is not in the required range of -9999..=9999
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	TypeError: Cannot convert to unit
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	TypeError: Cannot convert to unit

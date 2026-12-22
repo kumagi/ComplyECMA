@@ -5,23 +5,23 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] = 1 } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] = 1 } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] ^= 1 } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p] ^= 1 } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p]++ } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = null, p = {toString: function () { throw new Error(\"key\") }};\n\t\t  try { b[p]++ } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var b = null;\n\t\t  try { b[(function () { throw new RangeError() })()] } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var b = null;\n\t\t  try { b[(function () { throw new RangeError() })()] } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(5, function () {

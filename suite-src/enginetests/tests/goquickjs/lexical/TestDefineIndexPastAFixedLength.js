@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var a = [1, 2, 3]\n\t\t  Object.defineProperty(a, \"length\", {writable: false})\n\t\t  try { Object.defineProperty(a, 3, {value: \"x\"}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2, 3]\n\t\t  Object.defineProperty(a, \"length\", {writable: false})\n\t\t  try { Object.defineProperty(a, 3, {value: \"x\"}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var a = [1, 2, 3]\n\t\t  Object.defineProperty(a, \"length\", {writable: false})\n\t\t  try { Object.defineProperties(a, {3: {value: \"x\"}}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = [1, 2, 3]\n\t\t  Object.defineProperty(a, \"length\", {writable: false})\n\t\t  try { Object.defineProperties(a, {3: {value: \"x\"}}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {

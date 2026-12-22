@@ -20,27 +20,27 @@ class B extends ArrayBuffer {}
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8); b.constructor = null\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8); b.constructor = null\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8); b.constructor = true\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8); b.constructor = true\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8); b.constructor = {[Symbol.species]: {}}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8); b.constructor = {[Symbol.species]: {}}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8); b.constructor = {[Symbol.species]: Object}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8); b.constructor = {[Symbol.species]: Object}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8)\n\t\t  b.constructor = {[Symbol.species]: function () { return b }}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8)\n\t\t  b.constructor = {[Symbol.species]: function () { return b }}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("var b = new ArrayBuffer(8)\n\t\t  b.constructor = {[Symbol.species]: function () { return new ArrayBuffer(1) }}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var b = new ArrayBuffer(8)\n\t\t  b.constructor = {[Symbol.species]: function () { return new ArrayBuffer(1) }}\n\t\t  try { b.slice(0) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {

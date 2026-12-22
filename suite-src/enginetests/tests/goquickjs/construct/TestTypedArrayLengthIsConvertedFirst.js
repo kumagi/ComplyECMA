@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [Symbol()], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [Symbol()], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [-1], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [-1], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [2], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var newTarget = function () {}.bind(null)\n\t\tObject.defineProperty(newTarget, \"prototype\",\n\t\t  {get: function () { throw new RangeError() }})\n\t\ttry { Reflect.construct(Int8Array, [2], newTarget) }\n\t\t   catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(3, function () {

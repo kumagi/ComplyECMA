@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("var handle\n\t\t  handle = Proxy.revocable(function () {}, {get: function () { handle.revoke() }})\n\t\t  try { new handle.proxy(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var handle\n\t\t  handle = Proxy.revocable(function () {}, {get: function () { handle.revoke() }})\n\t\t  try { new handle.proxy(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var h = Proxy.revocable(function () {}, {}); h.revoke()\n\t\t  try { new h.proxy(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var h = Proxy.revocable(function () {}, {}); h.revoke()\n\t\t  try { new h.proxy(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {

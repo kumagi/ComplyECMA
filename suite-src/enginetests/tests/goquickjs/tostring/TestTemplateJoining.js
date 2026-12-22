@@ -81,11 +81,11 @@ var log = [];
 });
 
 testCase(18, function () {
-checkEval((0, eval)("var log = [];\n\t\t  try {\n\t\t    `${{toString(){ throw new RangeError() }}}${(log.push(\"after\"), \"\")}`\n\t\t  } catch (e) { e.constructor.name + \":\" + log.length }"), "RangeError:0");
+checkEval(evalText("var log = [];\n\t\t  try {\n\t\t    `${{toString(){ throw new RangeError() }}}${(log.push(\"after\"), \"\")}`\n\t\t  } catch (e) { e.constructor.name + \":\" + log.length }"), "RangeError:0");
 });
 
 testCase(19, function () {
-checkEval((0, eval)("try { `${Symbol()}` } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { `${Symbol()}` } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

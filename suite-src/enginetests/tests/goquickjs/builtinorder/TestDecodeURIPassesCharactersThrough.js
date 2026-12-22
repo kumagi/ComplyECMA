@@ -33,27 +33,27 @@ checkEval(decodeURIComponent("a%42c"), "aBc");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%ED%A0%80\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%ED%A0%80\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%C0%80\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%C0%80\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%E4%B8\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%E4%B8\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%E4%B8­\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%E4%B8­\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("try { decodeURIComponent(\"%zz\") } catch (e) { e.constructor.name }"), "URIError");
+checkEval(evalText("try { decodeURIComponent(\"%zz\") } catch (e) { e.constructor.name }"), "URIError");
 });
 
 ;__ce.end(undefined);

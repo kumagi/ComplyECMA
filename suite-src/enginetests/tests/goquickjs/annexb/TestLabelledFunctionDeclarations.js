@@ -25,7 +25,7 @@ checkEval((function () { switch (1) { case 1: L: function f() { return 4 } } ret
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { eval(\"{ L: function f() {} let f; }\") } catch (e) { e.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"{ L: function f() {} let f; }\") } catch (e) { e.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

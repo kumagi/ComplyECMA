@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("class C extends class {} { constructor() { super(); return 0 } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C extends class {} { constructor() { super(); return 0 } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("class C extends class {} {\n\t\t    constructor() { super(); try { return 0 } catch (e) { return } } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C extends class {} {\n\t\t    constructor() { super(); try { return 0 } catch (e) { return } } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
@@ -22,7 +22,7 @@ var ran = 0
 });
 
 testCase(3, function () {
-checkEval((0, eval)("class C extends class {} { constructor() { return 0 } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C extends class {} { constructor() { return 0 } }\n\t\t  try { new C(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {

@@ -23,6 +23,6 @@ flags: [noStrict]
     if(backwards(a,4,1)!==-1||a.join()!=='5,4,3,2,1')throw 1;
     if(shift(a,a,1,{end:5})!==5||a.join()!=='8,6,4,2,1')throw 2;
 ;
-checkEval((0, eval)("\n    var calls=0;\n    shift(a,a,3,{get end(){calls++;return 5}});\n    if(calls!==3)throw 3;\n "), "undefined");
+checkEval(evalText("\n    var calls=0;\n    shift(a,a,3,{get end(){calls++;return 5}});\n    if(calls!==3)throw 3;\n "), "undefined");
 
 ;__ce.end(undefined);

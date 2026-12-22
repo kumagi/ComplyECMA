@@ -721,7 +721,7 @@ goquickjs/quickjs/TestBigInt.js	fail	error	SyntaxError: Missing space after nume
 goquickjs/quickjs/TestBigInt65.js	fail	error	SyntaxError: Missing space after numeric literal
 goquickjs/quickjs/TestBigIntAsN.js	fail	error	SyntaxError: Missing space after numeric literal
 goquickjs/quickjs/TestBigIntBitwise.js	fail	error	SyntaxError: Missing space after numeric literal
-goquickjs/quickjs/TestBigIntCall.js	fail	error	SyntaxError: Missing space after numeric literal
+goquickjs/quickjs/TestBigIntCall.js	fail	error	SyntaxError: Expected an operand but found *
 goquickjs/quickjs/TestBigIntGivenBack.js	fail	error	SyntaxError: Missing space after numeric literal
 goquickjs/quickjs/TestBigIntPropertyKey.js	fail	error	SyntaxError: Missing space after numeric literal
 goquickjs/quickjs/TestBigIntShortOperators.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -1870,7 +1870,7 @@ jillclimb/array_builtin/public/revoke_during_prototype_get.js	fail	error	Referen
 jillclimb/array_builtin/public/searches.js	fail	error	TypeError: a.includes is not a function
 jillclimb/array_builtin/public/searches_2.js	fail	error	TypeError: Array.of is not a function
 jillclimb/array_builtin/public/slice_abrupt_order.js	fail	error	SyntaxError: Missing space after numeric literal
-jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007783267df000, 1847296, 0) failed; error='Not enough space' (errno=12)
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000079b120b15000, 1847296, 0) failed; error='Not enough space' (errno=12)
 jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	SyntaxError: Expected an operand but found )
 jillclimb/array_builtin/public/species.js	fail	error	[object Object]
 jillclimb/array_callback/public/dense_short_circuit.js	fail	error	ReferenceError: "Proxy" is not defined
@@ -2590,7 +2590,7 @@ jillclimb/operand/hooks/conversion_throw_order.js	fail	error	[object Object]
 jillclimb/operand/hooks/fractional_strings_are_unordered.js	fail	error	SyntaxError: Missing space after numeric literal
 jillclimb/operand/hooks/inherited_typed_references.js	fail	error	SyntaxError: Missing space after numeric literal
 jillclimb/operand/hooks/instance_handler_and_hints.js	fail	error	TypeError: instanceof must be called with a javascript or java object as the right-hand argument
-jillclimb/operand/hooks/intercepted_conversion_and_membership.js	fail	error	SyntaxError: Missing space after numeric literal
+jillclimb/operand/hooks/intercepted_conversion_and_membership.js	fail	error	SyntaxError: Expected an operand but found )
 jillclimb/operand/hooks/intercepted_fallback_is_live.js	fail	error	SyntaxError: Expected an operand but found )
 jillclimb/operand/hooks/membership_abrupt_order.js	fail	error	SyntaxError: Expected an operand but found )
 jillclimb/operand/hooks/recursive_membership_trap.js	fail	error	SyntaxError: <eval>:9:0 Expected an operand but found )
@@ -2803,7 +2803,7 @@ jillclimb/regexp_builtin/script/stringification_preserves_observed_source.js	fai
 jillclimb/regexp_builtin/script/symbol_methods.js	fail	error	TypeError: re[Symbol.search] is not a function
 jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	SyntaxError: Invalid hex digit
-jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007ab22940d000, 1048576, 0) failed; error='Not enough space' (errno=12)
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000071739540d000, 1048576, 0) failed; error='Not enough space' (errno=12)
 jillclimb/regexp_diagnostic/early_errors_3.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 jillclimb/relative_call/inherited_options.js	fail	error	ReferenceError: "Intl" is not defined
 jillclimb/relative_call/intercepted_inputs.js	fail	error	SyntaxError: Expected an operand but found )
@@ -3444,7 +3444,7 @@ lumen/bytecode/jit_modulo_tests/numeric_modulo_fast_path_preserves_ieee_edges_an
 lumen/bytecode/jit_string_add_tests/append_preserves_unicode_and_optional_captures.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 lumen/bytecode/jit_string_add_tests/append_rechecks_the_destination_after_rhs_evaluation.js	fail	error	ReferenceError: "globalThis" is not defined
 lumen/bytecode/jit_string_add_tests/global_append_rechecks_aliases_and_descriptors.js	fail	error	ReferenceError: "globalThis" is not defined
-lumen/bytecode/logical_assignment/logical_assignments_preserve_short_circuit_and_reference_order.js	fail	error	SyntaxError: Missing space after numeric literal
+lumen/bytecode/logical_assignment/logical_assignments_preserve_short_circuit_and_reference_order.js	fail	error	SyntaxError: Expected an operand but found =
 lumen/bytecode/map_literal/bytecode_map_moves_siblings_and_preserves_arithmetic_order.js	fail	error	TypeError: Array.from is not a function
 lumen/bytecode/map_literal/map_reloads_captures_and_declines_observable_operations.js	fail	error	TypeError: Array.from is not a function
 lumen/bytecode/map_literal/record_batch_survives_collection_between_rows.js	fail	error	TypeError: Array.from is not a function
@@ -3536,7 +3536,7 @@ lumen/indexed_leaf_calls_recheck_fields_indices_and_aliases.js	fail	error	TypeEr
 lumen/inherited_reads_recheck_deep_shadowing_accessors_and_missing_keys.js	fail	error	ReferenceError: "Proxy" is not defined
 lumen/integer_case_runs_preserve_order_and_resume_dynamic_tests.js	fail	error	SyntaxError: Missing space after numeric literal
 lumen/integer_streams_keep_alias_order_and_unconverted_assignment_values.js	fail	error	SyntaxError: Expected an operand but found *
-lumen/integer_templates_match_to_int32_and_shift_boundaries.js	fail	error	SyntaxError: Expected an operand but found *
+lumen/integer_templates_match_to_int32_and_shift_boundaries.js	fail	error	SyntaxError: Missing space after numeric literal
 lumen/internal_data_properties_preserve_exotic_objects_and_proxy_descriptors.js	fail	error	TypeError: [1, [2, undefined, 3]].flat is not a function
 lumen/interpreter/arrays/regexp_capture_arrays_keep_descriptors_indices_and_unicode_values.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 lumen/interpreter/buffers/private_and_exposed_buffers_have_independent_lifetimes.js	fail	error	TypeError: Cannot read property "get" from undefined
@@ -3633,7 +3633,7 @@ lumen/numeric_view_stores_preserve_conversion_bounds_and_aliases.js	fail	error	S
 lumen/object_stacks_keep_identity_across_spills_holes_and_reflection.js	fail	error	descriptor
 lumen/optimized_constructor_keeps_prototype_return_and_target_guards.js	fail	assert	Error: test.js Error: assertion
 lumen/outer_name_reads_follow_shadowing_reallocation_and_receiver_changes.js	fail	error	SyntaxError: Missing space after numeric literal
-lumen/packed_field_transfers_preserve_owners_and_descriptors.js	fail	error	SyntaxError: Missing space after numeric literal
+lumen/packed_field_transfers_preserve_owners_and_descriptors.js	fail	error	SyntaxError: Expected ident but found }
 lumen/packed_shift_and_dispatch_with_live_proxies.js	fail	error	Error: Exception in thread "main" java.lang.UnsupportedOperationException
 lumen/polynomial_remainders_and_quotient_sums.js	fail	error	SyntaxError: Missing space after numeric literal
 lumen/private_edits_do_not_escape_on_fallback.js	fail	error	[object Object]
@@ -5458,7 +5458,7 @@ v8/accessors-on-global-object.js	fail	error	TypeError: this.__defineGetter__ is 
 v8/arbitrary-length-varargs-prototype-setter.js	fail	error	java.lang.StackOverflowError
 v8/arbitrary-length-varargs.js	fail	error	Error: ES6 spread operator is not yet implemented
 v8/array-concat.js	fail	error	Error: ES6 destructuring is not yet implemented
-v8/array-constructor.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$26$268435454A$f_1797825188328_2882851_tl0x9q_c2zf.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Objec
+v8/array-constructor.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$26$268435454A$f_1797948699138_689762_1hhf2mg_beu2.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Objec
 v8/array-copy-elements.js	fail	error	Error: ES6 spread operator is not yet implemented
 v8/array-destructuring-hole-check-elision.js	fail	error	Error: ES6 destructuring is not yet implemented
 v8/array-destructuring-setter-order.js	fail	error	Error: ES6 generator is not yet implemented
@@ -6229,10 +6229,10 @@ v8/regress/regress-1083450.js	fail	error	SyntaxError: (?<=(?=ab)(|)abc) near ind
 v8/regress/regress-1084872.js	fail	error	SyntaxError: Look-behind group does not have an obvious maximum length near index 13
 v8/regress/regress-10931.js	fail	error	SyntaxError: Missing space after numeric literal
 v8/regress/regress-1107.js	fail	error	TypeError: Object.prototype.__defineGetter__ is not a function
-v8/regress/regress-1122.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$11$268435454A$f_1797825977469_2882851_1wtcmkh_oakb.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Obje
+v8/regress/regress-1122.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$11$268435454A$f_1797948933261_689762_mpgghv_wa68e.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Objec
 v8/regress/regress-11274.js	fail	error	TypeError: arr.slice is not a function
 v8/regress/regress-1130.js	fail	error	TypeError: Object.prototype.__defineGetter__ is not a function
-v8/regress/regress-1132.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000752d5b3dc000, 1179648, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-1132.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000762a44ab6000, 1179648, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-1132111.js	fail	error	SyntaxError: test.js<eval>:2:34 Expected ( but found =
 v8/regress/regress-1139782.js	fail	error	Error: Exception in thread "main" java.lang.RuntimeException: java.lang.StackOverflowError
 v8/regress/regress-1145990.js	fail	error	SyntaxError: Expected ident but found error
@@ -6325,7 +6325,7 @@ v8/regress/regress-3229.js	fail	error	[object Object]
 v8/regress/regress-324028.js	fail	error	[object Object]
 v8/regress/regress-331074427.js	fail	error	[object Object]
 v8/regress/regress-332745405.js	fail	error	SyntaxError: Expected ( but found =
-v8/regress/regress-336820.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000761b72ce4000, 2396160, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-336820.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007ed6556e4000, 2396160, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-338457101.js	fail	error	SyntaxError: Expected ident but found {
 v8/regress/regress-340125.js	fail	error	[object Object]
 v8/regress/regress-3404.js	fail	error	TypeError: Cannot read property "get" from undefined
@@ -6396,7 +6396,7 @@ v8/regress/regress-454568212.js	fail	error	SyntaxError: Expected ( but found {
 v8/regress/regress-455207.js	fail	assert	TypeError: Cannot set property "MjsUnitAssertionError" of undefined
 v8/regress/regress-4577.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 v8/regress/regress-458849015.js	fail	error	ReferenceError: "Proxy" is not defined
-v8/regress/regress-4595.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$10$268435453A$f_1797826052821_2882851_7yx65y_rrlnk$cu1.:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Lorg/openjdk/nashorn
+v8/regress/regress-4595.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$10$268435453A$f_1797948998120_689762_1w25c12_69vo$cu1.:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Lorg/openjdk/nashorn/
 v8/regress/regress-460946135.js	fail	error	Error: ES6 spread operator is not yet implemented
 v8/regress/regress-4640.js	fail	error	[object Object]
 v8/regress/regress-4654.js	fail	error	TypeError: "hello foobar".normalize is not a function
@@ -6439,8 +6439,8 @@ v8/regress/regress-5178.js	fail	error	Error: ES6 destructuring is not yet implem
 v8/regress/regress-5181.js	fail	error	ReferenceError: "Proxy" is not defined
 v8/regress/regress-518853249.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 v8/regress/regress-520029.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
-v8/regress/regress-522126182.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000765d8d80d000, 1048576, 0) failed; error='Not enough space' (errno=12)
-v8/regress/regress-525472602.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000071d57d5a0000, 2359296, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-522126182.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007b7d42d33000, 1048576, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-525472602.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000072957fba0000, 2359296, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-525701418.js	fail	error	SyntaxError: Unsupported RegExp flag: y
 v8/regress/regress-525787258.js	fail	error	SyntaxError: Unsupported RegExp flag: v
 v8/regress/regress-526380803-2.js	fail	error	SyntaxError: Expected ( but found =
@@ -6504,7 +6504,7 @@ v8/regress/regress-5783.js	fail	error	Error: ES6 class declarations and expressi
 v8/regress/regress-578481635.js	fail	error	[object Object]
 v8/regress/regress-578775.js	fail	error	ReferenceError: "Proxy" is not defined
 v8/regress/regress-579214590-2.js	fail	error	Error: ES6 destructuring is not yet implemented
-v8/regress/regress-581.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007cf930fef000, 1847296, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-581.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007a010abe7000, 1847296, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-582760202.js	fail	error	[object Object]
 v8/regress/regress-583260.js	fail	error	ReferenceError: "Proxy" is not defined
 v8/regress/regress-5836.js	fail	error	TypeError: "hello world".anchor is not a function
@@ -6520,9 +6520,9 @@ v8/regress/regress-593299.js	fail	assert	TypeError: Cannot set property "MjsUnit
 v8/regress/regress-595319.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 v8/regress/regress-595917745.js	fail	error	Error: ES6 spread operator is not yet implemented
 v8/regress/regress-5974.js	fail	error	Error: ES6 spread operator is not yet implemented
-v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007f7543741000, 811008, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007076a1135000, 1888256, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-602970.js	fail	error	TypeError: Array.prototype.__defineGetter__ is not a function
-v8/regress/regress-605470.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$11$268435454A$f_1797826084048_2882851_160ync6_bsaf.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Obje
+v8/regress/regress-605470.js	fail	error	Error: Exception in thread "main" org.objectweb.asm.MethodTooLargeException: Method too large: org/openjdk/nashorn/internal/scripts/Script$Recompilation$11$268435454A$f_1797949035392_689762_19diayq_lkyu.:program$:split (Lorg/openjdk/nashorn/internal/runtime/ScriptFunction;Ljava/lang/Object;Ljava/lang/Objec
 v8/regress/regress-610633.js	fail	error	[object Object]
 v8/regress/regress-612.js	fail	error	TypeError: obj.__defineGetter__ is not a function
 v8/regress/regress-6142.js	fail	error	[object Object]
@@ -6549,7 +6549,7 @@ v8/regress/regress-6711.js	fail	error	Error: ES6 class declarations and expressi
 v8/regress/regress-672041.js	fail	error	TypeError: RegExp.prototype.__defineGetter__ is not a function
 v8/regress/regress-6733.js	fail	error	[object Object]
 v8/regress/regress-674232.js	fail	error	TypeError: null has no such function "hasOwnProperty"
-v8/regress/regress-678917.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000072307b92d000, 2289664, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-678917.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007e5566253000, 2289664, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-679727.js	fail	error	Error: ES6 destructuring is not yet implemented
 v8/regress/regress-681171-2.js	fail	error	Error: ES6 generator is not yet implemented
 v8/regress/regress-681171-3.js	fail	error	Error: ES6 generator is not yet implemented
@@ -6593,7 +6593,7 @@ v8/regress/regress-7716.js	fail	error	Error: ES6 function rest parameter declara
 v8/regress/regress-776338.js	fail	error	SyntaxError: Expected ident but found ,
 v8/regress/regress-7773.js	fail	error	Error: ES6 class declarations and expressions are not yet implemented
 v8/regress/regress-7791.js	fail	assert	TypeError: Cannot set property "MjsUnitAssertionError" of undefined
-v8/regress/regress-779407.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007b33e1a53000, 2289664, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-779407.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000753efa253000, 2289664, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-786573.js	fail	error	SyntaxError: Expected an operand but found *
 v8/regress/regress-791334.js	fail	error	[object Object]
 v8/regress/regress-793588.js	fail	error	SyntaxError: Unsupported RegExp flag: u
@@ -6818,7 +6818,7 @@ v8/regress/regress-crbug-513472.js	fail	assert	TypeError: Cannot set property "M
 v8/regress/regress-crbug-513602.js	fail	error	TypeError: Parent.prototype.__defineSetter__ is not a function
 v8/regress/regress-crbug-514165662.js	fail	error	SyntaxError: (?<n>x)y near index 1
 v8/regress/regress-crbug-515897.js	fail	error	SyntaxError: test.js<eval>:1:5 Expected an operand but found eof
-v8/regress/regress-crbug-516592.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000755801fef000, 1847296, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-crbug-516592.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007955f6be7000, 1847296, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-crbug-522380.js	fail	error	TypeError: global.__defineSetter__ is not a function
 v8/regress/regress-crbug-523308.js	fail	error	[object Object]
 v8/regress/regress-crbug-552342545.js	fail	error	ReferenceError: "Proxy" is not defined
@@ -6919,7 +6919,7 @@ v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: "globalThis" is no
 v8/regress/regress-crbug-913222.js	fail	error	[object Object]
 v8/regress/regress-crbug-916288.js	fail	error	[object Object]
 v8/regress/regress-crbug-917076.js	fail	error	SyntaxError: Expected ; but found function
-v8/regress/regress-crbug-918301.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000074d3b73a0000, 2359296, 0) failed; error='Not enough space' (errno=12)
+v8/regress/regress-crbug-918301.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000713e2b7a0000, 2359296, 0) failed; error='Not enough space' (errno=12)
 v8/regress/regress-crbug-923264.js	fail	error	SyntaxError: Expected an operand but found *
 v8/regress/regress-crbug-923705.js	fail	error	Error: ES6 destructuring is not yet implemented
 v8/regress/regress-crbug-944971.js	fail	error	SyntaxError: Unsupported RegExp flag: y

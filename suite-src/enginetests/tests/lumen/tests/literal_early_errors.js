@@ -9,6 +9,6 @@ flags: [noStrict]
 'a\
 b'
 ;
-checkEval((0, eval)("'a\\\u2029b'"), "ab");
+checkEval(evalText("'a\\\u2029b'"), "ab");
 
 ;__ce.end(undefined);

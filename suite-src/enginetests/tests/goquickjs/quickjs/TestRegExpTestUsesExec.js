@@ -17,11 +17,11 @@ class R extends RegExp { exec() { return {} } }; checkEval(new R("z").test("a"),
 });
 
 testCase(3, function () {
-checkEval((0, eval)("var re = /a/; re.exec = () => 1; try { re.test(\"a\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var re = /a/; re.exec = () => 1; try { re.test(\"a\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { RegExp.prototype.test.call(1, \"a\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { RegExp.prototype.test.call(1, \"a\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {

@@ -17,11 +17,11 @@ var o = {9007199254740989: 1, 9007199254740990: 2, length: 2**53+20}; checkEval(
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { Array.prototype.splice.call({length: 2**32+3, get 1() { throw \"stop\" }}, 1, 2**32) } catch (e) { e === \"stop\" ? \"stopped\" : e.name }"), "RangeError");
+checkEval(evalText("try { Array.prototype.splice.call({length: 2**32+3, get 1() { throw \"stop\" }}, 1, 2**32) } catch (e) { e === \"stop\" ? \"stopped\" : e.name }"), "RangeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { new Uint8Array(new ArrayBuffer(8), 2**32) } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { new Uint8Array(new ArrayBuffer(8), 2**32) } catch (e) { e.name }"), "RangeError");
 });
 
 testCase(5, function () {
@@ -33,7 +33,7 @@ var p = {length: 2**31+2}; Array.prototype.splice.call(p, 2**31, 1); checkEval(p
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { Array.prototype.sort.call({length: 2**31, get 0() { throw \"stop\" }}) } catch (e) { ((e) => e === \"stop\" ? \"stopped\" : e.name + \": \" + e.message)(e) }"), "stopped");
+checkEval(evalText("try { Array.prototype.sort.call({length: 2**31, get 0() { throw \"stop\" }}) } catch (e) { ((e) => e === \"stop\" ? \"stopped\" : e.name + \": \" + e.message)(e) }"), "stopped");
 });
 
 testCase(8, function () {
@@ -50,11 +50,11 @@ var n, s = []; s.constructor = {[Symbol.species]: function (k) { n = k; throw "s
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { new Uint8Array(8).set([1], 2**32) } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { new Uint8Array(8).set([1], 2**32) } catch (e) { e.name }"), "RangeError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("try { String.raw({raw: {length: 2**31, get 0() { throw \"stop\" }}}) } catch (e) { ((e) => e === \"stop\" ? \"stopped\" : e.name + \": \" + e.message)(e) }"), "stopped");
+checkEval(evalText("try { String.raw({raw: {length: 2**31, get 0() { throw \"stop\" }}}) } catch (e) { ((e) => e === \"stop\" ? \"stopped\" : e.name + \": \" + e.message)(e) }"), "stopped");
 });
 
 testCase(13, function () {

@@ -1188,7 +1188,7 @@ v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at 
 v8/json-parser-recursive.js	fail	error	RangeError: JSON nesting too deep
 v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: unsupported keyword: export
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.7071232809686707>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.8431416272473198>
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	SyntaxError: expecting '('
 v8/modules-cycle.js	fail	error	SyntaxError: expecting '('
@@ -1327,8 +1327,8 @@ v8/regress/regress-575418457.js	fail	error	Failure: expected <[42,42]> found <[4
 v8/regress/regress-575419542.js	fail	error	SyntaxError: redeclaration of 'arguments'
 v8/regress/regress-576897250.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-578481635.js	fail	error	Did not throw exception, expected SyntaxError
-v8/regress/regress-578775.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-581.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-578775.js	fail	timeout	Test timed out
+v8/regress/regress-581.js	fail	timeout	Test timed out
 v8/regress/regress-586878505.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-5927.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: beastjs: the script ran out of memory under its limit of 1GiB (--memory-limit)
@@ -1354,7 +1354,7 @@ v8/regress/regress-944.js	fail	error	Failure: expected <1290722550999> found <nu
 v8/regress/regress-crbug-1011596-module.js	fail	error	SyntaxError: unsupported keyword: export
 v8/regress/regress-crbug-1011596.js	fail	error	SyntaxError: expecting '('
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <170> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <169> found <-1>
 v8/regress/regress-crbug-1216261.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1321899-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-1321899-4.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -1370,7 +1370,7 @@ v8/regress/regress-crbug-351262.js	fail	error	TypeError: circular reference
 v8/regress/regress-crbug-364422411.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-387031.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <null> found <0>
-v8/regress/regress-crbug-482998.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-523308.js	fail	error	Failure: expected <"Error: reference_error is not defined"> found <"Error: 'reference_error' is not defined">
 v8/regress/regress-crbug-614727.js	fail	error	RangeError: too many arguments in function call (only 65534 allowed)

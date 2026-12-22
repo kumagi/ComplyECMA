@@ -24,6 +24,6 @@ flags: [noStrict]
         var a=[12,45,67,101,5,95];
         if(adjust(a,a,3,2)!=='64/31/95/-1/6/6/96,360,536,808,40,760')throw 1;
 ;
-checkEval((0, eval)("\n        var b=[1,2,3,2147483647,5,6];\n        if(adjust(b,b,3,2)!=='0/6/6/-1/6/6/8,16,24,17179869176,40,48')throw 2;\n    "), "undefined");
+checkEval(evalText("\n        var b=[1,2,3,2147483647,5,6];\n        if(adjust(b,b,3,2)!=='0/6/6/-1/6/6/8,16,24,17179869176,40,48')throw 2;\n    "), "undefined");
 
 ;__ce.end(undefined);

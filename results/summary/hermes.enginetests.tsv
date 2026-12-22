@@ -2682,7 +2682,7 @@ v8/keyed-ic.js	fail	error	Failure: expected <undefined> found <99>
 v8/lazy-inner-functions.js	fail	error	ReferenceError: Property 'outer_var' doesn't exist
 v8/local-load-from-eval.js	fail	error	ReferenceError: Property 'x' doesn't exist
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.25503155103664>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.07045333674061767>
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	SyntaxError: 'import' statement requires module mode
 v8/modules-cycle.js	fail	error	SyntaxError: 'import' statement requires module mode

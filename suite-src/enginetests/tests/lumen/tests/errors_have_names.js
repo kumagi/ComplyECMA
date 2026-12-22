@@ -6,6 +6,6 @@ flags: [noStrict]
 ---*/
 try { null.x } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { throw new TypeError('m') } catch (e) { e.message }"), "m");
+checkEval(evalText("try { throw new TypeError('m') } catch (e) { e.message }"), "m");
 
 ;__ce.end(undefined);

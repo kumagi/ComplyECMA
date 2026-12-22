@@ -64,7 +64,7 @@ class C extends null { m() { try { super.x } catch (e) { return e.constructor.na
 });
 
 testCase(11, function () {
-checkEval((0, eval)("class X { m() { return 1 } }\n\t\t  class Y extends X { m() { delete super.m } }\n\t\t  try { new Y().m() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class X { m() { return 1 } }\n\t\t  class Y extends X { m() { delete super.m } }\n\t\t  try { new Y().m() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(12, function () {
@@ -77,15 +77,15 @@ var log = [];
 });
 
 testCase(13, function () {
-checkEval((0, eval)("class Base { constructor() { throw new Error(\"base ran\") } }\n\t\t  class Derived extends Base { constructor() { delete super[(super(), 0)] } }\n\t\t  try { new Derived() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class Base { constructor() { throw new Error(\"base ran\") } }\n\t\t  class Derived extends Base { constructor() { delete super[(super(), 0)] } }\n\t\t  try { new Derived() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(14, function () {
-checkEval((0, eval)("var n = null; try { delete n.x } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var n = null; try { delete n.x } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(15, function () {
-checkEval((0, eval)("var n; try { delete n[{toString: function () { throw new RangeError() }}] }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var n; try { delete n[{toString: function () { throw new RangeError() }}] }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

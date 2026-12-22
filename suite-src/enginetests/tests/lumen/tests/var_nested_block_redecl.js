@@ -6,6 +6,6 @@ flags: [noStrict]
 ---*/
 { let x=1; (function(){ var x=2; return x; }); x }
 ;
-checkEval((0, eval)("{ let a=1; { var b=2; } a }"), "1");
+checkEval(evalText("{ let a=1; { var b=2; } a }"), "1");
 
 ;__ce.end(undefined);

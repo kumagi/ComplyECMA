@@ -129,7 +129,7 @@ goquickjs/dispose/TestAsyncDisposableStack-1.js	fail	error	ReferenceError: Async
 goquickjs/dispose/TestAsyncDisposableStack-3.js	fail	error	TypeError: not a callable function (test.js)
 goquickjs/dispose/TestAwaitUsingDeclarations-0.js	fail	assert	Test262Error: got 'body,after', expected 'body,a,after'
 goquickjs/dispose/TestDisposableStack.js	fail	error	case 0: ReferenceError: DisposableStack is not defined\\ncase 2: ReferenceError: DisposableStack is not defined\\ncase 3: ReferenceError: DisposableStack is not defined\\ncase 4: ReferenceError: SuppressedError is not defined\\ncase 6: TypeError: not a callable function
-goquickjs/dispose/TestUsingDeclarations.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 281, col 10
+goquickjs/dispose/TestUsingDeclarations.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 285, col 10
 goquickjs/earlyerror/TestFunctionShapeEarlyErrors.js	fail	error	case 14: expected a SyntaxError, got 0
 goquickjs/earlyerror/TestNoSuspendInParameters.js	fail	error	case 6: got 'no throw', expected 'SyntaxError'
 goquickjs/earlyerror/TestStrictBodyConstrainsTheFunctionName.js	fail	error	case 3: got 'ok', expected 'SyntaxError'
@@ -143,7 +143,7 @@ goquickjs/intlcase/TestIntlOptionsCaseIsASCII.js	fail	error	case 3: got 'undefin
 goquickjs/iterator/TestLoopExitClosesIterators.js	fail	error	case 0: got 'c2', expected 'c2,c1'
 goquickjs/jit/TestJITDestructuring.js	fail	error	case 5: got '5000:5000:20000', expected '5000:5000:17500'
 goquickjs/jit/TestJITTailCalls.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-goquickjs/json/TestJSONNestingIsBounded.js	fail	error	Error: thread 'main' (1619055) has overflowed its stack
+goquickjs/json/TestJSONNestingIsBounded.js	fail	error	Error: thread 'main' (4067296) has overflowed its stack
 goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	SyntaxError: invalid utf-16: lone surrogate found (test.js)
 goquickjs/json_layout/TestJSONLayoutOfAChangingObject.js	fail	error	case 7: got '[1,null,null][1,2,3]', expected '[1,null,null][1,null,null]'\\ncase 16: got '[1,null,null][1,2,3]', expected '[1,null,null][1,null,null]'
 goquickjs/leaf/TestLeafForward.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -152,7 +152,7 @@ goquickjs/lexical/TestBodyVarsShadowParameters.js	fail	error	case 13: got '-Infi
 goquickjs/lexical/TestDeadZoneIsCatchable.js	fail	error	case 6: got 'TypeError', expected 'ReferenceError'
 goquickjs/lexical/TestEvalVarsBesideParameters.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
 goquickjs/lexical/TestStrictAssignmentToAnUnresolvableName.js	fail	error	case 0: got 'no throw', expected 'ReferenceError'
-goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (1623430) has overflowed its stack
+goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (4068634) has overflowed its stack
 goquickjs/numparse/TestNumberParsingMatchesV8.js	fail	error	got '0e+0,NaN,NaN,NaN,1152921504606847000,7.555786372591432e+22,18014398509481984,1.2345678901234566e+29', expected '0e+0,NaN,NaN,NaN,1152921504606847200,7.555786372591434e+22,18014398509481988,1.2345678901234568e+29'
 goquickjs/purearrow/TestPureArrows.js	fail	error	case 1: got '321 NaN,NaN true', expected '321 -1,-2 true'
 goquickjs/puredepth/TestPureRecursionDepth.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -266,7 +266,7 @@ graaljs/string_to_bigint.js	fail	error	SyntaxError: cannot convert string 'ï»¿1ï
 graaljs/symbol-as-weakmap-key.js	fail	error	TypeError: WeakMap.set: expected target argument of type `object`, got target of type `symbol` (test.js)
 graaljs/without-utc-offset1.js	fail	error	not the same: expected [0], got [NaN]
 jerryscript/arithmetics-bignums.js	fail	assert	assertion failed: false
-jerryscript/array-pattern.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 480, col 11
+jerryscript/array-pattern.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 482, col 11
 jerryscript/array-prototype-fill.js	fail	assert	assertion failed: false
 jerryscript/array-prototype-sort.js	fail	assert	assertion failed: false
 jerryscript/array-prototype-tolocalestring.js	fail	assert	assertion failed: false
@@ -286,29 +286,29 @@ jerryscript/eval-with.js	fail	assert	assertion failed: false
 jerryscript/for-await-of.js	fail	assert	assertion failed: false
 jerryscript/function-async-gen2.js	fail	assert	Test262Error: assertion failed: false
 jerryscript/function-async-gen3.js	fail	assert	Test262Error: assertion failed: false
-jerryscript/function-async1.js	fail	error	SyntaxError: expected token ';', got '=>' in expression statement at line 289, col 7
+jerryscript/function-async1.js	fail	error	SyntaxError: expected token ';', got '=>' in expression statement at line 291, col 7
 jerryscript/function-if.js	fail	assert	assertion failed: false
 jerryscript/function-pattern2.js	fail	error	SyntaxError: failed to parse function parameters: abrupt end (test.js)
 jerryscript/function-properties.js	fail	assert	assertion failed: false
 jerryscript/function-prototype-tostring.js	fail	assert	assertion failed: false
 jerryscript/function-scope2.js	fail	assert	assertion failed: false
-jerryscript/generator-yield.js	fail	error	SyntaxError: new lines are not allowed in regular expressions at line 274, col 1
+jerryscript/generator-yield.js	fail	error	SyntaxError: new lines are not allowed in regular expressions at line 276, col 1
 jerryscript/json-parse.js	fail	error	SyntaxError: invalid utf-16: lone surrogate found (test.js)
 jerryscript/let11.js	fail	error	SyntaxError: duplicate lexical declaration b (test.js)
-jerryscript/let13.js	fail	error	SyntaxError: expected token ';', got '=>' in for statement at line 327, col 10
+jerryscript/let13.js	fail	error	SyntaxError: expected token ';', got '=>' in for statement at line 329, col 10
 jerryscript/module-dynamic-import.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-exponential.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-fixed.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-precision.js	fail	assert	assertion failed: false
-jerryscript/object-pattern.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 444, col 18
-jerryscript/object-pattern2.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 353, col 15
-jerryscript/parser-oom.js	fail	error	Error: thread 'main' (281505) has overflowed its stack
-jerryscript/parser-oom2.js	fail	error	Error: thread 'main' (281525) has overflowed its stack
+jerryscript/object-pattern.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 446, col 18
+jerryscript/object-pattern2.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 355, col 15
+jerryscript/parser-oom.js	fail	error	Error: thread 'main' (956239) has overflowed its stack
+jerryscript/parser-oom2.js	fail	error	Error: thread 'main' (956838) has overflowed its stack
 jerryscript/promise-all-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-all-settled.js	fail	assert	assertion failed: false
 jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
-jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (281923) has overflowed its stack
+jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (957742) has overflowed its stack
 jerryscript/proxy_get_own_property_descriptor.js	fail	assert	assertion failed: false
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
 jerryscript/regexp-backtrack.js	fail	assert	assertion failed: false
@@ -321,28 +321,28 @@ jerryscript/regression-test-issue-1556.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2105.js	fail	error	TypeError: cannot declare global function (test.js)
 jerryscript/regression-test-issue-2182.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 jerryscript/regression-test-issue-2190.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: thread 'main' (286145) has overflowed its stack
+jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: thread 'main' (961047) has overflowed its stack
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2905.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3383.js	fail	error	SyntaxError: failed to parse function parameters: abrupt end (test.js)
 jerryscript/regression-test-issue-3419.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3536.js	fail	error	SyntaxError: expected token ';', got '(' in expression statement at line 249, col 13
+jerryscript/regression-test-issue-3536.js	fail	error	SyntaxError: expected token ';', got '(' in expression statement at line 251, col 13
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3636.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (292655) has overflowed its stack
+jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (964361) has overflowed its stack
 jerryscript/regression-test-issue-3836.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3856.js	fail	error	SyntaxError: unexpected token 'line terminator', async arrow function at line 240, col 11
+jerryscript/regression-test-issue-3856.js	fail	error	SyntaxError: unexpected token 'line terminator', async arrow function at line 242, col 11
 jerryscript/regression-test-issue-3888.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
 jerryscript/regression-test-issue-3934.js	fail	error	Error: memory allocation of 2684354560 bytes failed
 jerryscript/regression-test-issue-4043.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4052.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-4132.js	fail	error	SyntaxError: expected token 'identifier', got 'X' in identifier parsing at line 241, col 14
+jerryscript/regression-test-issue-4132.js	fail	error	SyntaxError: expected token 'identifier', got 'X' in identifier parsing at line 243, col 14
 jerryscript/regression-test-issue-4149.js	fail	error	SyntaxError: duplicate lexical declaration x (test.js)
 jerryscript/regression-test-issue-4464.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4468.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (296539) has overflowed its stack
-jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (296924) has overflowed its stack
+jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (965337) has overflowed its stack
+jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (965417) has overflowed its stack
 jerryscript/regression-test-issue-4901.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 jerryscript/regression-test-issue-5101.js	fail	error	Error: EnginePanic: cannot fail per spec
 jerryscript/stack-limit.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -396,8 +396,8 @@ jillclimb/compatibility/corpus/disposal.js	fail	error	TypeError: cannot convert 
 jillclimb/compatibility/corpus/duration_styles.js	fail	error	TypeError: undefined is not a constructor (test.js)
 jillclimb/compatibility/corpus/formats.js	fail	error	TypeError: undefined is not a constructor (test.js)
 jillclimb/compatibility/corpus/intl.js	fail	error	TypeError: unimplemented (test.js)
-jillclimb/compatibility/corpus/jobs.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 324, col 11
-jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 314, col 39
+jillclimb/compatibility/corpus/jobs.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 328, col 11
+jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 318, col 39
 jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
 jillclimb/compatibility/corpus/styles.js	fail	error	TypeError: undefined is not a constructor (test.js)
 jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -482,7 +482,7 @@ jillclimb/lower_class/field_initializer_syntax_5.js	fail	error	expected a Syntax
 jillclimb/lower_function/execute/anonymous_assignment_values.js	fail	error	got 'false', expected 'true'
 jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
 jillclimb/lower_function/execute/inferred_names_and_inner_bindings.js	fail	error	got 'false', expected 'true'
-jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: invalid variable for iterable loop at line 271, col 36
+jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: invalid variable for iterable loop at line 275, col 36
 jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: invalid variable for iterable loop at line 3, col 22 (test.js)
 jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: invalid variable for iterable loop at line 1, col 20 (test.js)
 jillclimb/lower_iteration/iteration/iteration_resources_5.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 2, col 8 (test.js)
@@ -503,10 +503,10 @@ jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	go
 jillclimb/lower_resource/resource/terminal_during_disposal.js	fail	error	got '1', expected '101'
 jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	error	Error: The application panicked (crashed).
 jillclimb/lower_stmt/statement/classic_loop_resources_2.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 1, col 6 (test.js)
-jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 274, col 9
+jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 278, col 9
 jillclimb/lower_stmt/statement/classic_loop_resources_4.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 4, col 8 (test.js)
 jillclimb/lower_stmt/statement/classic_loop_resources_5.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 4, col 8 (test.js)
-jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 274, col 8
+jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 278, col 8
 jillclimb/lower_stmt/statement/labeled_iteration_2.js	fail	timeout	Test timed out
 jillclimb/lower_stmt/statement/loop_scopes_4.js	fail	error	got '5', expected '7'
 jillclimb/lower_stmt/statement/statement_values.js	fail	error	got 'undefined', expected '7'
@@ -660,7 +660,7 @@ lumen/single_code_units_keep_full_conversion_and_evaluation_order.js	fail	error	
 lumen/stack_receiver_store_rechecks_coercion_and_clamping.js	fail	error	got 'true,0,0,true,0,0,true,0,0,true,0,0,true,0,0,true,1,1,true,2,2,true,254,254,true,255,255,true,-1,-1,true,-1,-1,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,254,254,true,255,255,true,0,0,true,255,255,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,25...', expected 'true,0,0,true,0,0,true,0,0,true,0,0,true,0,0,true,1,1,true,2,2,true,254,254,true,255,255,true,-1,-1,true,4096,4096,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,254,254,true,255,255,true,0,0,true,255,255,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,tru...'
 lumen/string_range_validation_expires_when_an_element_changes.js	fail	error	got '1,0,/1,0,/2,0,', expected '1,0,oooo/1,0,two/2,0,two'
 lumen/sync_generators_match_the_coroutine_protocol_in_every_tier.js	fail	error	Error: Error: line 43: forof-return-closes [{"value":42,"done":true},0] !== forof-return-closes [{"value":42,"done":true},1] (test.js)
-lumen/tests/annexb_web_compat_batch.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 277, col 31
+lumen/tests/annexb_web_compat_batch.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 281, col 31
 lumen/tests/array_to_locale_string.js	fail	error	got '1, , , 2', expected '1,,,2'
 lumen/tests/async_disposable_stack-0.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
 lumen/tests/async_disposable_stack-1.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
@@ -1152,15 +1152,15 @@ v8/arbitrary-length-varargs-prototype-setter.js	fail	error	RuntimeLimitError: re
 v8/arbitrary-length-varargs.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/array-concat.js	fail	timeout	Test timed out
 v8/array-constructor.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
-v8/array-isarray.js	fail	error	Error: thread 'main' (312132) has overflowed its stack
+v8/array-isarray.js	fail	error	Error: thread 'main' (967384) has overflowed its stack
 v8/array-join.js	fail	error	Failure: expected <\\
 v8/array-length-number-conversion.js	fail	error	Failure: expected <\\
 v8/array-length.js	fail	error	Failure: expected <\\
 v8/array-tolocalestring.js	fail	error	Failure: expected <\\
 v8/array-tostring-stack-overflow.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/array-tostring.js	fail	error	Failure: expected <\\
-v8/big-array-literal.js	fail	error	Error: thread 'main' (314568) has overflowed its stack
-v8/big-object-literal.js	fail	error	Error: thread 'main' (316101) has overflowed its stack
+v8/big-array-literal.js	fail	error	Error: thread 'main' (967831) has overflowed its stack
+v8/big-object-literal.js	fail	error	Error: thread 'main' (967842) has overflowed its stack
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined>
 v8/bugs/bug-617.js	fail	error	TypeError: not a callable function (test.js)
 v8/bugs/bug-proto.js	fail	error	Failure: expected <undefined> found <3>
@@ -1203,20 +1203,20 @@ v8/es6/math-expm1.js	fail	error	Failure: expected <2.7182818284590455> found <2.
 v8/es6/math-hyperbolic.js	fail	error	Failure: expected <\\
 v8/es6/math-hypot.js	fail	error	Failure: expected <\\
 v8/es6/object-tostring.js	fail	error	Failure: expected <\\
-v8/es6/promise-all-overflow-1.js	fail	error	Error: memory allocation of 181686128 bytes failed
+v8/es6/promise-all-overflow-1.js	fail	error	Error: memory allocation of 181662320 bytes failed
 v8/es6/proxies-accesschecks.js	fail	error	Object <{\\
 v8/es6/proxies-bind.js	fail	error	Failure: expected <1.2676506002282294e+30> found <9223372036854776000>
 v8/es6/proxies-for.js	fail	error	Failure: expected <[\\
 v8/es6/proxies-json.js	fail	error	Error: memory allocation of 216172782113783784 bytes failed
 v8/es6/proxies-ownkeys.js	fail	error	Error: memory allocation of 68719476736 bytes failed
-v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (441731) has overflowed its stack
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (442055) has overflowed its stack
+v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (986837) has overflowed its stack
+v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (987639) has overflowed its stack
 v8/es6/proxies-with-unscopables.js	fail	error	Failure: expected <[\\
 v8/es6/reflect-construct.js	fail	error	Failure: expected <\\
 v8/es6/regexp-constructor.js	fail	error	Failure: expected <[\\
 v8/es6/regexp-tostring.js	fail	error	Failure: expected <true> found <false>
 v8/es6/regress-arrow-reparse-strict-param.js	fail	error	Did not throw exception, expected SyntaxError
-v8/es6/regress-class-member-init-reparse-super.js	fail	error	SyntaxError: invalid super call usage at line 684, col 9
+v8/es6/regress-class-member-init-reparse-super.js	fail	error	SyntaxError: invalid super call usage at line 687, col 9
 v8/es6/regress-eval-var-arguments-default-param.js	fail	error	SyntaxError: variable declaration arguments in eval function already exists as a lexical variable (test.js)
 v8/es6/regress-rewriter-completion-values.js	fail	error	Failure: expected <undefined> found <42>
 v8/es6/regress-strict-eval-destructuring-subpattern.js	fail	error	Did not throw exception, expected SyntaxError
@@ -1229,13 +1229,13 @@ v8/es6/sloppy-restrictive-block-function.js	fail	error	ReferenceError: f is not 
 v8/es6/string-iterator.js	fail	error	TypeError: not a callable function (test.js)
 v8/es6/string-repeat.js	fail	error	Error: memory allocation of 25769803776 bytes failed
 v8/es6/super.js	fail	error	Failure: expected <\\
-v8/es6/unicode-escapes-in-regexps.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid quantifier at line 861, col 12
+v8/es6/unicode-escapes-in-regexps.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid quantifier at line 864, col 12
 v8/es6/unicode-regexp-backrefs.js	fail	error	Failure: expected <null> found <[\\
 v8/es6/unicode-regexp-ignore-case-noi18n.js	fail	error	Failure: expected <false> found <true>
 v8/es6/unicode-regexp-ignore-case.js	fail	error	Failure: expected <false> found <true>
 v8/es6/unicode-regexp-last-index.js	fail	error	Failure: expected <[\\
 v8/es6/unicode-regexp-zero-length.js	fail	error	Failure: expected <0> found <1>
-v8/es7/exponentiation-operator.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 852, col 30
+v8/es7/exponentiation-operator.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 855, col 30
 v8/es7/regexp-ui-word.js	fail	error	Failure: expected <false> found <true>
 v8/es8/async-await-interleaved.js	fail	assert	Test262Error: Failure: expected <7> found <9>
 v8/es8/regress/regress-624300.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1248,14 +1248,14 @@ v8/global-deleted-property-ic.js	fail	error	Failure: expected <87> found <42>
 v8/global-prototypes.js	fail	error	Failure: expected <null> found <{}>
 v8/harmony/async-for-of-non-iterable.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/async-module-ordinal-reset/entry.js	fail	error	SyntaxError: could not parse module `./async-module-ordinal-reset-skip-run_FIXTURE.js`
-v8/harmony/await-using-assignment-in-for-loop.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 608, col 20
-v8/harmony/await-using-get-symbol.dispose-after-symbol.asyncDispose.is-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 621, col 9
-v8/harmony/await-using-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 608, col 9
-v8/harmony/await-using-throws-suppressed-error.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 614, col 11
-v8/harmony/await-using-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 617, col 9
-v8/harmony/await-using-valid-assignments-in-for-loop.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 606, col 14
-v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 623, col 9
-v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 623, col 9
+v8/harmony/await-using-assignment-in-for-loop.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 611, col 20
+v8/harmony/await-using-get-symbol.dispose-after-symbol.asyncDispose.is-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 624, col 9
+v8/harmony/await-using-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 611, col 9
+v8/harmony/await-using-throws-suppressed-error.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 617, col 11
+v8/harmony/await-using-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 620, col 9
+v8/harmony/await-using-valid-assignments-in-for-loop.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 609, col 14
+v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 626, col 9
+v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 626, col 9
 v8/harmony/base64-from-to-base64-null-option.js	fail	error	Did not throw exception, expected TypeError
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	Failure: expected <5> found <4>
 v8/harmony/bigint/as-int-n.js	fail	error	RangeError: Maximum BigInt size exceeded (test.js)
@@ -1264,8 +1264,8 @@ v8/harmony/bigint/regressions.js	fail	error	RangeError: Maximum BigInt size exce
 v8/harmony/bigint/tostring-toolong.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/class-static-blocks.js	fail	error	Did not throw exception while parsing
 v8/harmony/disposable-stack-use-throws-if-disposed.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
-v8/harmony/explicit-resource-management-call-sync-from-async-receiver.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 617, col 9
-v8/harmony/for-using-of-await-using-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 652, col 14
+v8/harmony/explicit-resource-management-call-sync-from-async-receiver.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 620, col 9
+v8/harmony/for-using-of-await-using-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 655, col 14
 v8/harmony/function-tostring.js	fail	error	Failure: expected <\\
 v8/harmony/harmony-string-pad-end.js	fail	error	Error: memory allocation of 2147483712 bytes failed
 v8/harmony/harmony-string-pad-start.js	fail	error	Error: memory allocation of 2147483712 bytes failed
@@ -1285,29 +1285,29 @@ v8/harmony/promise-any-overflow-1.js	fail	error	Error: memory allocation of 168 
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
 v8/harmony/public-instance-class-fields.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/harmony/public-static-class-fields.js	fail	error	Did not throw exception, expected TypeError
-v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid property name at line 737, col 3
-v8/harmony/regexp-unicode-sets-class-string-disjunction.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid class set character at line 658, col 13
-v8/harmony/regress-for-using-closure-assignment.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 606, col 8
+v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid property name at line 740, col 3
+v8/harmony/regexp-unicode-sets-class-string-disjunction.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid class set character at line 661, col 13
+v8/harmony/regress-for-using-closure-assignment.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 609, col 8
 v8/harmony/regress/regress-368503280.js	fail	error	TypeError: target must be a constructor (test.js)
 v8/harmony/regress/regress-369010108.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/harmony/regress/regress-369652654.js	fail	assert	Test262Error: Object <{}> is not an instance of <RangeError> but of <ReferenceError>
-v8/harmony/regress/regress-379888466.js	fail	error	SyntaxError: expected token 'identifier', got '=' in identifier parsing at line 587, col 11
+v8/harmony/regress/regress-379888466.js	fail	error	SyntaxError: expected token 'identifier', got '=' in identifier parsing at line 590, col 11
 v8/harmony/regress/regress-380677637.js	fail	error	TypeError: not a callable function (test.js)
-v8/harmony/regress/regress-385406640.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 609, col 13
+v8/harmony/regress/regress-385406640.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 612, col 13
 v8/harmony/regress/regress-409478039.js	fail	error	Failure: expected <[43]> found <[42,43]>
-v8/harmony/regress/regress-436181695.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 615, col 14
-v8/harmony/regress/regress-437612640.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 615, col 9
-v8/harmony/regress/regress-440585463.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 610, col 9
-v8/harmony/regress/regress-499254996.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 622, col 7
+v8/harmony/regress/regress-436181695.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 618, col 14
+v8/harmony/regress/regress-437612640.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 618, col 9
+v8/harmony/regress/regress-440585463.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 613, col 9
+v8/harmony/regress/regress-499254996.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 625, col 7
 v8/harmony/suppressed-error.js	fail	error	ReferenceError: SuppressedError is not defined (test.js)
 v8/intl-numberformat-formattoparts.js	fail	error	TypeError: unimplemented (test.js)
 v8/invalid-lhs.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <SyntaxError>
 v8/json-errors.js	fail	error	Failure: expected <\\
-v8/json-parser-recursive.js	fail	error	Error: thread 'main' (321236) has overflowed its stack
+v8/json-parser-recursive.js	fail	error	Error: thread 'main' (970023) has overflowed its stack
 v8/json-stringify-recursive.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/json.js	fail	error	Failure: expected <\\
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.04538797373578041>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.9714705245460618>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-default-name7.js	fail	error	Failure: expected <{\\
 v8/modules-imports5.js	fail	error	ReferenceError: b is not defined
@@ -1340,7 +1340,7 @@ v8/regexp-sort.js	fail	error	Failure: expected <\\
 v8/regexp-split-v-flag.js	fail	error	Failure: expected <[\\
 v8/regexp-stack-overflow.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regexp-static.js	fail	error	Failure: expected <\\
-v8/regexp-unicode-sets.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid class set character at line 814, col 13
+v8/regexp-unicode-sets.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid class set character at line 817, col 13
 v8/regexp/drain.js	fail	timeout	Test timed out
 v8/regress-478205262.js	fail	error	Failure: expected <true> found <false>
 v8/regress-crbug-1374042.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1350,7 +1350,7 @@ v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeE
 v8/regress/regress-1006670.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-1018871.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-1075514.js	fail	error	Failure: expected <\\
-v8/regress/regress-1114040.js	fail	error	Error: memory allocation of 2002952 bytes failed
+v8/regress/regress-1114040.js	fail	error	Error: memory allocation of 134217744 bytes failed
 v8/regress/regress-1122.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-1132.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-1158124.js	fail	error	TypeError: not a callable function (test.js)
@@ -1360,14 +1360,14 @@ v8/regress/regress-1176504.js	fail	error	Did not throw exception
 v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
 v8/regress/regress-1207679.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-v8/regress/regress-1215653.js	fail	error	Error: thread 'main' (448924) has overflowed its stack
+v8/regress/regress-1215653.js	fail	error	Error: thread 'main' (1009419) has overflowed its stack
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-1236307.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-1236560.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-1243989.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-136048.js	fail	error	Failure: expected <\\
-v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (450892) has overflowed its stack
+v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (1011514) has overflowed its stack
 v8/regress/regress-1432470.js	fail	error	RangeError: invalid layout Layout { size: 1073741824, align: 64 (1 << 6) } while allocating data block (test.js)
 v8/regress/regress-1447343.js	fail	error	Error: memory allocation of 1073741840 bytes failed
 v8/regress/regress-148378.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1400,7 +1400,7 @@ v8/regress/regress-447613219.js	fail	error	RuntimeLimitError: reached the maximu
 v8/regress/regress-4640.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-472504.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-475705.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-v8/regress/regress-478681249.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 589, col 18
+v8/regress/regress-478681249.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 592, col 18
 v8/regress/regress-481519344.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-484904778.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-485267831.js	fail	error	Did not throw exception, expected RangeError
@@ -1421,11 +1421,11 @@ v8/regress/regress-5566.js	fail	error	TypeError: cannot convert 'null' or 'undef
 v8/regress/regress-557076207.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-558568713.js	fail	error	Error: memory allocation of 6480000000 bytes failed
 v8/regress/regress-566974791.js	fail	error	Error: memory allocation of 2147483664 bytes failed
-v8/regress/regress-567222737-5.js	fail	error	SyntaxError: expected token 'identifier', got '1' in identifier parsing at line 611, col 33
-v8/regress/regress-567222737.js	fail	error	SyntaxError: invalid variable for iterable loop at line 598, col 18
+v8/regress/regress-567222737-5.js	fail	error	SyntaxError: expected token 'identifier', got '1' in identifier parsing at line 614, col 33
+v8/regress/regress-567222737.js	fail	error	SyntaxError: invalid variable for iterable loop at line 601, col 18
 v8/regress/regress-567827593.js	fail	error	TypeError: unimplemented (test.js)
-v8/regress/regress-568794851.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 654, col 19
-v8/regress/regress-5692.js	fail	error	SyntaxError: expected token ';', got ':' in expression statement at line 586, col 9
+v8/regress/regress-568794851.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 657, col 19
+v8/regress/regress-5692.js	fail	error	SyntaxError: expected token ';', got ':' in expression statement at line 589, col 9
 v8/regress/regress-571871980.js	fail	error	Failure (/x[\\\\uD83D\\\\uDE00][\\\\uD83D\\\\uDE00]$/): expected <true> found <false>
 v8/regress/regress-573037572.js	fail	error	TypeError: not a callable function (test.js)
 v8/regress/regress-573263262.js	fail	error	Did not throw exception, expected SyntaxError
@@ -1458,11 +1458,11 @@ v8/regress/regress-689016.js	fail	error	RuntimeLimitError: reached the maximum s
 v8/regress/regress-705934.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-707066.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-720247.js	fail	error	Failure: expected <\\
-v8/regress/regress-729671.js	fail	error	Error: thread 'main' (475626) has overflowed its stack
+v8/regress/regress-729671.js	fail	error	Error: thread 'main' (1031771) has overflowed its stack
 v8/regress/regress-744292.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-748069.js	fail	error	Error: memory allocation of 6442450944 bytes failed
 v8/regress/regress-7558019.js	fail	error	Error: memory allocation of 805306456 bytes failed
-v8/regress/regress-7716.js	fail	error	Error: thread 'main' (477636) has overflowed its stack
+v8/regress/regress-7716.js	fail	error	Error: thread 'main' (1032877) has overflowed its stack
 v8/regress/regress-779407.js	fail	error	Error: memory allocation of 2147483712 bytes failed
 v8/regress/regress-78270.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-786573.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
@@ -1472,9 +1472,9 @@ v8/regress/regress-797481.js	fail	error	RuntimeLimitError: reached the maximum n
 v8/regress/regress-8033.js	fail	timeout	Test timed out
 v8/regress/regress-804177.js	fail	error	Failure: expected <[1,2,9,9,1]> found <[1,2,null,null,1]>
 v8/regress/regress-857.js	fail	error	Failure: expected <1283326536000> found <null>
-v8/regress/regress-862433.js	fail	error	Error: thread 'main' (479824) has overflowed its stack
-v8/regress/regress-8630.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 607, col 7
-v8/regress/regress-8708.js	fail	error	Error: thread 'main' (480389) has overflowed its stack
+v8/regress/regress-862433.js	fail	error	Error: thread 'main' (1035848) has overflowed its stack
+v8/regress/regress-8630.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 610, col 7
+v8/regress/regress-8708.js	fail	error	Error: thread 'main' (1036275) has overflowed its stack
 v8/regress/regress-896326.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-9017.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-904275.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1489,7 +1489,7 @@ v8/regress/regress-crbug-1031479.js	fail	error	RuntimeLimitError: reached the ma
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
 v8/regress/regress-crbug-1067757.js	fail	error	Failure: expected <2> found <0>
 v8/regress/regress-crbug-1072947.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <172> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <171> found <-1>
 v8/regress/regress-crbug-1171195.js	fail	error	Error: The application panicked (crashed).
 v8/regress/regress-crbug-1235182.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: cannot add private field to non-extensible class instance (test.js)
@@ -1507,7 +1507,7 @@ v8/regress/regress-crbug-1417495.js	fail	error	RuntimeLimitError: reached the ma
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: failed to create matcher: Regular expression is too deeply nested (test.js)
 v8/regress/regress-crbug-333281864.js	fail	error	Error: The application panicked (crashed).
-v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (483186) has overflowed its stack
+v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (1041901) has overflowed its stack
 v8/regress/regress-crbug-335774293.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: cyclic object value (test.js)
 v8/regress/regress-crbug-352586.js	fail	error	Did not throw exception, expected RangeError
@@ -1529,27 +1529,27 @@ v8/regress/regress-crbug-593282.js	fail	error	RuntimeLimitError: reached the max
 v8/regress/regress-crbug-595657.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-crbug-600257.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-crbug-614727.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
-v8/regress/regress-crbug-620119.js	fail	error	SyntaxError: invalid object binding pattern in formal parameter list at line 584, col 18
+v8/regress/regress-crbug-620119.js	fail	error	SyntaxError: invalid object binding pattern in formal parameter list at line 587, col 18
 v8/regress/regress-crbug-627934.js	fail	error	Error: memory allocation of 939524160 bytes failed
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: not a callable function (test.js)
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: undefined is not a constructor (test.js)
 v8/regress/regress-crbug-740591.js	fail	error	ReferenceError: c is not defined (test.js)
 v8/regress/regress-crbug-768875.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-779344.js	fail	error	Error: memory allocation of 197271984 bytes failed
+v8/regress/regress-crbug-779344.js	fail	error	Error: memory allocation of 197281536 bytes failed
 v8/regress/regress-crbug-783132.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-crbug-808192.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-crbug-892472-1.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-crbug-892472-2.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-v8/regress/regress-crbug-902610-2.js	fail	error	Error: thread 'main' (489631) has overflowed its stack
+v8/regress/regress-crbug-902610-2.js	fail	error	Error: thread 'main' (1055242) has overflowed its stack
 v8/regress/regress-crbug-902610.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-902672.js	fail	error	Error: memory allocation of 68719476728 bytes failed
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: globalThis is not defined (test.js)
-v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (490097) has overflowed its stack
+v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (1055361) has overflowed its stack
 v8/regress/regress-crbug-918301.js	fail	error	Error: memory allocation of 15999999992 bytes failed
 v8/regress/regress-crbug-967065.js	fail	error	Error: memory allocation of 17180393216 bytes failed
 v8/regress/regress-crbug-990582.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <\\
-v8/regress/regress-escaped-get-set-asi.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 585, col 5
+v8/regress/regress-escaped-get-set-asi.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 588, col 5
 v8/regress/regress-v8-10384.js	fail	error	SyntaxError: failed to create matcher: Invalid token at named capture group identifier (test.js)
 v8/regress/regress-v8-10602.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12472.js	fail	error	Did not throw exception
@@ -1557,7 +1557,7 @@ v8/regress/regress-v8-12671.js	fail	error	Failure: expected <\\
 v8/regress/regress-v8-12705.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-v8-13110.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-v8-5848.js	fail	error	Failure: expected <8.881784197001254e+84> found <8.881784197001252e+84>
-v8/serialize-embedded-error.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 586, col 14
+v8/serialize-embedded-error.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 589, col 14
 v8/stackoverflow-underapplication.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 v8/str-to-num.js	fail	error	Failure: expected <7.922816251426436e+28> found <7.922816251426434e+28>
 v8/string-match.js	fail	error	Failure (Nonglobal-$&): expected <\\

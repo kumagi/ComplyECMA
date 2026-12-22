@@ -21,6 +21,6 @@ flags: [noStrict]
 
     if(r.fold('abc',[],map,3)!=='3;7164;98,883,7164')throw 1;
 ;
-checkEval((0, eval)("\n    r.used=0;\n    if(r.fold('a\\u0001',[],map,2)!=='2;784;98,784')throw 2;\n    r.used=0;\n    if(r.fold('aé',[],map,2)!=='2;784;98,784')throw 3;\n    var calls=0, old=String.prototype.charCodeAt;\n    String.prototype.charCodeAt=function(i){++calls;return old.call(this,i)+1};\n    r.used=0;\n    if(r.fold('abc',[],map,3)!=='3;7045;99,892,7045'||calls!==3)throw 4;\n "), "undefined");
+checkEval(evalText("\n    r.used=0;\n    if(r.fold('a\\u0001',[],map,2)!=='2;784;98,784')throw 2;\n    r.used=0;\n    if(r.fold('aé',[],map,2)!=='2;784;98,784')throw 3;\n    var calls=0, old=String.prototype.charCodeAt;\n    String.prototype.charCodeAt=function(i){++calls;return old.call(this,i)+1};\n    r.used=0;\n    if(r.fold('abc',[],map,3)!=='3;7045;99,892,7045'||calls!==3)throw 4;\n "), "undefined");
 
 ;__ce.end(undefined);

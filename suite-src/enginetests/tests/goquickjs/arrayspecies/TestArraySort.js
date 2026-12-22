@@ -38,7 +38,7 @@ checkEval([undefined, 3, 1, 2].sort((a, b) => {
 });
 
 testCase(7, function () {
-checkEval((0, eval)("var hits = 0, marker = {};\n\t\t  try {\n\t\t    new BigInt64Array([3n, 2n, 1n]).sort((a, b) => ({\n\t\t      valueOf() { hits++; throw marker }\n\t\t    }));\n\t\t  } catch (e) { [e === marker, hits].join() }"), "true,1");
+checkEval(evalText("var hits = 0, marker = {};\n\t\t  try {\n\t\t    new BigInt64Array([3n, 2n, 1n]).sort((a, b) => ({\n\t\t      valueOf() { hits++; throw marker }\n\t\t    }));\n\t\t  } catch (e) { [e === marker, hits].join() }"), "true,1");
 });
 
 testCase(8, function () {

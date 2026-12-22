@@ -90,7 +90,7 @@ var Class = { create() { return function () { this.initialize.apply(this, argume
 });
 
 testCase(9, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  function set(o, v) { o.x = v }\n\t\t  var o = {x: 0}\n\t\t  for (var i = 0; i < 3; i++) set(o, i)\n\t\t  Object.defineProperty(o, \"x\", {writable: false})\n\t\t  try { set(o, 9); \"no error\" } catch (e) { e.constructor.name + \" \" + o.x }"), "TypeError 2");
+checkEval(evalText("\"use strict\"\n\t\t  function set(o, v) { o.x = v }\n\t\t  var o = {x: 0}\n\t\t  for (var i = 0; i < 3; i++) set(o, i)\n\t\t  Object.defineProperty(o, \"x\", {writable: false})\n\t\t  try { set(o, 9); \"no error\" } catch (e) { e.constructor.name + \" \" + o.x }"), "TypeError 2");
 });
 
 testCase(10, function () {
@@ -127,7 +127,7 @@ function P() {} function set(o) { o.y = 1 }
 });
 
 testCase(14, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  function P() {} function set(o) { o.y = 1 }\n\t\t  for (var i = 0; i < 3; i++) set(new P())\n\t\t  Object.defineProperty(Object.prototype, \"y\", {value: 0, writable: false, configurable: true})\n\t\t  try { set(new P()); \"no error\" } catch (e) { e.constructor.name }\n\t\t  finally { delete Object.prototype.y }"), "TypeError");
+checkEval(evalText("\"use strict\"\n\t\t  function P() {} function set(o) { o.y = 1 }\n\t\t  for (var i = 0; i < 3; i++) set(new P())\n\t\t  Object.defineProperty(Object.prototype, \"y\", {value: 0, writable: false, configurable: true})\n\t\t  try { set(new P()); \"no error\" } catch (e) { e.constructor.name }\n\t\t  finally { delete Object.prototype.y }"), "TypeError");
 });
 
 testCase(15, function () {

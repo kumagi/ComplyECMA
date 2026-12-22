@@ -35,19 +35,19 @@ class B { get p() { return {q: 4} } }
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { eval('a?.b`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval('a?.b`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { eval('a?.b.c`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval('a?.b.c`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { eval('a?.b()`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval('a?.b()`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { eval('null?.`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval('null?.`x`') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(9, function () {

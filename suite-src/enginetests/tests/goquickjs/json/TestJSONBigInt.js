@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { JSON.stringify(0n) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { JSON.stringify(0n) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { JSON.stringify(Object(0n)) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { JSON.stringify(Object(0n)) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { JSON.stringify({x: 0n}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { JSON.stringify({x: 0n}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

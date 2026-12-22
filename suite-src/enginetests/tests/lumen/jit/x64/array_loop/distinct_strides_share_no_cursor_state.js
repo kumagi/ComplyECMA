@@ -19,6 +19,6 @@ flags: [noStrict]
         }
         var a=[];for(var i=0;i<256;i++)a.push(i);
 ;
-checkEval((0, eval)("\n        if(three(a,a,a,2,1,3,64)!==2016*8)throw 1;\n        if(four(a,2,1,3,4,64)!==2016*10)throw 2;\n    "), "undefined");
+checkEval(evalText("\n        if(three(a,a,a,2,1,3,64)!==2016*8)throw 1;\n        if(four(a,2,1,3,4,64)!==2016*10)throw 2;\n    "), "undefined");
 
 ;__ce.end(undefined);

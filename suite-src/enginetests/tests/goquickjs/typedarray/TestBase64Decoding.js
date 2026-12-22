@@ -18,19 +18,19 @@ checkEval(Array.from(Uint8Array.fromBase64("ZXhhZg",
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"ZXhhZg\", {lastChunkHandling: \"strict\"}) }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"ZXhhZg\", {lastChunkHandling: \"strict\"}) }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"ZXhhZg=\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"ZXhhZg=\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"ZXhhZg===\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"ZXhhZg===\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"ZXhhZg===\", {lastChunkHandling: \"stop-before-partial\"}) }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"ZXhhZg===\", {lastChunkHandling: \"stop-before-partial\"}) }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(7, function () {
@@ -39,7 +39,7 @@ checkEval(Array.from(Uint8Array.fromBase64("ZXhhZg=",
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"A\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"A\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(9, function () {
@@ -48,11 +48,11 @@ checkEval(Array.from(Uint8Array.fromBase64("A",
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"Zg==\", {alphabet: Object(\"base64\")}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"Zg==\", {alphabet: Object(\"base64\")}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { Uint8Array.fromBase64(\"Zg==\", {lastChunkHandling: Object(\"loose\")}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Uint8Array.fromBase64(\"Zg==\", {lastChunkHandling: Object(\"loose\")}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {
@@ -83,11 +83,11 @@ var a = new Uint8Array(0)
 });
 
 testCase(17, function () {
-checkEval((0, eval)("var a = new Uint8Array(2)\n\t\t  var calls = 0\n\t\t  var opts = {get alphabet() { calls++; a.buffer.transfer(); return \"base64\" }}\n\t\t  try { a.toBase64(opts) } catch (e) { e.constructor.name + \",\" + calls }"), "TypeError,1");
+checkEval(evalText("var a = new Uint8Array(2)\n\t\t  var calls = 0\n\t\t  var opts = {get alphabet() { calls++; a.buffer.transfer(); return \"base64\" }}\n\t\t  try { a.toBase64(opts) } catch (e) { e.constructor.name + \",\" + calls }"), "TypeError,1");
 });
 
 testCase(18, function () {
-checkEval((0, eval)("var a = new Uint8Array(2)\n\t\t  a.buffer.transfer()\n\t\t  var calls = 0\n\t\t  var opts = {get alphabet() { calls++; return \"base64\" }}\n\t\t  try { a.toBase64(opts) } catch (e) { e.constructor.name + \",\" + calls }"), "TypeError,1");
+checkEval(evalText("var a = new Uint8Array(2)\n\t\t  a.buffer.transfer()\n\t\t  var calls = 0\n\t\t  var opts = {get alphabet() { calls++; return \"base64\" }}\n\t\t  try { a.toBase64(opts) } catch (e) { e.constructor.name + \",\" + calls }"), "TypeError,1");
 });
 
 ;__ce.end(undefined);

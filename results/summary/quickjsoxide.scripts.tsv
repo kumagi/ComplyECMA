@@ -1,7 +1,11 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: expecting ';'
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: with statements are not supported
+array-length/indices-around-int32-limit.js	fail	error	Error: memory allocation of 17181966336 bytes failed
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Values differ: actual=,,,,,,,,,,, expected=,,,,,,,,,,
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: with statements are not supported
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
@@ -21,6 +25,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23-0700): actual=false, expected=true
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: redeclaration of 'h'
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: invalid property name
@@ -47,7 +52,7 @@ general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-objec
 general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: redeclaration of 'f'
 general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	ReferenceError: 'x' is not defined
 general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 320594 bytes failed
+general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 160303 bytes failed
 general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	Values differ: actual=y, expected=
 general/accessor-import-meta.js	fail	error	SyntaxError: expecting ';'
 general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: with statements are not supported
@@ -131,7 +136,9 @@ global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.j
 intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-collator/long-runs.js	fail	error	Values differ: actual=1, expected=-1
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: 'Intl' is not defined
+intl-collator/numeric-order.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-collator/search-collation.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: 'Intl' is not defined
@@ -140,34 +147,46 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/partial-date-ranges.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/range-field-letters.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/style-hour-cycle.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	ReferenceError: 'Intl' is not defined
-intl-datetimeformat/week-year-range.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-datetimeformat/zone-name-through-alias.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-displaynames/localized-codes.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-displaynames/non-ascii-codes.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-durationformat/format-matches-formattoparts.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-durationformat/localized-units.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-listformat/format-matches-formattoparts.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-listformat/long-list.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-listformat/surrogate-pair.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/region-overrides-without-region-data.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-locale/supported-time-zones.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-locale/und-hour-cycles.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-locale/variant-length.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/exponent-directional-rounding.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/format-matches-formattoparts.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-numberformat/plural-forms.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-numberformat/unit-pattern-without-digits.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	ReferenceError: 'Intl' is not defined
@@ -177,7 +196,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-pluralrules/values-rounded-to-zero.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	ReferenceError: 'Intl' is not defined
+intl-segmenter/word-and-grapheme-indices.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-segmenter/word-like-rule-status.js	fail	error	ReferenceError: 'Intl' is not defined
 intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
 iteration-without-results/async-generator-await-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -208,13 +229,16 @@ reentry/objects.js	fail	error	SyntaxError: with statements are not supported
 reentry/regexp.js	fail	error	Values differ: actual=1, expected=3
 regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Array length: actual=3, expected=2
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
+regexp-modified/reentrant-match-all.js	fail	error	Array[0]: actual=b, expected=
 regexp-modified/species-constructor.js	fail	error	Array length: actual=0, expected=2
 regexp-modified/species-getter-of-regexp.js	fail	error	Array length: actual=0, expected=2
 regexp-modified/subclass.js	fail	error	Array length: actual=3, expected=6
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: '0' is read-only
 string-appends/hidden-readers-see-every-append.js	fail	error	ReferenceError: 'r' is not defined
+string-mappings/locale-case.js	fail	error	Values differ: actual=I, expected=İ
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected token in expression: '@'
 tagged-template/with-receiver.js	fail	error	SyntaxError: with statements are not supported
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	InternalError: stack overflow
@@ -231,6 +255,7 @@ tail-calls/spread-arguments-a-million-deep.js	fail	error	InternalError: stack ov
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=not a function, expected=1 is not a function
 temporal-calendars/date-add-large-deltas.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: 'Temporal' is not defined
+temporal-calendars/field-access-order.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: 'Temporal' is not defined
@@ -245,10 +270,11 @@ temporal-namespace/delete-now.js	fail	error	ReferenceError: 'Temporal' is not de
 temporal-namespace/enumerable-property.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/foreign-new-target.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 temporal-namespace/freeze.js	fail	error	ReferenceError: 'Temporal' is not defined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	ReferenceError: 'Temporal' is not defined
+temporal-namespace/locale-string.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/own-property-order.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: 'Temporal' is not defined
-temporal-namespace/string-and-json.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: 'Temporal' is not defined

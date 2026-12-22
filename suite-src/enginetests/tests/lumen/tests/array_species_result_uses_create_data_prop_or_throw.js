@@ -10,6 +10,6 @@ var a=[1,2,3];a.constructor={[Symbol.species]:function(){var o=[];Object.prevent
 ;
 var a=[1,2,3];a.constructor={[Symbol.species]:function(){var o=[];Object.preventExtensions(o);return o}};try{a.splice(0,1);'no'}catch(e){e.constructor.name}
 ;
-checkEval((0, eval)("var a=[1,2,3];a.constructor={[Symbol.species]:function(){var o=[];Object.preventExtensions(o);return o}};try{a.concat([4]);'no'}catch(e){e.constructor.name}"), "TypeError");
+checkEval(evalText("var a=[1,2,3];a.constructor={[Symbol.species]:function(){var o=[];Object.preventExtensions(o);return o}};try{a.concat([4]);'no'}catch(e){e.constructor.name}"), "TypeError");
 
 ;__ce.end(undefined);

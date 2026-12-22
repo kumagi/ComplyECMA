@@ -72,6 +72,6 @@ try { new Temporal.ZonedDateTime(0n, "UTC", "İSO8601") } catch (e) { e.name }
 ;
 try { new Temporal.ZonedDateTime(0n, "UTC", "1997-12-04[u-ca=iso8601]") } catch (e) { e.name }
 ;
-checkEval((0, eval)("try {\n\t\tnew Temporal.ZonedDateTime(0n, \"UTC\").with({calendar: \"iso8601\"});\n\t} catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try {\n\t\tnew Temporal.ZonedDateTime(0n, \"UTC\").with({calendar: \"iso8601\"});\n\t} catch (e) { e.name }"), "TypeError");
 
 ;__ce.end(undefined);

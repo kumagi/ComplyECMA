@@ -13,7 +13,7 @@ var \u{2EBF0}\u30FB = 6; checkEval(\u{2EBF0}\u30FB, "6");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { eval(\"var \\u2E2F\") } catch (e) { e.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"var \\u2E2F\") } catch (e) { e.name }"), "SyntaxError");
 });
 
 testCase(3, function () {

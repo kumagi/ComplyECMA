@@ -1,3 +1,4 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	RuntimeLimitError: reached the maximum stack size on this execution
 arguments/lexical-declarations-named-arguments.js	fail	error	Error: The application panicked (crashed).
@@ -6,6 +7,8 @@ array-length/stores-that-only-remove-elements.js	fail	error	Values differ: actua
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Values differ: actual=true, expected=false
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	Values differ: actual=398, expected=198
+array-methods/to-locale-string-cross-realm.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1.234,5, 1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
@@ -19,6 +22,7 @@ date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: unexpected '@' at line 82, col 3
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
 direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: variable declaration e in eval function already exists as a lexical variable (test.js)
@@ -39,6 +43,7 @@ general/array-iterator-reentrant-length.js	fail	error	BorrowError:
 general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	timeout	Test timed out
 general/atomics-pause-arguments.js	fail	error	TypeError: `iterationNumber` must be an integral Number (test.js)
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[2]: actual=BigInt, expected=Int8Array
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/cross-realm-join-cycle.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 general/exact-ties-finer-than-one-ulp.js	fail	error	Values differ: actual=5.960464477539062e-8, expected=5.960464477539063e-8
@@ -93,17 +98,24 @@ intl-datetimeformat/format-range-date-only-timezone.js	fail	error	RangeError: Th
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	fsd=1 sub-100ms collapsed: actual=12:00:00.0\\u{202f}AM\\u{2009}–\\u{2009}12:00:00.0\\u{202f}AM, expected=00:00:00.0
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=1\\u{2009}–\\u{2009}2, expected=01 – 02
 intl-datetimeformat/format-range-spec-compliance.js	fail	error	TypeError: not a callable function (test.js)
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	Values differ: actual=12:00:00.123\\u{202f}AM, expected=٠٠:٠٠٫١٢٣
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=西暦元年6月15日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和元年5月1日水曜日, expected=令和元年٥月١日水曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=-1 BE, expected=-01 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	TypeError: not a callable function (test.js)
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین تا ۱۴۰۳ خرداد, expected=فروردین تا خرداد ۱۴۰۳
+intl-datetimeformat/regional-day-numbering.js	fail	error	Values differ: actual=23, expected=1
 intl-datetimeformat/style-hour-cycle.js	fail	error	es-u-hc-h12: actual=jueves, 1 de enero de 1970 a las 12:00\\u{202f}a.\\u{202f}m., expected=jueves, 1 de enero de 1970, 12:00\\u{202f}a.\\u{202f}m.
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	TypeError: not a callable function (test.js)
-intl-datetimeformat/week-year-range.js	fail	error	Values differ: actual=2568, expected=2026
+intl-datetimeformat/week-year-pattern.js	fail	error	TypeError: not a callable function (test.js)
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Values differ: actual=1/1/70 GMT+0, expected=1/1/1970, GMT
 intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=GMT+?, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	TypeError: undefined is not a constructor (test.js)
 intl-displaynames/non-ascii-codes.js	fail	error	TypeError: undefined is not a constructor (test.js)
 intl-durationformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not a constructor (test.js)
+intl-durationformat/localized-units.js	fail	error	TypeError: undefined is not a constructor (test.js)
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	TypeError: undefined is not a constructor (test.js)
+intl-listformat/contextual-conjunctions.js	fail	error	Values differ: actual=שלום ו‑abc, expected=שלום ו-abc
 intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
 intl-listformat/surrogate-pair.js	fail	error	Values differ: actual=\\\\uD83D\\\\uDE00, expected=😀
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-AT, expected=de-AT-u-nu-thai
@@ -111,16 +123,19 @@ intl-locale/calendar-preferences-are-canonical.js	fail	error	TypeError: not a ca
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=undefined
 intl-locale/region-overrides-without-region-data.js	fail	error	TypeError: not a callable function (test.js)
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	TypeError: not a callable function (test.js)
+intl-locale/supported-time-zones.js	fail	error	TypeError: not a callable function (test.js)
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-a0-foo-b0-zzz, expected=en-t-a0-foo-b0-aaa-b0-zzz
 intl-locale/und-hour-cycles.js	fail	error	TypeError: not a callable function (test.js)
 intl-numberformat/accounting-approximately-sign.js	fail	error	TypeError: unimplemented (test.js)
 intl-numberformat/ascii-inputs.js	fail	error	SyntaxError: could not parse the provided string (test.js)
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007T, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=12.345, expected=1,2\\u{a0}Mio.\\u{a0}%
 intl-numberformat/compact-pattern-without-digits.js	fail	error	Values differ: actual=literal, expected=compact
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	TypeError: not a callable function (test.js)
 intl-numberformat/exponent-directional-rounding.js	fail	error	Values differ: actual=-10, expected=-1E1
 intl-numberformat/format-matches-formattoparts.js	fail	error	RangeError: Magnitude or number of digits exceeded (test.js)
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	TypeError: not a callable function (test.js)
+intl-numberformat/plural-forms.js	fail	error	Values differ: actual=1\\u{a0}000, expected=1E3 метров
 intl-numberformat/trailing-zero-display.js	fail	error	TypeError: not a callable function (test.js)
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=\\u{200e}-2, expected=\\u{200e}-سنتان
 intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=many, expected=one
@@ -129,6 +144,8 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=one
 intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=zero
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	TypeError: undefined is not a constructor (test.js)
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	TypeError: undefined is not a constructor (test.js)
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Array[2]: actual=6, expected=7
 intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
 iteration-without-results/async-generator-await-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 iteration-without-results/borrowed-collection-entries.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
@@ -144,11 +161,13 @@ reentry/array-elements.js	fail	error	BorrowError:
 reentry/collections.js	fail	error	Values differ: actual=1, expected=2
 reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
+regexp-modified/reentrant-match-all.js	fail	error	BorrowError:
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/1-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	Error: The application panicked (crashed).
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot set non-writable property: 0 (test.js)
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: unexpected '@' at line 172, col 1
 super-inline/super-observables.js	fail	error	Error: EnginePanic: function object must have prototype
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
@@ -165,14 +184,18 @@ tail-calls/mutual-recursion-a-million-deep.js	fail	error	RuntimeLimitError: reac
 tail-calls/spread-arguments-a-million-deep.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=not a callable function, expected=1 is not a function
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+temporal-calendars/field-access-order.js	fail	error	Array[2]: actual=hour, expected=era
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic, expected=islamic-tbla
 temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=RangeError: found string of larger length 16777212 when constructing string of length 19, expected=TypeError
+temporal-namespace/date-to-instant.js	fail	error	Values differ: actual=1970-01-01T00:00:00Z, expected=1/1/1970, 12:00:00 AM
+temporal-namespace/locale-string.js	fail	error	Values differ: actual=2024-03-01, expected=1.3.2024
 temporal-namespace/own-property-order.js	fail	error	Array[0]: actual=ZonedDateTime, expected=Now
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	Error: Error: internal engine error (test.js)
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: DateDuration and TimeDuration must agree if both are not zero. (test.js)
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	TypeError: not a callable function (test.js)
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	total day -1h from 2011-12-31: actual=false, expected=true
+typed-array/base64-options.js	fail	error	Expected an exception
 typed-array/constant-index-fast-path.js	fail	error	Values differ: actual=255, expected=0
 typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	Array[0]: actual=255, expected=3
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: not a callable function (test.js)

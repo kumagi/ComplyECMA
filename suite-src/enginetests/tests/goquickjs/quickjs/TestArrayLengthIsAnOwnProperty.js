@@ -33,23 +33,23 @@ checkEval(JSON.stringify(Object.getOwnPropertyDescriptor(Object.freeze([]), "len
 });
 
 testCase(7, function () {
-checkEval((0, eval)("\"use strict\"; var a = Object.freeze([]);\n\t\t  try { a.length = 5 } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"; var a = Object.freeze([]);\n\t\t  try { a.length = 5 } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("var a = Object.freeze([]); try { a.push() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = Object.freeze([]); try { a.push() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("var a = Object.freeze([]); try { a.pop() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = Object.freeze([]); try { a.pop() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("var a = []; Object.defineProperty(a, \"length\", {writable: false});\n\t\t  try { a.push(1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = []; Object.defineProperty(a, \"length\", {writable: false});\n\t\t  try { a.push(1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { Array.prototype.push.call(\"str\", 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Array.prototype.push.call(\"str\", 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {

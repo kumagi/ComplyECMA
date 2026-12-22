@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { Object.fromEntries([\"ab\"]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.fromEntries([\"ab\"]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { Object.fromEntries([1]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Object.fromEntries([1]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {

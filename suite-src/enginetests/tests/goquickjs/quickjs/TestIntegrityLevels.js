@@ -30,11 +30,11 @@ var t = {a: 1}; var p = new Proxy(t, {});
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var p = new Proxy({a: 1}, {defineProperty: function () { return false }});\n\t\t  try { Object.freeze(p) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var p = new Proxy({a: 1}, {defineProperty: function () { return false }});\n\t\t  try { Object.freeze(p) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var o = {}; Object.preventExtensions(o);\n\t\t  try { o.__defineGetter__(\"x\", function () {}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var o = {}; Object.preventExtensions(o);\n\t\t  try { o.__defineGetter__(\"x\", function () {}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

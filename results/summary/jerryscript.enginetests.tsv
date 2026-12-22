@@ -2270,7 +2270,7 @@ v8/harmony/bigint/as-int-n.js	fail	error	Failure: expected <-42> found <42>
 v8/harmony/bigint/dataview.js	fail	error	Did not throw exception, expected TypeError
 v8/harmony/bigint/div-special-cases.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/misc.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
-v8/harmony/bigint/mul-special-cases.js	fail	error	Failure: expected <310311456849139833686892187034
+v8/harmony/bigint/mul-special-cases.js	fail	error	Failure: expected <415615169726719139803034959186
 v8/harmony/bigint/regress-fftmul-2.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/regress-minuszero.js	fail	error	RangeError: Cannot allocate memory for a BigInt value
 v8/harmony/bigint/regressions.js	fail	error	RangeError: Cannot allocate memory for a BigInt value

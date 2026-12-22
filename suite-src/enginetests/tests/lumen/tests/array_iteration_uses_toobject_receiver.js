@@ -6,6 +6,6 @@ flags: [noStrict]
 ---*/
 Boolean.prototype[0]=true;Boolean.prototype.length=1;String(Array.prototype.map.call(false,function(v,i,o){return o instanceof Boolean}))
 ;
-checkEval((0, eval)("try{[].find(1);'no'}catch(e){e.constructor.name}"), "TypeError");
+checkEval(evalText("try{[].find(1);'no'}catch(e){e.constructor.name}"), "TypeError");
 
 ;__ce.end(undefined);

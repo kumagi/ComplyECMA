@@ -57,15 +57,15 @@ checkEval(JSON.parse('[[],[[]]]').length, "2");
 });
 
 testCase(13, function () {
-checkEval((0, eval)("try { JSON.parse('\"unterminated') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { JSON.parse('\"unterminated') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(14, function () {
-checkEval((0, eval)("try { JSON.parse('\"a\\tb\"') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { JSON.parse('\"a\\tb\"') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(15, function () {
-checkEval((0, eval)("try { JSON.parse('\"a\\\\qb\"') } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { JSON.parse('\"a\\\\qb\"') } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

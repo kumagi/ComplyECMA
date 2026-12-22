@@ -26,6 +26,6 @@ try { new Temporal.Duration(0, 0, 0, 0, -1, 1) } catch (e) { e.name }
 ;
 try { Temporal.Duration.from({}) } catch (e) { e.name }
 ;
-checkEval((0, eval)("try { new Temporal.Instant(0n).add({ days: 1 }) } catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try { new Temporal.Instant(0n).add({ days: 1 }) } catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

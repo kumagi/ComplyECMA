@@ -5,7 +5,7 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { eval(\"({__proto__: 1, __proto__: 2})\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"({__proto__: 1, __proto__: 2})\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(1, function () {

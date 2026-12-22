@@ -24,11 +24,11 @@ checkEval(String(new Int8Array([1,2,3]).with(0, 9) instanceof Int8Array), "true"
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { new Int8Array([1,2]).sort(null); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Int8Array([1,2]).sort(null); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { new Int8Array([1,2]).sort(1); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Int8Array([1,2]).sort(1); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
@@ -45,7 +45,7 @@ var a = new Int8Array(2)
 });
 
 testCase(8, function () {
-checkEval((0, eval)("var a = new Int8Array(2)\n\t\t  try { (function () { \"use strict\"; delete a[0] })(); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Int8Array(2)\n\t\t  try { (function () { \"use strict\"; delete a[0] })(); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {

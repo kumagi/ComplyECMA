@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { (function () { let x = 1; for (let x of [x]) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (function () { let x = 1; for (let x of [x]) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { (function () { let x = 1; for (const x of [x]) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (function () { let x = 1; for (const x of [x]) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { (function () { let x = 1; for (let x in {a: x}) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { (function () { let x = 1; for (let x in {a: x}) {} })() }\n\t\t  catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(3, function () {

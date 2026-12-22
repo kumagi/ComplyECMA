@@ -17,15 +17,15 @@ class B { constructor(seal) { if (seal) Object.preventExtensions(this) } }
 });
 
 testCase(1, function () {
-checkEval((0, eval)("class B { constructor() { Object.preventExtensions(this) } }\n\t\t  class C extends B { #m() {} }\n\t\t  try { new C(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class B { constructor() { Object.preventExtensions(this) } }\n\t\t  class C extends B { #m() {} }\n\t\t  try { new C(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("class B { constructor() { return Object.preventExtensions({}) } }\n\t\t  class C extends B { #x = 1 }\n\t\t  try { new C(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class B { constructor() { return Object.preventExtensions({}) } }\n\t\t  class C extends B { #x = 1 }\n\t\t  try { new C(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("class C { static #m() {} static assign() { this.#m = 0 } }\n\t\t  try { C.assign(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C { static #m() {} static assign() { this.#m = 0 } }\n\t\t  try { C.assign(); \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {

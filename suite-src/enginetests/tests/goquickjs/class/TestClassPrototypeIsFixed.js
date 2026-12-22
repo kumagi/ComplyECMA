@@ -19,15 +19,15 @@ class C {} var p = C.prototype; C.prototype = {}; checkEval(C.prototype === p, "
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { class C { static [\"prototype\"]() {} } } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { class C { static [\"prototype\"]() {} } } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { class C { static get [\"prototype\"]() {} } } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { class C { static get [\"prototype\"]() {} } } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { class C { static [\"prototype\"] = 1 } } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { class C { static [\"prototype\"] = 1 } } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {

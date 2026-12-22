@@ -40,11 +40,11 @@ class B { static m() { return "B.m" } }
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { eval(\"class C { static { return } }\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C { static { return } }\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { eval(\"class C { static { function f() { return 1 } this.r = f() } }; C.r\") }\n\t\t  catch (e) { e.constructor.name }"), "1");
+checkEval(evalText("try { eval(\"class C { static { function f() { return 1 } this.r = f() } }; C.r\") }\n\t\t  catch (e) { e.constructor.name }"), "1");
 });
 
 ;__ce.end(undefined);

@@ -24,6 +24,6 @@ try{Iterator.prototype.every.call(5, ()=>{}); 'no'}catch(e){e.constructor.name}
 ;
 try{Iterator.prototype.find.call(5, ()=>{}); 'no'}catch(e){e.constructor.name}
 ;
-checkEval((0, eval)("try{Iterator.prototype.toArray.call(5, ()=>{}); 'no'}catch(e){e.constructor.name}"), "TypeError");
+checkEval(evalText("try{Iterator.prototype.toArray.call(5, ()=>{}); 'no'}catch(e){e.constructor.name}"), "TypeError");
 
 ;__ce.end(undefined);

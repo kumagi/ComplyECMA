@@ -25,6 +25,7 @@ README.md explains the pipeline and how to measure; this file is what the code d
   jillclimb's enginetests were killed there; give them `MEM=16G`.
 - glibc 2.44 rounds cosh/sinh/expm1 near the end of the double range differently from
   2.43, so one scripts test depends on the host for engines that use the system libm.
+  Take that test's result from a host with 2.43. gen_report.py uses `.retry.json` only for timeouts.
 
 ## Key paths under $JSE
 
@@ -114,6 +115,10 @@ README.md explains the pipeline and how to measure; this file is what the code d
 
 - enginetests/scripts-suite includes must stay ES5: an ES6 construct there makes
   every test fail on Duktape, muJS, V7, Nashorn and Rhino.
+- Harness code must also parse on the oldest engines. muJS knows `eval` only as a direct
+  call (`geval = eval` fails), V7 has no accessors in object literals: either once failed
+  every test that included the file. After changing the harness or adding a source, look
+  for pairs of engine and source with no passes at all.
 - `FAMILY` in gen_report.py names engines that share their origin; an enginetest that only its
   own family passes is not counted. A new engine can so change the number of tests.
 - Missing `$262` hooks must throw `$262.x is not supported by this engine`;

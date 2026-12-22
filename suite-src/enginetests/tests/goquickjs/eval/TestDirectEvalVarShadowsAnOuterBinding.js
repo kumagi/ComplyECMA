@@ -53,7 +53,7 @@ function t(x) { eval("var x"); return x } checkEval(String(t(5)), "5");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("function t() { let x; eval(\"var x;\") }\n\t\t  try { t(); \"no error\" } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("function t() { let x; eval(\"var x;\") }\n\t\t  try { t(); \"no error\" } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

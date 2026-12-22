@@ -36,19 +36,19 @@ class C { get = 1 }; checkEval(String(new C().get), "1");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { eval(\"class C extends () => {} {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C extends () => {} {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { eval(\"class C extends async () => {} {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"class C extends async () => {} {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { eval(\"class C extends (() => {}) {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { eval(\"class C extends (() => {}) {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("try { eval(\"class C extends [() => {}] {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { eval(\"class C extends [() => {}] {}\"); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {

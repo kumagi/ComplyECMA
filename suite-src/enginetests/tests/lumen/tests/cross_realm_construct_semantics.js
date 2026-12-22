@@ -15,6 +15,6 @@ var C = $262.createRealm().global.eval(
                  '0, class extends Object { constructor() { return null; } }');
              try { new C(); 'no' } catch (e) { String(e.constructor === TypeError) }
 ;
-checkEval((0, eval)("var h = Proxy.revocable(function(){}, { get() { h.revoke(); } });\n             try { new h.proxy(); 'no' } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var h = Proxy.revocable(function(){}, { get() { h.revoke(); } });\n             try { new h.proxy(); 'no' } catch (e) { e.constructor.name }"), "TypeError");
 
 ;__ce.end(undefined);

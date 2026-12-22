@@ -50,7 +50,7 @@ var o = new Proxy({}, {set(t, k, v) { t[k] = v + "!"; return true }})
 });
 
 testCase(9, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  var o = Object.freeze({x: 1})\n\t\t  try { o.x = 2; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"\n\t\t  var o = Object.freeze({x: 1})\n\t\t  try { o.x = 2; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(10, function () {
@@ -58,15 +58,15 @@ var o = Object.freeze({x: 1}); o.x = 2; checkEval(o.x, "1");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("\"use strict\"\n\t\t  try { (null).x = 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\"use strict\"\n\t\t  try { (null).x = 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("try { undefined[0] = 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { undefined[0] = 1; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(13, function () {
-checkEval((0, eval)("var o = {}\n\t\t  try { o[Symbol.toPrimitive ? {toString() { throw new RangeError() }} : 0] = 1 }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var o = {}\n\t\t  try { o[Symbol.toPrimitive ? {toString() { throw new RangeError() }} : 0] = 1 }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(14, function () {

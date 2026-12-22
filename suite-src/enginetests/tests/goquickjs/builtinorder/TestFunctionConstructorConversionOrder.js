@@ -13,7 +13,7 @@ var seen = []
 });
 
 testCase(1, function () {
-checkEval((0, eval)("var p = {toString: function () { throw 1 }}\n\t\t  var body = {toString: function () { throw \"body\" }}\n\t\t  try { new Function(p, body) } catch (e) { String(e) }"), "1");
+checkEval(evalText("var p = {toString: function () { throw 1 }}\n\t\t  var body = {toString: function () { throw \"body\" }}\n\t\t  try { new Function(p, body) } catch (e) { String(e) }"), "1");
 });
 
 testCase(2, function () {

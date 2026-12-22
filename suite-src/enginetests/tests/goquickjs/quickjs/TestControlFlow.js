@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("if (true) 1; else 2;"), "1");
+checkEval(evalText("if (true) 1; else 2;"), "1");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("if (false) 1; else 2;"), "2");
+checkEval(evalText("if (false) 1; else 2;"), "2");
 });
 
 testCase(2, function () {

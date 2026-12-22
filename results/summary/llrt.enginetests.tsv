@@ -1765,7 +1765,7 @@ v8/json-stringify-holder.js	fail	error	Failure: expected <"{\\"a\\":true,\\"repl
 v8/json-stringify-recursive.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 v8/json.js	fail	error	Failure: expected <-0> found <0>
 v8/lookup-behind-property.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.39128574670536254>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.1284735487498414>
 v8/mjsunit-test-async.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	Error: exit status 1
 v8/modules-cycle.js	fail	error	Error: exit status 1
@@ -1971,7 +1971,7 @@ v8/regress/regress-crbug-1360736.js	fail	error	Did not throw exception, expected
 v8/regress/regress-crbug-1415249.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-1416395.js	fail	error	Failure: expected <["f","💩","b"]> found <["f","\\ud83d","\\udca9"]>
 v8/regress/regress-crbug-1437346.js	fail	error	Failure: expected <false> found <true>
-v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"    at <eval> (<input>:582:41)\\n    at eval (native)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:15:15)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:26:1)\\n">
+v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"    at <eval> (<input>:585:41)\\n    at eval (native)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:15:15)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:26:1)\\n">
 v8/regress/regress-crbug-1454650.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: too many captures
@@ -1986,7 +1986,6 @@ v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-487322.js	fail	error	RangeError: Invalid time zone: Asia/Katmandu
 v8/regress/regress-crbug-493284.js	fail	error	TypeError: not a function
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-562108903.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-604299.js	fail	error	RangeError: Invalid time zone: Asia/Katmandu
@@ -1996,7 +1995,7 @@ v8/regress/regress-crbug-621611.js	fail	error	Failure: expected <2.7182818284590
 v8/regress/regress-crbug-627935.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-crbug-663410.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-669540.js	fail	error	Did not throw exception, expected ReferenceError
-v8/regress/regress-crbug-679841.js	fail	error	Error: thread 'main' (1461693) panicked at libs/llrt_numbers/src/lib.rs:160:9:
+v8/regress/regress-crbug-679841.js	fail	error	Error: thread 'main' (1690214) panicked at libs/llrt_numbers/src/lib.rs:160:9:
 v8/regress/regress-crbug-682194.js	fail	error	TypeError: proxy: inconsistent defineProperty
 v8/regress/regress-crbug-702798.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: not a function

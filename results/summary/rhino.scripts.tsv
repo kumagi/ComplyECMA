@@ -1,5 +1,6 @@
 arguments/alias-reads-before-the-declaration.js	fail	error	Values differ: actual=function TypeError() { [native code for TypeError, arity=1] }
 arguments/alias-shadowed-in-a-block.js	fail	error	SyntaxError: identifier is a reserved word: class
+arguments/annex-b-block-function-arguments.js	fail	error	SyntaxError: missing ) after formal parameters
 arguments/apply-with-spread-this.js	fail	error	SyntaxError: syntax error
 arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	SyntaxError: syntax error
 arguments/forwarded-object-writes.js	fail	error	SyntaxError: syntax error
@@ -7,11 +8,13 @@ arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	SyntaxE
 arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: missing ; before statement
 arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Array[4]: actual=accessor, expected=undefined
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: missing ; before statement
+arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=35, expected=34
 arguments/optional-apply.js	fail	error	SyntaxError: syntax error
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: identifier is a reserved word: class
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: syntax error
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: syntax error
 array-hole-store/hole-store.js	fail	error	Values differ: actual=false, expected=true
+array-length/indices-around-int32-limit.js	fail	error	SyntaxError: syntax error
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	Array length: actual=1, expected=2
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=undefined, expected=function TypeError() { [native code for TypeError, arity=1] }
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	SyntaxError: identifier is a reserved word: class
@@ -25,6 +28,8 @@ array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	S
 array-methods/shift-on-sparse-private-arrays.js	fail	error	Values differ: actual=false, expected=true
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Cannot find function sort in object 20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1.
 array-methods/spread-string-fast-path.js	fail	error	SyntaxError: syntax error
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: invalid property id
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=3, expected=2
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: syntax error
@@ -40,7 +45,7 @@ assignment/member-reference-before-value.js	fail	error	SyntaxError: syntax error
 assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	Values differ: actual=undefined, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=2, expected=1
 bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	TypeError: Cannot convert BigInt to a number
-bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x00007b0be9f9e000, 1183744, 0) failed; error='Not enough space' (errno=12)
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Error: OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x0000774df9e9e000, 1183744, 0) failed; error='Not enough space' (errno=12)
 bigint/comparisons-with-numbers.js	fail	error	SyntaxError: syntax error
 bigint/int64-boundaries.js	fail	error	RangeError: BigInt is too large.
 bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: identifier is a reserved word: class
@@ -60,6 +65,7 @@ captured-variables/shared-cells-captured-out-of-order.js	fail	error	TypeError: T
 captured-variables/this-before-and-after-super.js	fail	error	SyntaxError: identifier is a reserved word: class
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: invalid property id
 class-fields/cached-definition-receivers.js	fail	error	SyntaxError: identifier is a reserved word: class
+class-fields/define-on-returned-objects.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-fields/literal-initializers.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-fields/private-is-extensible-order.js	fail	error	SyntaxError: identifier is a reserved word: class
 class-inline-new/inline-new.js	fail	error	SyntaxError: identifier is a reserved word: class
@@ -70,8 +76,9 @@ date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	SyntaxError: syntax error
+date/parse-compact-utc-offset.js	fail	error	SyntaxError: syntax error
 destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: missing ( before function parameters.
-destructuring/duplicate-proto.js	fail	error	expected SyntaxError: actual=false, expected=true
+destructuring/duplicate-proto.js	fail	error	SyntaxError: Property "__proto__" already defined in this object literal.
 destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	Values differ: actual=
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: identifier is a reserved word: class
@@ -255,7 +262,7 @@ general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	R
 general/shift-of-holes-reads-the-prototype.js	fail	error	Values differ: actual=false, expected=true
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000
 general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	ReferenceError: "Proxy" is not defined.
-general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: syntax error
 general/spread-and-rest.js	fail	error	SyntaxError: syntax error
 general/stores-at-the-length-of-an-array-with-room.js	fail	error	Values differ: actual=6, expected=5
 general/stores-to-literal-indices.js	fail	error	Values differ: actual=TypeError, expected=done
@@ -305,7 +312,9 @@ increment-index-reads/reads-of-int32-elements.js	fail	error	SyntaxError: TypeErr
 intl-collator-cache/cache-observables.js	fail	error	SyntaxError: syntax error
 intl-collator/comparisons-are-a-consistent-order.js	fail	error	SyntaxError: syntax error
 intl-collator/lone-surrogates.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-collator/long-runs.js	fail	error	SyntaxError: syntax error
 intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: "Intl" is not defined.
+intl-collator/numeric-order.js	fail	error	SyntaxError: syntax error
 intl-collator/search-collation.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-collator/uppercase-collation.js	fail	error	ReferenceError: "Intl" is not defined.
@@ -313,35 +322,47 @@ intl-datetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: synt
 intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	SyntaxError: TypeError: redeclaration of const dtf.
 intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: "Intl" is not defined.
-intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	SyntaxError: invalid property id
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	SyntaxError: syntax error
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-datetimeformat/partial-date-ranges.js	fail	error	SyntaxError: syntax error
+intl-datetimeformat/range-field-letters.js	fail	error	SyntaxError: syntax error
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-datetimeformat/style-hour-cycle.js	fail	error	SyntaxError: syntax error
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	SyntaxError: syntax error
-intl-datetimeformat/week-year-range.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	SyntaxError: syntax error
 intl-datetimeformat/zone-name-through-alias.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-displaynames/localized-codes.js	fail	error	SyntaxError: syntax error
 intl-displaynames/non-ascii-codes.js	fail	error	SyntaxError: syntax error
 intl-durationformat/format-matches-formattoparts.js	fail	error	SyntaxError: syntax error
+intl-durationformat/localized-units.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-listformat/format-matches-formattoparts.js	fail	error	SyntaxError: syntax error
+intl-listformat/long-list.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-listformat/surrogate-pair.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	SyntaxError: syntax error
 intl-locale/region-overrides-without-region-data.js	fail	error	SyntaxError: syntax error
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-locale/supported-time-zones.js	fail	error	SyntaxError: syntax error
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-locale/und-hour-cycles.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-locale/variant-length.js	fail	error	SyntaxError: syntax error
 intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/exponent-directional-rounding.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/format-matches-formattoparts.js	fail	error	SyntaxError: syntax error
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: "Intl" is not defined.
+intl-numberformat/plural-forms.js	fail	error	SyntaxError: invalid property id
 intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-numberformat/unit-pattern-without-digits.js	fail	error	SyntaxError: syntax error
 intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	SyntaxError: syntax error
@@ -351,7 +372,9 @@ intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	er
 intl-pluralrules/range-end-category.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-pluralrules/values-rounded-to-zero.js	fail	error	SyntaxError: syntax error
 intl-relativetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: syntax error
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	SyntaxError: syntax error
+intl-segmenter/word-and-grapheme-indices.js	fail	error	SyntaxError: syntax error
 intl-segmenter/word-like-rule-status.js	fail	error	ReferenceError: "Intl" is not defined.
 intl-tolocalestring-cache/cache-observables.js	fail	error	Error: js: illegal radix 0.
 iteration-without-results/async-generator-await-realm.js	fail	error	SyntaxError: missing ) in parenthetical
@@ -382,9 +405,11 @@ object-assign/key-order.js	fail	error	SyntaxError: invalid property id
 object-assign/proto-key.js	fail	error	SyntaxError: invalid property id
 object-freeze-private/freeze-private.js	fail	error	SyntaxError: identifier is a reserved word: class
 promises/allsettled-custom-resolve.js	fail	error	TypeError: Cannot find function withResolvers in object function Promise() {
+promises/any-unrelated-resolve.js	fail	error	TypeError: Cannot call method "call" of undefined
 promises/combinator-then.js	fail	error	SyntaxError: identifier is a reserved word: class
 promises/saved-capability-executor.js	fail	error	TypeError: Cannot call method "call" of undefined
 promises/split-capability.js	fail	error	TypeError: Cannot find function withResolvers in object function Promise() {
+prototype-reads/indexed-property-of-this.js	fail	error	SyntaxError: identifier is a reserved word: class
 prototype-reads/megamorphic-read-mutations.js	fail	error	Values differ: actual=20, expected=1
 prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	SyntaxError: syntax error
 prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js	fail	error	Values differ: actual=1, expected=1
@@ -435,6 +460,7 @@ regexp-modified/prototype-modified-during-split.js	fail	error	SyntaxError: synta
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	SyntaxError: TypeError: redeclaration of const re.
 regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: syntax error
 regexp-modified/redefined-flag-getter.js	fail	error	SyntaxError: syntax error
+regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: invalid property id
 regexp-modified/species-constructor.js	fail	error	SyntaxError: syntax error
 regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: syntax error
 regexp-modified/subclass.js	fail	error	SyntaxError: syntax error
@@ -443,6 +469,7 @@ regexp-result-storage/1-captures.js	fail	error	SyntaxError: invalid flag 'd' aft
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: invalid flag 'd' after regular expression
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=n, expected=
 sort/default-comparison-coercion.js	fail	error	SyntaxError: syntax error
+sort/short-length-returns-without-element-access.js	fail	error	SyntaxError: syntax error
 sort/stable-in-the-default-order.js	fail	error	Values differ: actual=out of order at 2, expected=stable
 sort/stable-with-a-comparison-function.js	fail	error	Values differ: actual=out of order at 2, expected=stable
 spread-arguments/lone-spread.js	fail	error	SyntaxError: syntax error
@@ -451,6 +478,8 @@ string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: miss
 string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: invalid property id
 string-appends/generators-and-async-functions.js	fail	error	SyntaxError: missing ; before statement
 string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: TypeError: redeclaration of const src.
+string-mappings/html-attribute-quotes.js	fail	error	SyntaxError: syntax error
+string-mappings/locale-case.js	fail	error	SyntaxError: syntax error
 string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: syntax error
 string-mappings/unicode-17-casing.js	fail	error	Values differ: actual=𖺻, expected=𖺠
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: identifier is a reserved word: super
@@ -474,6 +503,7 @@ tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Syntax
 tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	SyntaxError: syntax error
 temporal-calendars/date-add-large-deltas.js	fail	error	SyntaxError: syntax error
 temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: "Temporal" is not defined.
+temporal-calendars/field-access-order.js	fail	error	SyntaxError: syntax error
 temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: "Temporal" is not defined.
@@ -488,10 +518,11 @@ temporal-namespace/delete-now.js	fail	error	ReferenceError: "Temporal" is not de
 temporal-namespace/enumerable-property.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-namespace/foreign-new-target.js	fail	error	TypeError: TypeError: redeclaration of var toLocaleString.
 temporal-namespace/freeze.js	fail	error	ReferenceError: "Temporal" is not defined.
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	SyntaxError: syntax error
+temporal-namespace/locale-string.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-namespace/own-property-order.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: "Temporal" is not defined.
-temporal-namespace/string-and-json.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: "Temporal" is not defined.
@@ -502,6 +533,8 @@ temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	S
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: "Temporal" is not defined.
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: "Temporal" is not defined.
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: Cannot find function fromBase64 in object function Uint8Array() { [native code for Uint8Array.Uint8Array, arity=3] }
+typed-array/base64-and-hex-round-trip.js	fail	error	SyntaxError: syntax error
+typed-array/base64-options.js	fail	error	SyntaxError: syntax error
 typed-array/constant-index-fast-path.js	fail	error	TypeError: Cannot find function transfer in object [object ArrayBuffer].
 typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	TypeError: Cannot find function from in object function Int16Array() { [native code for Int16Array.Int16Array, arity=3] }
 typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	SyntaxError: invalid property id
@@ -510,20 +543,23 @@ typed-array/element-access.js	fail	error	SyntaxError: syntax error
 typed-array/immutable-element-descriptors.js	fail	error	TypeError: Cannot find function transferToImmutable in object [object ArrayBuffer].
 typed-array/immutable-element-store.js	fail	error	TypeError: Cannot find function transferToImmutable in object [object ArrayBuffer].
 typed-array/iteration-over-shared-buffers.js	fail	error	SyntaxError: syntax error
+typed-array/large-index.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined.
 typed-array/length.js	fail	error	SyntaxError: identifier is a reserved word: class
 typed-array/little-endian.js	fail	error	Array[0]: actual=1, expected=2
-typed-array/long-sort.js	fail	error	TypeError: Cannot find function sort in object NaN,0,-68,54,444,95,-232,-356,458,-485,60,-317,-363,-356,-441,-363,-247,166,276,155,-285,491,-386,114,-51,221,19,-216,56,483,156,256,-234,212,83,175,264,4,-170,325,-77,-58,45,-209,388,-361,117,305,-303,-185,276,-172,-126,-80,-301,-394,-25,-337,-420,-256,100,-186,445,-205,300,359,-247,0,-397,-170,-61,-429,-369,-283,-366,-127,381,-95,-259,423,-178,458,420,393,-147,460,-214,-309,51,265,328,-235,377,263,-385,-14,-319,179,-129,-163,398,3,352,168,310,-116,330,455,-367,-291,-390,348,-27,-381,203,-214,-134,428,-256,-386,-240,-234,-315,-60,246,-224,142,447,316,356,489,478,183,287,457,23,-23,36,-457,-374,217,-310,-25,-134,-476,254,382,288,467,-497,-462,-4 …
+typed-array/long-sort.js	fail	error	TypeError: Cannot find function sort in object NaN,0,-393,-52,159,-307,96,23,-259,144,-366,-497,341,-108,-9,478,-112,-34,-180,33,-137,297,370,-157,265,351,-88,135,483,-227,408,140,-30,442,169,-232,449,-322,-66,-478,80,-188,-200,-405,-315,-45,-55,-297,-379,-364,-94,425,367,-126,481,-243,219,409,-34,110,-242,44,-447,242,-100,482,181,446,417,-388,36,-143,-208,-54,209,-52,136,-231,-300,84,-295,-372,107,-457,224,-16,-176,-469,-162,206,-474,-453,9,-414,44,-74,95,-256,455,479,-346,-392,386,-30,-249,126,71,-433,-332,23,-365,-488,454,193,497,15,-294,-222,485,-260,-201,-415,-492,364,-450,261,136,359,-24,-442,500,-460,345,102,265,-39,209,305,261,399,495,453,-445,28,-8,-460,356,-123,-202,130,189,303,351 …
 typed-array/search-and-int-join.js	fail	error	SyntaxError: syntax error
 typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	TypeError: Cannot find function indexOf in object 5,-1,-1,-1,127,0,7,-1,0.
 typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: Cannot find function setFromHex in object 255.
 typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
 typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: Cannot find function sort in object 127,-128,0,-1,1,-128,127,42,-42.
+typed-array/sort-shared-and-ordinary.js	fail	error	SyntaxError: syntax error
 typedarray-apply/apply-observables.js	fail	error	TypeError: Cannot find function transfer in object [object ArrayBuffer].
 typedarray-subarray/subarray-observables.js	fail	error	Array length: actual=0, expected=2
 uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined.
 uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Array length: actual=1, expected=3
 uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	ReferenceError: "SharedArrayBuffer" is not defined.
+uri/decoding-across-chunks.js	fail	error	SyntaxError: syntax error
 uri/encodeuri-safe-prefix.js	fail	error	SyntaxError: syntax error
 uri/encodeuricomponent-safe-prefix.js	fail	error	SyntaxError: syntax error
 using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: missing ( before function parameters.

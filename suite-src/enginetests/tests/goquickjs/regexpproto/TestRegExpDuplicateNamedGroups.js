@@ -37,15 +37,15 @@ checkEval(JSON.stringify(/(?:(?<x>a)|(?<y>a)(?<x>b))(?:(?<z>c)|(?<z>d))/.exec("a
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { new RegExp(\"(?<x>a)(?<x>b)\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { new RegExp(\"(?<x>a)(?<x>b)\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("try { new RegExp(\"(?<x>a)|((?<x>b)(?<x>c))\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { new RegExp(\"(?<x>a)|((?<x>b)(?<x>c))\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { new RegExp(\"(?:(?<x>a)|b)(?<x>c)\") } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { new RegExp(\"(?:(?<x>a)|b)(?<x>c)\") } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

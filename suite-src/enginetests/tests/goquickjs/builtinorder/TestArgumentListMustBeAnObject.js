@@ -5,15 +5,15 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)("try { (function () {}).apply(null, \"1,2\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { (function () {}).apply(null, \"1,2\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { (function () {}).apply(null, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { (function () {}).apply(null, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { (function () {}).apply(null, Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { (function () {}).apply(null, Symbol()) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
@@ -21,15 +21,15 @@ function f() { return arguments.length } checkEval([f.apply(null), f.apply(null,
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { Reflect.apply(function () {}, null, null) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Reflect.apply(function () {}, null, null) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { Reflect.apply(function () {}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Reflect.apply(function () {}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { Reflect.construct(function () {}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Reflect.construct(function () {}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

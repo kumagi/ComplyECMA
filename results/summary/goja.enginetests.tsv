@@ -124,9 +124,9 @@ goquickjs/arraylike/TestArrayFromAsync-8.js	fail	error	TypeError: Object has no 
 goquickjs/arraylike/TestArrayFromAsync-9.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(27)
 goquickjs/arraylike/TestArrayHolesThroughTheChain.js	fail	error	got '[1,null,3,null,5]:5:0,2,4 | [null,3,null]:3:1 | -1 | true | [1,null,3,null,5,6]:6:0,2,4,5 | [2,null,6,null,10]:5:0,2,4 | 3 | [1,"AP",3,null,5]:5:0,1,2,4 | 1 | [1,"AP",3,5]:4:0,1,2,3 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"G",5]:5:0,2,3,4 | get3 | [1,"PX",3]:3:0,1,2 |...', expected '[1,null,3,null,5]:5:0,2,4 | [null,3,null]:3:1 | -1 | true | [1,null,3,null,5,6]:6:0,2,4,5 | [2,null,6,null,10]:5:0,2,4 | 3 | [1,"AP",3,null,5]:5:0,1,2,4 | 1 | [1,"AP",3,5]:4:0,1,2,3 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"G",5]:5:0,2,3,4 | get3 | [1,"PX",3]:3:0,1,2 |...' at test.js(14)
 goquickjs/arrayspecies/TestArraySort.js	fail	error	Error: panic: runtime error: index out of range [2] with length 1 [recovered, repanicked]
-goquickjs/async_loader/TestAsyncModuleLoaderCancels.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderCancels.js:271:11
-goquickjs/async_loader/TestAsyncModuleLoaderClose.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderClose.js:271:11
-goquickjs/async_loader/TestAsyncModuleLoaderSharesTheLimit.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderSharesTheLimit.js:271:27
+goquickjs/async_loader/TestAsyncModuleLoaderCancels.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderCancels.js:275:11
+goquickjs/async_loader/TestAsyncModuleLoaderClose.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderClose.js:275:11
+goquickjs/async_loader/TestAsyncModuleLoaderSharesTheLimit.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderSharesTheLimit.js:275:27
 goquickjs/atomics/TestAtomics.js	fail	error	case 0: ReferenceError: SharedArrayBuffer is not defined
 goquickjs/atomics/TestSharedArrayBuffer.js	fail	error	case 0: ReferenceError: SharedArrayBuffer is not defined
 goquickjs/calltree/TestCallTree.js	fail	error	Error: killed by SIGKILL
@@ -141,7 +141,7 @@ goquickjs/dispose/TestUsingDeclarations.js	fail	error	SyntaxError: Unexpected id
 goquickjs/earlyerror/TestArrowEndsItsExpression.js	fail	error	case 20: got 'undefined', expected 'SyntaxError' at test.js(31)
 goquickjs/earlyerror/TestAssignToConst.js	fail	error	case 8: got 'undefined', expected 'TypeError' at test.js(31)
 goquickjs/earlyerror/TestBlockFunctionDeclarationKinds.js	fail	error	SyntaxError: Identifier 'f' has already been declared at test.js
-goquickjs/earlyerror/TestDynamicImportSyntax.js	fail	error	SyntaxError: Unexpected reserved word at TestDynamicImportSyntax.js:272:25
+goquickjs/earlyerror/TestDynamicImportSyntax.js	fail	error	SyntaxError: Unexpected reserved word at TestDynamicImportSyntax.js:276:25
 goquickjs/earlyerror/TestFunctionShapeEarlyErrors.js	fail	error	case 0: expected a SyntaxError, got 0
 goquickjs/eval/TestForInSeesDeletions.js	fail	error	Error: panic: runtime error: index out of range [2] with length 2 [recovered, repanicked]
 goquickjs/fold/TestDeadCode.js	fail	error	case 0: got 'undefined:undefined|ReferenceError|ReferenceError|ReferenceError|1|functionundefined|1fin|a|b|a|5|1|7|ab|02|0,1|1:undefined|1|1|folded|after|undefined,2,undefined,6,undefined,11,13,undefined|SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,S...', expected 'undefined:undefined|undefined:undefined|undefined|ReferenceError|1|functionundefined|1fin|a|b|a|5|1|7|ab|02|0,1|1:undefined|1|1|folded|after|undefined,2,undefined,6,undefined,11,13,undefined|SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,SyntaxError,S...'
@@ -150,7 +150,7 @@ goquickjs/generator_state/TestAsyncFunctionPrototypeNotRead.js	fail	error	Syntax
 goquickjs/generator_state/TestGeneratorsSuspendingInTurn.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 goquickjs/generator_state/TestResumedFramesAreSetUp.js	fail	assert	Test262Error: got 'number | false | ctor ReferenceError | async number false | derived threw TypeError: wrong callee type for super() | newTarget true', expected 'number | false | ctor ReferenceError | async number false | newTarget true | derived ReferenceError,1,true'
 goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-goquickjs/import_referrer/TestDynamicImportReferrer.js	fail	error	SyntaxError: Unexpected reserved word at TestDynamicImportReferrer.js:271:11
+goquickjs/import_referrer/TestDynamicImportReferrer.js	fail	error	SyntaxError: Unexpected reserved word at TestDynamicImportReferrer.js:275:11
 goquickjs/intl/TestIntlFormats.js	fail	error	case 0: ReferenceError: Intl is not defined
 goquickjs/intl/TestIntlIsBuiltWhenAskedFor.js	fail	error	case 0: got 'undefined', expected 'object'
 goquickjs/intl/TestIntlLocale.js	fail	error	case 0: ReferenceError: Intl is not defined
@@ -292,9 +292,9 @@ graaljs/GR-53897.js	fail	error	error expected for: () => BigInt.asUintN(n, -1n) 
 graaljs/GR-54098.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'yudgs' at test.js
 graaljs/GR-54110-typed-array-elements.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(10))
 graaljs/GR-56527.js	fail	error	ReferenceError: Intl is not defined at test.js(21)
-graaljs/GR-56529.js	fail	error	Error: killed by SIGKILL
+graaljs/GR-56529.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 graaljs/GR-56677.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'digymsv' at test.js
-graaljs/GR-56689.js	fail	timeout	Test timed out
+graaljs/GR-56689.js	fail	error	Error: killed by SIGKILL
 graaljs/GR-56690.js	fail	error	RangeError: Maximum BigInt size exceeded at test.js(132)
 graaljs/GR-58180.js	unmeasurable		expected TypeError, got Error: $262.agent.broadcast is not supported by this engine at test.js(14)
 graaljs/GR-63512.js	fail	error	ReferenceError: Intl is not defined at test.js(21)
@@ -310,10 +310,10 @@ graaljs/GR-75167.js	fail	error	not the same: expected [value,proto], got [proto,
 graaljs/GR-75168.js	fail	error	not the same: expected [true], got [false] at test.js(14)
 graaljs/GR-78894.js	fail	error	error expected for: () => new Function('let {...rest,} = {};') at test.js(14)
 graaljs/array_integrity_level.js	fail	error	Error: fatal error: runtime: out of memory
-graaljs/array_materialized_integrity.js	fail	error	Error: fatal error: runtime: out of memory
+graaljs/array_materialized_integrity.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 graaljs/array_splice_integrity.js	fail	error	not the same: expected [function TypeError() { [native code] }], got [undefined] at test.js(14)
-graaljs/array_splice_large_length.js	fail	timeout	Test timed out
-graaljs/array_splice_remove_range_offset.js	fail	timeout	Test timed out
+graaljs/array_splice_large_length.js	fail	error	Error: killed by SIGKILL
+graaljs/array_splice_remove_range_offset.js	fail	error	Error: killed by SIGKILL
 graaljs/arraybuffer-transfer.js	fail	error	expected TypeError, got ReferenceError: SharedArrayBuffer is not defined at test.js(14)
 graaljs/arrow_parameters_yield_await.js	fail	error	SyntaxError: Illegal await-expression in formal parameters of async function at test.js
 graaljs/async_generator_indirect_reentrant_yield.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
@@ -367,8 +367,8 @@ jerryscript/array-prototype-slice.js	fail	assert	assertion failed: false at test
 jerryscript/array-prototype-sort.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/array-species.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/async-from-sync-iterator.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-jerryscript/atomics.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(32)
-jerryscript/builtin-objects-accessor-property-configurable.js	fail	error	TypeError: Cannot read property 'toUpperCase' of undefined or null at test.js(57)
+jerryscript/atomics.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(27)
+jerryscript/builtin-objects-accessor-property-configurable.js	fail	error	TypeError: Cannot read property 'toUpperCase' of undefined or null at test.js(52)
 jerryscript/class-fields2.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/class-fields4.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/class-inheritance-early-semantics.js	fail	error	Error: fatal error: runtime: out of memory
@@ -379,9 +379,9 @@ jerryscript/date-prototype-toprimitive.js	fail	assert	assertion failed: false at
 jerryscript/date-setters.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/date-tostring.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/directive.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/es.next/optional-chaining.js	fail	error	TypeError: Value is not an object: undefined at test.js(560)
+jerryscript/es.next/optional-chaining.js	fail	error	TypeError: Value is not an object: undefined at test.js(555)
 jerryscript/es.next/regression-test-issue-4870.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-jerryscript/es.next/regression-test-issue-4894.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(33)
+jerryscript/es.next/regression-test-issue-4894.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(28)
 jerryscript/eval-with.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/for-await-of-iterator-close.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 jerryscript/for-await-of.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
@@ -402,14 +402,14 @@ jerryscript/generator-yield-iterator.js	fail	error	Error: panic: runtime error: 
 jerryscript/global-uri-coding.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/json-parse.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/json-stringify.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/labelled-statements.js	fail	error	ReferenceError: f is not defined at test.js(463)
-jerryscript/length-property.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(68)
+jerryscript/labelled-statements.js	fail	error	ReferenceError: f is not defined at test.js(458)
+jerryscript/length-property.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(63)
 jerryscript/let11.js	fail	error	SyntaxError: Identifier 'b' has already been declared at <eval>:1:1(1)
 jerryscript/let14.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/let2.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/let3.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/let4.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/let7.js	fail	error	ReferenceError: f is not defined at test.js(70)
+jerryscript/let7.js	fail	error	ReferenceError: f is not defined at test.js(65)
 jerryscript/let9.js	fail	error	ReferenceError: a is not defined at <eval>:1:9(1)
 jerryscript/new-target.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/number-prototype-to-exponential.js	fail	assert	assertion failed: false at test.js(14)
@@ -417,7 +417,7 @@ jerryscript/number-prototype-to-fixed.js	fail	assert	assertion failed: false at 
 jerryscript/number-prototype-to-precision.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/number-prototype-to-string.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/object-pattern2.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/object-prototype-tostring.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(255)
+jerryscript/object-prototype-tostring.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(250)
 jerryscript/parser-oom.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/parser-oom2.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/private_fields.js	fail	assert	assertion failed: false at test.js(14)
@@ -446,12 +446,12 @@ jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: killed by SIGKI
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-2905.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-3063.js	fail	error	Error: fatal error: runtime: out of memory
-jerryscript/regression-test-issue-3097.js	fail	error	ReferenceError: $ is not defined at test.js(32)
+jerryscript/regression-test-issue-3097.js	fail	error	ReferenceError: $ is not defined at test.js(27)
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-3636.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/regression-test-issue-3671.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'undefined' at test.js(45)
+jerryscript/regression-test-issue-3671.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'undefined' at test.js(40)
 jerryscript/regression-test-issue-3785.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
-jerryscript/regression-test-issue-3814.js	fail	error	TypeError: Expecting a function in instanceof check, but got function () { [native code] } at test.js(40)
+jerryscript/regression-test-issue-3814.js	fail	error	TypeError: Expecting a function in instanceof check, but got function () { [native code] } at test.js(35)
 jerryscript/regression-test-issue-3836.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-3888.js	fail	error	SyntaxError: Identifier 'x' has already been declared at <eval>:1:1(0)
 jerryscript/regression-test-issue-4043.js	fail	assert	assertion failed: false at test.js(14)
@@ -461,7 +461,7 @@ jerryscript/regression-test-issue-4464.js	fail	assert	assertion failed: false at
 jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-4848.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 jerryscript/regression-test-issue-4875.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/regression-test-issue-4884.js	fail	error	ReferenceError: Atomics is not defined at test.js(37)
+jerryscript/regression-test-issue-4884.js	fail	error	ReferenceError: Atomics is not defined at test.js(32)
 jerryscript/regression-test-issue-4890.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 jerryscript/regression-test-issue-4901.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 jerryscript/regression-test-issue-5013.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
@@ -474,8 +474,8 @@ jerryscript/test_suite_24.js	fail	error	Error: fatal error: runtime: out of memo
 jerryscript/to-property-key.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/try-catch.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/typedArray-constructor.js	fail	error	Error: fatal error: runtime: out of memory
-jerryscript/typedArray-fill.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(908)
-jerryscript/typedArray-subarray.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(404)
+jerryscript/typedArray-fill.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(903)
+jerryscript/typedArray-subarray.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(399)
 jillclimb/activation_snapshot/executing_and_draining_requests.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 jillclimb/activation_snapshot/null_destructuring_destination_setup.js	fail	error	TypeError: Cannot convert undefined or null to object at write (test.js(6))
 jillclimb/aggregate_builtin/early_errors.js	fail	error	got 'false', expected 'true' at test.js(14)
@@ -1327,9 +1327,9 @@ quickjs/typedarray-subarray-species.js	fail	assert	assertion failed: got |3|, ex
 quickjs/var-limit-ignored-failure.js	fail	assert	assertion failed: got |false|, expected |true| (return arguments; })) at test.js(14)
 quickjs/wasi-stack-limit.js	fail	error	Error: killed by SIGKILL
 rhino/backwardcompat/backward-proto-property.js	fail	error	Failure: expected <false> found <true> at test.js(14)
-rhino/braceless-if-else-with-comments.js	fail	error	ReferenceError: a is not defined at test.js(24)
+rhino/braceless-if-else-with-comments.js	fail	error	ReferenceError: a is not defined at test.js(19)
 rhino/call-undefined-properties.js	fail	error	Failure: expected <false> found <true> at test.js(14)
-rhino/const-white-box.js	fail	error	TypeError: Assignment to constant variable. at test.js(53)
+rhino/const-white-box.js	fail	error	TypeError: Assignment to constant variable. at test.js(48)
 rhino/es2020/bigint-mapset.js	fail	error	Failure: expected <"lo54a key"> found <"lo54 key"> at test.js(14)
 rhino/es2020/bigint.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
 rhino/es2020/string-match-all.js	fail	error	Failure: expected <"String.prototype.matchAll called with a non-global RegExp argument"> found <"RegExp doesn't have global flag set"> at test.js(14)
@@ -1337,9 +1337,9 @@ rhino/es6/array-iterator-generic.js	fail	error	iteratorNext failed: {"value":[0,
 rhino/es6/collection-iterator.js	fail	error	Failure: expected <{}> found <{}> at test.js(14)
 rhino/es6/number.js	fail	error	Failure: expected <"RangeError: Precision -2 out of range."> found <"RangeError: toFixed() precision must be between 0 and 100"> at test.js(14)
 rhino/es6/same-value-zero.js	fail	error	Failure: expected <true> found <false> at test.js(14)
-rhino/es6/string.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+rhino/es6/string.js	fail	error	Error: SIGSEGV: segmentation violation
 rhino/es6/symbols.js	fail	error	TypeError: Cannot read property 'value' of undefined at TestWellKnown (test.js(47))
-rhino/extensions/external-array-test.js	fail	error	ReferenceError: testArray is not defined at test.js(26)
+rhino/extensions/external-array-test.js	fail	error	ReferenceError: testArray is not defined at test.js(21)
 rhino/harmony/generators-iteration.js	fail	error	TypeError: Object has no member 'next' at test.js(3)
 rhino/harmony/math-functions.js	fail	error	Failure: expected <1.5430806348152437> found <1.543080634815244> at test.js(14)
 rhino/harmony/math/math-acos.js	fail	error	Failure: expected <1.0471975511965976> found <1.0471975511965979> at test.js(14)
@@ -1355,10 +1355,10 @@ rhino/harmony/typed-array-set.js	fail	error	Failure: expected <"RangeError: offs
 rhino/harmony/typed-array-with.js	fail	error	Failure: expected <"RangeError: index -9 is out of bounds [-8..7]"> found <"RangeError: Invalid typed array index"> at test.js(14)
 rhino/harmony/typedarrays.js	fail	error	Did not throw exception at test.js(14)
 rhino/harmony/v8-symbols.js	fail	error	TypeError: Cannot read property 'value' of undefined at TestWellKnown (test.js(33))
-rhino/hash-collisions.js	fail	error	ReferenceError: collisions is not defined at test.js(26)
-rhino/inc-dec.js	fail	error	TypeError: Assignment to constant variable. at test.js(88)
+rhino/hash-collisions.js	fail	error	ReferenceError: collisions is not defined at test.js(21)
+rhino/inc-dec.js	fail	error	TypeError: Assignment to constant variable. at test.js(83)
 rhino/redefined-undefined.js	fail	error	TypeError: Cannot redefine property: undefined at defineProperty (native)
-rhino/top-level.js	fail	error	ReferenceError: global is not defined at test.js(25)
+rhino/top-level.js	fail	error	ReferenceError: global is not defined at test.js(20)
 spidermonkey-jit/arguments/alias-function-closed.js	fail	assert	assertEq: got 42, expected 52 at test.js(14)
 spidermonkey-jit/arguments/alias-function-not-closed.js	fail	error	SyntaxError: Identifier 'a' has already been declared at <eval>:1:1(0)
 spidermonkey-jit/arguments/defaults-bound-to-function.js	fail	error	ReferenceError: Cannot access a variable before initialization at h (test.js(3))
@@ -1860,7 +1860,7 @@ v8/array-tostring-stack-overflow.js	fail	error	Did not throw exception, expected
 v8/big-array-literal.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError> at test.js(14)
 v8/big-object-literal.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError> at test.js(14)
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined> at test.js(14)
-v8/bugs/bug-617.js	fail	error	TypeError: Not a function: /foo/ at test.js(40)
+v8/bugs/bug-617.js	fail	error	TypeError: Not a function: /foo/ at test.js(35)
 v8/bugs/bug-proto.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/call-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/call-lhs-web-compat-early-errors.js	fail	error	threw an exception: SyntaxError: Invalid left-hand side in assignment at <eval>:1:25 at test.js(14)
@@ -1902,7 +1902,7 @@ v8/es6/proxies-accesschecks.js	unmeasurable		Error: Error: $262.createRealm is n
 v8/es6/proxies-apply.js	fail	error	Failure: expected <0> found <1> at test.js(14)
 v8/es6/proxies-bind.js	fail	error	Failure: expected <["getPrototypeOf",null]> found <["getOwnPropertyDescriptor",null,"length"]> at test.js(14)
 v8/es6/proxies-construct.js	fail	error	Failure: expected <["a","b"]> found <[null,["a","b"]]> at test.js(14)
-v8/es6/proxies-example-membrane.js	fail	error	TypeError: Invalid property descriptor. Cannot both specify accessors and a value or writable attribute at test.js(82)
+v8/es6/proxies-example-membrane.js	fail	error	TypeError: Invalid property descriptor. Cannot both specify accessors and a value or writable attribute at test.js(77)
 v8/es6/proxies-for.js	fail	error	Failure: expected <[]> found <["p3","p4"]> at test.js(14)
 v8/es6/proxies-get.js	fail	error	Failure: expected <["[[Get]](iterator, Symbol(Symbol.iterator))","[[Get]](iterator, next)"]> found <["[[Get]](iterator, Symbol(Symbol.iterator))","[[Get]](iterator, next)","[[Get]](iterator, Symbol(Symbol.toStringTag))"]> at test.js(14)
 v8/es6/proxies-integrity.js	fail	error	TypeError: 'defineProperty' on proxy: trap returned falsish at freeze (native)
@@ -1952,7 +1952,7 @@ v8/harmony/async-for-of-non-iterable.js	fail	error	Failure: expected <true> foun
 v8/harmony/async-generators-return-broken-promise.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/harmony/async-generators-throw-caught.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/harmony/async-iterator-prototype-async-dispose.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-v8/harmony/async-module-ordinal-reset/entry.js	fail	error	SyntaxError: Unexpected reserved word at entry.js:603:1
+v8/harmony/async-module-ordinal-reset/entry.js	fail	error	SyntaxError: Unexpected reserved word at entry.js:604:1
 v8/harmony/atomics-waitasync.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at testOutOfBounds (test.js(5))
 v8/harmony/atomics.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at TestBadArray (test.js(9))
 v8/harmony/await-using-assignment-in-for-loop.js	fail	error	SyntaxError: Unexpected identifier at test.js
@@ -1963,12 +1963,12 @@ v8/harmony/await-using-tick-count.js	fail	error	SyntaxError: Unexpected identifi
 v8/harmony/await-using-valid-assignments-in-for-loop.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	error	SyntaxError: Unexpected identifier at test.js
-v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(58)
-v8/harmony/bigint/exp.js	fail	error	Error: fatal error: runtime: out of memory
-v8/harmony/bigint/regressions.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(53)
+v8/harmony/bigint/exp.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/harmony/bigint/regressions.js	fail	error	Error: fatal error: runtime: out of memory
 v8/harmony/bigint/tostring-toolong.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/harmony/class-static-blocks.js	fail	error	Did not throw exception while parsing at test.js(14)
-v8/harmony/disposable-stack-use-throws-if-disposed.js	fail	error	ReferenceError: DisposableStack is not defined at test.js(24)
+v8/harmony/disposable-stack-use-throws-if-disposed.js	fail	error	ReferenceError: DisposableStack is not defined at test.js(19)
 v8/harmony/explicit-resource-management-call-sync-from-async-receiver.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/for-using-of-await-using-of.js	fail	error	SyntaxError: Invalid left-hand side in for-in or for-of at test.js
 v8/harmony/function-tostring.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
@@ -1978,39 +1978,39 @@ v8/harmony/harmony-string-pad-start.js	fail	error	Error: fatal error: runtime: o
 v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0> at test.js(14)
 v8/harmony/iterator-take-drop-limit-range.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
 v8/harmony/json-parse-with-source-snapshot.js	fail	error	TypeError: Value is not object coercible at test.js(3)
-v8/harmony/modules-async-error-due-to-import.js	fail	error	SyntaxError: Unexpected reserved word at modules-async-error-due-to-import.js:608:5
-v8/harmony/modules-async-error-parent-entry.js	fail	error	SyntaxError: Unexpected reserved word at modules-async-error-parent-entry.js:607:19
+v8/harmony/modules-async-error-due-to-import.js	fail	error	SyntaxError: Unexpected reserved word at modules-async-error-due-to-import.js:609:5
+v8/harmony/modules-async-error-parent-entry.js	fail	error	SyntaxError: Unexpected reserved word at modules-async-error-parent-entry.js:608:19
 v8/harmony/modules-import-4.js	fail	error	SyntaxError: Unexpected reserved word at test.js
-v8/harmony/modules-import-attributes-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-1.js:603:1
-v8/harmony/modules-import-attributes-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-2.js:603:1
-v8/harmony/modules-import-attributes-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-3.js:603:1
-v8/harmony/modules-import-attributes-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-4.js:603:1
-v8/harmony/modules-import-attributes-text.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-text.js:603:1
-v8/harmony/modules-import-meta.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-meta.js:603:1
-v8/harmony/modules-import-rqstd-order-async-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-cycle.js:603:1
-v8/harmony/modules-import-rqstd-order-async-subgraph.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-subgraph.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-1.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-2.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-3.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-4.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-5.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-6.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-7.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-7.js:603:1
-v8/harmony/modules-import-rqstd-order-top-level-await-8.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-8.js:603:1
-v8/harmony/modules-import-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-2.js:603:1
-v8/harmony/modules-import-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-3.js:603:1
-v8/harmony/modules-import-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-4.js:603:1
-v8/harmony/modules-import-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-5.js:603:1
-v8/harmony/modules-import-top-level-await-6.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-6.js:603:1
-v8/harmony/modules-import-top-level-await-7.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-7.js:603:1
-v8/harmony/modules-import-top-level-await-8.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-8.js:603:1
-v8/harmony/modules-import-top-level-await-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-cycle.js:603:1
-v8/harmony/modules-import-top-level-await-exception-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-1.js:603:1
-v8/harmony/modules-import-top-level-await-exception-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-2.js:603:1
-v8/harmony/modules-import-top-level-await-exception-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-3.js:603:1
-v8/harmony/modules-top-level-await-cycle-error.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-error.js:603:1
-v8/harmony/modules-top-level-await-cycle-mixed.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-mixed.js:603:1
-v8/harmony/optional-chaining.js	fail	error	TypeError: Value is not an object: undefined at test.js(356)
+v8/harmony/modules-import-attributes-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-1.js:604:1
+v8/harmony/modules-import-attributes-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-2.js:604:1
+v8/harmony/modules-import-attributes-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-3.js:604:1
+v8/harmony/modules-import-attributes-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-4.js:604:1
+v8/harmony/modules-import-attributes-text.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-attributes-text.js:604:1
+v8/harmony/modules-import-meta.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-meta.js:604:1
+v8/harmony/modules-import-rqstd-order-async-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-cycle.js:604:1
+v8/harmony/modules-import-rqstd-order-async-subgraph.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-subgraph.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-1.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-2.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-3.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-4.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-5.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-6.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-7.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-7.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-8.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-8.js:604:1
+v8/harmony/modules-import-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-2.js:604:1
+v8/harmony/modules-import-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-3.js:604:1
+v8/harmony/modules-import-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-4.js:604:1
+v8/harmony/modules-import-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-5.js:605:1
+v8/harmony/modules-import-top-level-await-6.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-6.js:604:1
+v8/harmony/modules-import-top-level-await-7.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-7.js:604:1
+v8/harmony/modules-import-top-level-await-8.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-8.js:604:1
+v8/harmony/modules-import-top-level-await-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-cycle.js:604:1
+v8/harmony/modules-import-top-level-await-exception-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-1.js:604:1
+v8/harmony/modules-import-top-level-await-exception-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-2.js:604:1
+v8/harmony/modules-import-top-level-await-exception-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-3.js:604:1
+v8/harmony/modules-top-level-await-cycle-error.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-error.js:604:1
+v8/harmony/modules-top-level-await-cycle-mixed.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-mixed.js:604:1
+v8/harmony/optional-chaining.js	fail	error	TypeError: Value is not an object: undefined at test.js(351)
 v8/harmony/private-fields-nonextensible-global-proxy-no-lazy-feedback.js	fail	error	TypeError: Cannot add private field to non-extensible object at <instance_members_initializer> (test.js(5))
 v8/harmony/promise-any-overflow-1.js	fail	assert	Test262Error: promise was expected to reject
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
@@ -2026,12 +2026,12 @@ v8/harmony/regress/regress-369652654.js	fail	assert	Test262Error: Object <{}> is
 v8/harmony/regress/regress-380677637.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/harmony/regress/regress-385406640.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/regress/regress-409478039.js	fail	error	SyntaxError: Unexpected identifier at test.js
-v8/harmony/regress/regress-416302802.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(24)
-v8/harmony/regress/regress-418804470.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(24)
+v8/harmony/regress/regress-416302802.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(19)
+v8/harmony/regress/regress-418804470.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(19)
 v8/harmony/regress/regress-436181695.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/regress/regress-437612640.js	fail	error	SyntaxError: Unexpected identifier at test.js
 v8/harmony/regress/regress-440585463.js	fail	error	SyntaxError: Unexpected identifier at test.js
-v8/harmony/regress/regress-499254996.js	fail	error	SyntaxError: Unexpected identifier at regress-499254996.js:611:7
+v8/harmony/regress/regress-499254996.js	fail	error	SyntaxError: Unexpected identifier at regress-499254996.js:614:7
 v8/harmony/regress/regress-771470.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/harmony/regress/regress-897436.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/harmony/regress/regress-crbug-1410963.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'vi' at test.js
@@ -2045,59 +2045,59 @@ v8/invalid-lhs.js	fail	error	Object <{}> is not an instance of <ReferenceError> 
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"unexpected EOF"> at test.js(14)
 v8/json-parser-recursive.js	fail	error	SyntaxError: exceeded max depth at parse (native)
 v8/json-stringify-recursive.js	fail	error	Error: killed by SIGKILL
-v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: Unexpected reserved word at keyed-has-ic-module-export.js:582:1
+v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: Unexpected reserved word at keyed-has-ic-module-export.js:585:1
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/math-exp-precision.js	fail	error	Failure (relative difference of 1 for input 709.4866052996612): expected <true> found <false> at test.js(14)
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.3033583100754272> at test.js(14)
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.38626055095322576> at test.js(14)
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/modules-circular-valid.js	fail	error	SyntaxError: Unexpected reserved word at modules-circular-valid.js:603:1
-v8/modules-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-cycle.js:603:1
-v8/modules-default-name1.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name1.js:603:1
-v8/modules-default-name2.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name2.js:603:1
-v8/modules-default-name3.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name3.js:603:1
-v8/modules-default-name4.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name4.js:603:1
-v8/modules-default-name5.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name5.js:603:1
-v8/modules-default-name6.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name6.js:603:1
+v8/modules-circular-valid.js	fail	error	SyntaxError: Unexpected reserved word at modules-circular-valid.js:604:1
+v8/modules-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-cycle.js:604:1
+v8/modules-default-name1.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name1.js:604:1
+v8/modules-default-name2.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name2.js:604:1
+v8/modules-default-name3.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name3.js:604:1
+v8/modules-default-name4.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name4.js:604:1
+v8/modules-default-name5.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name5.js:604:1
+v8/modules-default-name6.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name6.js:604:1
 v8/modules-default-name7.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name7.js:604:1
-v8/modules-default-name8.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name8.js:603:1
-v8/modules-default-name9.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name9.js:603:1
-v8/modules-default.js	fail	error	SyntaxError: Unexpected reserved word at modules-default.js:603:1
-v8/modules-empty-import1.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import1.js:603:1
-v8/modules-empty-import2.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import2.js:603:1
-v8/modules-empty-import3.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import3.js:603:1
-v8/modules-empty-import4.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import4.js:603:1
-v8/modules-export-star-as1.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as1.js:603:1
-v8/modules-export-star-as2.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as2.js:603:1
-v8/modules-export-star-as3.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as3.js:603:1
-v8/modules-exports1.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports1.js:582:1
-v8/modules-exports2.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports2.js:582:1
-v8/modules-exports3.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports3.js:582:1
-v8/modules-imports1.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports1.js:603:1
-v8/modules-imports2.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports2.js:603:1
-v8/modules-imports3.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports3.js:603:1
-v8/modules-imports4.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports4.js:603:1
-v8/modules-imports5.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports5.js:603:1
-v8/modules-imports6.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports6.js:603:1
-v8/modules-imports7.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports7.js:603:1
-v8/modules-imports8.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports8.js:603:1
-v8/modules-init1.js	fail	error	SyntaxError: Unexpected reserved word at modules-init1.js:603:1
-v8/modules-init2.js	fail	error	SyntaxError: Unexpected reserved word at modules-init2.js:603:1
-v8/modules-init3.js	fail	error	SyntaxError: Unexpected reserved word at modules-init3.js:603:1
-v8/modules-init4.js	fail	error	SyntaxError: Unexpected reserved word at modules-init4.js:603:1
-v8/modules-many-bindings-lazy.js	fail	error	SyntaxError: Unexpected reserved word at modules-many-bindings-lazy.js:603:1
-v8/modules-namespace-getownproperty1.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-getownproperty1.js:603:1
-v8/modules-namespace-getownproperty2.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-getownproperty2.js:603:1
-v8/modules-namespace-super-access-tdz.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-access-tdz.js:603:1
-v8/modules-namespace-super-property-set.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-property-set.js:603:1
-v8/modules-namespace-super-set-tdz-with-accessor.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-set-tdz-with-accessor.js:603:1
-v8/modules-namespace1.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace1.js:603:1
-v8/modules-namespace2.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace2.js:603:1
-v8/modules-namespace3.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace3.js:603:1
-v8/modules-namespace4.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace4.js:603:1
-v8/modules-relative-path.js	fail	error	SyntaxError: Unexpected reserved word at modules-relative-path.js:603:1
-v8/modules-reset.js	fail	error	SyntaxError: Unexpected reserved word at modules-reset.js:607:1
-v8/modules-star-exports-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-star-exports-cycle.js:603:1
-v8/modules-star-exports-indirect-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-star-exports-indirect-cycle.js:603:1
+v8/modules-default-name8.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name8.js:604:1
+v8/modules-default-name9.js	fail	error	SyntaxError: Unexpected reserved word at modules-default-name9.js:604:1
+v8/modules-default.js	fail	error	SyntaxError: Unexpected reserved word at modules-default.js:604:1
+v8/modules-empty-import1.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import1.js:604:1
+v8/modules-empty-import2.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import2.js:604:1
+v8/modules-empty-import3.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import3.js:604:1
+v8/modules-empty-import4.js	fail	error	SyntaxError: Unexpected reserved word at modules-empty-import4.js:604:1
+v8/modules-export-star-as1.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as1.js:604:1
+v8/modules-export-star-as2.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as2.js:604:1
+v8/modules-export-star-as3.js	fail	error	SyntaxError: Unexpected reserved word at modules-export-star-as3.js:604:1
+v8/modules-exports1.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports1.js:585:1
+v8/modules-exports2.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports2.js:585:1
+v8/modules-exports3.js	fail	error	SyntaxError: Unexpected reserved word at modules-exports3.js:585:1
+v8/modules-imports1.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports1.js:604:1
+v8/modules-imports2.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports2.js:604:1
+v8/modules-imports3.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports3.js:604:1
+v8/modules-imports4.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports4.js:604:1
+v8/modules-imports5.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports5.js:604:1
+v8/modules-imports6.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports6.js:604:1
+v8/modules-imports7.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports7.js:604:1
+v8/modules-imports8.js	fail	error	SyntaxError: Unexpected reserved word at modules-imports8.js:604:1
+v8/modules-init1.js	fail	error	SyntaxError: Unexpected reserved word at modules-init1.js:604:1
+v8/modules-init2.js	fail	error	SyntaxError: Unexpected reserved word at modules-init2.js:604:1
+v8/modules-init3.js	fail	error	SyntaxError: Unexpected reserved word at modules-init3.js:604:1
+v8/modules-init4.js	fail	error	SyntaxError: Unexpected reserved word at modules-init4.js:604:1
+v8/modules-many-bindings-lazy.js	fail	error	SyntaxError: Unexpected reserved word at modules-many-bindings-lazy.js:604:1
+v8/modules-namespace-getownproperty1.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-getownproperty1.js:604:1
+v8/modules-namespace-getownproperty2.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-getownproperty2.js:604:1
+v8/modules-namespace-super-access-tdz.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-access-tdz.js:604:1
+v8/modules-namespace-super-property-set.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-property-set.js:604:1
+v8/modules-namespace-super-set-tdz-with-accessor.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace-super-set-tdz-with-accessor.js:604:1
+v8/modules-namespace1.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace1.js:604:1
+v8/modules-namespace2.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace2.js:604:1
+v8/modules-namespace3.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace3.js:604:1
+v8/modules-namespace4.js	fail	error	SyntaxError: Unexpected reserved word at modules-namespace4.js:604:1
+v8/modules-relative-path.js	fail	error	SyntaxError: Unexpected reserved word at modules-relative-path.js:604:1
+v8/modules-reset.js	fail	error	SyntaxError: Unexpected reserved word at modules-reset.js:608:1
+v8/modules-star-exports-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-star-exports-cycle.js:604:1
+v8/modules-star-exports-indirect-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-star-exports-indirect-cycle.js:604:1
 v8/modules-this.js	fail	error	Failure: expected <undefined> found <[object global]> at test.js(14)
 v8/new-function.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/number-tostring-big-integer.js	fail	error	Failure: expected <"314404114120101444444424000000000000000"> found <"314404114120101444444443333322044102313"> at test.js(14)
@@ -2107,7 +2107,7 @@ v8/print.js	fail	error	Failure (printErr should be defined): expected <"function
 v8/promise-combinator-closure-return-value.js	fail	error	Failure: expected <{"sentinel":true}> found <undefined> at test.js(14)
 v8/property-load-across-eval.js	fail	error	Failure: expected <4> found <2> at test.js(14)
 v8/queue-microtask-cross-realm-callback-report-exception.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/random-bit-correlations.js	fail	error	RangeError: Cannot convert 181939991499987.75 to a BigInt at BigInt (native)
+v8/random-bit-correlations.js	fail	error	RangeError: Cannot convert 1091534101751845.8 to a BigInt at BigInt (native)
 v8/realm-property-access.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regexp-cache-replace.js	fail	error	Failure: expected <"o"> found <undefined> at test.js(14)
 v8/regexp-capture-3.js	fail	error	Failure: expected <"abcd"> found <undefined> at test.js(14)
@@ -2123,11 +2123,11 @@ v8/regexp-unicode-sets.js	fail	error	SyntaxError: Invalid flags supplied to RegE
 v8/regexp/drain.js	fail	error	Error: killed by SIGKILL
 v8/regexp/unicode-negated-class-max-code-point.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
 v8/regress-353561476.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/regress-367066330.js	fail	error	SyntaxError: Unexpected reserved word at regress-367066330.js:605:1
+v8/regress-367066330.js	fail	error	SyntaxError: Unexpected reserved word at regress-367066330.js:606:1
 v8/regress-419081101.js	fail	error	SyntaxError: Identifier 'f4' has already been declared at <eval>:1:1(0)
 v8/regress-crbug-1374042.js	fail	error	Error: killed by SIGKILL
 v8/regress-crbug-370694832.js	fail	error	SyntaxError: Identifier 'f' has already been declared at <eval>:1:1(0)
-v8/regress-module-export-proto-helper.js	fail	error	SyntaxError: Unexpected reserved word at regress-module-export-proto-helper.js:582:1
+v8/regress-module-export-proto-helper.js	fail	error	SyntaxError: Unexpected reserved word at regress-module-export-proto-helper.js:585:1
 v8/regress/async-generator-is-awaiting.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/regress/redeclaration-error-types.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regexp-489358153.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
@@ -2138,14 +2138,14 @@ v8/regress/regress-1033966.js	unmeasurable		Error: Error: $262.createRealm is no
 v8/regress/regress-1075514.js	fail	error	Failure: expected <""> found <undefined> at test.js(14)
 v8/regress/regress-1122.js	fail	error	Did not throw exception at test.js(14)
 v8/regress/regress-1132.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-11558.js	fail	error	TypeError: Cannot convert a Symbol value to a string at test.js(53)
-v8/regress/regress-1158124.js	fail	error	TypeError: Object has no member 'printErr' at test.js(32)
+v8/regress/regress-11558.js	fail	error	TypeError: Cannot convert a Symbol value to a string at test.js(48)
+v8/regress/regress-1158124.js	fail	error	TypeError: Object has no member 'printErr' at test.js(27)
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError at test.js(14)
 v8/regress/regress-1170.js	fail	error	unreachable at test.js(14)
 v8/regress/regress-1185072.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined> at test.js(14)
 v8/regress/regress-1207679.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-1208782.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(26)
+v8/regress/regress-1208782.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(21)
 v8/regress/regress-1215653.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/regress/regress-1236560.js	fail	error	Error: killed by SIGKILL
@@ -2154,7 +2154,7 @@ v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected Synta
 v8/regress/regress-126412.js	fail	error	SyntaxError: Invalid regular expression (regexp2): (A{9999999999}B|C*)*D (Invalid regular expression (regexp2): (A{9999999999}B|C*)*D (error parsing regexp: capture group number out of range in `(A{9999999999}B|C*)*D`)) at test.js
 v8/regress/regress-136048.js	fail	error	Failure: expected <"SyntaxError: Invalid regular expression flags"> found <"SyntaxError: SyntaxError: Invalid flags supplied to RegExp constructor '\\\\u0069' at <eval>:1:1"> at test.js(14)
 v8/regress/regress-1409058.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
-v8/regress/regress-1432470.js	fail	error	Error: SIGSEGV: segmentation violation
+v8/regress/regress-1432470.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-14333.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
 v8/regress/regress-1447383.js	fail	error	Did not throw exception, expected TypeError at test.js(14)
 v8/regress/regress-148378.js	fail	error	Error: killed by SIGKILL
@@ -2171,7 +2171,7 @@ v8/regress/regress-3116.js	fail	error	Failure: expected <"Sun Mar 09 2014 03:00:
 v8/regress/regress-3159.js	fail	error	Failure: expected <"start offset of Uint32Array should be a multiple of 4"> found <"Start offset of Uint32Array should be a multiple of 4"> at test.js(14)
 v8/regress/regress-3229.js	fail	error	Failure: expected <"\\\\/"> found <"\\\\u002f"> at test.js(14)
 v8/regress/regress-331074427.js	fail	error	Object <undefined> is not an instance of <RangeError> at test.js(14)
-v8/regress/regress-336820.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-336820.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-3404.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
 v8/regress/regress-350865.js	fail	error	Error: killed by SIGKILL
@@ -2184,10 +2184,10 @@ v8/regress/regress-394874187.js	fail	error	SyntaxError: Invalid flags supplied t
 v8/regress/regress-397720949.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(4))
 v8/regress/regress-398067539.js	fail	error	Failure: expected <"{\\"-∞\\":-9007199254740992}"> found <"{\\"-Infinity\\":-9007199254740992}"> at test.js(14)
 v8/regress/regress-411210.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-421228429.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(24)
+v8/regress/regress-421228429.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(19)
 v8/regress/regress-438523582.js	fail	error	Did not throw exception at test.js(14)
 v8/regress/regress-438732677.js	fail	error	SyntaxError: Unexpected reserved word at test.js
-v8/regress/regress-444805.js	fail	error	Error: Error: just error at test.js(25)
+v8/regress/regress-444805.js	fail	error	Error: Error: just error at test.js(20)
 v8/regress/regress-447613219.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-4509-Class-constructor-typeerror-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(15))
 v8/regress/regress-4693.js	fail	error	ReferenceError: f is not defined at test.js(3)
@@ -2199,8 +2199,8 @@ v8/regress/regress-485267831.js	fail	error	Did not throw exception, expected Ran
 v8/regress/regress-485900020.js	fail	error	Failure: expected <["object","number"]> found <["object","number","number"]> at test.js(14)
 v8/regress/regress-489941769.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at f4 (test.js(1))
 v8/regress/regress-491461591.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-v8/regress/regress-494306044.js	fail	error	ReferenceError: Temporal is not defined at test.js(68)
-v8/regress/regress-494388373.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(46)
+v8/regress/regress-494306044.js	fail	error	ReferenceError: Temporal is not defined at test.js(63)
+v8/regress/regress-494388373.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(41)
 v8/regress/regress-494690599.js	fail	error	SyntaxError: Identifier 'f' has already been declared at <eval>:1:1(0)
 v8/regress/regress-498464176.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
 v8/regress/regress-500980.js	fail	error	Object <{}> is not an instance of <TypeError> but of <RangeError> at test.js(14)
@@ -2215,14 +2215,14 @@ v8/regress/regress-515252150.js	unmeasurable		Error: Error: $262.createRealm is 
 v8/regress/regress-515494863.js	fail	error	SyntaxError: Unexpected reserved word at test.js
 v8/regress/regress-516455365.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'gv' at test.js
 v8/regress/regress-518853249.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'd' at test.js
-v8/regress/regress-522126182.js	fail	error	Error: fatal error: runtime: out of memory
-v8/regress/regress-525472602.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+v8/regress/regress-522126182.js	fail	error	Error: SIGSEGV: segmentation violation
+v8/regress/regress-525472602.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-525787258.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'mgvsdi' at test.js
 v8/regress/regress-533926191.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-5434.js	fail	error	Failure: expected <5> found <0> at test.js(14)
 v8/regress/regress-543994.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-549231120.js	fail	error	Object <{}> is not an instance of <RangeError> but of <ReferenceError> at test.js(14)
-v8/regress/regress-5566.js	fail	error	TypeError: Cannot read property 'configurable' of undefined at test.js(86)
+v8/regress/regress-5566.js	fail	error	TypeError: Cannot read property 'configurable' of undefined at test.js(81)
 v8/regress/regress-566974791.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 v8/regress/regress-567222737.js	fail	error	SyntaxError: Invalid left-hand side in for-in or for-of at test.js
 v8/regress/regress-568794851.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
@@ -2230,7 +2230,7 @@ v8/regress/regress-571853016.js	unmeasurable		Error: Error: $262.createRealm is 
 v8/regress/regress-571871980.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
 v8/regress/regress-572400584.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-573037572.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'yv' at test.js
-v8/regress/regress-573048572.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(25)
+v8/regress/regress-573048572.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(20)
 v8/regress/regress-573263262.js	fail	error	Did not throw exception, expected SyntaxError at test.js(14)
 v8/regress/regress-5736.js	fail	error	Failure: expected <1> found <2> at test.js(14)
 v8/regress/regress-573777594.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
@@ -2246,20 +2246,20 @@ v8/regress/regress-578775.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-581.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-586878505.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-587416477.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-592302376.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(54)
+v8/regress/regress-592302376.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(49)
 v8/regress/regress-595319.js	fail	error	Did not throw exception, expected TypeError at test.js(14)
-v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"SyntaxError: Illegal continue statement at <eval>:1:6"> at test.js(14)
 v8/regress/regress-631050.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-649067.js	fail	error	Failure: expected <1> found <undefined> at test.js(14)
 v8/regress/regress-6657.js	fail	error	Failure: expected <[5,4,3]> found <[5,4]> at test.js(14)
 v8/regress/regress-6677.js	fail	error	Did not throw exception, expected TypeError at test.js(14)
-v8/regress/regress-6681.js	fail	error	SyntaxError: Unexpected reserved word at regress-6681.js:603:1
+v8/regress/regress-6681.js	fail	error	SyntaxError: Unexpected reserved word at regress-6681.js:604:1
 v8/regress/regress-6708.js	fail	error	Failure: expected <[0,1]> found <[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,0,1]> at test.js(14)
 v8/regress/regress-6711.js	fail	error	Did not throw exception, expected ReferenceError at test.js(14)
 v8/regress/regress-681984.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-689016.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
-v8/regress/regress-696332.js	fail	error	ReferenceError: foo is not defined at test.js(42)
+v8/regress/regress-696332.js	fail	error	ReferenceError: foo is not defined at test.js(37)
 v8/regress/regress-705934.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-707066.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-720247.js	fail	error	ReferenceError: a is not defined at <eval>:1:36(9)
@@ -2282,23 +2282,23 @@ v8/regress/regress-904275.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError> at test.js(14)
 v8/regress/regress-91120.js	fail	error	ReferenceError: g is not defined at f (test.js(5))
 v8/regress/regress-918.js	fail	error	Did not throw exception at test.js(14)
-v8/regress/regress-923723.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-923723.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
 v8/regress/regress-944.js	fail	error	Failure: expected <1290722550999> found <null> at test.js(14)
 v8/regress/regress-980891.js	fail	error	RangeError: regexp2: maximum backtracking stack size exceeded at match (native)
 v8/regress/regress-class-reindex-stack-overflow.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-100859.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-1011596-module.js	fail	error	SyntaxError: Unexpected reserved word at regress-crbug-1011596-module.js:582:1
-v8/regress/regress-crbug-1011596.js	fail	error	SyntaxError: Unexpected reserved word at regress-crbug-1011596.js:603:1
-v8/regress/regress-crbug-1024099.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(27)
+v8/regress/regress-crbug-1011596-module.js	fail	error	SyntaxError: Unexpected reserved word at regress-crbug-1011596-module.js:585:1
+v8/regress/regress-crbug-1011596.js	fail	error	SyntaxError: Unexpected reserved word at regress-crbug-1011596.js:604:1
+v8/regress/regress-crbug-1024099.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(22)
 v8/regress/regress-crbug-1031479.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0> at test.js(14)
 v8/regress/regress-crbug-1041251.js	fail	error	Did not throw exception, expected TypeError at test.js(14)
-v8/regress/regress-crbug-1052647.js	fail	error	ReferenceError: Intl is not defined at test.js(27)
+v8/regress/regress-crbug-1052647.js	fail	error	ReferenceError: Intl is not defined at test.js(22)
 v8/regress/regress-crbug-1072947.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1235182.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: Cannot add private field to non-extensible object at <instance_members_initializer> (test.js(5))
-v8/regress/regress-crbug-1306929.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(24)
-v8/regress/regress-crbug-1307310.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(25)
+v8/regress/regress-crbug-1306929.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(19)
+v8/regress/regress-crbug-1307310.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(20)
 v8/regress/regress-crbug-1321899-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-crbug-1321899-4.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-crbug-1321899-6.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -2306,14 +2306,14 @@ v8/regress/regress-crbug-1339722-2.js	unmeasurable		Error: Error: $262.createRea
 v8/regress/regress-crbug-1339722-4.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-crbug-1339722-6.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-crbug-1339722-8.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/regress/regress-crbug-1347721.js	fail	error	TypeError: Object has no member 'resize' at test.js(51)
+v8/regress/regress-crbug-1347721.js	fail	error	TypeError: Object has no member 'resize' at test.js(46)
 v8/regress/regress-crbug-1357318.js	fail	error	Failure: expected <0> found <1> at test.js(14)
 v8/regress/regress-crbug-1360736.js	fail	error	Did not throw exception, expected TypeError at test.js(14)
-v8/regress/regress-crbug-1377840.js	fail	error	TypeError: Object has no member 'resize' at test.js(39)
+v8/regress/regress-crbug-1377840.js	fail	error	TypeError: Object has no member 'resize' at test.js(34)
 v8/regress/regress-crbug-1381064.js	fail	error	TypeError: Object has no member 'resize' at test.js(4)
-v8/regress/regress-crbug-1384474-variant2.js	fail	error	TypeError: Object has no member 'resize' at test.js(49)
-v8/regress/regress-crbug-1384474-variant3.js	fail	error	TypeError: Object has no member 'resize' at test.js(49)
-v8/regress/regress-crbug-1384474.js	fail	error	TypeError: Object has no member 'resize' at test.js(42)
+v8/regress/regress-crbug-1384474-variant2.js	fail	error	TypeError: Object has no member 'resize' at test.js(44)
+v8/regress/regress-crbug-1384474-variant3.js	fail	error	TypeError: Object has no member 'resize' at test.js(44)
+v8/regress/regress-crbug-1384474.js	fail	error	TypeError: Object has no member 'resize' at test.js(37)
 v8/regress/regress-crbug-1392577.js	fail	error	TypeError: Object has no member 'resize' at test.js(4)
 v8/regress/regress-crbug-1393375.js	fail	error	TypeError: Object has no member 'resize' at test.js(4)
 v8/regress/regress-crbug-1404820.js	fail	error	TypeError: Cannot read property 'next' of undefined or null at array_iterator (test.js(48))
@@ -2324,12 +2324,12 @@ v8/regress/regress-crbug-1417495.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1421451.js	fail	error	TypeError: Object has no member 'resize' at evilMapper (test.js(8))
 v8/regress/regress-crbug-1437346.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
 v8/regress/regress-crbug-1439691.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'gudyi' at test.js
-v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"Error\\n\\tat test.js(29)\\n"> at test.js(14)
+v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"Error\\n\\tat test.js(24)\\n"> at test.js(14)
 v8/regress/regress-crbug-1454482.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
-v8/regress/regress-crbug-1454650.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(25)
+v8/regress/regress-crbug-1454650.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(20)
 v8/regress/regress-crbug-1459172.js	fail	error	TypeError: Object has no member 'resize' at test.js(4)
 v8/regress/regress-crbug-335592004.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
-v8/regress/regress-crbug-335592010.js	fail	error	ReferenceError: Intl is not defined at test.js(43)
+v8/regress/regress-crbug-335592010.js	fail	error	ReferenceError: Intl is not defined at test.js(38)
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: Converting circular structure to JSON at stringify (native)
 v8/regress/regress-crbug-352586.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 v8/regress/regress-crbug-357052.js	fail	error	Did not throw exception at test.js(14)
@@ -2340,10 +2340,10 @@ v8/regress/regress-crbug-442161248.js	fail	error	SyntaxError: Unexpected reserve
 v8/regress/regress-crbug-450960.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-451013.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-471659.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-482998.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/regress/regress-crbug-501809.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(25)
-v8/regress/regress-crbug-510659432.js	fail	error	TypeError: Object has no member 'resize' at test.js(34)
+v8/regress/regress-crbug-501809.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(20)
+v8/regress/regress-crbug-510659432.js	fail	error	TypeError: Object has no member 'resize' at test.js(29)
 v8/regress/regress-crbug-515897.js	fail	error	Failure: expected <"\\\\\\\\\\\\/"> found <"\\\\\\\\\\\\u002f"> at test.js(14)
 v8/regress/regress-crbug-516592.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-522380.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
@@ -2361,7 +2361,7 @@ v8/regress/regress-crbug-779344.js	fail	error	Error: runtime: goroutine stack ex
 v8/regress/regress-crbug-783132.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-831943.js	fail	error	Failure (array element at index 0): expected <0> found <"0"> at test.js(14)
 v8/regress/regress-crbug-843022.js	fail	error	Failure: expected <["undefined"]> found <[null]> at test.js(14)
-v8/regress/regress-crbug-854299.js	fail	error	Error: panic: runtime error: index out of range [12] with length 1 [recovered, repanicked]
+v8/regress/regress-crbug-854299.js	fail	error	Error: panic: runtime error: index out of range [4] with length 1 [recovered, repanicked]
 v8/regress/regress-crbug-859809.js	fail	error	Error: panic: runtime error: index out of range [182] with length 182 [recovered, repanicked]
 v8/regress/regress-crbug-887891.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-crbug-892472-1.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
@@ -2375,17 +2375,17 @@ v8/regress/regress-crbug-918301.js	fail	error	Error: fatal error: runtime: canno
 v8/regress/regress-crbug-967065.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-crbug-990582.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object"> at test.js(14)
-v8/regress/regress-module-namespace-lookup-accessor-tdz.js	fail	error	SyntaxError: Unexpected reserved word at regress-module-namespace-lookup-accessor-tdz.js:603:1
+v8/regress/regress-module-namespace-lookup-accessor-tdz.js	fail	error	SyntaxError: Unexpected reserved word at regress-module-namespace-lookup-accessor-tdz.js:604:1
 v8/regress/regress-preparser-eval-default-params.js	fail	error	ReferenceError: Cannot access a variable before initialization at f (test.js(15))
-v8/regress/regress-sloppy-block-function-hoisting-dynamic.js	fail	error	ReferenceError: f is not defined at test.js(32)
+v8/regress/regress-sloppy-block-function-hoisting-dynamic.js	fail	error	ReferenceError: f is not defined at test.js(27)
 v8/regress/regress-swapelements.js	fail	error	Error: panic: runtime error: index out of range [8] with length 7 [recovered, repanicked]
-v8/regress/regress-temporal-zoneinfo.js	fail	error	ReferenceError: Temporal is not defined at test.js(24)
-v8/regress/regress-v8-12060.js	fail	error	SyntaxError: Unexpected identifier at regress-v8-12060.js:620:23
+v8/regress/regress-temporal-zoneinfo.js	fail	error	ReferenceError: Temporal is not defined at test.js(19)
+v8/regress/regress-v8-12060.js	fail	error	SyntaxError: Unexpected identifier at regress-v8-12060.js:623:23
 v8/regress/regress-v8-12472.js	fail	error	Did not throw exception at test.js(14)
-v8/regress/regress-v8-12595.js	fail	error	unreachable at test.js(33)
+v8/regress/regress-v8-12595.js	fail	error	unreachable at test.js(28)
 v8/regress/regress-v8-12705.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/regress/regress-v8-12729-1.js	fail	error	SyntaxError: Unexpected reserved word at regress-v8-12729-1.js:603:1
-v8/regress/regress-v8-12729.js	fail	error	SyntaxError: Unexpected reserved word at regress-v8-12729.js:603:1
+v8/regress/regress-v8-12729-1.js	fail	error	SyntaxError: Unexpected reserved word at regress-v8-12729-1.js:604:1
+v8/regress/regress-v8-12729.js	fail	error	SyntaxError: Unexpected reserved word at regress-v8-12729.js:604:1
 v8/regress/regress-v8-14662.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/serialize-embedded-error.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
 v8/stackoverflow-underapplication.js	fail	error	Error: killed by SIGKILL
@@ -2398,8 +2398,8 @@ v8/tzoffset-transition-new-york-noi18n.js	fail	error	Failure: expected <"2017-03
 v8/unicode-case-overoptimization1.js	fail	error	Failure (55296): expected <true> found <false> at test.js(14)
 v8/unicodelctest-no-optimization.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/unicodelctest.js	fail	error	Failure: expected <true> found <false> at test.js(14)
-v8/verify-assert-false.js	fail	assert	ReferenceError: triggerAssertFalse is not defined at test.js(25)
-v8/verify-check-false.js	fail	error	ReferenceError: triggerCheckFalse is not defined at test.js(25)
+v8/verify-assert-false.js	fail	assert	ReferenceError: triggerAssertFalse is not defined at test.js(20)
+v8/verify-check-false.js	fail	error	ReferenceError: triggerCheckFalse is not defined at test.js(20)
 v8/verify-no-fail.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/wasm/wasm-object-api.js	fail	error	Failure: expected <"object"> found <"undefined"> at test.js(14)
 v8/weakrefs/basics.js	fail	error	ReferenceError: FinalizationRegistry is not defined at TestConstructFinalizationRegistry (test.js(5))

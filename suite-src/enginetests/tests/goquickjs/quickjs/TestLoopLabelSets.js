@@ -16,7 +16,7 @@ testCase(0, function () {
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { eval(\"a: b: { while (1) { continue a; } }\") } catch (e) { e.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"a: b: { while (1) { continue a; } }\") } catch (e) { e.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

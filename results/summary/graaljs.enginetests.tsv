@@ -553,7 +553,6 @@ spidermonkey/js1_8_5/regress/regress-610026.js	fail	assert	assertEq: got fail: e
 spidermonkey/js1_8_5/regress/regress-642247.js	fail	assert	assertEq: got undefined, expected number
 spidermonkey/js1_8_5/regress/regress-665355.js	fail	assert	assertEq: got false, expected true
 spidermonkey/js1_8_5/regress/regress-810525.js	fail	assert	assertEq: got false, expected true
-v8/array-tostring-stack-overflow.js	fail	error	Did not throw exception, expected RangeError
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined>
 v8/bugs/bug-617.js	fail	error	TypeError: re is not a function
 v8/bugs/bug-proto.js	fail	error	Failure: expected <undefined> found <3>
@@ -604,7 +603,7 @@ v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expec
 v8/harmony/regexp-unicode-sets-class-string-disjunction.js	fail	error	Failure: expected <false> found <true>
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"Unexpected end of JSON input">
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.650128180738326>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.556409829918619>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not a function
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
@@ -615,7 +614,7 @@ v8/queue-microtask-cross-realm-callback-report-exception.js	fail	error	TypeError
 v8/realm-property-access.js	fail	error	Did not throw exception, expected TypeError
 v8/regexp-not-jetstream.js	fail	error	not null (case 215 call 0)
 v8/regexp-unicode-sets.js	fail	error	Failure: expected <false> found <true>
-v8/regexp/drain.js	fail	error	Error: killed by SIGKILL
+v8/regexp/drain.js	fail	timeout	Test timed out
 v8/regress/redeclaration-error-types.js	fail	error	Object <{}> is not an instance of <SyntaxError> but of <TypeError>
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeError
@@ -659,7 +658,7 @@ v8/regress/regress-576897250.js	fail	timeout	Test timed out
 v8/regress/regress-577318603.js	fail	error	TypeError: Cannot define a private field on a non-extensible object
 v8/regress/regress-578481635.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-586878505.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: Could not commit an unaligned heap chunk. Either the OS/container is out of memory or another system-level resource limit was reached (such as the number of memory mappings).
+v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: Fatal error: com.oracle.svm.core.genscavenge.HeapChunkAllocationException: Could not commit an aligned heap chunk. Either the OS/container is out of memory or another system-level resource limit was reached (such as the number of memory mappings).
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"<eval>:1:5 Illegal continue statement\\na: { continue a; }\\n     ^">
 v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"en">
 v8/regress/regress-6711.js	fail	error	Did not throw exception, expected ReferenceError

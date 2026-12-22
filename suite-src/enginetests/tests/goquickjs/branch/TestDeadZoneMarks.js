@@ -9,11 +9,11 @@ var r; { try { f() } catch (e) { r = e.constructor.name } function f() { return 
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { { let x = x } } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { { let x = x } } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("{ let a = 1, b = a + 1; b }"), "2");
+checkEval(evalText("{ let a = 1, b = a + 1; b }"), "2");
 });
 
 testCase(3, function () {
@@ -21,7 +21,7 @@ var r; switch (1) { case 0: let y = 1; break; case 1: try { y } catch (e) { r = 
 });
 
 testCase(4, function () {
-checkEval((0, eval)("try { { let { a = a } = {} } } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("try { { let { a = a } = {} } } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(5, function () {

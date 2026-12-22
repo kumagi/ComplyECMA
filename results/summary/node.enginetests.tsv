@@ -115,7 +115,7 @@ graaljs/GR-73064.js	fail	error	not the same: expected [lnu-rnun1d], got [lnu-Rnu
 graaljs/array_integrity_level.js	fail	error	not the same: expected [false], got [true]
 graaljs/array_sort.js	fail	error	not the same: expected [5], got [2]
 graaljs/array_splice_large_length.js	fail	timeout	Test timed out
-graaljs/array_splice_remove_range_offset.js	fail	timeout	Test timed out
+graaljs/array_splice_remove_range_offset.js	fail	error	Error: killed by SIGKILL
 graaljs/atomics-pause.js	fail	error	TypeError: Atomics.pause argument must be undefined or an integer
 graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	TypeError: Cannot convert a BigInt value to a number
 graaljs/object_freeze_seal.js	fail	error	not the same: expected [false], got [true]
@@ -176,7 +176,7 @@ jerryscript/regression-test-issue-4464.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false
 jerryscript/symbol-replace.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	error	SyntaxError: Identifier 'e' has already been declared
-jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	Error: <--- Last few GCs --->
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	Error: killed by SIGKILL
 jillclimb/array_from_async/public/late_async_close.js	fail	error	Error: killed by SIGKILL
 jillclimb/array_from_async/public/rejected_steps.js	fail	error	Error: killed by SIGKILL
 jillclimb/array_search/live_lookup.js	fail	error	Error: Uncaught Number: 9
@@ -313,7 +313,7 @@ rhino/es2020/string-match-all.js	fail	error	Failure: expected <"Cannot call prop
 rhino/es6/array-iterator-generic.js	fail	error	iteratorNext failed: {"value":[0,"x"],"done":false}
 rhino/es6/collection-iterator.js	fail	error	Failure: expected <{}> found <{}>
 rhino/es6/number.js	fail	error	Failure: expected <"RangeError: Precision -2 out of range."> found <"RangeError: toFixed() digits argument must be between 0 and 100">
-rhino/es6/string.js	fail	error	Error: terminate called after throwing an instance of 'std::bad_alloc'
+rhino/es6/string.js	fail	error	Error: <--- Last few GCs --->
 rhino/es6/symbols.js	fail	error	TypeError: Cannot read properties of undefined (reading 'value')
 rhino/extensions/external-array-test.js	fail	error	ReferenceError: testArray is not defined
 rhino/harmony/generators-iteration.js	fail	error	TypeError: iter.next is not a function
@@ -621,7 +621,7 @@ v8/harmony/regress-private-name-heritage-catch-eval.js	fail	error	TypeError: Can
 v8/harmony/regress/regress-499254996.js	fail	error	Did not throw exception, expected TypeError
 v8/iterator-helpers/regress-513276110.js	fail	error	Did not throw exception, expected TypeError
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.9445190095751133>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.6667621452465572>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: bar is not a function
 v8/modules-namespace-super-access-tdz.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <TypeError>

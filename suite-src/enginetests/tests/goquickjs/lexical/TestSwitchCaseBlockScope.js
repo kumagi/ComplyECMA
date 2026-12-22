@@ -20,11 +20,11 @@ switch (1) { case 1: f(); function f() { globalThis.out = "called" } } checkEval
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { eval(\"switch (1) { case 1: let a; case 2: let a; }\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"switch (1) { case 1: let a; case 2: let a; }\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("switch (1) { case 1: let y = 5; break }\n\t\t  try { y; \"leaked\" } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("switch (1) { case 1: let y = 5; break }\n\t\t  try { y; \"leaked\" } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(4, function () {

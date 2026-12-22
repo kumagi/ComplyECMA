@@ -13,7 +13,7 @@ const ws = new WeakSet(); const k = {}; ws.add(k); checkEval(ws.has(k), "true");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { new WeakMap().set(1, 2); \"no\" } catch (e) { \"rejected\" }"), "rejected");
+checkEval(evalText("try { new WeakMap().set(1, 2); \"no\" } catch (e) { \"rejected\" }"), "rejected");
 });
 
 ;__ce.end(undefined);

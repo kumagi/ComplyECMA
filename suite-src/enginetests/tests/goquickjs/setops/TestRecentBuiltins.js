@@ -34,7 +34,7 @@ class P2 extends Promise {}
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { Promise.try.call(null, () => {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Promise.try.call(null, () => {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

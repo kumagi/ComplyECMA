@@ -5,11 +5,11 @@ includes: [host.js, embedded.js]
 flags: [noStrict]
 ---*/
 testCase(0, function () {
-checkEval((0, eval)(""), "undefined");
+checkEval(evalText(""), "undefined");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var a = new Array(1e6).fill(1)"), "undefined");
+checkEval(evalText("var a = new Array(1e6).fill(1)"), "undefined");
 });
 
 ;__ce.end(undefined);

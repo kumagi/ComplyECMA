@@ -35,11 +35,11 @@ function read(tracking) {
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var a = new Uint8Array(8);\n\t\t  try { a.fill(1, {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Uint8Array(8);\n\t\t  try { a.fill(1, {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var a = new Uint8Array(8)\n\t\t  try { a.slice(0, {valueOf() { a.buffer.transfer(); return 8 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Uint8Array(8)\n\t\t  try { a.slice(0, {valueOf() { a.buffer.transfer(); return 8 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
@@ -53,7 +53,7 @@ var a = new Uint8Array(4); var b = a.buffer; a.buffer.transfer()
 });
 
 testCase(8, function () {
-checkEval((0, eval)("var a = new Uint8Array(8);\n\t\t  try { a.copyWithin(0, 1, {valueOf() { a.buffer.transfer(); return 8 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Uint8Array(8);\n\t\t  try { a.copyWithin(0, 1, {valueOf() { a.buffer.transfer(); return 8 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {
@@ -62,7 +62,7 @@ var a = new Uint8Array(8);
 });
 
 testCase(10, function () {
-checkEval((0, eval)("var a = new Uint8Array(8);\n\t\t  try { a.set(new Uint8Array(2), {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Uint8Array(8);\n\t\t  try { a.set(new Uint8Array(2), {valueOf() { a.buffer.transfer(); return 0 }}) }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {

@@ -18,7 +18,7 @@ var Class = { create: function () { return function () { this.initialize.apply(t
 });
 
 testCase(4, function () {
-checkEval((0, eval)("var Class = { create: function () { return function () { this.initialize.apply(this, arguments) } } };\n   var M = Class.create(); M.prototype = { initialize: function () {} }; for (var i = 0; i < 4; i++) new M;\n   M.prototype = {}; try { new M } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var Class = { create: function () { return function () { this.initialize.apply(this, arguments) } } };\n   var M = Class.create(); M.prototype = { initialize: function () {} }; for (var i = 0; i < 4; i++) new M;\n   M.prototype = {}; try { new M } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(5, function () {
@@ -35,7 +35,7 @@ var Class = { create: function () { return function () { this.initialize.apply(t
 });
 
 testCase(7, function () {
-checkEval((0, eval)("var Class = { create: function () { return function () { this.initialize.apply(this, arguments) } } };\n   var R = Class.create(), depth = 0; R.prototype = { initialize: function () { depth++; new R } };\n   try { new R } catch (e) { e.constructor.name + \" \" + (depth > 100) }"), "RangeError true");
+checkEval(evalText("var Class = { create: function () { return function () { this.initialize.apply(this, arguments) } } };\n   var R = Class.create(), depth = 0; R.prototype = { initialize: function () { depth++; new R } };\n   try { new R } catch (e) { e.constructor.name + \" \" + (depth > 100) }"), "RangeError true");
 });
 
 testCase(8, function () {

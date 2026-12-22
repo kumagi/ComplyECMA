@@ -17,6 +17,6 @@ flags: [noStrict]
 ;
 var writes=0;Object.defineProperty(Line.prototype,'q',{set:function(x){writes++;throw x}})
 ;
-checkEval((0, eval)("try{compute(50,2)}catch(x){x+'/'+writes}"), "0/1");
+checkEval(evalText("try{compute(50,2)}catch(x){x+'/'+writes}"), "0/1");
 
 ;__ce.end(undefined);

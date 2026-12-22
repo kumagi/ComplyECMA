@@ -15,11 +15,11 @@ var o = {a: 1}; checkEval(String(false ? 0 : "a" in o), "true");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("try { eval(\"for (true ? 1 : '' in {}; false; ) ;\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"for (true ? 1 : '' in {}; false; ) ;\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(3, function () {
-checkEval((0, eval)("try { eval(\"for ('' in {}; false; ) ;\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { eval(\"for ('' in {}; false; ) ;\"); \"no throw\" }\n\t\t  catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

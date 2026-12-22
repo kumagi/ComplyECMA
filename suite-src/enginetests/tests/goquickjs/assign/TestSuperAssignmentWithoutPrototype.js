@@ -23,7 +23,7 @@ var count = 0
 });
 
 testCase(2, function () {
-checkEval((0, eval)("class C { static m() { return super.x } }\n\t\t  Object.setPrototypeOf(C, null)\n\t\t  try { C.m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C { static m() { return super.x } }\n\t\t  Object.setPrototypeOf(C, null)\n\t\t  try { C.m(); \"no error\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {

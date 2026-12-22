@@ -63,7 +63,7 @@ testCase(4, function () {
 });
 
 testCase(5, function () {
-checkEval((0, eval)("\n\t\t  var nt = function () {}.bind()\n\t\t  Object.defineProperty(nt, \"prototype\", {get: function () { throw new RangeError() }})\n\t\t  try { Reflect.construct(Promise, [], nt); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("\n\t\t  var nt = function () {}.bind()\n\t\t  Object.defineProperty(nt, \"prototype\", {get: function () { throw new RangeError() }})\n\t\t  try { Reflect.construct(Promise, [], nt); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
@@ -78,15 +78,15 @@ testCase(6, function () {
 });
 
 testCase(7, function () {
-checkEval((0, eval)("try { Promise(function () {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Promise(function () {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("try { Promise.call(null, function () {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Promise.call(null, function () {}); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("\n\t\t  var nt = function () {}.bind()\n\t\t  Object.defineProperty(nt, \"prototype\", {get: function () { throw new RangeError() }})\n\t\t  try { Reflect.construct(ArrayBuffer, [7 * 1125899906842624], nt); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("\n\t\t  var nt = function () {}.bind()\n\t\t  Object.defineProperty(nt, \"prototype\", {get: function () { throw new RangeError() }})\n\t\t  try { Reflect.construct(ArrayBuffer, [7 * 1125899906842624], nt); \"no error\" }\n\t\t  catch (e) { e.constructor.name }"), "RangeError");
 });
 
 ;__ce.end(undefined);

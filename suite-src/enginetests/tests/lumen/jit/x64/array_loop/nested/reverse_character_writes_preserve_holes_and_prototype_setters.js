@@ -17,6 +17,6 @@ flags: [noStrict]
         a[0]=1; a[2]=3; a[1]=2;
         if(a.join()!=="1,2,3,65,66,67") throw 2;
 ;
-checkEval((0, eval)("\n        var seen=0,b=[];\n        Object.defineProperty(Array.prototype,\"4\",{set:function(v){seen=v}, configurable:true});\n        write(b,\"ABC\",6);\n        delete Array.prototype[4];\n        if(seen!==66 || 4 in b || b[3]!==65 || b[5]!==67) throw 3;\n    "), "undefined");
+checkEval(evalText("\n        var seen=0,b=[];\n        Object.defineProperty(Array.prototype,\"4\",{set:function(v){seen=v}, configurable:true});\n        write(b,\"ABC\",6);\n        delete Array.prototype[4];\n        if(seen!==66 || 4 in b || b[3]!==65 || b[5]!==67) throw 3;\n    "), "undefined");
 
 ;__ce.end(undefined);

@@ -1,9 +1,11 @@
+array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=,x,x, expected=,x
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14
 class-fields/private-is-extensible-order.js	fail	error	Values differ: actual=false, expected=true
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0001Z): actual=false, expected=true
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-07): actual=false, expected=true
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Variable "h" has already been declared
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	ReferenceError: arguments is not defined
 direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=function e() { return 99; }, expected=2
@@ -17,7 +19,6 @@ general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-e
 general/a-long-chain-of-bound-functions.js	fail	error	RangeError: Maximum call stack size exceeded
 general/accessor-import-meta.js	fail	error	Values differ: actual=function get() { [native code] }, expected=function () { [native code] }
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[1]: actual=Int8Array, expected=SharedArrayBuffer
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: regular expression not supported
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a global binding that is gone: actual=no error, expected=ReferenceError
 general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
@@ -37,6 +38,7 @@ general/regexp-input-after-subclass-match.js	fail	error	TypeError: Static RegExp
 general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=, expected=other
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	the arguments of a nested trap of an inner proxy that evaluate returns: actual=OUTER, expected=undefined
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: regular expression not supported
 general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	SyntaxError: regular expression not supported
 general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Array length: actual=4, expected=3
@@ -53,9 +55,13 @@ intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=st
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月15日, expected=西暦1年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=؜٥٧ BE, expected=؜-٥٧ BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=فروردین تا فروردین ۱۴۰۳, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前0:00, expected=1970年1月1日木曜日 午前0:00
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
-intl-datetimeformat/week-year-range.js	fail	error	Error: org.graalvm.polyglot.PolyglotException: java.lang.NullPointerException
+intl-datetimeformat/week-year-pattern.js	fail	error	Error: org.graalvm.polyglot.PolyglotException: java.lang.NullPointerException
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=English (XY), expected=en-XY
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
 intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
@@ -64,8 +70,10 @@ intl-locale/region-overrides-without-region-data.js	fail	error	Error: org.graalv
 intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=en-US-u-rg-cn71, expected=en-US-u-rg-twzzzz
 intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-a0-foo-b0-aaa, expected=en-t-a0-foo-b0-aaa-b0-zzz
 intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
+intl-locale/variant-length.js	fail	error	RangeError: Maximum call stack size exceeded
 intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
 intl-numberformat/format-matches-formattoparts.js	fail	error	Error: org.graalvm.polyglot.PolyglotException: java.lang.NullPointerException
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
@@ -84,6 +92,7 @@ reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
 regexp-modified/length-of-the-result-of-exec.js	fail	error	Error: Resource exhausted: Out of memory
 regexp-result-storage/1-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, expected=true
+sort/short-length-returns-without-element-access.js	fail	error	Array length: actual=6, expected=1
 tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
 tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -100,6 +109,8 @@ temporal-calendars/date-add-large-deltas.js	fail	timeout	Test timed out
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic-civil, expected=islamic-tbla
 temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	RangeError: Month does not equal the month code.
 temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=false, expected=true
+temporal-namespace/date-to-instant.js	fail	error	Values differ: actual=1/1/1970, 12:00:00 AM, expected=1/1/1970, 12:00:00 AM
+temporal-namespace/locale-string.js	fail	error	Values differ: actual=3/1/2024, 10:00:00 AM GMT+1, expected=3/1/2024, 10:00:00 AM GMT+1
 temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	offset ignore: actual=2020-01-01T00:00:00-05:00[America/New_York], expected=2019-12-31T19:00:00-05:00[America/New_York]
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: mixed-sign values not allowed as duration fields
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H

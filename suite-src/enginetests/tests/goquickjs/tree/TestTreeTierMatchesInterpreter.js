@@ -121,7 +121,7 @@ function f() { var r = []; for (var i = 0; i < 2; i++) { newGlobal = i; r.push(n
 });
 
 testCase(24, function () {
-checkEval((0, eval)("\"use strict\"; function f() { for (var i = 0; i < 2; i++) strictUndeclared = i } try { f() } catch (e) { e.constructor.name + \": \" + e.message }"), "ReferenceError: strictUndeclared is not defined");
+checkEval(evalText("\"use strict\"; function f() { for (var i = 0; i < 2; i++) strictUndeclared = i } try { f() } catch (e) { e.constructor.name + \": \" + e.message }"), "ReferenceError: strictUndeclared is not defined");
 });
 
 testCase(26, function () {

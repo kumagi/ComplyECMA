@@ -26,11 +26,11 @@ var m = new Map(); m.getOrInsertComputed("x", () => { m.set("y", 1); m.set("x", 
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { new Map().getOrInsertComputed(1, 2) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new Map().getOrInsertComputed(1, 2) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { Map.prototype.getOrInsert.call(new WeakMap(), {}, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { Map.prototype.getOrInsert.call(new WeakMap(), {}, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {
@@ -42,15 +42,15 @@ var w = new WeakMap(), k = Symbol(); checkEval(w.getOrInsertComputed(k, x => typ
 });
 
 testCase(9, function () {
-checkEval((0, eval)("var n = 0; try { new WeakMap().getOrInsertComputed(1, () => n++) } catch (e) { e.constructor.name + n }"), "TypeError0");
+checkEval(evalText("var n = 0; try { new WeakMap().getOrInsertComputed(1, () => n++) } catch (e) { e.constructor.name + n }"), "TypeError0");
 });
 
 testCase(10, function () {
-checkEval((0, eval)("try { new WeakMap().getOrInsertComputed({}, 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new WeakMap().getOrInsertComputed({}, 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("try { new WeakMap().getOrInsert(Symbol.for(\"r\"), 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("try { new WeakMap().getOrInsert(Symbol.for(\"r\"), 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {

@@ -1,14 +1,16 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object,arrow, expected=undefined,arrow
+array-methods/to-locale-string-cross-realm.js	fail	error	InternalError: host failure
 class-fields/private-is-extensible-order.js	fail	error	SyntaxError: JavaScript syntax error at byte 13596
 class-inline-new/inline-new.js	fail	error	InternalError: host failure
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/parse-24h-submillisecond.js	fail	error	Date.parse(1970-01-01T24:00:00.0000Z): actual=NaN, expected=86400000
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-0700): actual=NaN, expected=1248335601001
 direct-eval/arguments-in-class-heritages-computed-keys-and-decorators.js	fail	error	SyntaxError: JavaScript syntax error at byte 11122
 direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception
 direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 general/a-long-chain-of-bound-functions.js	fail	error	InternalError: host failure
 general/accessor-import-meta.js	fail	error	SyntaxError: JavaScript syntax error at byte 10270
 general/binary-global-descriptors-and-own-keys.js	fail	error	Array[2]: actual=DataView, expected=Int8Array
-general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=block, expected=top
 general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	timeout	Test timed out
 general/cross-realm-join-cycle.js	fail	error	InternalError: host failure
 general/function-prototype-tostring-native-accessor-names.js	fail	error	SyntaxError: JavaScript syntax error at byte 10509
@@ -31,28 +33,38 @@ intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=st
 intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=令和1年6月15日, expected=令和元年6月15日
 intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和١年٥月١日水曜日, expected=令和元年٥月١日水曜日
 intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=58 BE, expected=-57 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=March – May 2024, expected=فروردین تا خرداد ۱۴۰۳
 intl-datetimeformat/style-hour-cycle.js	fail	error	es-u-hc-h12: actual=Thursday, January 1, 1970 at 12:00 AM, expected=jueves, 1 de enero de 1970, 12:00 AM
 intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=true, expected=false
-intl-datetimeformat/week-year-range.js	fail	error	Values differ: actual=2025, expected=2026
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=2025, expected=2568
 intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Values differ: actual=1/1/1970 GMT, expected=1/1/1970, GMT
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=undefined, expected=Hmong (pahawh3)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1 سنة و2 شهران, expected=سنة وشهران
 intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=1 hr, 2 min, 3 sec, expected=1 val. 2 min. 3 sek.
+intl-listformat/contextual-conjunctions.js	fail	error	Values differ: actual=שלום and abc, expected=שלום ו-abc
 intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
 intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=2, expected=3
 intl-locale/region-overrides-without-region-data.js	fail	error	Array length: actual=2, expected=1
 intl-locale/und-hour-cycles.js	fail	error	und length: actual=2, expected=1
 intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=12K, expected=elfu 12
 intl-numberformat/compact-pattern-without-digits.js	fail	error	Values differ: actual=1 thousand, expected=mille
 intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44K – 100K, expected=44 тыс. – 100 тыс.
 intl-numberformat/exponent-directional-rounding.js	fail	error	Values differ: actual=-10E0, expected=-1E1
 intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=-10 – -5, expected=‎-10 – ‎-5
+intl-numberformat/plural-forms.js	fail	error	Values differ: actual=1E3 meters, expected=1E3 метров
 intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=‎-2 سنتان, expected=‎-سنتان
 intl-pluralrules/exponent-directional-rounding.js	fail	error	Values differ: actual=other, expected=many
 intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	Values differ: actual=one, expected=other
 intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=two
 intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=zero
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Array length: actual=21, expected=10
 intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
 promises/allsettled-custom-resolve.js	fail	error	TypeError:
 regexp-modified/length-of-the-result-of-exec.js	fail	error	InternalError: host failure
+sort/short-length-returns-without-element-access.js	fail	error	TypeError:
+string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
 super-inline/home-object-super-eval.js	fail	error	SyntaxError: JavaScript syntax error at byte 12899
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=expected a function, expected=1 is not a function
 temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=gregory, expected=islamic-tbla

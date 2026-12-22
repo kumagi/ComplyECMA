@@ -25,11 +25,11 @@ checkEval(String(/(?<a>x)\k<a>/.test("xy")), "false");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("try { String(eval(\"/\\\\k<a>/u.test('x')\")) } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { String(eval(\"/\\\\k<a>/u.test('x')\")) } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("try { String(eval(\"/(?<a>x)\\\\k<b>/.test('x')\")) } catch (e) { e.constructor.name }"), "SyntaxError");
+checkEval(evalText("try { String(eval(\"/(?<a>x)\\\\k<b>/.test('x')\")) } catch (e) { e.constructor.name }"), "SyntaxError");
 });
 
 ;__ce.end(undefined);

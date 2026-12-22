@@ -16,6 +16,6 @@ flags: [noStrict]
         for(var warm=0;warm<40;warm++)compute(q,false)
 ;
 checkEval(q.front.x, "81");
-checkEval((0, eval)("try{compute(q,true)}catch(e){e.name}"), "ReferenceError");
+checkEval(evalText("try{compute(q,true)}catch(e){e.name}"), "ReferenceError");
 
 ;__ce.end(undefined);

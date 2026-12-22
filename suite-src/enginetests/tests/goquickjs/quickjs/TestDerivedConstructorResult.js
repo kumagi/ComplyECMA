@@ -26,15 +26,15 @@ class C extends class {} { constructor() { return {x: 2} } }
 });
 
 testCase(4, function () {
-checkEval((0, eval)("class C extends class {} { constructor() { return } }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class C extends class {} { constructor() { return } }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(5, function () {
-checkEval((0, eval)("class C extends class {} { constructor() {} }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "ReferenceError");
+checkEval(evalText("class C extends class {} { constructor() {} }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "ReferenceError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("class C extends class {} { constructor() { super(); return 1 } }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class C extends class {} { constructor() { super(); return 1 } }\n\t\t  try { new C() } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(7, function () {

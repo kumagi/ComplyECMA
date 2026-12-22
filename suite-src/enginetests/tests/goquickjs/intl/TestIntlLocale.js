@@ -47,15 +47,15 @@ class L extends Intl.Locale { toString() { throw new Error("unused") } }
 });
 
 testCase(17, function () {
-checkEval((0, eval)("try { Intl.Locale(\"en\") } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try { Intl.Locale(\"en\") } catch (e) { e.name }"), "TypeError");
 });
 
 testCase(18, function () {
-checkEval((0, eval)("try { new Intl.Locale(\"bad_tag\", null) } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try { new Intl.Locale(\"bad_tag\", null) } catch (e) { e.name }"), "TypeError");
 });
 
 testCase(19, function () {
-checkEval((0, eval)("try { Intl.Locale.prototype.maximize.call({}) } catch (e) { e.name }"), "TypeError");
+checkEval(evalText("try { Intl.Locale.prototype.maximize.call({}) } catch (e) { e.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);

@@ -56,19 +56,19 @@ var p = new Proxy({}, {set: function () { return false }});
 });
 
 testCase(10, function () {
-checkEval((0, eval)("var t = {}; Object.defineProperty(t, \"x\", {value: 1, writable: false, configurable: false});\n\t\t  var p = new Proxy(t, {get: function () { return 2 }});\n\t\t  try { p.x } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var t = {}; Object.defineProperty(t, \"x\", {value: 1, writable: false, configurable: false});\n\t\t  var p = new Proxy(t, {get: function () { return 2 }});\n\t\t  try { p.x } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(11, function () {
-checkEval((0, eval)("var t = {}; Object.defineProperty(t, \"x\", {value: 1, writable: false, configurable: false});\n\t\t  var p = new Proxy(t, {set: function () { return true }});\n\t\t  try { p.x = 2 } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var t = {}; Object.defineProperty(t, \"x\", {value: 1, writable: false, configurable: false});\n\t\t  var p = new Proxy(t, {set: function () { return true }});\n\t\t  try { p.x = 2 } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("var p = new Proxy({x: 1}, {getOwnPropertyDescriptor: function () {\n\t\t      return {value: 1, configurable: false}\n\t\t  }});\n\t\t  try { Object.getOwnPropertyDescriptor(p, \"x\") } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var p = new Proxy({x: 1}, {getOwnPropertyDescriptor: function () {\n\t\t      return {value: 1, configurable: false}\n\t\t  }});\n\t\t  try { Object.getOwnPropertyDescriptor(p, \"x\") } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(13, function () {
-checkEval((0, eval)("var t = Object.preventExtensions({x: 1});\n\t\t  var p = new Proxy(t, {deleteProperty: function () { return true }});\n\t\t  try { delete p.x } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var t = Object.preventExtensions({x: 1});\n\t\t  var p = new Proxy(t, {deleteProperty: function () { return true }});\n\t\t  try { delete p.x } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(14, function () {

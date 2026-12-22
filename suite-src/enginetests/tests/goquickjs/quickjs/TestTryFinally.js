@@ -9,11 +9,11 @@ let x = 0; try { x = 1; } finally { x = 2; } checkEval(x, "2");
 });
 
 testCase(1, function () {
-checkEval((0, eval)("try { 1 } finally { 2 }"), "1");
+checkEval(evalText("try { 1 } finally { 2 }"), "1");
 });
 
 testCase(2, function () {
-checkEval((0, eval)("1; try { } finally { 2 }"), "undefined");
+checkEval(evalText("1; try { } finally { 2 }"), "undefined");
 });
 
 testCase(3, function () {

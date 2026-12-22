@@ -18,6 +18,6 @@ for(var k of [10,20,30]){ k }
 ;
 for(var k in {a:1,b:2}){ k }
 ;
-checkEval((0, eval)("for(var i=0;i<3;i++){ continue; 99 }"), "undefined");
+checkEval(evalText("for(var i=0;i<3;i++){ continue; 99 }"), "undefined");
 
 ;__ce.end(undefined);

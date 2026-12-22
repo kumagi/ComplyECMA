@@ -34,6 +34,6 @@ try {
 		});
 	} catch (e) { e.name }
 ;
-checkEval((0, eval)("try {\n\t\tnew Temporal.Duration(1).round({\n\t\t\tsmallestUnit: \"years\",\n\t\t\trelativeTo: { era: \"ad\", eraYear: Infinity, month: 5, day: 2,\n\t\t\t\tcalendar: \"gregory\" }\n\t\t});\n\t} catch (e) { e.name }"), "RangeError");
+checkEval(evalText("try {\n\t\tnew Temporal.Duration(1).round({\n\t\t\tsmallestUnit: \"years\",\n\t\t\trelativeTo: { era: \"ad\", eraYear: Infinity, month: 5, day: 2,\n\t\t\t\tcalendar: \"gregory\" }\n\t\t});\n\t} catch (e) { e.name }"), "RangeError");
 
 ;__ce.end(undefined);

@@ -36,23 +36,23 @@ function f() { var o = {x: 1}; L: with (o) { break L } return typeof x }
 });
 
 testCase(5, function () {
-checkEval((0, eval)("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { return 0 },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { return 0 },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { throw new RangeError() },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { throw new RangeError() },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(7, function () {
-checkEval((0, eval)("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return: 1,\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return: 1,\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(8, function () {
-checkEval((0, eval)("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { throw new RangeError() },\n\t\t  }}}\n\t\t  try { for (var x of it) { throw new EvalError() } } catch (e) { e.constructor.name }"), "EvalError");
+checkEval(evalText("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t    return() { throw new RangeError() },\n\t\t  }}}\n\t\t  try { for (var x of it) { throw new EvalError() } } catch (e) { e.constructor.name }"), "EvalError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "no throw");
+checkEval(evalText("var it = {[Symbol.iterator]() { return {\n\t\t    next() { return {done: false, value: 1} },\n\t\t  }}}\n\t\t  try { for (var x of it) break; \"no throw\" } catch (e) { e.constructor.name }"), "no throw");
 });
 
 ;__ce.end(undefined);

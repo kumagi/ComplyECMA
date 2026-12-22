@@ -60,11 +60,11 @@ var log = []
 });
 
 testCase(8, function () {
-checkEval((0, eval)("class M extends Map { get set() { return 1 } }\n\t\t  try { new M([]) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("class M extends Map { get set() { return 1 } }\n\t\t  try { new M([]) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(9, function () {
-checkEval((0, eval)("class S extends Set { get add() { throw new RangeError() } }\n\t\t  try { new S([]) } catch (e) { e.constructor.name }"), "RangeError");
+checkEval(evalText("class S extends Set { get add() { throw new RangeError() } }\n\t\t  try { new S([]) } catch (e) { e.constructor.name }"), "RangeError");
 });
 
 testCase(10, function () {
@@ -73,11 +73,11 @@ class M extends Map { get set() { throw new RangeError() } }
 });
 
 testCase(11, function () {
-checkEval((0, eval)("var w = new WeakMap()\n\t\t  try { w.set(Symbol.for(\"x\"), 1) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var w = new WeakMap()\n\t\t  try { w.set(Symbol.for(\"x\"), 1) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(12, function () {
-checkEval((0, eval)("var w = new WeakSet()\n\t\t  try { w.add(Symbol.for(\"x\")) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var w = new WeakSet()\n\t\t  try { w.add(Symbol.for(\"x\")) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(13, function () {

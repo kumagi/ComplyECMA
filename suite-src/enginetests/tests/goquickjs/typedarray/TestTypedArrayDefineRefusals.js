@@ -21,7 +21,7 @@ var a = new Int8Array(2);
 });
 
 testCase(2, function () {
-checkEval((0, eval)("var a = new Int8Array(2)\n\t\t  try { Object.defineProperty(a, \"2\", {value: 1}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Int8Array(2)\n\t\t  try { Object.defineProperty(a, \"2\", {value: 1}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 testCase(3, function () {
@@ -42,7 +42,7 @@ var a = new Int8Array(2);
 });
 
 testCase(6, function () {
-checkEval((0, eval)("var a = new Int8Array(2)\n\t\t  try { Reflect.defineProperty(a, \"0\", {value: 1n}) } catch (e) { e.constructor.name }"), "TypeError");
+checkEval(evalText("var a = new Int8Array(2)\n\t\t  try { Reflect.defineProperty(a, \"0\", {value: 1n}) } catch (e) { e.constructor.name }"), "TypeError");
 });
 
 ;__ce.end(undefined);
