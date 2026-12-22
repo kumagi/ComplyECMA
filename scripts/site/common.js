@@ -221,7 +221,7 @@ window.CE = (function () {
       show(a, b, sweep) {
         sel = a; cmp = b && b !== a ? b : "";
         if (pickCmp) pickCmp.value = cmp;
-        cv.setAttribute("aria-label", sel ? name(sel) + (cmp ? " compared with " + name(cmp) : "") + ": which tests pass" : cv.getAttribute("aria-label"));
+        cv.setAttribute("aria-label", sel ? name(sel) + (cmp ? " compared with " + name(cmp) : "") + ": which tests pass" : "How many engines pass each test");
         legend(); draw(sweep !== false); report();
         if (api.onshow) api.onshow(sel, cmp);
       },

@@ -152,6 +152,8 @@ README.md explains the pipeline and how to measure; this file is what the code d
   a number to see a random sample. The order of its families is the order of the lights.
 - The field of lights: `Site._field()` writes `assets/field.js` (verdicts) and `paths.js` (test
   names) in one order; `layout()` in common.js relies on it. Pages without a field don't load them.
+- Treat engines alike: the front page opens on all of them together, orders come from scores or
+  names, and no engine is a default, an example in prose or a highlight.
 - Dark theme only; passing is JavaScript yellow (`--js`), the second engine of a comparison cyan.
   Heat cells flip their ink at 45% (`heat` in report_site.py). `og_cards.py` repeats the colours.
 - `assets/font.woff2` is a Latin subset of Adwaita Sans; `font-OFL.txt` must stay beside it.

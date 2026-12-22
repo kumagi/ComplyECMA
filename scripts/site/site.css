@@ -83,13 +83,13 @@ section>.key i.tick{width:2px;height:15px;background:var(--ink);vertical-align:-
 
 /* ---------- rack of engines ---------- */
 .rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:24px}
-.rack button{display:grid;grid-template-columns:1fr auto;gap:10px 6px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font:16px/1.3 var(--sans);
+.rack button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 6px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font:16px/1.3 var(--sans);
   padding:10px;text-align:left;cursor:pointer;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
 .rack button:hover{background:var(--raise);border-color:var(--line2)}
 .rack button:focus-visible{outline-offset:-3px}
 .rack [aria-pressed=true],.rack [aria-pressed=true]:hover{background:var(--js);border-color:var(--js);color:var(--on-js)}
 .rack canvas{grid-column:1/-1;display:block;width:100%;aspect-ratio:413/184;background:var(--page)}
-.rack b{font-weight:700}
+.rack b{font-weight:700;overflow-wrap:anywhere}
 
 /* ---------- level meters ---------- */
 .scroll{position:relative;overflow-x:auto;-webkit-overflow-scrolling:touch}

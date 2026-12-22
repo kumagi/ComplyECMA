@@ -571,22 +571,26 @@ class Site:
             for k, l in (("split", "Engines split evenly"),
                          ("hard", "Almost nobody passes"),
                          ("hang", "Something hangs")) if lists[k])
-        first = "hermes" if "hermes" in self.ids else self.ids[n // 2]
-        rack = "".join(
+        # The page opens on all engines together: no engine is the site's own choice.
+        mid = {s: f"{median([self.score[i][s][0] / self.score[i][s][1] * 100 for i in self.ids if self.score[i][s][1]]):.1f}%"
+               for s in ("test262", "stress")}
+        rack = (f'<button type="button" data-i="" data-name="All {n}" data-sub="engines together" data-t="{mid["test262"]}" '
+                f'data-s="{mid["stress"]}" aria-pressed="true"><canvas aria-hidden="true"></canvas><b>All {n} engines</b></button>')
+        rack += "".join(
             f'<button type="button" data-i="{i}" data-sub="{esc(self.sub[i])}" data-t="{pct(*self.score[i]["test262"])}" '
             f'data-s="{pct(*self.score[i]["stress"])}" aria-pressed="false"><canvas aria-hidden="true"></canvas>'
             f'<b>{esc(self.name[i])}</b><span>{pct(*self.score[i]["test262"])}</span></button>' for i in self.ids)
         body = f"""
 <header class="hero big"><h1>{self.n_all:,} ways to get JavaScript wrong.</h1>
-<p class="lede">Every light below is one test. It turns yellow when the engine gets it right, and stays dark when it does not.</p></header>
-<div class="read" id="read"><div><a class="dots js" id="r-name" href="engine/{first}/">{esc(self.name[first])}</a><small id="r-sub">{esc(self.sub[first])}</small></div>
-<div>{self.dots(pct(*self.score[first]["test262"]), at="r-t")}<small>of test262</small></div>
-<div>{self.dots(pct(*self.score[first]["stress"]), at="r-s")}<small>of stress tests</small></div>{self.compare()}</div>
-{self.field_box("", first)}
+<p class="lede">Every light below is one test. The more engines get it right, the brighter it is. <a href="#engines">Choose an engine</a> to see its own lights.</p></header>
+<div class="read" id="read"><div><a class="dots js" id="r-name" href="engine/">All {n}</a><small id="r-sub">engines together</small></div>
+<div>{self.dots(mid["test262"], at="r-t")}<small><span class="mid">median </span>of test262</small></div>
+<div>{self.dots(mid["stress"], at="r-s")}<small><span class="mid">median </span>of stress tests</small></div>{self.compare().replace("<label", "<label hidden", 1)}</div>
+{self.field_box("")}
 <section id="engines"><h2>Choose an engine</h2><p class="sub">{n} engines, best test262 score first. <a href="engine/">All scores and versions</a></p>
 <div class="rack">{rack}</div></section>
 <section id="categories"><h2>{len(self.cats)} ways to stress an engine</h2><p class="sub">{len(self.corpus):,} tests beyond test262, sorted by what they attack.
-The numbers match the lower band of lights. Select a meter to see what that engine fails.</p>{self.meters("", first)}</section>
+The numbers match the lower band of lights. Select a meter to see what that engine fails.</p>{self.meters("")}</section>
 {self.specimen()}
 <section id="notable"><div class="shead"><div><h2>Tests worth opening</h2>
 <p class="sub">Select a test to read its source and see who passes.</p></div>

@@ -5,25 +5,23 @@
   const rack = [...document.querySelectorAll(".rack button")], ids = rack.map(b => b.dataset.i);
   main.onshow = (sel, cmp) => {
     const b = rack[ids.indexOf(sel)];
-    CE.dots($("r-name"), b.querySelector("b").textContent);
-    $("r-name").href = "engine/" + sel + "/";
+    CE.dots($("r-name"), b.dataset.name || b.querySelector("b").textContent);
+    $("r-name").href = sel ? "engine/" + sel + "/" : "engine/";
+    document.querySelectorAll(".mid").forEach(x => { x.hidden = !!sel; });
+    document.querySelector(".cmp").hidden = !sel;
     $("r-sub").textContent = b.dataset.sub;
     CE.dots($("r-t"), b.dataset.t); CE.dots($("r-s"), b.dataset.s);
     rack.forEach(x => x.setAttribute("aria-pressed", x === b));
     document.querySelectorAll(".eq [data-i]").forEach(x => x.classList.toggle("on", x.dataset.i === sel));
-    try { history.replaceState(null, "", "#" + sel + (cmp ? "," + cmp : "")); } catch (e) {}
+    try { history.replaceState(null, "", sel ? "#" + sel + (cmp ? "," + cmp : "") : location.pathname + location.search); } catch (e) {}
   };
   rack.forEach(b => b.onclick = () => {
-    main.show(b.dataset.i, main.cmp);
+    main.show(b.dataset.i, b.dataset.i && main.cmp);
     $("read").scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
   });
   // #hermes,quickjs opens the page on that comparison
   const [a, b] = location.hash.slice(1).split(",");
-  if (ids.includes(a)) main.show(a, ids.includes(b) ? b : "", false);
-  else document.querySelectorAll(".eq [data-i], .rack button").forEach(x => {
-    const me = x.dataset.i === document.querySelector(".field").dataset.sel;
-    if (x.tagName === "BUTTON") x.setAttribute("aria-pressed", me); else x.classList.toggle("on", me);
-  });
+  if (a && ids.includes(a)) main.show(a, ids.includes(b) ? b : "", false);
   const todo = rack.slice();
   (function next() {
     const b = todo.shift();
