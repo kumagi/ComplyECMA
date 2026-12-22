@@ -796,6 +796,708 @@ jerryscript/to-property-key.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	assert	assertion failed: false
 jerryscript/try-eval.js	fail	error	SyntaxError: Redeclaration of variable 'e'
 jerryscript/typedarray-prototype-tolocalestring.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/argument_aliases_survive_restore_setup.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them
+jillclimb/activation_snapshot/nested_spread_across_construction_setup.js	fail	error	Error: thread 'main' (3732880) panicked at nova_vm/src/engine/bytecode/vm/execute_instructions.rs:1985:44:
+jillclimb/activation_snapshot/parked_with_initializer_rechecks_only_the_iteration_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/suspended_method_and_receiver_setup.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/activation_snapshot/suspended_private_eval_keys_2.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	SyntaxError: Invalid eval source text: Private identifier '#x' is not allowed outside class bodies
+jillclimb/aggregate_builtin/ordered_construction.js	fail	error	TypeError: Not a callable object
+jillclimb/arguments/guest/captured_parameter_across_evaluations.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them
+jillclimb/arguments/guest/parameter_environments.js	fail	error	got '11', expected '21'
+jillclimb/arguments/guest/parameter_environments_11.js	fail	error	got '1', expected '2'
+jillclimb/arguments/guest/parameter_environments_12.js	fail	error	got '0', expected '1'
+jillclimb/arguments/guest/parameter_environments_3.js	fail	error	got '6', expected '8'
+jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_builtin/public/constructor_prototype.js	fail	error	TypeError: Value is not a constructor
+jillclimb/array_builtin/public/constructor_prototype_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/constructor_prototype_3.js	fail	error	TypeError: Value is not a constructor
+jillclimb/array_builtin/public/reentrant_prototype.js	fail	error	TypeError: Value is not a constructor
+jillclimb/array_builtin/public/reuse_last_index.js	fail	error	Error: thread 'main' (3734922) panicked at nova_vm/src/ecmascript/execution/agent.rs:252:32:
+jillclimb/array_builtin/public/revoke_during_prototype_get.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	RangeError: memory allocation failed because the memory allocator returned an error
+jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	RangeError: memory allocation failed because the memory allocator returned an error
+jillclimb/array_concat/revoked_during_spread_check.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_deque/proxy/revoked_between_read_and_edit.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_flat/revoked_elements.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_from_async/public/abrupt_await.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/async_iterator_order.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/boxed_source_identity.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/destination_errors.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/destination_errors_2.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/immediate_rejections.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/immediate_rejections_2.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/indexed_source_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/intercepted_async_factory.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/intrinsic_thenables.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/late_async_close.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/nested_mapper.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/parked_string_indices.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/rejected_steps.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/rejected_steps_2.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/rejected_trap_awaits_close.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/restore_dormant_mapper.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/array_from_async/public/revoked_next_does_not_close.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_from_async/public/sync_fallback.js	fail	error	TypeError: Not a callable object
+jillclimb/array_from_async/public/sync_fallback_2.js	fail	error	TypeError: Not a callable object
+jillclimb/array_join/public/borrowed_locale_length.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/intercepted_join_method.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/array_join/public/intercepted_locale_method.js	fail	error	Error: Uncaught exception: 2
+jillclimb/array_join/public/join_4.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/join_conversion_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locale_result_order.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locales.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locales_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/typed_locale_effects.js	fail	error	Error: Uncaught exception: 42
+jillclimb/array_join/public/typed_locale_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/typed_separator_effects.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/async_dispose/script/brand_and_repeat.js	fail	error	ReferenceError: Cannot access undeclared variable 'AsyncDisposableStack'.
+jillclimb/async_dispose/script/rejected_cleanup.js	fail	error	ReferenceError: Cannot access undeclared variable 'AsyncDisposableStack'.
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	ReferenceError: Cannot access undeclared variable 'AsyncDisposableStack'.
+jillclimb/async_dispose/script/thenable_after_throw.js	fail	error	ReferenceError: Cannot access undeclared variable 'AsyncDisposableStack'.
+jillclimb/async_iterator/dispose_lookup_outcomes.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/buffer_builtin/script/invalid_species.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/buffer_builtin/script/nested_mutation.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/buffer_builtin/script/nested_mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/nested_mutation_3.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/proxy_reads.js	fail	error	TypeError: Value is not a constructor
+jillclimb/buffer_builtin/script/resize_index_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/species_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/constructor_getters.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/builtin/script/nested_indices.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/builtin/script/nested_names.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/builtin_work/isolated_sorts.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_effect_order.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_10.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_8.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/guest_errors_9.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/native_stack.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/collection_builtin/embedding/abrupt_set_size.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/bounded_stack.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/computed_insertion_order.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/inherited_adder.js	fail	error	TypeError: Value is not a constructor
+jillclimb/collection_builtin/embedding/nested_set_operations.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/set_copy_order.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/set_fractional_size.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/set_membership_mutation.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/set_predicate_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/collection_builtin/embedding/set_record_order.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/storage/computed_insertion_views.js	fail	error	TypeError: Not a callable object
+jillclimb/collection_builtin/embedding/storage/grouping_views.js	fail	error	TypeError: Not a callable object
+jillclimb/compatibility/corpus/callbacks.js	fail	error	TypeError: Cannot bind a non-callable object
+jillclimb/compatibility/corpus/continuations.js	fail	error	TypeError: Not a callable object
+jillclimb/compatibility/corpus/deferred.js	fail	error	TypeError: '[object Object]' is not a constructor.
+jillclimb/compatibility/corpus/disposal.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/compatibility/corpus/duration_styles.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/compatibility/corpus/dynamic.js	fail	error	SyntaxError: Invalid eval source text: Private identifier '#n' is not allowed outside class bodies
+jillclimb/compatibility/corpus/formats.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/compatibility/corpus/indexed_names.js	fail	error	SyntaxError: regex parse error:
+jillclimb/compatibility/corpus/intl.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/compatibility/corpus/iterator_limits.js	fail	error	TypeError: Not a callable object
+jillclimb/compatibility/corpus/jobs.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError:
+jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
+jillclimb/compatibility/corpus/numbers.js	fail	error	TypeError: Value is not a constructor
+jillclimb/compatibility/corpus/patterns.js	fail	error	SyntaxError: regex parse error:
+jillclimb/compatibility/corpus/registers.js	fail	error	ReferenceError: Cannot access undeclared variable 'longer'.
+jillclimb/compatibility/corpus/staged.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/compatibility/corpus/strict.js	fail	error	SyntaxError: regex parse error:
+jillclimb/compatibility/corpus/styles.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/compatibility/corpus/validation.js	fail	error	TypeError: Not a callable object
+jillclimb/compatibility/imports/adapter_tail.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/compatibility/setup.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/data_builtin/abrupt_access.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/constructor_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/intercepted_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/intercepted_prototype_2.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/data_builtin/invalid_view_precedes_invalid_span.js	fail	error	TypeError: Not a callable object
+jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: DataView is out of bounds
+jillclimb/date_builtin/embedding/constructor_fields.js	fail	error	TypeError: Value is not a constructor
+jillclimb/date_builtin/embedding/inherited_options.js	fail	error	Error: Uncaught exception: Error: Date.prototype.toLocaleTimeString not implemented
+jillclimb/date_builtin/embedding/intercepted_iso_method.js	fail	error	Error: Uncaught exception: 1
+jillclimb/date_builtin/embedding/option_failures.js	fail	error	Error: Uncaught exception: Error: Date.prototype.toLocaleString not implemented
+jillclimb/date_builtin/embedding/revoked_constructor.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/constructor_getters.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/date_format_call/option_order.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/regional_fields.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/date_format_call/restored_locale_reference.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/date_format_call/temporal/nested_getters.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/date_format_call/temporal/snapshot.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/date_parts/localized_fraction.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/date_parts/stable_offset.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/disposable_builtin/script/async_lookup.js	fail	error	ReferenceError: Cannot access undeclared variable 'AsyncDisposableStack'.
+jillclimb/disposable_builtin/script/brands.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/disposable_builtin/script/capture.js	fail	error	Error: thread 'main' (3735395) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/disposable_builtin/script/nested_cleanup.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/disposable_builtin/script/prototype.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/disposable_builtin/script/reentrant_move_2.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/disposable_builtin/script/suppressed.js	fail	error	ReferenceError: Cannot access undeclared variable 'DisposableStack'.
+jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/abrupt_completion_2.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/abrupt_completion_4.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/abrupt_completion_5.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/proxy_reads.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/read_order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/reject_before_later_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/snapshot.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/duration_format_builtin/text_and_parts.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/dynamic/host_script_goal.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/enumerate/embedding/failed_traps.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/enumerate/embedding/integer_indices_4.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/error_builtin/script/captured_constructor.js	fail	error	TypeError: Not a callable object
+jillclimb/error_builtin/script/custom_new_target.js	fail	error	TypeError: Not a callable object
+jillclimb/error_builtin/script/error_proxy_receiver.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/error_builtin/script/revoked_new_target.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/error_builtin/script/suppressed_values.js	fail	error	ReferenceError: Cannot access undeclared variable 'SuppressedError'.
+jillclimb/format_object/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_11.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_7.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/fuel_pump/guest_work/filter_proxy_setup.js	fail	error	got 'undefined', expected '71'
+jillclimb/function_source/native_source.js	fail	error	got 'function Object() { [ native code ] }', expected 'function Object() { [native code] }'
+jillclimb/function_source/retained_marker_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/guest_realm/embedding/revoked_single_realm.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/heap/restore/nested_segment_cursor.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/iterate_past_a_resumed_match.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/option_errors_2.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/option_errors_3.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/option_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/option_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/option_errors_6.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/supported_units.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_legacy/reentry.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_legacy/refused.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/intl_legacy/strict_brands.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/iterator_argument/revoked_callable.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_builtin/constructor.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/constructor_realm_after_reentry.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/iterator_builtin/disposal.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	TypeError: Cannot read property 'set' of undefined.
+jillclimb/iterator_builtin/prototype_accessors.js	fail	error	TypeError: Cannot read property 'set' of undefined.
+jillclimb/iterator_join/conversion_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/observable_order.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_join/step_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_joint/concat_errors.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_joint/concatenation.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_joint/nesting.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/abrupt.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_lazy/chaining.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_lazy/flattening.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_lazy/flattening_with_limited_heap.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/guest_frames.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/inner_capture.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/invalid.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/limits.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_lazy/parked_generators_start.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/snapshots.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_lazy/states.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/iterator_wrap/brands_and_errors.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_wrap/forwarding.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_wrap/intercepted_failures.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/iterator_wrap/intercepted_reads.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_wrap/primitive_admission.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_wrap/reuse_and_order.js	fail	error	TypeError: Not a callable object
+jillclimb/iterator_wrap/snapshots.js	fail	error	TypeError: Not a callable object
+jillclimb/json_builtin/embedding/bigint_hook.js	fail	error	TypeError: Not a callable object
+jillclimb/json_builtin/embedding/duplicate_after_rounding.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/integer_inputs.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/live_reviver.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/nested_serialization.js	fail	error	TypeError: Not a callable object
+jillclimb/json_builtin/embedding/numeric_names_and_values.js	fail	error	Error: Uncaught exception: 4
+jillclimb/json_builtin/embedding/proxy_array_length_and_spacing.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/json_builtin/embedding/proxy_reviver_effects.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/revive_typed_elements.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/reviver_source_after_inner_throw.js	fail	error	TypeError: Argument cannot be converted into an object
+jillclimb/json_builtin/embedding/reviver_typed_proxy.js	fail	error	TypeError: Cannot read property 'source' of undefined.
+jillclimb/json_builtin/embedding/revoked_containers.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/list_format_call/close_and_throw.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/list_format_call/construction_order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/list_format_call/error_precedence.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/list_format_call/nested_lists.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/converted_elements.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/list_errors_first.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/nested_matchers.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/observed_properties.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/option_wrapping.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/ordered_entries.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_array/supported_services.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_builtin/embedding/failed_options.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/lower/program/global_function_order.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/lower_binding/dispose_only_after_reaching_using.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/lower_binding/dispose_only_after_reaching_using_3.js	fail	error	Error: thread 'main' (3733306) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_binding/dispose_only_after_reaching_using_4.js	fail	error	Error: thread 'main' (3733309) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_binding/dispose_only_after_reaching_using_5.js	fail	error	Error: thread 'main' (3733310) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_binding/global_eligibility_per_realm.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/inherited_global_traps.js	fail	error	Error: thread 'main' (3733319) panicked at nova_vm/src/ecmascript/types/spec/reference.rs:337:17:
+jillclimb/lower_binding/legacy_functions.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_10.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_11.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: Not a callable object
+jillclimb/lower_binding/legacy_functions_2.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_3.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_4.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_5.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_7.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_8.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/legacy_functions_9.js	fail	error	TypeError: Not a callable object
+jillclimb/lower_binding/lexical_functions_2.js	fail	error	Error: thread 'main' (3733350) panicked at nova_vm/src/ecmascript/execution/environments/declarative_environment.rs:67:9:
+jillclimb/lower_binding/lexical_functions_3.js	fail	error	Error: thread 'main' (3733351) panicked at nova_vm/src/ecmascript/execution/environments/declarative_environment.rs:67:9:
+jillclimb/lower_binding/lexical_functions_5.js	fail	error	ReferenceError: Cannot access undeclared variable 'f'.
+jillclimb/lower_binding/lexical_functions_6.js	fail	error	Error: thread 'main' (3733355) panicked at nova_vm/src/ecmascript/execution/environments/declarative_environment.rs:67:9:
+jillclimb/lower_function/execute/anonymous_assignment_values.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/parameter_store_strictness_3.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/lower_iteration/iteration/binding_head_effects.js	fail	error	got '1', expected '3'
+jillclimb/lower_iteration/iteration/binding_head_effects_2.js	fail	error	got 'NaN', expected '2'
+jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError:
+jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: Invalid eval source text: Cannot assign to this expression
+jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: Invalid eval source text: Cannot assign to this expression
+jillclimb/lower_iteration/iteration/segment_iterator.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/lower_literal/evaluate_initializers_4.js	fail	error	got 'NaN', expected '33'
+jillclimb/lower_member/interrupted_call_lowering.js	fail	error	TypeError: Argument cannot be converted into an object
+jillclimb/lower_member/member_execution_4.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_pattern/pattern/object_assignment_order.js	fail	error	got '1', expected '7'
+jillclimb/lower_pattern/pattern/object_assignment_order_2.js	fail	error	got 'undefined', expected '3'
+jillclimb/lower_ref/call_assignment_8.js	fail	error	SyntaxError: Invalid eval source text: Cannot assign to this expression
+jillclimb/lower_ref/private_target_capture.js	fail	error	got '9794', expected '9747'
+jillclimb/lower_ref/typeof_reference_3.js	fail	error	Error: thread 'main' (3733445) panicked at nova_vm/src/engine/bytecode/vm/execute_instructions.rs:856:19:
+jillclimb/lower_resource/resource/acquisition.js	fail	error	Error: thread 'main' (3735711) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/acquisition_2.js	fail	error	Error: thread 'main' (3735718) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/acquisition_6.js	fail	error	Error: thread 'main' (3735721) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/declaration_scopes.js	fail	error	Error: thread 'main' (3735723) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/declaration_scopes_2.js	fail	error	Error: thread 'main' (3735725) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/return_through_disposal.js	fail	error	Error: thread 'main' (3735727) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/return_through_disposal_2.js	fail	error	Error: thread 'main' (3735728) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/reverse_disposal.js	fail	error	Error: thread 'main' (3735729) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/reverse_disposal_2.js	fail	error	Error: thread 'main' (3735730) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/reverse_disposal_3.js	fail	error	Error: thread 'main' (3735731) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/suppressed_throws.js	fail	error	Error: thread 'main' (3735739) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/suppressed_throws_2.js	fail	error	Error: thread 'main' (3735740) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	Error: thread 'main' (3735741) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/terminal_during_disposal.js	fail	error	Error: thread 'main' (3735742) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	error	Error: thread 'main' (3735743) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_stmt/statement/classic_loop_resources_2.js	fail	error	Error: thread 'main' (3735746) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	Error: thread 'main' (3735747) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_stmt/statement/classic_loop_resources_4.js	fail	error	Error: thread 'main' (3735748) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_stmt/statement/classic_loop_resources_5.js	fail	error	Error: thread 'main' (3735749) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	Error: thread 'main' (3735750) panicked at nova_vm/src/engine/bytecode/bytecode_compiler.rs:3725:52:
+jillclimb/math_sum/public/exact_arrays.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/integer_rounding_at_overflow.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_rounding_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_smallest_normal.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/delayed_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/number_builtin/hooks/intercepted_wrapper_prototypes.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_format_call/abrupt_completions_7.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_format_call/constructor_prototypes.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_format_call/reflection.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/combined_precision.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/currency_fallback.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/delayed_values.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/inherited_options.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/integer_locale_string.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/intercepted_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/number_options/guest/option_order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/object_builtin/embedding/inherited_accessor_key.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/object_builtin/embedding/inherited_accessor_key_2.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/object_builtin/embedding/intercepted_prototypes.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/object_builtin/embedding/intercepted_prototypes_3.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/object_builtin/embedding/numeric_names.js	fail	error	TypeError: Not a callable object
+jillclimb/object_builtin/embedding/numeric_names_3.js	fail	error	TypeError: Not a callable object
+jillclimb/object_environment/captured_object.js	fail	error	got '5', expected '8'
+jillclimb/object_environment/eval_function_uses_two_environments.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/inherited_exclusions.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/inherited_exclusions_2.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
+jillclimb/object_environment/inherited_exclusions_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/layered_setters.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/metered_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/protected_methods.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
+jillclimb/object_environment/protected_methods_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/receivers_and_direct_eval.js	fail	error	ReferenceError: Cannot access undeclared variable 'm'.
+jillclimb/object_environment/receivers_and_direct_eval_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/receivers_and_direct_eval_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_4.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
+jillclimb/object_environment/scope_depth_and_completion.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/scope_depth_and_completion_2.js	fail	error	TypeError: Argument cannot be converted into an object
+jillclimb/operand/hooks/fractional_strings_are_unordered.js	fail	error	SyntaxError: Cannot convert 1.5 to a BigInt
+jillclimb/operand/hooks/membership_abrupt_order.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/parser/block_function_bindings_7.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/parser/class_private_names_7.js	fail	error	Error: thread 'main' (3733596) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/class_definition_evaluation.rs:311:25:
+jillclimb/parser/parameter_directives.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/parser/script_declarations_15.js	fail	error	got 'undefined', expected 'use strict'
+jillclimb/parser/statement_contexts_33.js	fail	error	Error: thread 'main' (3733836) panicked at nova_vm/src/engine/bytecode/bytecode_compiler/finaliser_stack.rs:202:18:
+jillclimb/policy/integration/storage/execution_storage_12.js	fail	error	got 'false', expected 'true'
+jillclimb/policy/integration/storage/execution_storage_14.js	fail	error	got 'false', expected 'true'
+jillclimb/policy/integration/storage/execution_storage_4.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/combinator_close_and_reject_precedence.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/custom_promise_constructor.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/derived_constructor_checks_realm_only_for_fallback.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/finally_uses_the_guest_species.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/primitive_species_stops_chaining.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/primitive_then_keeps_its_receiver.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/race_closes_only_on_a_consumer_error.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/revoked_combinator_rejects_before_open.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/promise_builtin/guest/synchronous_then_cannot_finalize_early.js	fail	error	Error: Uncaught exception: Error: Promise subclassing is not supported
+jillclimb/promise_builtin/guest/then_calls_custom_species.js	fail	error	got 'false', expected 'true'
+jillclimb/property_index/mapped_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/apply.js	fail	error	TypeError: Value is not callable
+jillclimb/proxy_call/bind_metadata_order.js	fail	error	TypeError: Cannot bind a non-callable object
+jillclimb/proxy_call/completion.js	fail	error	Error: Uncaught exception: 2
+jillclimb/proxy_call/construct.js	fail	error	TypeError: '[object Object]' is not a constructor.
+jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	TypeError: '[object Object]' is not a constructor.
+jillclimb/proxy_call/eligibility.js	fail	error	Error: Uncaught exception: 2
+jillclimb/proxy_call/instance_trap_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/invalid_arguments.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/proxy_call/key_trap_lookup_and_revocation.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/proxy_call/metered_frames.js	fail	error	got '8', expected '7'
+jillclimb/proxy_call/omitted_key_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/revoke_during_lookup.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/proxy_call/revoked_construct_tail.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/proxy_call/revoked_construct_trap_still_requires_object.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_invariants/revoked_definition.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/embedding/property_effects_9.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/changed_during_definition_2.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_8.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/key_list_effects.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/receivers_and_forwarding_2.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/rejected_traps_16.js	fail	error	expected a TypeError, got Error: Proxy.revocable not implemented
+jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/aliases_and_capture_spans.js	fail	error	Error: Uncaught exception: 2
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: Uncaught exception: 1
+jillclimb/regexp/regexp_legacy/input_assignment_keeps_nested_match.js	fail	error	Error: Uncaught exception: 2
+jillclimb/regexp/regexp_legacy/nested_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	Error: Uncaught exception: 1
+jillclimb/regexp/regexp_legacy/recursive_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_literal/literals_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_literal/outside_pattern_errors_4.js	fail	error	SyntaxError: regex parse error:
+jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/original_pattern_survives_recompilation.js	fail	error	Error: Uncaught exception: 2
+jillclimb/regexp/regexp_protocol_script/proxy_constructor_selection.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/aliased_flags.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/converted_subjects.js	fail	error	Error: Uncaught exception: 2
+jillclimb/regexp/replace_script/frozen_pattern.js	fail	error	Error: thread 'main' (3736300) panicked at nova_vm/src/ecmascript/execution/agent.rs:252:32:
+jillclimb/regexp/replace_script/history_during_callable_replacement.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/replacement_window_after_coercion.js	fail	error	Error: Uncaught exception: 3
+jillclimb/regexp/replace_script/reused_object.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/source_escapes.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/exotic_named_groups.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/regexp/script/intercepted_primitive_groups.js	fail	error	Error: Uncaught exception: 1
+jillclimb/regexp/script/intrinsic_split.js	fail	error	Error: thread 'main' (3736333) panicked at .cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wtf8-0.1.0/src/not_quite_std.rs:167:5:
+jillclimb/regexp/script/native_match_history.js	fail	error	Error: Uncaught exception: 1
+jillclimb/regexp/script/numeric_named_substitution.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_and_replace_positions.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_checks_constructor_kind.js	fail	error	Error: thread 'main' (3736359) panicked at .cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wtf8-0.1.0/src/not_quite_std.rs:168:5:
+jillclimb/regexp/script/split_with_rejected_writes_and_revocation.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/regexp_builtin/proxy/aliased_getter_observes_the_original_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/construction.js	fail	error	TypeError: Value is not a constructor
+jillclimb/regexp_builtin/proxy/fallback_still_converts_the_index.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/flags_forwarding_and_revocation.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/regexp_builtin/proxy/flags_order.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/regexp_builtin/script/guest_constructor_and_compile.js	fail	error	TypeError: Not a callable object
+jillclimb/regexp_builtin/script/guest_flag_and_source_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/lazy_matches.js	fail	error	Error: thread 'main' (3736399) panicked at small_string/lib.rs:256:9:
+jillclimb/regexp_builtin/script/stringification_preserves_observed_source.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	SyntaxError: regex parse error:
+jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: memory allocation of 4294967296 bytes failed
+jillclimb/regexp_diagnostic/early_errors_3.js	fail	error	SyntaxError: regex parse error:
+jillclimb/relative_call/inherited_options.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/relative_call/intercepted_inputs.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/relative_call/nested_callbacks.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/relative_call/prototype_before_locales.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/relative_call/revocable_target.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
+jillclimb/snapshot/states/locale_methods_survive_restore.js	fail	error	got 'false', expected 'true'
+jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	TypeError: Cannot read property 'groups' of undefined.
+jillclimb/snapshot_examples/round_trip/interleaved_strings.js	fail	error	got '𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� ...', expected '𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀀� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀁� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� 𐀂� ...'
+jillclimb/stack/arguments_survive_yield_between_heritage_and_literal_evaluation.js	fail	error	TypeError: class heritage is not a constructor
+jillclimb/stack/array_from_async.js	fail	error	TypeError: Not a callable object
+jillclimb/string_builtin/public/constructor_revocation_during_prototype_read.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/string_builtin/public/html_attribute_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/nested_replacement_windows.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/replacer_coerces_result.js	fail	error	Error: Uncaught exception: 1
+jillclimb/string_builtin/public/signed_string_indices.js	fail	error	Error: thread 'main' (3736906) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2233:62:
+jillclimb/string_builtin/public/substr_clamps_after_ordered_conversions.js	fail	error	Error: thread 'main' (3736917) panicked at nova_vm/src/ecmascript/builtins/text_processing/string_objects/string_prototype.rs:2977:18:
+jillclimb/string_builtin/public/text_across_realms.js	fail	error	got '😀�iö', expected '😀�ıö'
+jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
+jillclimb/template/tagged_execution_3.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/calendar_fields.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/calendar_fields_2.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/coercions_and_errors.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/coercions_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_6.js	fail	error	ReferenceError: Cannot access undeclared variable 'thrown'.
+jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	TypeError: Value is not a constructor
+jillclimb/temporal_builtin/constructors_and_getters.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/constructors_and_getters_10.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/constructors_and_getters_11.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_builtin/constructors_and_getters_3.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/constructors_and_getters_4.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/constructors_and_getters_5.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/constructors_and_getters_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/conversions.js	fail	error	Error: thread 'main' (3734077) panicked at nova_vm/src/ecmascript/builtins/temporal/instant/instant_prototype.rs:593:9:
+jillclimb/temporal_builtin/conversions_5.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_builtin/duration_across_getters.js	fail	error	TypeError: Value is not a constructor
+jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	TypeError: Cannot read property 'call' of undefined.
+jillclimb/temporal_builtin/offset_during_gap.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_builtin/zone_options.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_compare/abrupt.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_compare/comparison_bounds.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_compare/identical.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_compare/nested_comparisons.js	fail	error	got '99', expected '0'
+jillclimb/temporal_compare/nested_relative_getter.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_compare/reentry.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_compare/units.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_display/duration_precision.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/duration_precision_2.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/option_order.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_display/rounding_2.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_display/rounding_4.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_display/rounding_5.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_display/rounding_8.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/validation_order_5.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_input/brands_and_ordering.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_input/brands_and_ordering_4.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/brands_and_ordering_6.js	fail	error	TypeError: Cannot read property 'compare' of undefined.
+jillclimb/temporal_input/brands_and_ordering_7.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_input/brands_and_ordering_9.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/error_order.js	fail	error	expected a RangeError, got TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/error_order_10.js	fail	error	expected a RangeError, got TypeError: Not a callable object
+jillclimb/temporal_input/error_order_12.js	fail	error	expected a RangeError, got TypeError: Not a callable object
+jillclimb/temporal_input/error_order_13.js	fail	error	expected a RangeError, got TypeError: Not a callable object
+jillclimb/temporal_input/error_order_15.js	fail	error	expected a RangeError, got TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/error_order_18.js	fail	error	expected a RangeError, got TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/error_order_3.js	fail	error	expected a RangeError, got TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/error_order_9.js	fail	error	expected a RangeError, got TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/field_order.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/legacy_city_links.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_input/nested_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/offset_date_limit.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/property_bags.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/property_bags_10.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/property_bags_2.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/property_bags_6.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/property_bags_9.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_10.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_11.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_12.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_3.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/strings_4.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_5.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/strings_6.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_input/strings_7.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_8.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_input/strings_9.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_ops/addition.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_ops/addition_4.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_ops/addition_6.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_ops/addition_7.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_ops/addition_8.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_ops/options_and_errors.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_ops/options_and_errors_10.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_ops/options_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/transitions.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_ops/transitions_3.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_options/clocks_and_instants_6.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/differences.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_options/differences_2.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_options/differences_3.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/differences_4.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/differences_5.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/duration_options.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/duration_options_4.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_options/malformed_options.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/malformed_options_22.js	fail	error	expected a RangeError, got TypeError: Not a callable object
+jillclimb/temporal_options/observable_reads.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_options/observable_reads_7.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_options/spring_transition.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_read/abrupt_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/abrupt_reads_2.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/temporal_read/abrupt_reads_3.js	fail	error	TypeError: 'undefined' is not a constructor.
+jillclimb/temporal_read/constructor_prototypes.js	fail	error	TypeError: Value is not a constructor
+jillclimb/temporal_read/inherited_reads.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_read/inherited_reads_2.js	fail	error	TypeError: Not a callable object
+jillclimb/temporal_read/nested_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/proxied_conversion.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/temporal_record/setup.js	fail	error	TypeError: Cannot read property 'from' of undefined.
+jillclimb/typed_arguments/missing_positions_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_arguments/missing_positions_4.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_arguments/receiver_checks_precede_guest_effects.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_arguments/replacement_10.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_7.js	fail	error	Error: thread 'main' (3734330) panicked at nova_vm/src/ecmascript/builtins/typed_array/normal_typed_array.rs:2049:43:
+jillclimb/typed_arguments/replacement_8.js	fail	error	Error: thread 'main' (3734331) panicked at nova_vm/src/ecmascript/builtins/typed_array/normal_typed_array.rs:2049:43:
+jillclimb/typed_factory/buffer_coercion_order.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	TypeError: Value is not a constructor
+jillclimb/typed_factory/of_constructor_result.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/proxy_factory_paths.js	fail	error	TypeError: Not a constructor
+jillclimb/typed_iterator/public/resize_and_detach.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/set_live_extent.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_mutation/set_validation_order.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_slice/abrupt_bounds.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_slice/constructor_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/current_bounds_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/current_bounds_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_slice/intrinsic_after_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_result_requirements.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/rejected_results.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/shrink_past_start.js	fail	error	Error: thread 'main' (3734422) panicked at nova_vm/src/ecmascript/builtins/typed_array/normal_typed_array.rs:1918:52:
+jillclimb/typed_slice/subarray_arguments.js	fail	error	TypeError: TypedArray out of bounds
+jillclimb/typed_slice/subarray_arguments_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_sort/script/bounds_after_comparison.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_sort/script/bounds_after_comparison_2.js	fail	error	TypeError: Not a callable object
+jillclimb/typed_sort/script/trivial_lengths.js	fail	error	ReferenceError: Cannot access undeclared variable 'Float16Array'.
+jillclimb/typed_transform/disappearing_elements_2.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/typed_transform/disappearing_elements_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/filter_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_visit/resize_and_detach_2.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/codec_aliases.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/hex_code_unit_length.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/intercepted_options.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/intercepted_options_2.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/malformed_suffix.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/nested_options.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/nested_source.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/option_effects.js	fail	error	TypeError: Not a callable object
+jillclimb/uint8_builtin/script/rejected_traps.js	fail	error	TypeError: Not a callable object
+jillclimb/uri_builtin/globals/hexadecimal_code_units.js	fail	error	TypeError: Not a callable object
+jillclimb/view_reference/conversions_recheck_bounds_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_reference/delete_element_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_reflect/aliased_receivers_2.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_reflect/integrity_levels.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_reflect/intercepted_receiver_2.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/view_reflect/ordered_keys_2.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_reflect/prevent_extensions_4.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/view_vm/nested_getters_and_operands.js	fail	error	TypeError: Not a callable object
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/integer_operators_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/integer_operators_7.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/integer_operators_9.js	fail	error	SyntaxError: Cannot convert 1.0 to a BigInt
+jillclimb/vm/bigint/template_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/view/script_values_3.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented
+jillclimb/vm/view/script_values_4.js	fail	error	ReferenceError: Cannot access undeclared variable 'Float16Array'.
+jillclimb/vm_dynamic/async_constructors.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings_7.js	fail	error	SyntaxError: Invalid eval source text: Unexpected new.target expression
+jillclimb/vm_dynamic/eval_catch_bindings.js	fail	error	SyntaxError: Redeclaration of variable 'x'
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	SyntaxError: Redeclaration of variable 'x'
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	SyntaxError: Redeclaration of variable 'x'
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	SyntaxError: Redeclaration of variable 'x'
+jillclimb/vm_dynamic/eval_catch_bindings_5.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_inherits_derived_constructor_through_arrow.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_dynamic/eval_parameter_environments_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_parameter_environments_5.js	fail	error	SyntaxError: Invalid eval source text: Unexpected new.target expression
+jillclimb/vm_dynamic/eval_spread_3.js	fail	error	ReferenceError: Cannot access undeclared variable 'x'.
+jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/vm_forward/bind_during_structure_query.js	fail	error	TypeError: Cannot bind a non-callable object
+jillclimb/vm_forward/bound_metadata.js	fail	error	Error: Uncaught exception: 2
+jillclimb/vm_forward/revoked_new_target.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/vm_function/capture_super_before_spread.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/computed_keys_2.js	fail	error	ReferenceError: Cannot access undeclared variable 'k'.
+jillclimb/vm_function/construction_order.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/derived_abrupt_field.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_function/derived_construction_defers_prototype_lookup.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_function/derived_initialization.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_function/derived_return.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_function/dynamic_class_on_small_stack.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_function/separate_private_brands.js	fail	error	ReferenceError: Cannot access undeclared variable 'key'.
+jillclimb/vm_function/static_private_order.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/static_super.js	fail	error	Error: thread 'main' (3734761) panicked at nova_vm/src/engine/bytecode/vm/execute_instructions.rs:1921:5:
+jillclimb/vm_function/static_super_2.js	fail	error	SyntaxError: Invalid eval source text: 'super' can only be referenced in members of derived classes or object literal expressions.
+jillclimb/vm_function/substituted_private_receiver.js	fail	error	ReferenceError: Uninitialized this binding
+jillclimb/vm_generator/delegated_pattern_cleanup.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_generator/generator_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_private/direct_eval_captures.js	fail	error	SyntaxError: Invalid eval source text: Private identifier '#x' is not allowed outside class bodies
+jillclimb/vm_private/eval_private_boundary.js	fail	error	SyntaxError: Invalid eval source text: Private identifier '#x' is not allowed outside class bodies
+jillclimb/vm_private/repeated_evaluations.js	fail	error	ReferenceError: Cannot access undeclared variable 'n'.
+jillclimb/vm_reference/ordering_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/proxy_references_3.js	fail	error	Error: Uncaught exception: Error: Proxy.revocable not implemented
+jillclimb/vm_reference/reference/captured_and_shadowed_spellings.js	fail	error	Error: thread 'main' (3738312) panicked at nova_vm/src/engine/bytecode/vm/execute_instructions.rs:856:19:
+jillclimb/vm_reference/reference/declarative_reads_across_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	ReferenceError: Cannot access undeclared variable 'invoke'.
+jillclimb/wasm_js_snapshot/wasm_adapter_forwards_tail_referrer.js	fail	error	got 'undefined', expected 'use strict'
 lumen/absent_properties_recheck_every_prototype_and_the_end_of_the_chain.js	fail	error	TypeError: Not a callable object
 lumen/adjacent_searches_preserve_state_and_fall_back_before_effects.js	fail	error	got '2,1,1,,,,0/2,1,1,,,,0/2,1,1,,,,1/2,2,2,,,,2', expected '2,1,1,a,a,ab,0/2,1,1,z,,z,0/2,1,1,z,,z,1/2,2,2,z,,z,2'
 lumen/affine_streams_guard_length_growth_aliases_and_prototypes.js	fail	error	Error: Uncaught exception: Error: ArrayBuffer.prototype.transfer not implemented

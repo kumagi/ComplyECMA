@@ -539,6 +539,795 @@ jerryscript/regression-test-issue-4890.js	fail	error	Error: Error: Received unex
 jerryscript/regression-test-issue-4901.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 jerryscript/regression-test-issue-5101.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 jerryscript/stack-limit.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/activation_snapshot/await_aliases_and_dormant_self_reference.js	fail	error	TypeError: Expected a function
+jillclimb/activation_snapshot/executing_and_draining_requests.js	fail	error	TypeError: Expected a function
+jillclimb/activation_snapshot/parked_with_initializer_rechecks_only_the_iteration_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/suspended_method_and_receiver_setup.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	SyntaxError: Private field must be declared in an enclosing cla
+jillclimb/aggregate_builtin/early_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/aggregate_builtin/ordered_construction.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/array_builtin/public/copied_sort_of_inherited_string.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
+jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	timeout	Test timed out
+jillclimb/array_callback/public/dense_short_circuit.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_callback/public/intercepted_definitions.js	fail	error	got 'false', expected 'true'
+jillclimb/array_callback/public/live_inherited_presence.js	fail	error	Error: Unhandled exception: 1
+jillclimb/array_callback/public/typed_indices.js	fail	error	TypeError: Cannot redefine property: 0
+jillclimb/array_concat/rejected_species_writes.js	fail	error	got 'false', expected 'true'
+jillclimb/array_deque/proxy/intercepted_primitive_move.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/array_edit/copies.js	fail	error	TypeError: Expected a function
+jillclimb/array_edit/copies_2.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_edit/copies_3.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_edit/copies_4.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_edit/copies_5.js	fail	error	got 'false', expected 'true'
+jillclimb/array_edit/dense_getter_throws_on_apparent_hole.js	fail	error	got 'false', expected 'true'
+jillclimb/array_edit/immutable_bounds.js	fail	error	got 'false', expected 'true'
+jillclimb/array_edit/nested_edits_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/depths_and_holes.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/exotic_indices.js	fail	error	TypeError: Cannot redefine property: 0
+jillclimb/array_flat/mapping_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from/public/proxy_definition_closes.js	fail	timeout	Test timed out
+jillclimb/array_from/public/typed_destination.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from_async/public/abrupt_await.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/async_iterator_order.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/boxed_source_identity.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/destination_errors.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/destination_errors_2.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/immediate_rejections.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/immediate_rejections_2.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/indexed_source_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/intercepted_async_factory.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/intrinsic_thenables.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/late_async_close.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/nested_mapper.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/parked_string_indices.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/rejected_steps.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/rejected_steps_2.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/rejected_trap_awaits_close.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/restore_dormant_mapper.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/revoked_next_does_not_close.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/sync_fallback.js	fail	error	TypeError: Expected a function
+jillclimb/array_from_async/public/sync_fallback_2.js	fail	error	TypeError: Expected a function
+jillclimb/array_iterator/public/length_reentry.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/intercepted_locale_method.js	fail	error	Error: Unhandled exception: 2
+jillclimb/array_join/public/locales.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/typed_locale_effects.js	fail	error	Error: Unhandled exception: 42
+jillclimb/array_join/public/typed_separator_effects.js	fail	error	TypeError: Expected a function
+jillclimb/array_search/live_lookup.js	fail	error	Error: Unhandled exception: 9
+jillclimb/array_sort/public/dense_copy.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_sort/public/fresh_original_receiver.js	fail	error	Error: Unhandled exception: 1
+jillclimb/array_sort/public/nested_indexed_reads.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_sort/public/rejected_mutation.js	fail	error	got 'false', expected 'true'
+jillclimb/array_sort/public/resized_receiver.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_sort/public/single_element.js	fail	error	got 'false', expected 'true'
+jillclimb/array_sort/public/sparse_interception.js	fail	error	got 'false', expected 'true'
+jillclimb/array_splice/abrupt_limits.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_splice/argument_presence_and_holes.js	fail	error	TypeError: Expected a function
+jillclimb/array_splice/boxed_receiver.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_splice/copy_effect_order.js	fail	error	TypeError: Expected a function
+jillclimb/async_dispose/script/brand_and_repeat.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+jillclimb/async_dispose/script/rejected_cleanup.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+jillclimb/async_dispose/script/thenable_after_throw.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+jillclimb/async_iterator/dispose_lookup_outcomes.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/atomics_builtin/script/resize_during_conversion.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/constructor_order.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/invalid_species.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/invalid_species_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/nested_mutation.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/nested_mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/nested_mutation_3.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/proxy_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/resize_index_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/slice_extent.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/slice_extent_2.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/slice_extent_3.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/species_effects.js	fail	error	TypeError: Expected a function
+jillclimb/buffer_builtin/script/species_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/species_removes_source_range.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/constructor_getters.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/date_callbacks.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/forwarded_instance.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/nested_indices.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/nested_names.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin_work/bigint_sorting.js	fail	error	TypeError: Expected a function
+jillclimb/builtin_work/collect_after_throw.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/builtin_work/collect_iterator.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/builtin_work/isolated_sorts.js	fail	error	TypeError: Expected a function
+jillclimb/cache/storage/source.js	fail	error	SyntaxError: Unknown regexp flag [<eval>:4:3]
+jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_effect_order.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/collator_builtin/embedding/guest_errors_10.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/collator_builtin/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/collator_builtin/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/collator_builtin/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/guest_errors_8.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/guest_errors_9.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/native_stack.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collection_builtin/embedding/abrupt_set_size.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/bounded_stack.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/computed_insertion_order.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/empty_group_ignores_species.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/collection_builtin/embedding/iterable_callbacks.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/nested_set_operations.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/set_copy_order.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/set_fractional_size.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/set_membership_mutation.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/set_predicate_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/collection_builtin/embedding/set_record_order.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/storage/computed_insertion_views.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/storage/grouping_views.js	fail	error	TypeError: Expected a function
+jillclimb/collection_builtin/embedding/weak_keys.js	fail	error	TypeError: Key must be an object
+jillclimb/compatibility/corpus/callbacks.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/capture_cost.js	fail	error	SyntaxError: Invalid group [test.js
+jillclimb/compatibility/corpus/continuations.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/cursors.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/disposal.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/duration_styles.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/dynamic.js	fail	error	SyntaxError: Invalid left-hand side expression in prefix operat
+jillclimb/compatibility/corpus/formats.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/indexed_names.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/compatibility/corpus/intl.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/iterator_limits.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/jobs.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
+jillclimb/compatibility/corpus/numbers.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/patterns.js	fail	error	SyntaxError: Invalid group [test.js
+jillclimb/compatibility/corpus/private_counter.js	fail	error	SyntaxError: Invalid left-hand side expression in prefix operat
+jillclimb/compatibility/corpus/staged.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/corpus/strict.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/compatibility/corpus/styles.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/validation.js	fail	error	TypeError: Expected a function
+jillclimb/compatibility/setup.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/compatibility/shared/magnitudes.js	fail	error	TypeError: Expected a function
+jillclimb/data_builtin/abrupt_access.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/constructor_effects.js	fail	error	TypeError: Expected a function
+jillclimb/data_builtin/intercepted_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/invalid_view_precedes_invalid_span.js	fail	error	TypeError: Expected a function
+jillclimb/data_builtin/numeric_order.js	fail	error	TypeError: Expected a function
+jillclimb/data_builtin/prototype_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/shrunk_view.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/inherited_options.js	fail	error	TypeError: Cannot read property 'valueOf' of undefined
+jillclimb/date_builtin/embedding/option_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/constructor_getters.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/option_order.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/regional_fields.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/restored_locale_reference.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_format_call/temporal/nested_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_format_call/temporal/snapshot.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_parts/localized_fraction.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_parts/stable_offset.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/disposable_builtin/script/async_lookup.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
+jillclimb/disposable_builtin/script/brands.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/disposable_builtin/script/capture.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/disposable_builtin/script/nested_cleanup.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/disposable_builtin/script/prototype.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/disposable_builtin/script/reentrant_move_2.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/disposable_builtin/script/suppressed.js	fail	error	ReferenceError: DisposableStack is not defined
+jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/duration_format_builtin/abrupt_completion_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/duration_format_builtin/abrupt_completion_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/duration_format_builtin/abrupt_completion_5.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/proxy_reads.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/read_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/reject_before_later_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/snapshot.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/text_and_parts.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/enumerate/embedding/integer_indices_3.js	fail	error	TypeError: Expected a function
+jillclimb/enumerate/embedding/integer_indices_4.js	fail	error	TypeError: Expected a function
+jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/captured_constructor.js	fail	error	TypeError: Expected a function
+jillclimb/error_builtin/script/cause_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/custom_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/error_cause_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/error_proxy_receiver.js	fail	error	TypeError: Expected a function
+jillclimb/error_builtin/script/nested_cause_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/suppressed_values.js	fail	error	ReferenceError: SuppressedError is not defined
+jillclimb/format_object/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/format_object/embedding/guest_errors_11.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/format_object/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/format_object/embedding/guest_errors_7.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/function_source/native_source.js	fail	error	got 'function () { [native code] }', expected 'fu
+jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/heap/restore/nested_segment_cursor.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/iterate_past_a_resumed_match.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors.js	fail	error	expected a RangeError, got TypeError: Expected a
+jillclimb/intl_builtin/embedding/option_errors_2.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/intl_builtin/embedding/option_errors_3.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/intl_builtin/embedding/option_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/intl_builtin/embedding/option_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/intl_builtin/embedding/option_errors_6.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/supported_units.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	TypeError: Expected a function
+jillclimb/intl_legacy/reentry.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_legacy/refused.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_legacy/strict_brands.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/iterator_argument/revoked_callable.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_buffered/protected_reads.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/callback_arguments.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/close_order.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/constructor.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/constructor_realm_after_reentry.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/disposal.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/frame_quota.js	fail	error	got '27', expected 'true'
+jillclimb/iterator_builtin/includes.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_builtin/nested_predicate.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_builtin/prototype_accessors.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_join/conversion_failures.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/observable_order.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_join/step_failures.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_joint/concat_errors.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_joint/concatenation.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_joint/nesting.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/abrupt.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/chaining.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/flattening.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/flattening_with_limited_heap.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_lazy/guest_frames.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_lazy/inner_capture.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_lazy/invalid.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/limits.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_lazy/parked_generators_start.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_lazy/snapshots.js	fail	error	TypeError: Expected a function
+jillclimb/iterator_lazy/states.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/brands_and_errors.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/forwarding.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/intercepted_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_wrap/intercepted_reads.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/primitive_admission.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/reuse_and_order.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/iterator_wrap/snapshots.js	fail	error	ReferenceError: Iterator is not defined
+jillclimb/json_builtin/embedding/bigint_hook.js	fail	error	TypeError: Expected a function
+jillclimb/json_builtin/embedding/duplicate_after_rounding.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/integer_inputs.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/live_reviver.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/nested_serialization.js	fail	error	TypeError: Expected a function
+jillclimb/json_builtin/embedding/proxy_reviver_effects.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/revive_typed_elements.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/reviver_source_after_inner_throw.js	fail	error	TypeError: Argument cannot be converted to an object
+jillclimb/json_builtin/embedding/reviver_typed_proxy.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/typed_array_key_order_and_resize.js	fail	error	TypeError: Expected a function
+jillclimb/list_format_call/close_and_throw.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/construction_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/error_precedence.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/nested_lists.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/converted_elements.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/list_errors_first.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/nested_matchers.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/observed_properties.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/option_wrapping.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/ordered_entries.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/supported_services.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/failed_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/lower_binding/dispose_only_after_reaching_using.js	fail	error	SyntaxError: Expected ';' token [<eval>:4:9]
+jillclimb/lower_binding/dispose_only_after_reaching_using_2.js	fail	error	SyntaxError: Expected ';' token [<eval>:5:9]
+jillclimb/lower_binding/dispose_only_after_reaching_using_3.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_binding/dispose_only_after_reaching_using_4.js	fail	error	SyntaxError: Expected ';' token [<eval>:3:9]
+jillclimb/lower_binding/dispose_only_after_reaching_using_5.js	fail	error	SyntaxError: Expected ';' token [<eval>:4:9]
+jillclimb/lower_binding/inherited_global_traps.js	fail	error	Error: Unhandled exception: 0
+jillclimb/lower_function/execute/anonymous_assignment_values.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/inferred_names_and_inner_bindings.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_iteration/iteration/binding_head_effects_2.js	fail	error	got 'NaN', expected '2'
+jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: Invalid left-hand-side in for-loop [test.js
+jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: Invalid left-hand-side in for-loop [<eval>:3:22]
+jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: Invalid left-hand-side in for-loop [<eval>:1:20]
+jillclimb/lower_iteration/iteration/iteration_resources_5.js	fail	error	SyntaxError: Expected ';' token [<eval>:2:14]
+jillclimb/lower_iteration/iteration/segment_iterator.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_member/member_execution.js	fail	error	TypeError: Expected a function
+jillclimb/lower_member/member_execution_2.js	fail	error	TypeError: Expected a function
+jillclimb/lower_member/member_execution_3.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_pattern/pattern/object_assignment_order_4.js	fail	error	got '1', expected '0'
+jillclimb/lower_ref/call_assignment_8.js	fail	error	SyntaxError: Invalid left-hand side in assignment [<eval>:1:42]
+jillclimb/lower_ref/grouped_private_call.js	fail	error	got '0', expected '3'
+jillclimb/lower_ref/private_brand_order.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/lower_ref/private_target_capture.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/lower_ref/required_completion_values_3.js	fail	error	got '0', expected '1'
+jillclimb/lower_resource/resource/acquisition.js	fail	error	SyntaxError: Expected ';' token [<eval>:3:9]
+jillclimb/lower_resource/resource/acquisition_2.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/acquisition_6.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/declaration_scopes.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/declaration_scopes_2.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/return_through_disposal.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/return_through_disposal_2.js	fail	error	SyntaxError: Expected ';' token [<eval>:2:9]
+jillclimb/lower_resource/resource/reverse_disposal.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/reverse_disposal_2.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/reverse_disposal_3.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/suppressed_throws.js	fail	error	SyntaxError: Expected ';' token [<eval>:6:9]
+jillclimb/lower_resource/resource/suppressed_throws_2.js	fail	error	SyntaxError: Expected ';' token [<eval>:5:11]
+jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/terminal_during_disposal.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	error	SyntaxError: Expected ';' token [<eval>:15:9]
+jillclimb/lower_stmt/statement/captured_loop_cells.js	fail	error	got '1000', expected '200'
+jillclimb/lower_stmt/statement/classic_loop_resources_2.js	fail	error	SyntaxError: Expected ';' token [<eval>:1:12]
+jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_stmt/statement/classic_loop_resources_4.js	fail	error	SyntaxError: Expected ';' token [<eval>:4:14]
+jillclimb/lower_stmt/statement/classic_loop_resources_5.js	fail	error	SyntaxError: Expected ';' token [<eval>:4:14]
+jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/lower_try/completion/completions_2.js	fail	error	got '3', expected '2'
+jillclimb/lower_try/completion/completions_3.js	fail	error	got '1', expected '7'
+jillclimb/lower_try/completion/completions_5.js	fail	error	got '9', expected '8'
+jillclimb/math_sum/public/compare_by_sum.js	fail	error	Error: Unhandled exception: -2
+jillclimb/math_sum/public/exact_arrays.js	fail	error	TypeError: Expected a function
+jillclimb/math_sum/public/failed_step_does_not_close.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/integer_rounding_at_overflow.js	fail	error	TypeError: Expected a function
+jillclimb/math_sum/public/invalid_value_closes_once.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_rounding_boundary.js	fail	error	TypeError: Expected a function
+jillclimb/math_sum/public/negative_smallest_normal.js	fail	error	TypeError: Expected a function
+jillclimb/math_sum/public/nested_sums.js	fail	error	got '0', expected '101'
+jillclimb/method/script/inferred_field_names.js	fail	error	SyntaxError: Maximum depth of scope stack reached [test.js
+jillclimb/method/super/assignments.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+jillclimb/method/super/computed_order_2.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/delayed_receiver.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+jillclimb/method/super/null_base_2.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/own_writes.js	fail	error	got 'false', expected 'true'
+jillclimb/module_import/arguments_throw_synchronously.js	fail	error	SyntaxError: Expected ')' token [test.js
+jillclimb/module_import/attribute_collection.js	fail	error	SyntaxError: Expected ')' token [test.js
+jillclimb/module_import/bounded_stack.js	fail	error	SyntaxError: Expected ')' token [test.js
+jillclimb/module_import/rejection_timing_and_identity.js	fail	error	SyntaxError: Expected ')' token [test.js
+jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got ReferenceError: Intl i
+jillclimb/number_format_call/abrupt_completions_7.js	fail	error	expected a TypeError, got ReferenceError: Intl is
+jillclimb/number_format_call/constructor_prototypes.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_format_call/reflection.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/combined_precision.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/currency_fallback.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/delayed_values.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/inherited_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/integer_locale_string.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/intercepted_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/option_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/object_builtin/embedding/from_entries_close_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/grouping_bypasses_inherited_setters.js	fail	error	TypeError: Expected a function
+jillclimb/object_builtin/embedding/intercepted_integrity.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/iterable_consumers_2.js	fail	error	TypeError: Expected a function
+jillclimb/object_builtin/embedding/iterable_consumers_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/iterator_step_and_consumer_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/inherited_exclusions.js	fail	error	Error: Unhandled exception: 0
+jillclimb/object_environment/inherited_exclusions_4.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/protected_methods.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/receivers_and_direct_eval_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_4.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/strict_class_reads_in_sloppy_frames_10.js	fail	error	got 'false', expected 'true'
+jillclimb/observations/bound_is_distinct_from_host_failure.js	fail	error	expected a RangeError, nothing was thrown
+jillclimb/operand/hooks/inherited_typed_references.js	fail	error	TypeError: Expected a function
+jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	TypeError: Expected a function
+jillclimb/parser/class_declaration_forms_4.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/class_names_and_initializers_11.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/class_private_names_6.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/hoisted_function_bindings_16.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/lexical_contexts_19.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/member_grammar_12.js	fail	error	expected a SyntaxError, got ReferenceError: f is
+jillclimb/parser/member_grammar_28.js	fail	error	expected a SyntaxError, got ReferenceError: x is
+jillclimb/parser/restricted_expressions_25.js	fail	error	expected a SyntaxError, got ReferenceError: a is
+jillclimb/parser/script_declarations_17.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/script_declarations_18.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/script_declarations_31.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/statement_contexts_49.js	fail	error	expected a SyntaxError, got ReferenceError: list
+jillclimb/parser/strictness_3.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/strictness_4.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/policy/integration/storage/execution_storage_12.js	fail	error	got 'false', expected 'true'
+jillclimb/policy/integration/storage/execution_storage_14.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/combinator_close_and_reject_precedence.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/custom_promise_constructor.js	fail	error	TypeError: Expected a function
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	SyntaxError: Expected ',' or '}' after a property definition [/
+jillclimb/promise_builtin/guest/revoked_combinator_rejects_before_open.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/synchronous_then_cannot_finalize_early.js	fail	error	Error: Unhandled exception: 2
+jillclimb/promise_builtin/guest/try_identity_and_order.js	fail	error	TypeError: Expected a function
+jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/proxy_call/key_trap_lookup_and_revocation.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/revoke_during_lookup.js	fail	error	Error: Unhandled exception: 3
+jillclimb/proxy_call/revoked_construct_tail.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/revoked_construct_trap_still_requires_object.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_5.js	fail	error	Error: Unhandled exception: 9
+jillclimb/reflect_builtin/proxy/inherited_write_outcomes.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/key_list_effects.js	fail	error	TypeError: Trap returned extra keys for a non-extensible Proxy
+jillclimb/reflect_builtin/proxy/receivers_and_forwarding_6.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/rejected_traps_10.js	fail	error	expected a TypeError, nothing was thrown
+jillclimb/regexp/regexp_legacy/aliases_and_capture_spans.js	fail	error	SyntaxError: Invalid group [test.js
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: Unhandled exception: 1
+jillclimb/regexp/regexp_legacy/input_assignment_keeps_nested_match.js	fail	error	Error: Unhandled exception: 2
+jillclimb/regexp/regexp_legacy/nested_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	Error: Unhandled exception: 1
+jillclimb/regexp/regexp_legacy/recursive_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_literal/literals_in_isolated_realms.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/regexp/regexp_literal/outside_pattern_errors_4.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/regexp/regexp_protocol_script/intercepted_iteration.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/regexp/regexp_protocol_script/live_global_matches.js	fail	error	Error: Unhandled exception: 1
+jillclimb/regexp/regexp_protocol_script/nested_match_stack.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/non_global_result.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/regexp_protocol_script/reentrant_iterator.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/aliased_flags.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/effectful_template.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/regexp/replace_script/frozen_pattern.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/replace_script/history_during_callable_replacement.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/overlapping_template_rows.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/replacement_window_after_coercion.js	fail	error	Error: Unhandled exception: 2
+jillclimb/regexp/replace_script/reused_object.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/source_escapes.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/replace_script/unicode_sets_advance.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/exotic_named_groups.js	fail	error	Error: Unhandled exception: 2
+jillclimb/regexp/script/guest_exec_split.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/script/guest_match_all.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/regexp/script/intercepted_primitive_groups.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/native_match_history.js	fail	error	Error: Unhandled exception: 1
+jillclimb/regexp/script/numeric_named_substitution.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/primitive_groups_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/replace_with_guest_exec.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/replacement_storage_limit.js	fail	error	Error: exit status 10
+jillclimb/regexp_builtin/proxy/flags_forwarding_and_revocation.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/flags_order.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/guest_flag_and_source_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	SyntaxError: Invalid group [test.js
+jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	SyntaxError: Invalid escape [test.js
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: exit status 10
+jillclimb/regexp_diagnostic/early_errors_3.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+jillclimb/relative_call/inherited_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/intercepted_inputs.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/nested_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/prototype_before_locales.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/revocable_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/snapshot/states/locale_methods_survive_restore.js	fail	error	got 'false', expected 'true'
+jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	SyntaxError: Invalid RegExp flags
+jillclimb/stack/array_from_async.js	fail	error	TypeError: Expected a function
+jillclimb/string_builtin/public/converted_nullish_operands.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/hooks_precede_coercion.js	fail	error	Error: Unhandled exception: 0
+jillclimb/string_builtin/public/html_attribute_coercion.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/string_builtin/public/html_ignores_unused_arguments.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/intercepted_pattern_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/text_across_realms.js	fail	error	TypeError: Expected a function
+jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
+jillclimb/string_coercions/markup/abrupt_conversion.js	fail	error	got 'TTTTTTTundefined', expected 'TTT!MR!MRTRA<fo
+jillclimb/subject/upstream_fuel_follows_the_session.js	fail	error	TypeError: Expected a function
+jillclimb/subject/upstream_memory_and_fuel_are_independent.js	fail	error	got '-1', expected '37'
+jillclimb/template/guest_literal_errors.js	fail	error	SyntaxError: Invalid unicode escape sequence [test.js
+jillclimb/template/tagged_execution_3.js	fail	error	SyntaxError: Invalid unicode escape sequence [test.js
+jillclimb/template/tagged_execution_6.js	fail	error	SyntaxError: Invalid unicode escape sequence [test.js
+jillclimb/temporal_builtin/calendar_fields.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/calendar_fields_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/coercions_and_errors.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/coercions_and_errors_4.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_11.js	fail	error	TypeError: Expected a function
+jillclimb/temporal_builtin/constructors_and_getters_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/conversions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/conversions_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/duration_across_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/offset_during_gap.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/zone_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/abrupt.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/comparison_bounds.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/identical.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/nested_comparisons.js	fail	error	got '99', expected '0'
+jillclimb/temporal_compare/nested_relative_getter.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/reentry.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/units.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/duration_precision.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/duration_precision_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/nested_option_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/nested_receiver.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/option_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/option_order_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/original_precision.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_8.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/validation_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/validation_order_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_10.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_11.js	fail	error	expected a TypeError, got ReferenceError: Tempora
+jillclimb/temporal_input/error_order_12.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_13.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_14.js	fail	error	expected a TypeError, got ReferenceError: Tempora
+jillclimb/temporal_input/error_order_15.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_16.js	fail	error	expected a TypeError, got ReferenceError: Tempora
+jillclimb/temporal_input/error_order_17.js	fail	error	expected a TypeError, got ReferenceError: Tempora
+jillclimb/temporal_input/error_order_18.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_3.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/error_order_4.js	fail	error	expected a TypeError, got ReferenceError: Tempora
+jillclimb/temporal_input/error_order_9.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_input/field_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/legacy_city_links.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/nested_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/offset_date_limit.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_11.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_12.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_7.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/transitions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/transitions_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/duration_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/duration_options_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/malformed_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/malformed_options_22.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/temporal_options/observable_reads.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/observable_reads_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/observable_reads_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/spring_transition.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/abrupt_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/abrupt_reads_2.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/abrupt_reads_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/constructor_prototypes.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/inherited_reads.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/inherited_reads_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/nested_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/proxied_conversion.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_record/setup.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/typed_arguments/invalid_bigint_index.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/missing_positions.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/missing_positions_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/missing_positions_3.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/missing_positions_4.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/nested_search.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/receiver_checks_precede_guest_effects.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_10.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_3.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_4.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_5.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_6.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_7.js	fail	error	TypeError: Expected a function
+jillclimb/typed_arguments/replacement_8.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_9.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/validate_before_conversion.js	fail	error	TypeError: Expected a function
+jillclimb/typed_factory/alias_revives_during_conversion.js	fail	error	TypeError: Expected a function
+jillclimb/typed_factory/buffer_coercion_order.js	fail	error	TypeError: Expected a function
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/proxy_factory_paths.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_iterator/public/resize_and_detach.js	fail	error	TypeError: Expected a function
+jillclimb/typed_iterator/public/tracking_growth.js	fail	error	TypeError: Expected a function
+jillclimb/typed_mutation/copy_within_resize.js	fail	error	TypeError: Expected a function
+jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/fill_original_indices.js	fail	error	TypeError: Expected a function
+jillclimb/typed_mutation/set_live_extent.js	fail	error	TypeError: Expected a function
+jillclimb/typed_mutation/set_overlapping_views.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/set_validation_order.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/abrupt_bounds.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/current_bounds.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/current_bounds_3.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/current_bounds_4.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/intrinsic_after_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_view_after_resize.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/nested_view_after_resize_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/resized_species_result.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/shrink_past_start.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/subarray_arguments.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/subarray_arguments_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_slice/subarray_arguments_3.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/bounds_after_comparison.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/bounds_after_comparison_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/growth_during_sort.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/numeric_order.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/stable_comparisons.js	fail	error	TypeError: Expected a function
+jillclimb/typed_sort/script/trivial_lengths.js	fail	error	TypeError: Expected a function
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_transform/disappearing_elements.js	fail	error	TypeError: Expected a function
+jillclimb/typed_transform/disappearing_elements_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_transform/disappearing_elements_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/filter_order_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_visit/resize_and_detach.js	fail	error	TypeError: Expected a function
+jillclimb/typed_visit/resize_and_detach_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_visit/resize_and_detach_3.js	fail	error	TypeError: Expected a function
+jillclimb/typed_visit/searches.js	fail	error	TypeError: Expected a function
+jillclimb/typed_visit/searches_2.js	fail	error	TypeError: Expected a function
+jillclimb/typed_visit/visits_and_short_circuits_3.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/codec_aliases.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/hex_code_unit_length.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/intercepted_options.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/intercepted_options_2.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/malformed_suffix.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/nested_options.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/nested_source.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/option_effects.js	fail	error	TypeError: Expected a function
+jillclimb/uint8_builtin/script/rejected_traps.js	fail	error	TypeError: Expected a function
+jillclimb/uri_builtin/globals/hexadecimal_code_units.js	fail	error	TypeError: Expected a function
+jillclimb/view_reference/conversions_recheck_bounds.js	fail	error	TypeError: Expected a function
+jillclimb/view_reference/conversions_recheck_bounds_2.js	fail	error	TypeError: Expected a function
+jillclimb/view_reference/conversions_recheck_bounds_3.js	fail	error	TypeError: Expected a function
+jillclimb/view_reference/conversions_recheck_bounds_4.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reference/delete_element_3.js	fail	error	TypeError: Expected a function
+jillclimb/view_reference/indices_and_names.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/aliased_receivers.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/aliased_receivers_2.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/define_element.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/define_element_2.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/define_element_3.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/descriptor_trap_resizes_target.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/distinct_receiver.js	fail	error	Error: Unhandled exception: 1
+jillclimb/view_reflect/distinct_receiver_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/distinct_receiver_3.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/distinct_receiver_4.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/distinct_receiver_5.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/enumerable_trap_fields.js	fail	error	TypeError: The two descriptors are incompatible
+jillclimb/view_reflect/immutable_indices_3.js	fail	error	Error: Unhandled exception: 9
+jillclimb/view_reflect/integrity_levels.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/integrity_levels_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/intercepted_descriptor.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/intercepted_receiver.js	fail	error	Error: Unhandled exception: 1
+jillclimb/view_reflect/intercepted_receiver_2.js	fail	error	Error: Unhandled exception: 7
+jillclimb/view_reflect/intercepted_receiver_3.js	fail	error	Error: Unhandled exception: 1
+jillclimb/view_reflect/ordered_keys_2.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/ordered_keys_3.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/ordinary_fallback.js	fail	error	TypeError: Cannot redefine property: 00
+jillclimb/view_reflect/own_element.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/prevent_extensions_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/prevent_extensions_3.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/prevent_extensions_4.js	fail	error	TypeError: Expected a function
+jillclimb/view_reflect/trapped_alias.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/trapped_alias_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_vm/nested_getters_and_operands.js	fail	error	TypeError: Expected a function
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_12.js	fail	error	expected a RangeError, got ReferenceError: Tempor
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/view/script_values_3.js	fail	error	TypeError: Expected a function
+jillclimb/vm/view/script_values_4.js	fail	error	ReferenceError: Float16Array is not defined
+jillclimb/vm_dynamic/contextual_loop_heads.js	fail	error	SyntaxError: Expected ';' token [test.js
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	SyntaxError: Local variable is redeclared [<eval>:1:5]
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	ReferenceError: x is not defined
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts_2.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/function_constructor_10.js	fail	error	SyntaxError: new.target expression is not allowed here [<anonym
+jillclimb/vm_dynamic/regexp_numeric_input.js	fail	error	SyntaxError: Unknown regexp flag [<anonymous>:1:25]
+jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+jillclimb/vm_forward/bound_construction.js	fail	error	Error: Unhandled exception: 1
+jillclimb/vm_forward/bound_instance_method.js	fail	error	Error: Unhandled exception: 3
+jillclimb/vm_forward/spread_abrupt.js	fail	error	got '4', expected '3'
+jillclimb/vm_forward/spread_order.js	fail	error	got '12734565', expected '12345657'
+jillclimb/vm_function/abrupt_instance.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/computed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/construction_order.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/field_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/field_receiver_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/heritage_private_scope.js	fail	error	SyntaxError: Private field must be declared in an enclosing cla
+jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/installed_private_methods.js	fail	error	TypeError: Cannot read private member to an object whose class
+jillclimb/vm_function/nested_private_scopes.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/paired_private_accessors.js	fail	error	SyntaxError: Invalid left-hand side expression in postfix opera
+jillclimb/vm_function/private_method_homes.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/separate_private_brands.js	fail	error	SyntaxError: Invalid left-hand side expression in prefix operat
+jillclimb/vm_function/static_private_order.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/static_super.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/vm_generator/abrupt_start.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_private/direct_eval_captures.js	fail	error	SyntaxError: Invalid left-hand side expression in prefix operat
+jillclimb/vm_private/eval_private_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_private/repeated_evaluations.js	fail	error	SyntaxError: Invalid left-hand side in assignment [test.js
+jillclimb/vm_reference/ordering_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/ordering_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/declarative_reads_across_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	got 'false', expected 'true'
 lumen/adjacent_searches_preserve_state_and_fall_back_before_effects.js	fail	error	got '2,1,1,,,,0/2,1,1,,,,0/2,1,1,,,,1/2,2,2,,,,2'
 lumen/affine_streams_guard_length_growth_aliases_and_prototypes.js	fail	error	TypeError: Expected a function
 lumen/borrowed_lookup_retries_with_the_original_receiver_and_index_order.js	fail	error	TypeError: Expected a function

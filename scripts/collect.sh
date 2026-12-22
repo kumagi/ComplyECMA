@@ -19,6 +19,10 @@ python3 - "$IN" "$RAW" <<'PY'
 import glob, json, os, re, shutil, sys
 src, raw = sys.argv[1:]
 parts = {}
+for f in glob.glob(src + "/*/*.json"):      # a run of a few tests must not replace a full one
+    old = os.path.join(raw, os.path.basename(f))
+    if ".retry." not in f and os.path.exists(old) and os.path.getsize(f) < os.path.getsize(old) / 2:
+        sys.exit(f"{f} is much smaller than {old}: nothing copied. For one source's tests use merge_source.py.")
 for f in glob.glob(src + "/*/*"):
     n = os.path.basename(f)
     m = re.match(r"(.+)\.test262@([\w-]+)((?:\.retry)?\.json)$", n)

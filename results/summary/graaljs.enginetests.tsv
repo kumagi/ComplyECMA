@@ -144,6 +144,56 @@ jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false
 jerryscript/symbol-replace.js	fail	assert	assertion failed: false
 jerryscript/symbol-unscopables.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/awaiting_writes_share_a_mutable_key.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/nested_spread_across_construction_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/resolved_symbol_key_survives_restore_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/suspended_with_references_setup.js	fail	error	Error: org.graalvm.polyglot.PolyglotException: java.lang.ClassCastException: com.oracle.truffle.js.nodes.control.GeneratorExprBlockNode cannot be cast to com.oracle.truffle.js.nodes.access.WriteNode
+jillclimb/array_builtin/public/freeze_during_length_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/array_concat/generic_effect_order.js	fail	error	got 'false', expected 'true'
+jillclimb/array_deque/proxy/intercepted_primitive_move.js	fail	error	got 'false', expected 'true'
+jillclimb/array_deque/proxy/observable_box_4.js	fail	error	got 'false', expected 'true'
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/species_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/abrupt_access.js	fail	error	TypeError: Detached buffer
+jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: Out of bounds typed array
+jillclimb/intl_builtin/embedding/iterate_past_a_resumed_match.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/list_errors_first.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/observed_properties.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/supported_services.js	fail	error	RangeError: Language tag is not well-formed: invalid_tag
+jillclimb/lower_binding/inherited_global_traps.js	fail	error	Error: 0
+jillclimb/lower_pattern/pattern/object_assignment_order_4.js	fail	error	got '1', expected '0'
+jillclimb/lower_resource/resource/declaration_scopes.js	fail	error	got 'NaN', expected '5'
+jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	got '0', expected '123'
+jillclimb/object_environment/eval_function_uses_two_environments.js	fail	error	Error: 17
+jillclimb/oracles/differential/computed_reference_effects_5.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/synchronous_then_cannot_finalize_early.js	fail	error	Error: 2
+jillclimb/proxy_call/omitted_key_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: 2
+jillclimb/regexp/regexp_literal/literals_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/overlapping_template_rows.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/replace_with_guest_exec.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	got 'false', expected 'true'
+jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/strings_11.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_10.js	fail	error	TypeError: Options is not undefined and not an object.
+jillclimb/typed_mutation/set_primitive_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	SyntaxError: <eval>:1:4 Variable "x" has already been declared
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts_2.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_parameter_environments.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/function_constructor_4.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/function_constructor_9.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/deletion_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	ReferenceError: invoke is not defined
 lumen/bytecode/activation/object_defaults_and_assignments_preserve_scope_and_order.js	fail	error	ReferenceError: x is not defined
 lumen/bytecode/for_in/deleted_key_rechecks_inherited_proxy_before_yielding.js	fail	error	got 'adb/', expected 'abd/bc'
 lumen/conditional_branches_borrow_locals_and_consume_temporary_strings_once.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine

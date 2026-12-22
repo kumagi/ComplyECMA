@@ -133,6 +133,25 @@ jerryscript/symbol-unscopables.js	fail	error	assertion failed: false
 jerryscript/test_suite_24.js	fail	error	assertion failed: false
 jerryscript/try-catch.js	fail	parse	SyntaxError: identifier 'e' has already been declared (<eval>:1:10)
 jerryscript/typedArray-constructor.js	fail	error	assertion failed: false
+jillclimb/array_flat/deep_and_cyclic.js	fail	error	RangeError: maximum call stack size exceeded
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	got 'false', expected 'true'
+jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	got '-1', expected '520'
+jillclimb/json_builtin/embedding/frame_budget.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: [object Object] is not a function
+jillclimb/operand/hooks/recursive_membership_trap.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/omitted_key_order.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/legacy_city_links.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/nested_operand_frames.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	parse	SyntaxError: identifier 'x' has already been declared (<eval>:1:5)
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	parse	SyntaxError: identifier 'x' has already been declared (<eval>:1:10)
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/nested_evaluation.js	fail	error	RangeError: maximum call stack size exceeded
+jillclimb/vm_forward/deep_apply.js	fail	error	RangeError: maximum call stack size exceeded
+jillclimb/vm_reference/property_frames.js	fail	error	got 'false', expected 'true'
 lumen/bytecode/for_in/deleted_key_rechecks_inherited_proxy_before_yielding.js	fail	error	got 'adb/', expected 'abd/bc'
 lumen/tests/ordinary_function_properties_survive_collection_and_redefinition.js	fail	error	got 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,arguments,caller,prototype', expected 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,prototype'
 lumen/tests/sort_singleton_observes_length_only.js	fail	error	uncaught unexpected has

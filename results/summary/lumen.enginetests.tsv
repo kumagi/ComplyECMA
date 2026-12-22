@@ -271,6 +271,214 @@ jerryscript/to-property-key.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	assert	assertion failed: false
 jerryscript/try-pattern.js	fail	assert	assertion failed: false
 jerryscript/typedArray-stringify.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/deep_delegation_unwinds_after_restore_setup.js	fail	error	Error: uncaught String: out of order
+jillclimb/argument_evaluation/argument_order/apply_checks_target_before_length.js	fail	error	got 'false', expected 'true'
+jillclimb/arguments/guest/parameter_environments_2.js	fail	error	got '9', expected '1'
+jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/constructor_prototype_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/freeze_during_length_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/slice_retains_boxed_identity.js	fail	error	TypeError: cannot read property of null or undefined
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
+jillclimb/array_deque/proxy/sparse_primitive_stops_at_first_getter.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from/public/proxy_factory.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from/public/typed_destination.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from_async/public/async_iterator_order.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from_async/public/restore_dormant_mapper.js	fail	error	got 'false', expected 'true'
+jillclimb/array_iterator/public/inherited_typed_elements.js	fail	error	got 'false', expected 'true'
+jillclimb/array_iterator/public/keys_ignore_values.js	fail	error	Error: uncaught Number: 9
+jillclimb/array_search/large_indices.js	fail	error	RangeError: array length exceeds engine limit
+jillclimb/array_sort/public/single_element.js	fail	error	got 'false', expected 'true'
+jillclimb/async_dispose/script/rejected_cleanup.js	fail	error	got 'false', expected 'true'
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/forwarded_instance.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/nested_names.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, nothing was thrown
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	got 'false', expected 'true'
+jillclimb/collection_builtin/embedding/set_predicate_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/collection_builtin/embedding/typed_entries.js	fail	error	got 'false', expected 'true'
+jillclimb/compatibility/corpus/styles.js	fail	error	Error: uncaught String: unihan
+jillclimb/data_builtin/abrupt_access.js	fail	error	TypeError: DataView's buffer is detached or out of bounds
+jillclimb/data_builtin/constructor_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: DataView's buffer is detached or out of bounds
+jillclimb/date_builtin/embedding/inherited_options.js	fail	error	TypeError: options must be an object
+jillclimb/date_format_call/constructor_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/regional_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	got 'false', expected 'true'
+jillclimb/date_parts/stable_offset.js	fail	error	got 'false', expected 'true'
+jillclimb/disposable_builtin/script/async_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	got 'false', expected 'true'
+jillclimb/disposable_builtin/script/suppressed.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, nothing was thrown
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	RangeError: fractionalDigits out of range
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/read_order.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	got 'false', expected 'true'
+jillclimb/dynamic/sources/cancellation_on_source_release_2.js	fail	error	got 'function anonymous(a) { return a; }', expected '42'
+jillclimb/enumerate/embedding/integer_indices_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/nested_iteration.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/suppressed_values.js	fail	error	Error: uncaught Number: 1
+jillclimb/format_object/embedding/native_stack.js	fail	error	got 'false', expected 'true'
+jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	got '1/1/1970', expected '12/22/2026'
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	got 'false', expected 'true'
+jillclimb/forward/dense/fixed_indices.js	fail	error	got 'false', expected 'true'
+jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/reentry.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/refused.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/iterator_builtin/constructor.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/disposal.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	Error: uncaught String: define failed
+jillclimb/iterator_builtin/prototype_accessors.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/conversion_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/observable_order.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: (intermediate value).join is not a function
+jillclimb/iterator_join/step_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_joint/concatenation.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/flattening.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/invalid.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/limits.js	fail	error	Error: uncaught Number: 4
+jillclimb/json_builtin/embedding/proxy_reviver_effects.js	fail	error	Error: uncaught Number: 3
+jillclimb/json_builtin/embedding/reviver_source_after_inner_throw.js	fail	error	got 'false', expected 'true'
+jillclimb/json_builtin/embedding/reviver_typed_proxy.js	fail	error	Error: uncaught Number: 2
+jillclimb/json_builtin/embedding/typed_array_key_order_and_resize.js	fail	error	got 'false', expected 'true'
+jillclimb/list_format_call/construction_order.js	fail	error	got 'false', expected 'true'
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: arguments is not a function
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/inferred_names_and_inner_bindings.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_pattern/pattern/catch_bindings_3.js	fail	error	got '2', expected '3'
+jillclimb/lower_ref/used_and_discarded_updates.js	fail	error	TypeError: Cannot convert a BigInt value to a number
+jillclimb/lower_resource/resource/suppressed_throws_2.js	fail	error	got 'undefined', expected '3'
+jillclimb/lower_stmt/statement/implicit_iteration_captures_2.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_try/completion/required_try_completions_6.js	fail	error	got '11', expected '12'
+jillclimb/math_sum/public/exact_arrays.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/inferred_field_names.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/static_abrupt_3.js	fail	error	got 'false', expected 'true'
+jillclimb/module_import/attribute_collection.js	fail	error	got 'false', expected 'true'
+jillclimb/number_builtin/hooks/constructor_and_predicates_5.js	fail	error	TypeError: Cannot convert a BigInt value to a number
+jillclimb/number_builtin/hooks/intercepted_wrapper_prototypes.js	fail	error	got 'false', expected 'true'
+jillclimb/number_builtin/hooks/nested_conversions.js	fail	error	got '0', expected '120'
+jillclimb/number_format_call/constructor_prototypes.js	fail	error	got 'false', expected 'true'
+jillclimb/number_format_call/reflection.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/combined_precision.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/currency_fallback.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/delayed_values.js	fail	error	TypeError: Cannot convert a Symbol value to a number
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/option_order.js	fail	error	RangeError: minimumFractionDigits out of range
+jillclimb/object_builtin/embedding/definitions.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_definitions.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_enumeration_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_integrity.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_integrity_2.js	fail	error	Error: uncaught Number: 2
+jillclimb/object_builtin/embedding/intercepted_key_checks_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/iterable_consumers_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/iterator_step_and_consumer_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/numeric_names_2.js	fail	error	TypeError: Object.hasOwn called on non-object
+jillclimb/object_environment/protected_methods.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/scope_depth_and_completion_2.js	fail	error	TypeError: Object.prototype.valueOf called on null or undefined
+jillclimb/operand/hooks/inherited_typed_references.js	fail	error	got 'false', expected 'true'
+jillclimb/parser/class_declaration_forms_3.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/class_names_and_initializers_7.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/lexical_contexts_17.js	fail	error	expected a SyntaxError, got ReferenceError: arguments is not defined
+jillclimb/parser/phase_import_expressions_17.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/script_declarations_12.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/statement_contexts_49.js	fail	error	expected a SyntaxError, got ReferenceError: list is not defined
+jillclimb/parser/typed_early_errors_4.js	fail	error	expected a SyntaxError, got ReferenceError: o is not defined
+jillclimb/promise_builtin/guest/combinator_close_and_reject_precedence.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/finally_on_a_guest_receiver.js	fail	error	TypeError: null is not a function
+jillclimb/promise_builtin/guest/finally_uses_the_guest_species.js	fail	error	TypeError: undefined is not a function
+jillclimb/promise_builtin/guest/try_identity_and_order.js	fail	error	got 'false', expected 'true'
+jillclimb/property_index/mapped_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/bind_metadata_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/nested_key_list_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/omitted_key_order.js	fail	error	Error: uncaught Number: 2
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	TypeError: proxy 'defineProperty' changed a non-configurable non-writable value
+jillclimb/proxy_invariants/revoked_definition.js	fail	error	Error: uncaught Number: 1
+jillclimb/reflect_builtin/embedding/property_effects_9.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/changed_during_definition_2.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_3.js	fail	error	TypeError: gOPD trap reported a property missing from a non-extensible target
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_8.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/key_list_effects_5.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/rejected_traps_9.js	fail	error	expected a TypeError, nothing was thrown
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: uncaught Number: 2
+jillclimb/regexp/regexp_literal/literals_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/intercepted_iteration.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_with_rejected_writes_and_revocation.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: memory allocation of 2147483648 bytes failed
+jillclimb/relative_call/inherited_options.js	fail	error	got 'false', expected 'true'
+jillclimb/relative_call/intercepted_inputs.js	fail	error	got 'false', expected 'true'
+jillclimb/relative_call/prototype_before_locales.js	fail	error	got 'false', expected 'true'
+jillclimb/relative_call/revocable_target.js	fail	error	got 'false', expected 'true'
+jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	Error: thread 'main' (2817065) has overflowed its stack
+jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/nested_replacement_windows.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/raw_nested_calls.js	fail	error	TypeError: raw is not an object
+jillclimb/string_builtin/public/raw_wrapper_and_mutable_literals.js	fail	error	TypeError: raw is not an object
+jillclimb/temporal_input/error_order_14.js	fail	error	expected a TypeError, got 42
+jillclimb/temporal_options/clocks_and_instants.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/aligned_offsets_preserve_conversion_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/construct_array_like.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/intercepted_options.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/nested_source.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/option_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/enumerable_trap_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/invalid_element_descriptor.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/object_enumeration.js	fail	error	TypeError: cannot read property 'value' of undefined
+jillclimb/view_reflect/own_element.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_12.js	fail	error	expected a RangeError, got SyntaxError: cannot convert string to a BigInt
+jillclimb/vm_dynamic/contextual_loop_heads.js	fail	error	SyntaxError: invalid shorthand property initializer outside a pattern position
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_forward/bind_during_structure_query.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_forward/bound_instance_method.js	fail	error	Error: uncaught Number: 3
+jillclimb/vm_forward/bound_metadata.js	fail	error	Error: uncaught Number: 1
+jillclimb/vm_function/computed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/default_forwarding_bypasses_iterator.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/derived_construction_defers_prototype_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/static_private_order.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/deletion_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/ordering_15.js	fail	error	got 'false', expected 'true'
 lumen/tests/annexb_web_compat_batch.js	fail	error	got 'false|ReferenceError', expected 'true|ReferenceError'
 quickjs/atomics-store-leak.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1301.js	fail	assert	assertion failed: got |false|, expected |true|

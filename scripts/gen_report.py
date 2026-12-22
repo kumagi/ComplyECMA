@@ -535,6 +535,7 @@ LIC_FILES = {
     "graaljs": "graaljs-LICENSE",
     "go-quickjs": "goquickjs-LICENSE",
     "lumen": "lumen-LICENSE",
+    "jillclimb": "jillclimb-LICENSE",
     "ekuma": "ekuma-LICENSE",
     "gpl": "GPL-2.0.txt",
     "": "ekuma-LICENSE",

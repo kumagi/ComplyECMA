@@ -2,8 +2,9 @@
 //
 // go-quickjs and Lumen keep their JavaScript regression tests as strings in Go
 // and Rust. harvest_embedded.sh runs those test suites with a recording hook
-// and gets one line per evaluated script: {rt, test, file, src, out|err}. This
-// turns the recordings into test files.
+// and gets one line per evaluated script: {rt, test, file, src, out|err}.
+// harvest_jillclimb.js does the same for the scripts of jillclimb's Rust tests.
+// This turns the recordings into test files.
 //
 //   node harvest_embedded.js cases  <recordings dir> <out dir>
 //       one file per case, only used to find out which cases to keep
@@ -11,7 +12,8 @@
 //       one file per upstream test function, from the cases that hold elsewhere
 //
 // A case holds when two engines outside its project get the recorded value
-// (see `agreed`). Needs @babel/parser and @babel/traverse.
+// (see `agreed`). ONLY=jillclimb leaves the other projects as they are. Needs a current
+// @babel/parser and @babel/traverse; test262-harness's are too old.
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -22,7 +24,9 @@ const [mode, recDir, outDir, resDir, dropFile] = process.argv.slice(2);
 const META = {
   goquickjs: { source: 'go-quickjs', lic: 'MIT', files: ['goquickjs.jsonl', 'goquickjs-2.jsonl'] },
   lumen: { source: 'lumen', lic: 'MIT', files: ['lumen.jsonl'] },
+  jillclimb: { source: 'jillclimb', lic: 'Apache-2.0', files: ['jillclimb.jsonl'] },
 };
+if (process.env.ONLY) for (const id of Object.keys(META)) if (id !== process.env.ONLY) delete META[id];
 const REV = JSON.parse(fs.readFileSync(path.join(recDir, 'revisions.json')));
 
 const MSG = 'Engine-specific stack trace or error text';
@@ -46,6 +50,10 @@ const TESTS = [
   [PROP, /^iterator_proposals\//],
   [APPROX, /MathMatchesV8|NumberToStringRadix/],
   [OWN, /GoRecursionIsBounded/],
+  // They expect the opposite of what test262 asks of engines that have the proposal:
+  // private names on objects that cannot be extended, compile() in a subclass.
+  [PROP, /^(?:vm_function\/(?:frozen_private_receiver|partial_private_instance)|vm_private\/field_stamp_evaluates_before_duplicate_check|proxy_call\/snapshot\/stamped_proxy|regexp\/regexp_protocol_script\/recompile_checks_internal_slot)$/],
+  [HOST, /^temporal_builtin\/clock_authority$/],   // the host's time zone
 ];
 const ERROR_TEXT = /\.message\b|String\(\s*(?:e|err|error|ex|x)\s*\)|\+\s*(?:e|err|ex)\b|\$\{(?:e|err|error)\}/;
 
@@ -145,6 +153,8 @@ function convert(c, wrapped) {
       const m = ERR.exec(last.err);
       if (!m) return { why: OWN };
       if (jobs) return { why: HOST };
+      // an error only until the engine gets decorators
+      if (m[1] === 'SyntaxError' && /(?:^|[\s{=;])@\w|\baccessor\b/.test(last.src)) return { why: PROP };
       if (m[1] === 'SyntaxError') out.push(`checkThrows("SyntaxError", ${lit(last.src)});`);
       else { parse(last.src); out.push(`checkThrows("${m[1]}", function () {\n${last.src}\n});`); }
     } else if (jobs && n === 2) {
@@ -212,7 +222,9 @@ if (mode === 'cases') {
     if (by.length < (locale ? 4 : 2)) return CONS;
     return text && by.every((e) => V8TEXT.has(e)) ? MSG : null;
   };
-  const excluded = {}, stat = {};
+  const exFile = path.join(outDir, '..', 'embedded-excluded.json'), stat = {};
+  const excluded = process.env.ONLY && fs.existsSync(exFile) ? JSON.parse(fs.readFileSync(exFile)) : {};
+  for (const k of Object.keys(excluded)) if (META[k.split('/')[0]]) delete excluded[k];
   for (const id of Object.keys(META)) {
     const s = stat[id] = { tests: 0, files: 0, cases: 0, kept: 0, why: {} };
     fs.rmSync(path.join(outDir, id), { recursive: true, force: true });
@@ -243,6 +255,6 @@ if (mode === 'cases') {
       }
     }
   }
-  fs.writeFileSync(path.join(outDir, '..', 'embedded-excluded.json'), JSON.stringify(excluded));
+  fs.writeFileSync(exFile, JSON.stringify(excluded));
   console.log(JSON.stringify(stat, null, 1));
 }

@@ -89,7 +89,7 @@ PATH, DIR, DESC, CAP = 5, 4, 3, 8   # weights of a word in the path, more if in 
 HEAD = 8000                     # a long test shows its topic in the first characters
 
 # Directories that say where a test comes from, not what it is about.
-_DIRS = re.compile(r"^(?:v8|spidermonkey(?:-jit)?|jerryscript|duktape|goquickjs|lumen|graaljs|nova|quickjs|rhino|v7)/"
+_DIRS = re.compile(r"^(?:v8|spidermonkey(?:-jit)?|jerryscript|duktape|goquickjs|lumen|jillclimb|graaljs|nova|quickjs|rhino|v7)/"
                    r"(?:(?:regress|basic|tests|ecma\w*|js1_\w+|auto-regress|quickjs|jit|bug|dev|harmony|misc|es\d+|es\.next)/)*")
 _NAME = re.compile(r"regress(?:ion)?(?:-test)?(?:-(?:crbug|issue|bug|cr|v8))?[-_]?\d+|\.js$|(?<![a-z])tests?(?![a-z])|\bbug-?\d+", re.I)
 _COMMENT = re.compile(r"/\*.*?\*/|^\s*//[^\n]*$", re.S | re.M)

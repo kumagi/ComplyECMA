@@ -33,9 +33,9 @@ V8 = os.path.join(JSE, "upstream-src/v8/test/mjsunit")
 DUK = os.path.join(JSE, "upstream-src/duktape/tests/ecmascript")
 GRAAL = os.path.join(JSE, "upstream-src/graaljs/js")
 IMPORT_BASE = {"v8": V8, "quickjs": os.path.join(JSE, "upstream-src/quickjs/tests"), "graaljs": GRAAL}
-# Taken out of Go and Rust code by harvest_embedded.js, which already judged
+# Taken out of Go and Rust projects by harvest_embedded.js, which already judged
 # every case on its own.
-EMBEDDED = ("goquickjs", "lumen")
+EMBEDDED = ("goquickjs", "lumen", "jillclimb")
 
 FM = re.compile(r"\A/\*---\n(.*?)---\*/\n", re.S)
 COMMENT = re.compile(r"/\*.*?\*/|(?<![:\\'\"/])//[^\n]*", re.S)

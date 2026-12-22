@@ -354,6 +354,268 @@ jerryscript/test_suite_22.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	error	SyntaxError: variable declaration e in eval function already exists as a lexical variable (test.js)
 jerryscript/try-eval.js	fail	error	SyntaxError: variable declaration e in eval function already exists as a lexical variable (test.js)
 jerryscript/typedarray-prototype-tolocalestring.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/arguments/guest/parameter_environments_14.js	fail	error	ReferenceError: arguments is not defined (test.js)
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
+jillclimb/array_callback/public/live_inherited_presence.js	fail	error	Error: 1
+jillclimb/array_from/public/nested_mappers.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/array_from_async/public/abrupt_await.js	fail	error	Error: EnginePanic: default resolve functions cannot throw and must return a promise
+jillclimb/array_iterator/public/elements_advance_before_access.js	fail	error	BorrowError:
+jillclimb/array_iterator/public/intercepted_reads.js	fail	error	BorrowError:
+jillclimb/array_iterator/public/length_reentry.js	fail	error	BorrowError:
+jillclimb/array_join/public/borrowed_locale_length.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/intercepted_locale_method.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locale_result_order.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locales.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/locales_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/nested_storage.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/typed_locale_effects.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/array_join/public/typed_locale_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_search/live_lookup.js	fail	error	Error: 9
+jillclimb/async_dispose/script/brand_and_repeat.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
+jillclimb/async_dispose/script/rejected_cleanup.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
+jillclimb/async_dispose/script/thenable_after_throw.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
+jillclimb/async_iterator/dispose_lookup_outcomes.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/buffer_builtin/script/nested_conversions.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/nested_mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/resize_index_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/slice_extent.js	fail	error	Error: The application panicked (crashed).
+jillclimb/buffer_builtin/script/slice_extent_2.js	fail	error	Error: The application panicked (crashed).
+jillclimb/buffer_builtin/script/species_effects.js	fail	error	Error: The application panicked (crashed).
+jillclimb/buffer_builtin/script/species_removes_source_range.js	fail	error	Error: The application panicked (crashed).
+jillclimb/builtin/script/nested_names.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/collator_builtin/embedding/native_stack.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/collection_builtin/embedding/weak_keys.js	fail	error	TypeError: WeakMap.set: expected target argument of type `object`, got target of type `symbol` (test.js)
+jillclimb/compatibility/corpus/disposal.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/compatibility/corpus/duration_styles.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/compatibility/corpus/formats.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/compatibility/corpus/intl.js	fail	error	TypeError: unimplemented (test.js)
+jillclimb/compatibility/corpus/jobs.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 324, col 11
+jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 314, col 39
+jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
+jillclimb/compatibility/corpus/styles.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/data_builtin/abrupt_access.js	fail	error	TypeError: view out of bounds for its inner buffer (test.js)
+jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: data view is outside the bounds of its inner buffer (test.js)
+jillclimb/date_builtin/embedding/inherited_options.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/regional_fields.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/temporal/nested_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	got 'false', expected 'true'
+jillclimb/date_parts/localized_fraction.js	fail	error	got 'false', expected 'true'
+jillclimb/date_parts/stable_offset.js	fail	error	got 'false', expected 'true'
+jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/disposable_builtin/script/async_lookup.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/brands.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/capture.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/nested_cleanup.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/prototype.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/reentrant_move_2.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/disposable_builtin/script/suppressed.js	fail	error	ReferenceError: DisposableStack is not defined (test.js)
+jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got TypeError: undefined is not a constructor
+jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got TypeError: undefined is not a constructor
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/duration_format_builtin/proxy_reads.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	TypeError: target must be a constructor (test.js)
+jillclimb/duration_format_builtin/read_order.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/reject_before_later_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/snapshot.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/duration_format_builtin/text_and_parts.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/dynamic/grammar_causes_10.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/dynamic/sources/cancellation_on_source_release_2.js	fail	error	got 'function anonymous() { [native code] }', expected '42'
+jillclimb/enumerate/embedding/integer_indices_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/error_cause_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/suppressed_values.js	fail	error	ReferenceError: SuppressedError is not defined (test.js)
+jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got TypeError: not a callable function
+jillclimb/format_object/embedding/isolated_formatters.js	fail	error	TypeError: unimplemented (test.js)
+jillclimb/format_object/embedding/native_stack.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	got '2026-12-22', expected '12/22/2026'
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/intl_builtin/embedding/option_errors_2.js	fail	error	expected a RangeError, got TypeError: not a callable function
+jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/supported_units.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/reentry.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/refused.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/strict_brands.js	fail	error	TypeError: object was not an initialized `Intl.DateTimeFormat` object (test.js)
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/iterator_builtin/disposal.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_wrap/intercepted_reads.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/json_builtin/embedding/frame_budget.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/json_builtin/embedding/proxy_reviver_effects.js	fail	error	Error: 3
+jillclimb/json_builtin/embedding/reviver_source_after_inner_throw.js	fail	error	got 'false', expected 'true'
+jillclimb/list_format_call/construction_order.js	fail	error	got 'false', expected 'true'
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/converted_elements.js	fail	error	RangeError: locale is not a structurally valid language tag (test.js)
+jillclimb/locale_array/supported_services.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/lower_binding/dispose_only_after_reaching_using_3.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/legacy_functions_11.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/lower_binding/lexical_functions_5.js	fail	error	ReferenceError: f is not defined (test.js)
+jillclimb/lower_class/field_initializer_syntax_4.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_class/field_initializer_syntax_5.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_function/execute/anonymous_assignment_values.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/inferred_names_and_inner_bindings.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: invalid variable for iterable loop at line 271, col 36
+jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: invalid variable for iterable loop at line 3, col 22 (test.js)
+jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: invalid variable for iterable loop at line 1, col 20 (test.js)
+jillclimb/lower_iteration/iteration/iteration_resources_5.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 2, col 8 (test.js)
+jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_ref/call_assignment_8.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 1, col 42 (test.js)
+jillclimb/lower_resource/resource/acquisition_6.js	fail	error	got '0', expected '2'
+jillclimb/lower_resource/resource/declaration_scopes.js	fail	error	ReferenceError: r is not defined (test.js)
+jillclimb/lower_resource/resource/declaration_scopes_2.js	fail	error	got '0', expected '7'
+jillclimb/lower_resource/resource/declaration_scopes_3.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_resource/resource/return_through_disposal.js	fail	error	got '9', expected '19'
+jillclimb/lower_resource/resource/return_through_disposal_2.js	fail	error	Error: The application panicked (crashed).
+jillclimb/lower_resource/resource/reverse_disposal.js	fail	error	got '3', expected '321'
+jillclimb/lower_resource/resource/reverse_disposal_2.js	fail	error	got '0', expected '2'
+jillclimb/lower_resource/resource/reverse_disposal_3.js	fail	error	got '2', expected '3'
+jillclimb/lower_resource/resource/suppressed_throws.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/lower_resource/resource/suppressed_throws_2.js	fail	error	got 'undefined', expected '3'
+jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	got '0', expected '123'
+jillclimb/lower_resource/resource/terminal_during_disposal.js	fail	error	got '1', expected '101'
+jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	error	Error: The application panicked (crashed).
+jillclimb/lower_stmt/statement/classic_loop_resources_2.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 1, col 6 (test.js)
+jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 274, col 9
+jillclimb/lower_stmt/statement/classic_loop_resources_4.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 4, col 8 (test.js)
+jillclimb/lower_stmt/statement/classic_loop_resources_5.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 4, col 8 (test.js)
+jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 274, col 8
+jillclimb/lower_stmt/statement/labeled_iteration_2.js	fail	timeout	Test timed out
+jillclimb/lower_stmt/statement/loop_scopes_4.js	fail	error	got '5', expected '7'
+jillclimb/lower_stmt/statement/statement_values.js	fail	error	got 'undefined', expected '7'
+jillclimb/lower_stmt/statement/statement_values_13.js	fail	error	got 'undefined', expected '1'
+jillclimb/math_sum/public/exact_arrays.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_rounding_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_smallest_normal.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/class_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/inferred_field_names.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/static_abrupt.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/assignments.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/class_homes.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/delayed_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/module_import/bounded_stack.js	fail	error	JsError:
+jillclimb/number_builtin/hooks/nested_conversions.js	fail	error	got '1', expected '120'
+jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, nothing was thrown
+jillclimb/number_format_call/reflection.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	TypeError: unimplemented (test.js)
+jillclimb/number_options/guest/combined_precision.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/number_options/guest/currency_fallback.js	fail	error	TypeError: unimplemented (test.js)
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	TypeError: not a callable function (test.js)
+jillclimb/number_options/guest/inherited_options.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/eval_function_uses_two_environments.js	fail	error	Error: 17
+jillclimb/object_environment/layered_setters.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/object_environment/recheck_after_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/parser/class_names_and_initializers_11.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/cover_grammar_errors_11.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/hoisted_function_bindings_11.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/hoisted_function_bindings_13.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/hoisted_function_bindings_14.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/identifier_contexts_19.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/lexical_contexts_19.js	fail	error	Error: The application panicked (crashed).
+jillclimb/parser/member_grammar_12.js	fail	error	expected a SyntaxError, got ReferenceError: f is not defined
+jillclimb/parser/phase_import_expressions_17.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/restricted_expressions_25.js	fail	error	expected a SyntaxError, got ReferenceError: a is not defined
+jillclimb/parser/statement_contexts_49.js	fail	error	expected a SyntaxError, got ReferenceError: list is not defined
+jillclimb/parser/statement_contexts_59.js	fail	error	expected a SyntaxError, got ReferenceError: x is not defined
+jillclimb/parser/strictness_5.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/policy/integration/storage/execution_storage_12.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_5.js	fail	error	Error: 9
+jillclimb/regexp/regexp_legacy/aliases_and_capture_spans.js	fail	error	Error: 2
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: 1
+jillclimb/regexp/regexp_legacy/input_assignment_keeps_nested_match.js	fail	error	Error: 2
+jillclimb/regexp/regexp_legacy/nested_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	Error: 1
+jillclimb/regexp/regexp_legacy/recursive_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_literal/literals_in_isolated_realms.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/reentrant_iterator.js	fail	error	BorrowError:
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/history_during_callable_replacement.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/unicode_sets_advance.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/guest_exec_split.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/native_match_history.js	fail	error	Error: 1
+jillclimb/regexp/script/replace_with_guest_exec.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: memory allocation of 2147483648 bytes failed
+jillclimb/relative_call/inherited_options.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/relative_call/intercepted_inputs.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/relative_call/nested_callbacks.js	fail	error	TypeError: undefined is not a constructor (test.js)
+jillclimb/relative_call/prototype_before_locales.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/relative_call/revocable_target.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
+jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	Error: 2
+jillclimb/template/tagged_execution_2.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_compare/nested_comparisons.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/temporal_input/error_order_11.js	fail	error	expected a TypeError, got 42
+jillclimb/temporal_input/field_order.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_options/observable_reads_7.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_8.js	fail	error	Error: EnginePanic: cannot fail per the spec
+jillclimb/typed_factory/bounded_native_stack.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/disappearing_elements_3.js	fail	error	Error: EnginePanic: Set cannot fail here
+jillclimb/typed_visit/small_stack.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/uint8_builtin/script/intercepted_options.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/nested_source.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/option_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reference/bounded_stack.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/nested_descriptors.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/vm/bigint/nested_operand_frames.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/template_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/async_constructor_prototypes.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/async_constructors.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/constructor_integer_spelling.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/dynamic_target_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_parameter_environments.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/eval_parameter_environments_4.js	fail	error	SyntaxError: variable declaration x in eval function already exists as a lexical variable (test.js)
+jillclimb/vm_dynamic/nested_evaluation.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/vm_forward/deep_apply.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/vm_function/derived_initialization.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/private_method_homes.js	fail	error	ReferenceError: o is not defined (test.js)
+jillclimb/vm_function/substituted_private_receiver.js	fail	error	BorrowMutError:
+jillclimb/vm_generator/nested_generators_use_no_native_recursion.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
+jillclimb/vm_reference/property_frames.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	got 'false', expected 'true'
 lumen/adjacent_searches_preserve_state_and_fall_back_before_effects.js	fail	error	got '2,1,1,,,,0/2,1,1,,,,0/2,1,1,,,,1/2,2,2,,,,2', expected '2,1,1,a,a,ab,0/2,1,1,z,,z,0/2,1,1,z,,z,1/2,2,2,z,,z,2'
 lumen/byte_streams_keep_store_results_and_observe_view_changes.js	fail	error	got '0:-1:17:0:0:0.6666666666666666:-1:17:0:0:3.9999999999999996:-1:17:0:0:396:-1:21:4:4:9600.000000000002:-1:83:66:65:22798.33333333334:-1:240:225:135:1522:-1:17:0:0:22241.333333333332:-1:27:10:142:39154.666666666664:-1:68:85:128:38406:-1:11:26:14:38466.666666666664:-1:29:12:36:42940.333333333336:-1:165...', expected '0:-1:17:0:0:0.6666666666666666:-1:17:0:0:3.9999999999999996:-1:17:0:0:396:-1:21:4:4:9600.000000000002:-1:83:66:65:22798.33333333334:-1:240:225:135:1522:-1:17:0:0:22241.333333333332:-1:27:10:142:39154.666666666664:-1:68:85:128:38406:-1:11:26:14:38466.666666666664:-1:29:12:36:42940.333333333336:-1:165...'
 lumen/bytecode/activation/object_parameters_keep_positional_arguments_and_outer_defaults.js	fail	error	ReferenceError: access of uninitialized binding (test.js)

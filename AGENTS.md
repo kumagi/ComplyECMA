@@ -44,6 +44,12 @@ README.md explains the pipeline and how to measure; this file is what the code d
   single-case results: `corpus/recordings/` (they belong in `$JSE/upstream-src/embedded/`
   and `$JSE/results/cases-all/`). `corpus/embedded_alone.json` lists cases that disturb their
   neighbours when grouped into one file and so get a file of their own.
+- jillclimb's scripts are files, so `harvest_jillclimb.js` records them without a hook;
+  then `ONLY=jillclimb harvest_embedded.js` as for the others. Babel 8 is needed: the
+  parser of test262-harness (7.4) silently drops scripts with BigInt or private names.
+- When only one source's directory changed, measure that directory (`etree=`) on every
+  engine and put it into the raw results with `merge_source.py` (not `collect.sh`,
+  which would replace the full results with the partial ones).
 - Rebuild enginetests with `curate_enginetests.py scan.json --syntax syntax.json` (both in
   `corpus/recordings/`), copy `$JSE/enginetests/` to every measurement host, and let
   `collect.sh` bring it back into `suite-src/`, which is what git tracks.

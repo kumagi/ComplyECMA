@@ -10,7 +10,7 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 |---|---|---|
 | `test262` | the official conformance suite, at a [pinned revision](results/test262-revision.txt) | 54,110 |
 | `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 858 |
-| `enginetests` | regression tests of eleven engine projects, [curated](enginetests/SOURCES.md) | 11,441 |
+| `enginetests` | regression tests of twelve engine projects, [curated](enginetests/SOURCES.md) | 13,631 |
 
 The site shows the last two together as "stress tests", sorted into 16 categories by what
 they test (`scripts/categories.py`).
@@ -123,13 +123,14 @@ Only needed to change what is in them. The upstream checkouts go to
 ```
 harvest_enginetests.py, harvest_enginetests_extra.py   upstream tests -> $JSE/enginetests-raw
 harvest_embedded.sh/.js   tests kept inside go-quickjs's Go and Lumen's Rust code
+harvest_jillclimb.js      scripts beside jillclimb's Rust tests, recorded for harvest_embedded.js
 harvest_graaljs.py        GraalJS's own tests
 corpus_scan.js            parse every raw test: goal, strictness, free globals
 check_syntax.js           which raw tests a runtime's own parser accepts
 curate_enginetests.py     raw tests -> the suites (+ excluded.json)
 ```
 
-The two `.js` steps need @babel/parser 8 and @babel/traverse; their outputs are in
+The `.js` steps need @babel/parser 8 and @babel/traverse; their outputs are in
 [corpus/recordings/](corpus/recordings/).
 
 ## License

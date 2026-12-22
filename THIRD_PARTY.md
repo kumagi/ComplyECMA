@@ -13,6 +13,7 @@ texts are in [enginetests/licenses/](enginetests/licenses/), and every file in
 | `…/spidermonkey-jit/v8-v5/check-deltablue.js` | V8 benchmark, by way of Mozilla | GPL-2.0-or-later |
 | `…/jerryscript` | JerryScript | Apache-2.0 |
 | `…/lumen`, `corpus/recordings/lumen*` | Lumen | MIT |
+| `…/jillclimb`, `corpus/recordings/jillclimb*` | jillclimb, Copyright 2026 OpenAI | Apache-2.0 |
 | `…/goquickjs`, `corpus/recordings/goquickjs*` | go-quickjs | MIT |
 | `…/duktape` and `harness/duktape-util-*` | Duktape | MIT |
 | `…/graaljs` and `harness/graaljs-*` | GraalJS | UPL-1.0 |
@@ -25,7 +26,8 @@ texts are in [enginetests/licenses/](enginetests/licenses/), and every file in
 **Changes.** The tests are modified copies: `scripts/curate_enginetests.py` puts
 a header in front, a closing call at the end, and rewrites imports that point
 outside the suite. Tests of go-quickjs and Lumen were strings inside Go and Rust
-code; `scripts/harvest_embedded.js` made files of them.
+code, those of jillclimb scripts beside its Rust tests; `scripts/harvest_embedded.js`
+made files of them that check the script's value.
 
 **Portions of our own files.** `corpus/harness/mjsunit.js` follows V8's file of
 that name (BSD-3-Clause), `quickjs.js` QuickJS-NG's `assert.js` (MIT),

@@ -176,6 +176,98 @@ jerryscript/regression-test-issue-4464.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false
 jerryscript/symbol-replace.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	error	SyntaxError: Identifier 'e' has already been declared
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	Error: <--- Last few GCs --->
+jillclimb/array_from_async/public/late_async_close.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_from_async/public/rejected_steps.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_search/live_lookup.js	fail	error	Error: Uncaught Number: 9
+jillclimb/array_sort/public/single_element.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/resize_index_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/abrupt_access.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteLength on a detached or out-of-bounds ArrayBuffer
+jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: Cannot perform get DataView.prototype.byteOffset on a detached or out-of-bounds ArrayBuffer
+jillclimb/date_format_call/constructor_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys_3.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	got 'false', expected '16'
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/conversion_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/observable_order.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: source.values(...).join is not a function
+jillclimb/iterator_join/step_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/invalid.js	fail	error	got 'false', expected 'true'
+jillclimb/json_builtin/embedding/frame_budget.js	fail	error	got 'false', expected 'true'
+jillclimb/json_builtin/embedding/revoked_containers.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_ref/forbidden_call_targets.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_ref/forbidden_call_targets_2.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/lower_ref/forbidden_call_targets_3.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/math_sum/public/compare_by_sum.js	fail	error	Error: Uncaught Number: -2
+jillclimb/math_sum/public/exact_arrays.js	fail	error	TypeError: s is not a function
+jillclimb/math_sum/public/failed_step_does_not_close.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/integer_rounding_at_overflow.js	fail	error	TypeError: Math.sumPrecise is not a function
+jillclimb/math_sum/public/invalid_value_closes_once.js	fail	error	got 'false', expected 'true'
+jillclimb/math_sum/public/negative_rounding_boundary.js	fail	error	TypeError: Math.sumPrecise is not a function
+jillclimb/math_sum/public/negative_smallest_normal.js	fail	error	TypeError: Math.sumPrecise is not a function
+jillclimb/math_sum/public/nested_sums.js	fail	error	got '0', expected '101'
+jillclimb/method/script/static_abrupt_3.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/computed_order_2.js	fail	error	TypeError: Cannot set properties of null (setting 'x')
+jillclimb/method/super/delayed_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/from_entries_close_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/iterator_step_and_consumer_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/protected_methods.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
+jillclimb/operand/hooks/fractional_strings_are_unordered.js	fail	error	got 'false', expected 'true'
+jillclimb/parser/restricted_expressions_24.js	fail	error	expected a SyntaxError, got ReferenceError: a is not defined
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/try_identity_and_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/omitted_key_order.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_5.js	fail	error	Error: Uncaught Number: 9
+jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: Uncaught Number: 4
+jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/aliased_flags.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/exotic_named_groups.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/guest_exec_split.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/numeric_named_substitution.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/flags_order.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	Error: Uncaught Number: 2
+jillclimb/string_builtin/public/locale_case_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/legacy_city_links.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_5.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_view_after_resize.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/resized_species_result.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/subarray_arguments.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion_2.js	fail	error	TypeError: Cannot perform %TypedArray%.prototype.map on a detached or out-of-bounds ArrayBuffer
+jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	SyntaxError: Found a character that cannot be part of a valid base64 string.
+jillclimb/view_reflect/integrity_levels.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/contextual_loop_heads.js	fail	error	SyntaxError: The left-hand side of a for-of loop may not be 'async'.
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	SyntaxError: Identifier 'x' has already been declared
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	SyntaxError: Identifier 'x' has already been declared
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/capture_super_before_spread.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/heritage_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/heritage_lookup_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/ordering_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	got 'false', expected 'true'
 lumen/bytecode/for_in/deleted_key_rechecks_inherited_proxy_before_yielding.js	fail	error	got 'abd/', expected 'abd/bc'
 lumen/bytecode/logical_assignment/logical_assignments_preserve_short_circuit_and_reference_order.js	fail	error	Error: Uncaught Error: property order
 lumen/tests/math_sum_precise.js	fail	error	case 0: TypeError: Math.sumPrecise is not a function

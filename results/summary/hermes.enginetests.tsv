@@ -665,6 +665,772 @@ jerryscript/typedArray-find-index.js	fail	error	ReferenceError: Property 'array1
 jerryscript/typedArray-find.js	fail	error	ReferenceError: Property 'array1' doesn't exist
 jerryscript/typedArray-subarray.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 jerryscript/typedarray-put.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/argument_aliases_survive_restore_setup.js	fail	error	SyntaxError: invalid assignment left-hand side
+jillclimb/activation_snapshot/executing_and_draining_requests.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/activation_snapshot/parked_with_initializer_rechecks_only_the_iteration_setup.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	SyntaxError: 1:6:the private name "#x" was not declared in any enclosing class
+jillclimb/activation_snapshot/suspended_with_references_setup.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/arguments/guest/parameter_environments.js	fail	error	got '11', expected '21'
+jillclimb/arguments/guest/parameter_environments_10.js	fail	error	TypeError: Cannot read property 'length' of undefined
+jillclimb/arguments/guest/parameter_environments_11.js	fail	error	got '1', expected '2'
+jillclimb/arguments/guest/parameter_environments_12.js	fail	error	got '0', expected '1'
+jillclimb/arguments/guest/parameter_environments_3.js	fail	error	got '6', expected '8'
+jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/freeze_during_length_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/rejected_slice_length.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/revoke_during_prototype_get.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	RangeError: Requested an array size that fails to allocate: Requested elements = 3000000004
+jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/species.js	fail	error	got 'false', expected 'true'
+jillclimb/array_callback/public/intercepted_definitions.js	fail	error	got 'false', expected 'true'
+jillclimb/array_callback/public/live_inherited_presence.js	fail	error	Error: 1
+jillclimb/array_callback/public/typed_indices.js	fail	error	got 'false', expected 'true'
+jillclimb/array_concat/rejected_species_writes.js	fail	error	got 'false', expected 'true'
+jillclimb/array_concat/species_target.js	fail	error	got 'false', expected 'true'
+jillclimb/array_deque/proxy/sparse_primitive_stops_at_first_getter.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/exotic_indices.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/guest_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/mapping_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/species_once.js	fail	error	got 'false', expected 'true'
+jillclimb/array_flat/writes_are_visible_through_aliases.js	fail	error	got 'false', expected 'true'
+jillclimb/array_from_async/public/abrupt_await.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/async_iterator_order.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/boxed_source_identity.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/destination_errors.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/destination_errors_2.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/immediate_rejections.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/immediate_rejections_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/indexed_source_as_destination.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/intercepted_async_factory.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/intrinsic_thenables.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/late_async_close.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/nested_mapper.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/parked_string_indices.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/rejected_steps.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/rejected_steps_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/rejected_trap_awaits_close.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/restore_dormant_mapper.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/array_from_async/public/revoked_next_does_not_close.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/sync_fallback.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_from_async/public/sync_fallback_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_join/public/intercepted_locale_method.js	fail	error	Error: 2
+jillclimb/array_join/public/locales.js	fail	error	got 'false', expected 'true'
+jillclimb/array_join/public/typed_locale_effects.js	fail	error	Error: 42
+jillclimb/array_join/public/typed_separator_effects.js	fail	error	TypeError: undefined is not a function
+jillclimb/array_search/live_lookup.js	fail	error	Error: 9
+jillclimb/array_sort/public/fresh_original_receiver.js	fail	error	Error: 1
+jillclimb/array_sort/public/resized_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/array_splice/aliased_result.js	fail	error	got 'false', expected 'true'
+jillclimb/array_splice/insertion_order.js	fail	error	got 'false', expected 'true'
+jillclimb/async_dispose/script/brand_and_repeat.js	fail	error	ReferenceError: Property 'AsyncDisposableStack' doesn't exist
+jillclimb/async_dispose/script/rejected_cleanup.js	fail	error	ReferenceError: Property 'AsyncDisposableStack' doesn't exist
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	ReferenceError: Property 'AsyncDisposableStack' doesn't exist
+jillclimb/async_dispose/script/thenable_after_throw.js	fail	error	ReferenceError: Property 'AsyncDisposableStack' doesn't exist
+jillclimb/async_iterator/dispose_lookup_outcomes.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/atomics/shared_memory/sharing_code_does_not_share_storage.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/atomics_builtin/script/integer_aliases.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/atomics_builtin/script/integer_aliases_2.js	fail	error	ReferenceError: Property 'Atomics' doesn't exist
+jillclimb/atomics_builtin/script/resize_during_conversion.js	fail	error	ReferenceError: Property 'Atomics' doesn't exist
+jillclimb/bigint_store/public/dense_power.js	fail	error	RangeError: Maximum BigInt size exceeded
+jillclimb/buffer_builtin/script/constructor_order.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/invalid_species.js	fail	error	TypeError: undefined is not a function
+jillclimb/buffer_builtin/script/invalid_species_2.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/buffer_builtin/script/nested_mutation.js	fail	error	TypeError: undefined is not a function
+jillclimb/buffer_builtin/script/nested_mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/nested_mutation_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/buffer_builtin/script/proxy_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/resize_index_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/slice_extent.js	fail	error	TypeError: undefined is not a function
+jillclimb/buffer_builtin/script/slice_extent_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/buffer_builtin/script/slice_extent_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/buffer_builtin/script/species_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/species_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/species_effects_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/buffer_builtin/script/species_removes_source_range.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/constructor_getters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/builtin/script/forwarded_instance.js	fail	error	got 'false', expected 'true'
+jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/builtin/script/nested_indices.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/builtin/script/nested_names.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_effect_order.js	fail	error	got 'false', expected 'true'
+jillclimb/collator_builtin/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_10.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_8.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/guest_errors_9.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/native_stack.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/collection_builtin/embedding/empty_group_ignores_species.js	fail	error	TypeError: Cannot read property 'get' of undefined
+jillclimb/compatibility/corpus/callbacks.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/compatibility/corpus/continuations.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/compatibility/corpus/cursors.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/compatibility/corpus/disposal.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/compatibility/corpus/duration_styles.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/corpus/dynamic.js	fail	error	SyntaxError: 1:6:the private name "#n" was not declared in any enclosing class
+jillclimb/compatibility/corpus/formats.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/corpus/frame_groups.js	fail	error	ReferenceError: Property 'trail' doesn't exist
+jillclimb/compatibility/corpus/intl.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/corpus/jobs.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: 'delete' of super property is not allowed
+jillclimb/compatibility/corpus/numbers.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/corpus/registers.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/compatibility/corpus/staged.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/compatibility/corpus/styles.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/corpus/validation.js	fail	error	TypeError: undefined is not a function
+jillclimb/compatibility/setup.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/compatibility/shared/magnitudes.js	fail	error	TypeError: undefined is not a function
+jillclimb/data_builtin/abrupt_access.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/constructor_effects.js	fail	error	TypeError: undefined is not a function
+jillclimb/data_builtin/intercepted_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/intercepted_prototype_2.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/invalid_view_precedes_invalid_span.js	fail	error	TypeError: undefined is not a function
+jillclimb/data_builtin/numeric_order.js	fail	error	TypeError: undefined is not a function
+jillclimb/data_builtin/prototype_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/data_builtin/shrunk_view.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/inherited_options.js	fail	error	TypeError: Cannot read property 'valueOf' of undefined
+jillclimb/date_builtin/embedding/option_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/revoked_constructor.js	fail	error	got 'false', expected 'true'
+jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/constructor_getters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/date_format_call/option_order.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/regional_fields.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/date_format_call/restored_locale_reference.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/date_format_call/temporal/nested_getters.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/date_format_call/temporal/snapshot.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/date_parts/localized_fraction.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/date_parts/stable_offset.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/disposable_builtin/script/async_lookup.js	fail	error	ReferenceError: Property 'AsyncDisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/brands.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/capture.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/disposable_builtin/script/nested_cleanup.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/prototype.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/reentrant_move_2.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/disposable_builtin/script/suppressed.js	fail	error	ReferenceError: Property 'DisposableStack' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion_2.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion_4.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion_5.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/proxy_reads.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/read_order.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/reject_before_later_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/duration_format_builtin/snapshot.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/duration_format_builtin/text_and_parts.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/enumerate/embedding/integer_indices_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/integer_indices_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/enumerate/embedding/integer_indices_4.js	fail	error	TypeError: undefined is not a function
+jillclimb/enumerate/embedding/mutation.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/environment/providers/independent_provider_on_execution_and_restore.js	fail	error	got '4', expected '3'
+jillclimb/error_builtin/script/revoked_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/suppressed_values.js	fail	error	ReferenceError: Property 'SuppressedError' doesn't exist
+jillclimb/format_object/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_11.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_7.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/function_source/retained_marker_boundary.js	fail	error	got 'false', expected 'true'
+jillclimb/functions/guest/async_function_objects.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/guest_realm/embedding/spent_capability_queue.js	fail	error	TypeError: Object cannot be used as a constructor.
+jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/heap/restore/nested_segment_cursor.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/iterate_past_a_resumed_match.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/option_errors_2.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/option_errors_3.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/option_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/option_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/option_errors_6.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/supported_units.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_legacy/reentry.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_legacy/refused.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/intl_legacy/strict_brands.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/iteration_cleanup/source.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_argument/revoked_callable.js	fail	error	TypeError: `predicate` must be a function
+jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_builtin/constructor.js	fail	error	TypeError: `Iterator` can not be called or constructed directly
+jillclimb/iterator_builtin/constructor_realm_after_reentry.js	fail	error	TypeError: `Iterator` can not be called or constructed directly
+jillclimb/iterator_builtin/disposal.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/conversion_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_join/observable_order.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: undefined is not a function
+jillclimb/iterator_join/step_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/flattening.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_wrap/intercepted_reads.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/iterator_wrap/reuse_and_order.js	fail	error	Error: 8
+jillclimb/json_builtin/embedding/bigint_hook.js	fail	error	TypeError: undefined is not a function
+jillclimb/json_builtin/embedding/duplicate_after_rounding.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/integer_inputs.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/live_reviver.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/nested_serialization.js	fail	error	TypeError: undefined is not a function
+jillclimb/json_builtin/embedding/proxy_reviver_effects.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/revive_typed_elements.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/reviver_source_after_inner_throw.js	fail	error	TypeError: Cannot convert undefined value to object
+jillclimb/json_builtin/embedding/reviver_typed_proxy.js	fail	error	TypeError: Cannot read property 'source' of undefined
+jillclimb/json_builtin/embedding/typed_array_key_order_and_resize.js	fail	error	TypeError: undefined is not a function
+jillclimb/list_format_call/close_and_throw.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/list_format_call/construction_order.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/list_format_call/error_precedence.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/list_format_call/nested_lists.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/converted_elements.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/list_errors_first.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/nested_matchers.js	fail	error	got 'false', expected 'true'
+jillclimb/locale_array/observed_properties.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/option_wrapping.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/ordered_entries.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_array/supported_services.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_builtin/embedding/failed_options.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/lower_binding/dispose_only_after_reaching_using.js	fail	error	SyntaxError: 4:3:using declarations are not yet supported
+jillclimb/lower_binding/dispose_only_after_reaching_using_2.js	fail	error	SyntaxError: 5:3:using declarations are not yet supported
+jillclimb/lower_binding/dispose_only_after_reaching_using_3.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_binding/dispose_only_after_reaching_using_4.js	fail	error	SyntaxError: 3:3:using declarations are not yet supported
+jillclimb/lower_binding/dispose_only_after_reaching_using_5.js	fail	error	SyntaxError: 4:3:using declarations are not yet supported
+jillclimb/lower_binding/inherited_global_traps.js	fail	error	TypeError: Cannot set prototype of immutable prototype object
+jillclimb/lower_binding/legacy_functions_4.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/legacy_functions_6.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/legacy_functions_7.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_binding/lexical_functions_4.js	fail	error	SyntaxError: Function declaration not allowed as body of labeled statement
+jillclimb/lower_binding/lexical_functions_5.js	fail	error	SyntaxError: Function declaration not allowed as body of labeled statement
+jillclimb/lower_function/execute/anonymous_assignment_values.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_iteration/iteration/binding_head_effects.js	fail	error	got '1', expected '3'
+jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: invalid assignment left-hand side
+jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: 3:18:invalid assignment left-hand side
+jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: 1:9:invalid assignment left-hand side
+jillclimb/lower_iteration/iteration/iteration_resources_5.js	fail	error	SyntaxError: 2:8:using declarations are not yet supported
+jillclimb/lower_iteration/iteration/lexical_iteration_captures.js	fail	error	got '43', expected '33'
+jillclimb/lower_iteration/iteration/segment_iterator.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_pattern/pattern/object_assignment_order_5.js	fail	error	got '7', expected '8'
+jillclimb/lower_ref/call_assignment_8.js	fail	error	SyntaxError: 1:38:invalid assignment left-hand side
+jillclimb/lower_ref/logical_writes.js	fail	error	SyntaxError: invalid assignment left-hand side
+jillclimb/lower_ref/logical_writes_2.js	fail	error	SyntaxError: invalid assignment left-hand side
+jillclimb/lower_ref/required_completion_values_2.js	fail	error	ReferenceError: Property 'x' doesn't exist
+jillclimb/lower_ref/required_completion_values_3.js	fail	error	got '0', expected '1'
+jillclimb/lower_ref/typeof_reference_3.js	fail	error	got 'undefined', expected '3'
+jillclimb/lower_resource/resource/acquisition.js	fail	error	SyntaxError: 3:3:using declarations are not yet supported
+jillclimb/lower_resource/resource/acquisition_2.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/acquisition_6.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/declaration_scopes.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/declaration_scopes_2.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/return_through_disposal.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/return_through_disposal_2.js	fail	error	SyntaxError: 2:3:using declarations are not yet supported
+jillclimb/lower_resource/resource/reverse_disposal.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/reverse_disposal_2.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/reverse_disposal_3.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/suppressed_throws.js	fail	error	SyntaxError: 6:3:using declarations are not yet supported
+jillclimb/lower_resource/resource/suppressed_throws_2.js	fail	error	SyntaxError: 5:5:using declarations are not yet supported
+jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/terminal_during_disposal.js	fail	error	SyntaxError: using declarations are not yet supported
+jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	error	SyntaxError: 15:3:using declarations are not yet supported
+jillclimb/lower_stmt/statement/captured_loop_cells.js	fail	error	got '1110', expected '200'
+jillclimb/lower_stmt/statement/captured_loop_cells_2.js	fail	error	got '22', expected '1'
+jillclimb/lower_stmt/statement/classic_loop_resources_2.js	fail	error	SyntaxError: 1:14:';' or 'in' expected inside 'for'
+jillclimb/lower_stmt/statement/classic_loop_resources_3.js	fail	error	SyntaxError: ';' or 'in' expected inside 'for'
+jillclimb/lower_stmt/statement/classic_loop_resources_4.js	fail	error	SyntaxError: 4:16:';' or 'in' expected inside 'for'
+jillclimb/lower_stmt/statement/classic_loop_resources_5.js	fail	error	SyntaxError: 4:16:';' or 'in' expected inside 'for'
+jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	SyntaxError: ';' or 'in' expected inside 'for'
+jillclimb/lower_stmt/statement/loop_scopes_4.js	fail	error	got '5', expected '7'
+jillclimb/lower_stmt/statement/switch_scope_and_effects_2.js	fail	error	got 'undefined', expected '3'
+jillclimb/lower_try/completion/completions_2.js	fail	error	got '3', expected '2'
+jillclimb/lower_try/completion/completions_3.js	fail	error	got '1', expected '7'
+jillclimb/lower_try/completion/completions_5.js	fail	error	got '9', expected '8'
+jillclimb/method/script/class_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/inferred_field_names.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/static_abrupt.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/assignments.js	fail	error	got 'false', expected 'true'
+jillclimb/method/super/delayed_receiver.js	fail	error	SyntaxError: 'delete' of super property is not allowed
+jillclimb/method/super/null_base_2.js	fail	error	SyntaxError: 'delete' of super property is not allowed
+jillclimb/module_import/arguments_throw_synchronously.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/module_import/attribute_collection.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/module_import/bounded_stack.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/module_import/rejection_timing_and_identity.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/module_jobs/import_permission_at_admission.js	fail	error	SyntaxError: 2:3:Invalid expression encountered
+jillclimb/number_builtin/hooks/intercepted_wrapper_prototypes.js	fail	error	got 'false', expected 'true'
+jillclimb/number_builtin/hooks/number_errors_8.js	fail	error	expected a TypeError, got 23
+jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_format_call/abrupt_completions_7.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_format_call/constructor_prototypes.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_format_call/reflection.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/combined_precision.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/currency_fallback.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/delayed_values.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/inherited_options.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/integer_locale_string.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/intercepted_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/number_options/guest/option_order.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/object_builtin/embedding/inherited_accessor_key.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_definitions_3.js	fail	error	TypeError: Invalid property descriptor. Can't set both accessor and value.
+jillclimb/object_builtin/embedding/intercepted_key_checks.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_prototypes_3.js	fail	error	TypeError: Proxy has been revoked
+jillclimb/object_builtin/embedding/property_order.js	fail	error	got 'false', expected 'true'
+jillclimb/object_environment/captured_object.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/eval_function_uses_two_environments.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/inherited_exclusions.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/inherited_exclusions_2.js	fail	error	SyntaxError: 2:1:with statement is not supported
+jillclimb/object_environment/inherited_exclusions_3.js	fail	error	SyntaxError: 2:1:with statement is not supported
+jillclimb/object_environment/inherited_exclusions_4.js	fail	error	SyntaxError: 2:1:with statement is not supported
+jillclimb/object_environment/layered_setters.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/metered_getters.js	fail	error	SyntaxError: 2:22:with statement is not supported
+jillclimb/object_environment/protected_methods.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/protected_methods_2.js	fail	error	SyntaxError: 15:1:with statement is not supported
+jillclimb/object_environment/receivers_and_direct_eval.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/receivers_and_direct_eval_2.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/receivers_and_direct_eval_3.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/recheck_after_effects.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/recheck_after_effects_2.js	fail	error	SyntaxError: 2:1:with statement is not supported
+jillclimb/object_environment/recheck_after_effects_3.js	fail	error	SyntaxError: 8:1:with statement is not supported
+jillclimb/object_environment/recheck_after_effects_4.js	fail	error	SyntaxError: 7:1:with statement is not supported
+jillclimb/object_environment/scope_depth_and_completion.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/scope_depth_and_completion_2.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/object_environment/scope_depth_and_completion_3.js	fail	error	SyntaxError: 2:3:with statement is not supported
+jillclimb/object_environment/scope_depth_and_completion_4.js	fail	error	SyntaxError: 2:3:with statement is not supported
+jillclimb/object_environment/scope_depth_and_completion_6.js	fail	error	SyntaxError: 2:1:with statement is not supported
+jillclimb/object_environment/strict_class_reads_in_sloppy_frames_10.js	fail	error	SyntaxError: 7:1:with statement is not supported
+jillclimb/object_environment/strict_class_reads_in_sloppy_frames_11.js	fail	error	SyntaxError: 1:1:with statement is not supported
+jillclimb/operand/hooks/inherited_typed_references.js	fail	error	TypeError: undefined is not a function
+jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/oracles/differential/computed_reference_effects_5.js	fail	error	got 'false', expected 'true'
+jillclimb/parser/identifier_contexts_19.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/script_declarations_17.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/script_declarations_31.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/statement_contexts_55.js	fail	timeout	Test timed out
+jillclimb/parser/strictness_2.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/strictness_3.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/strictness_4.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/policy/integration/storage/execution_storage.js	fail	error	got 'false', expected 'true'
+jillclimb/policy/integration/storage/execution_storage_14.js	fail	error	got 'false', expected 'true'
+jillclimb/policy/integration/storage/execution_storage_4.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/derived_constructor_checks_realm_only_for_fallback.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/finally_on_a_guest_receiver.js	fail	error	TypeError: undefined is not a function
+jillclimb/promise_builtin/guest/finally_uses_the_guest_species.js	fail	error	TypeError: undefined is not a function
+jillclimb/promise_builtin/guest/primitive_species_stops_chaining.js	fail	error	TypeError: Cannot read property 'get' of undefined
+jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	Error: 3
+jillclimb/promise_builtin/guest/then_calls_custom_species.js	fail	error	TypeError: Object cannot be used as a constructor.
+jillclimb/promise_builtin/guest/try_identity_and_order.js	fail	error	got 'false', expected 'true'
+jillclimb/property_index/mapped_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	Error: 6
+jillclimb/proxy_call/revoke_during_lookup.js	fail	error	TypeError: Proxy handler is null
+jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_4.js	fail	error	TypeError: Invalid property descriptor. Getter must be a function.
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_5.js	fail	error	Error: 9
+jillclimb/reflect_builtin/proxy/inherited_write_outcomes.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/key_list_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/aliases_and_capture_spans.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/initial_descriptors.js	fail	error	Error: 3
+jillclimb/regexp/regexp_legacy/input_assignment_keeps_nested_match.js	fail	error	Error: 2
+jillclimb/regexp/regexp_legacy/nested_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	Error: 1
+jillclimb/regexp/regexp_legacy/recursive_input_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/intercepted_iteration.js	fail	error	Error: 6
+jillclimb/regexp/regexp_protocol_script/intercepted_search.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/non_global_result.js	fail	error	SyntaxError: Invalid RegExp: Invalid flags
+jillclimb/regexp/regexp_protocol_script/original_pattern_survives_recompilation.js	fail	error	Error: 2
+jillclimb/regexp/regexp_protocol_script/proxy_constructor_selection.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/reentrant_iterator.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/search_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/aliased_flags.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/frozen_pattern.js	fail	error	TypeError: undefined is not a function
+jillclimb/regexp/script/exotic_named_groups.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/guest_exec_split.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/guest_match_all.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/nested_raw_captures.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/nested_split.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_and_replace_positions.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_checks_constructor_kind.js	fail	error	SyntaxError: Invalid RegExp: Invalid flags
+jillclimb/regexp/script/split_through_proxies.js	fail	error	Error: 10
+jillclimb/regexp/script/split_with_branded_species.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/script/split_with_rejected_writes_and_revocation.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/executable_hook.js	fail	error	TypeError: RegExp function called on non-RegExp object
+jillclimb/regexp_builtin/proxy/nested_test.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/primitive_input_precedes_exec_lookup.js	fail	error	TypeError: RegExp function called on non-RegExp object
+jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/derived_order.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/guest_constructor_and_compile.js	fail	error	TypeError: undefined is not a function
+jillclimb/regexp_builtin/script/guest_exec.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/nested_guest_exec.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/stringification_preserves_observed_source.js	fail	error	TypeError: undefined is not a function
+jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
+jillclimb/relative_call/inherited_options.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/relative_call/intercepted_inputs.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/relative_call/nested_callbacks.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/relative_call/prototype_before_locales.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/relative_call/revocable_target.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
+jillclimb/snapshot/states/locale_methods_survive_restore.js	fail	error	got 'false', expected 'true'
+jillclimb/stack/array_from_async.js	fail	error	TypeError: undefined is not a function
+jillclimb/string_builtin/public/constructor_revocation_during_prototype_read.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/html_attribute_coercion.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/string_builtin/public/html_ignores_unused_arguments.js	fail	error	TypeError: Cannot read property 'call' of undefined
+jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_failures.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
+jillclimb/string_builtin/public/text_across_realms.js	fail	error	got '😀�iö', expected '😀�ıö'
+jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
+jillclimb/string_coercions/markup/abrupt_conversion.js	fail	error	got 'TTTTTTTundefined', expected 'TTT!MR!MRTRA<font size="0">18446744073709551617</font>'
+jillclimb/subject/upstream_fuel_follows_the_session.js	fail	error	TypeError: undefined is not a function
+jillclimb/temporal_builtin/calendar_fields.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/calendar_fields_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/coercions_and_errors.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/coercions_and_errors_4.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_10.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_11.js	fail	error	TypeError: undefined is not a function
+jillclimb/temporal_builtin/constructors_and_getters_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_8.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/constructors_and_getters_9.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/conversions.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/conversions_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/duration_across_getters.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/offset_during_gap.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_builtin/zone_options.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/abrupt.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/comparison_bounds.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/identical.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/nested_comparisons.js	fail	error	got '99', expected '0'
+jillclimb/temporal_compare/nested_relative_getter.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/reentry.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_compare/units.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/duration_precision.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/duration_precision_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/nested_option_getters.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/nested_receiver.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/option_order.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/option_order_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/original_precision.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/rounding_8.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/validation_order.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_display/validation_order_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/brands_and_ordering.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/brands_and_ordering_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/brands_and_ordering_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/brands_and_ordering_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/brands_and_ordering_9.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_10.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_11.js	fail	error	expected a TypeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_12.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_13.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_14.js	fail	error	expected a TypeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_15.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_16.js	fail	error	expected a TypeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_17.js	fail	error	expected a TypeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_18.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_3.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_4.js	fail	error	expected a TypeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/error_order_9.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/field_order.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/legacy_city_links.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/nested_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/offset_date_limit.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/property_bags.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/property_bags_10.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/property_bags_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/property_bags_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/property_bags_9.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_10.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_11.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_12.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_8.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_input/strings_9.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/addition_8.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/options_and_errors.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/options_and_errors_10.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/options_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_7.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/transitions.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_ops/transitions_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/clocks_and_instants.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/clocks_and_instants_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/clocks_and_instants_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/clocks_and_instants_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/clocks_and_instants_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/differences.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/differences_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/differences_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/differences_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/differences_5.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/duration_options.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/duration_options_4.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/malformed_options.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/malformed_options_22.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/observable_reads.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/observable_reads_6.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/observable_reads_7.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_options/spring_transition.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_read/abrupt_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/abrupt_reads_2.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/abrupt_reads_3.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_read/constructor_prototypes.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_read/inherited_reads.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_read/inherited_reads_2.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_read/nested_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/proxied_conversion.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/temporal_record/setup.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/typed_arguments/invalid_bigint_index.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/missing_positions.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/missing_positions_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/missing_positions_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/missing_positions_4.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/nested_search.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/receiver_checks_precede_guest_effects.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_10.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_4.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_5.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_6.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_7.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_arguments/replacement_8.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/replacement_9.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_arguments/validate_before_conversion.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_factory/alias_revives_during_conversion.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_factory/buffer_coercion_order.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_iterator/public/resize_and_detach.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_iterator/public/tracking_growth.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_mutation/copy_within_resize.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/fill_original_indices.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_mutation/set_live_extent.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_mutation/set_overlapping_views.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/set_validation_order.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_slice/abrupt_bounds.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_slice/constructor_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/constructor_effects_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/current_bounds.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/current_bounds_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/current_bounds_4.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/intrinsic_after_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_result_requirements.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_species.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/nested_view_after_resize.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_slice/nested_view_after_resize_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/overlap_and_nan_bits.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/overlap_and_nan_bits_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/rejected_results.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/rejected_results_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/resized_species_result.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/shrink_past_start.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/subarray_arguments.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/subarray_arguments_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_slice/subarray_arguments_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/bounds_after_comparison.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/bounds_after_comparison_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/growth_during_sort.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/numeric_order.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/stable_comparisons.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_sort/script/trivial_lengths.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_transform/disappearing_elements.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_transform/disappearing_elements_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_transform/disappearing_elements_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/failed_callbacks_or_construction.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/failed_callbacks_or_construction_3.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/filter_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/filter_order_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/intercepted_species.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/map_order.js	fail	error	Error: 8
+jillclimb/typed_transform/map_order_2.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_visit/resize_and_detach.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_visit/resize_and_detach_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/typed_visit/resize_and_detach_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/uint8_builtin/script/intercepted_options.js	fail	error	TypeError: undefined is not a function
+jillclimb/uint8_builtin/script/intercepted_options_2.js	fail	error	TypeError: lastChunkHandling must be a string
+jillclimb/uint8_builtin/script/nested_source.js	fail	error	TypeError: undefined is not a function
+jillclimb/uint8_builtin/script/option_effects.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reference/conversions_recheck_bounds.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reference/conversions_recheck_bounds_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reference/conversions_recheck_bounds_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reference/delete_element_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reference/indices_and_names.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reference/indices_and_names_3.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reference/missing_index_conversion_errors_2.js	fail	error	expected a TypeError, nothing was thrown
+jillclimb/view_reference/missing_index_conversion_errors_3.js	fail	error	expected a TypeError, nothing was thrown
+jillclimb/view_reflect/aliased_receivers.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/aliased_receivers_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/define_element.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/define_element_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/define_element_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/define_element_4.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/descriptor_trap_resizes_target.js	fail	error	TypeError: Invalid property descriptor. Can't set both accessor and value.
+jillclimb/view_reflect/distinct_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/distinct_receiver_4.js	fail	error	TypeError: invalid argument to BigInt()
+jillclimb/view_reflect/distinct_receiver_5.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/immutable_indices_3.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/integrity_levels.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/integrity_levels_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/intercepted_descriptor.js	fail	error	TypeError: Invalid property descriptor. Can't set both accessor and value.
+jillclimb/view_reflect/intercepted_receiver_2.js	fail	error	TypeError: Proxy handler is null
+jillclimb/view_reflect/numeric_spelling_boundaries.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/numeric_spelling_boundaries_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/ordered_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/ordered_keys_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/ordered_keys_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/own_element_3.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/prevent_extensions_2.js	fail	error	got 'false', expected 'true'
+jillclimb/view_reflect/prevent_extensions_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/view_reflect/prevent_extensions_4.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_reflect/trapped_alias_2.js	fail	error	TypeError: undefined is not a function
+jillclimb/view_vm/nested_getters_and_operands.js	fail	error	ReferenceError: Property 'Atomics' doesn't exist
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_12.js	fail	error	expected a RangeError, got ReferenceError: Property 'Temporal' doesn't exist
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/template_coercion.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/view/script_values.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
+jillclimb/vm/view/script_values_3.js	fail	error	TypeError: undefined is not a function
+jillclimb/vm_async_generator/suspended_generator.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/vm_dynamic/async_constructor_prototypes.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/vm_dynamic/async_constructors.js	fail	error	SyntaxError: async generators are unsupported
+jillclimb/vm_dynamic/constructor_integer_spelling.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/dynamic_target_prototype.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings_4.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_bindings_7.js	fail	error	SyntaxError: 1:1:'new.target' not in a function
+jillclimb/vm_dynamic/eval_catch_bindings.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	TypeError: 1 is not a function
+jillclimb/vm_dynamic/eval_catch_bindings_5.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_7.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts_2.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_inherits_derived_constructor_through_arrow.js	fail	error	SyntaxError: 1:1:super() call only allowed in derived class constructor
+jillclimb/vm_dynamic/eval_parameter_environments.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_parameter_environments_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_parameter_environments_5.js	fail	error	SyntaxError: 1:5:'new.target' not allowed in arrow function in global scope
+jillclimb/vm_dynamic/eval_spread.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_10.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_2.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_3.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_4.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_7.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_8.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread_9.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/function_constructor_7.js	fail	error	SyntaxError: 2:1:')' expected at end of function parameter list
+jillclimb/vm_dynamic/generator_constructor.js	fail	error	ReferenceError: Property 'x' doesn't exist
+jillclimb/vm_dynamic/isolated_capabilities_2.js	fail	error	SyntaxError: 2:8:Invalid expression encountered
+jillclimb/vm_dynamic/nested_evaluation.js	fail	error	ReferenceError: Property 'n' doesn't exist
+jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: 2
+jillclimb/vm_forward/bound_instance_method.js	fail	error	Error: 3
+jillclimb/vm_forward/construct_reads_prototype_once.js	fail	error	got '1235', expected '12345'
+jillclimb/vm_forward/revoked_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/heritage_lookup_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/installed_private_methods.js	fail	error	SyntaxError: Cannot store to a private name that defines a method.
+jillclimb/vm_function/paired_private_accessors.js	fail	error	SyntaxError: Cannot store to a private name that only defines a getter.
+jillclimb/vm_function/static_super.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/static_super_2.js	fail	error	SyntaxError: 1:1:super not allowed here
+jillclimb/vm_private/direct_eval_captures.js	fail	error	SyntaxError: 1:4:the private name "#x" was not declared in any enclosing class
+jillclimb/vm_private/eval_private_boundary.js	fail	error	SyntaxError: 1:6:the private name "#x" was not declared in any enclosing class
+jillclimb/vm_reference/ordering_10.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/ordering_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/ordering_3.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/captured_and_shadowed_spellings.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_reference/reference/declarative_reads_across_effects.js	fail	error	SyntaxError: with statement is not supported
+jillclimb/vm_reference/reference/suspended_references_keep_the_object_environment.js	fail	error	SyntaxError: with statement is not supported
 lumen/affine_streams_guard_length_growth_aliases_and_prototypes.js	fail	error	TypeError: undefined is not a function
 lumen/borrowed_lookup_retries_with_the_original_receiver_and_index_order.js	fail	error	TypeError: undefined is not a function
 lumen/borrowed_type_and_identity_comparisons_keep_checked_fallbacks.js	fail	error	got '18,true,false/1/0/0/18,true,false/0/1/1/18,true,false/0/1/1/18,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/16,false,false/0/1/1/22,false,false/0/1/1/2,false,false/0/1/1/26,false,false/0/1/1/18,false,true/0/1/1/1/0/2/false', expected '18,true,false/1/0/0/18,true,false/0/1/1/18,true,false/0/1/1/18,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/19,false,false/0/1/1/16,false,false/0/1/1/22,false,false/0/1/1/2,false,false/0/1/1/26,false,false/0/1/1/18,false,true/0/1/1/1/0/2/ReferenceError'

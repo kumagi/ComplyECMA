@@ -183,6 +183,102 @@ jerryscript/strict2.js	fail	assert	assertion failed: false
 jerryscript/symbol-replace.js	fail	assert	assertion failed: false
 jerryscript/symbol-unscopables.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	assert	assertion failed: false
+jillclimb/activation_snapshot/suspended_class_keys_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	got 'false', expected 'true'
+jillclimb/aggregate_builtin/ordered_construction.js	fail	error	got 'false', expected 'true'
+jillclimb/argument_evaluation/argument_order/apply_checks_target_before_length.js	fail	error	got 'false', expected 'true'
+jillclimb/arguments/guest/parameter_environments_12.js	fail	error	got '0', expected '1'
+jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/array_builtin/public/constructor_prototype_2.js	fail	error	got 'false', expected 'true'
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
+jillclimb/array_iterator/public/elements_advance_before_access.js	fail	error	got 'false', expected 'true'
+jillclimb/array_iterator/public/intercepted_reads.js	fail	error	got 'false', expected 'true'
+jillclimb/async_dispose/script/resolution_throw.js	fail	error	got 'false', expected 'true'
+jillclimb/buffer_builtin/script/slice_extent.js	fail	error	got 'false', expected 'true'
+jillclimb/compatibility/corpus/callbacks.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/compatibility/corpus/validation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/data_builtin/constructor_effects.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/integer_indices_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/nested_iteration.js	fail	error	got 'false', expected 'true'
+jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/error_proxy_receiver.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/getter_order.js	fail	error	got 'false', expected 'true'
+jillclimb/error_builtin/script/revoked_new_target.js	fail	error	got 'false', expected 'true'
+jillclimb/fuel_pump/guest_work/bulk_shadowed_moves.js	fail	error	got 'false', expected 'true'
+jillclimb/intl_legacy/refused.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	Error: Uncaught define failed
+jillclimb/iterator_builtin/prototype_accessors.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/flattening.js	fail	error	got 'false', expected 'true'
+jillclimb/iterator_lazy/limits.js	fail	error	Error: Uncaught 4
+jillclimb/iterator_wrap/brands_and_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/json_builtin/embedding/numeric_names_and_values.js	fail	error	Error: Uncaught 4
+jillclimb/json_builtin/embedding/wrapper_integer_spellings.js	fail	error	Error: Uncaught 2
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: value is not a function
+jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
+jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/class_keys.js	fail	error	got 'false', expected 'true'
+jillclimb/method/script/inferred_field_names.js	fail	error	got 'false', expected 'true'
+jillclimb/module_import/attribute_collection.js	fail	error	got 'false', expected 'true'
+jillclimb/number_options/guest/delayed_values.js	fail	error	TypeError: cannot convert a symbol to a number
+jillclimb/number_options/guest/option_order.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/definitions_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/definitions_4.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_definitions.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_definitions_2.js	fail	error	got 'false', expected 'true'
+jillclimb/object_builtin/embedding/intercepted_integrity_2.js	fail	error	Error: Uncaught 2
+jillclimb/object_builtin/embedding/intercepted_key_checks_2.js	fail	error	got 'false', expected 'true'
+jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/parser/cover_grammar_errors_12.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/lexical_contexts_17.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/member_grammar_12.js	fail	error	expected a SyntaxError, got ReferenceError: f is not defined
+jillclimb/parser/restricted_expressions_25.js	fail	error	expected a SyntaxError, got ReferenceError: a is not defined
+jillclimb/parser/statement_contexts_49.js	fail	error	expected a SyntaxError, got ReferenceError: list is not defined
+jillclimb/parser/statement_contexts_55.js	fail	timeout	Test timed out
+jillclimb/promise_builtin/guest/combinator_close_and_reject_precedence.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	got 'false', expected 'true'
+jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	TypeError: the species is not a constructor
+jillclimb/proxy_call/bind_metadata_order.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/proxy_call/eligibility.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_invariants/revoked_definition.js	fail	error	Error: Uncaught 1
+jillclimb/reflect_builtin/proxy/changed_during_definition_2.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_2.js	fail	error	Error: Uncaught 3
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_7.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/descriptor_observation_order_8.js	fail	error	got 'false', expected 'true'
+jillclimb/reflect_builtin/proxy/rejected_traps_12.js	fail	error	expected a TypeError, nothing was thrown
+jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/regexp_protocol_script/proxy_constructor_selection.js	fail	error	TypeError: the species is not a constructor
+jillclimb/regexp_builtin/proxy/construction.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/executable_hook.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/derived_order.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/guest_constructor_and_compile.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: fatal error: runtime: out of memory
+jillclimb/typed_factory/aligned_offsets_preserve_conversion_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_iterator/public/borrowed_methods.js	fail	error	Error: Uncaught 17
+jillclimb/typed_iterator/public/resize_and_detach.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_mutation/set_validation_order.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
+jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	SyntaxError: invalid character in base64 input
+jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	TypeError: 1 is not a function
+jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	Error: Uncaught Error: internal error: <main> has no register code
+jillclimb/vm_dynamic/eval_catch_conflicts.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/eval_catch_conflicts_2.js	fail	error	got 'undefined', expected 'true'
+jillclimb/vm_dynamic/function_constructor_4.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/function_constructor_9.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+jillclimb/vm_forward/bind_during_structure_query.js	fail	error	TypeError: cannot read property "name" of undefined
+jillclimb/vm_function/capture_super_before_spread.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/derived_construction_defers_prototype_lookup.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
 lumen/bytecode/activation/object_defaults_and_assignments_preserve_scope_and_order.js	fail	error	SyntaxError: "injected" has already been declared
 lumen/bytecode/activation/optional_local_call_skips_arguments_and_remaining_chain.js	fail	error	Error: Uncaught receiver
 lumen/bytecode/array_literal/literal_spread_observes_iterator_protocol.js	fail	error	Error: Uncaught Error: literal iterator protocol

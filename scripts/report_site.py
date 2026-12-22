@@ -47,6 +47,7 @@ SUITE_DESC = {
 # project that wrote a stress test -> engines measured here that come from it
 PROJECT = {"ekuma": "ekuma", "v8": "node", "spidermonkey": "spidermonkey", "spidermonkey-jit": "spidermonkey",
            "jerryscript": "jerryscript", "duktape": "duktape", "goquickjs": "goquickjs", "lumen": "lumen",
+           "jillclimb": "jillclimb",
            "graaljs": "graaljs", "nova": "nova", "quickjs": "quickjs", "rhino": "rhino", "v7": "v7"}
 SPECIMEN = "scripts:direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js"
 # pages that have moved: old address -> new one
@@ -648,6 +649,7 @@ The numbers match the lower band of lights. Select a meter to see what that engi
     def src_name(s):
         return {"ekuma": "Ekuma", "v8": "V8", "spidermonkey": "SpiderMonkey", "spidermonkey-jit": "SpiderMonkey JIT",
                 "jerryscript": "JerryScript", "duktape": "Duktape", "goquickjs": "go-quickjs", "lumen": "Lumen", "graaljs": "GraalJS",
+                "jillclimb": "jillclimb",
                 "nova": "Nova", "quickjs": "QuickJS-NG", "rhino": "Rhino", "v7": "V7"}.get(s, s)
 
     # ---------------------------------------------------------- method --
