@@ -361,7 +361,7 @@ def load_excluded():
 NO_AGREEMENT = "No engine outside its own project passes it"
 APPROX = "Exact digits of results ECMAScript leaves approximate"
 FAMILY = {"llrt": "quickjs", "beastjs": "quickjs", "quickjs": "quickjs",
-          "quickjsorig": "quickjs", "node": "v8"}
+          "quickjsorig": "quickjs", "quickjsoxide": "quickjs", "node": "v8"}
 ORIGIN = {"v8": "v8", "v7": "v7", "quickjs": "quickjs",
           "spidermonkey-jit": "spidermonkey"}
 MATH_RE = re.compile(r"\bMath\.(?:a?(?:sin|cos|tan)h?|atan2|exp(?:m1)?|log(?:1p|2|10)?|pow|cbrt|hypot)\b")

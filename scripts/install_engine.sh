@@ -2,7 +2,7 @@
 # install_engine.sh — build or download one engine on this machine, below $JSE,
 # in exactly the version that engines.yaml records (x86-64 Linux).
 #   install_engine.sh <engine-id> [--force]
-# Also: jre (for nashorn, rhino), go, zig, python2 (for spidermonkey).
+# Also: jre (for nashorn, rhino), go, zig, bazel (for jillclimb), python2 (for spidermonkey).
 set -uo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
@@ -339,6 +339,33 @@ PY
   "$JSE/lumen/target/release/lumen" --version
   ;;
 
+quickjsoxide)
+  # test262-host adds the project's own $262 to its qjs. rust-toolchain.toml names the compiler.
+  if have x "[ -x $JSE/quickjs-oxide/target/release/qjs ]"; then say "already installed"; exit 0; fi
+  need git; need cargo
+  checkout quickjs-oxide
+  (cd "$JSE/quickjs-oxide" && cargo build --locked --release -p quickjs-oxide-cli --bin qjs --features test262-host -j "$JOBS") \
+    >>"$LOG_DIR/quickjs-oxide.log" 2>&1 || { tail -30 "$LOG_DIR/quickjs-oxide.log"; die build; }
+  "$JSE/quickjs-oxide/target/release/qjs" --version
+  ;;
+
+jillclimb)
+  # Its shell has no clock, modules or $262, so tools/jillclimb-run is built next to the
+  # project's conformance embedder and runs one file with that embedder's host services.
+  if have x "[ -x $JSE/jillclimb/bin-out/jillclimb-run ]"; then say "already installed"; exit 0; fi
+  need git; need python3
+  toolchain bazel bazel/bazel
+  checkout jillclimb
+  python3 "$HERE/../tools/jillclimb-run/patch.py" "$JSE/jillclimb" || die patch
+  (cd "$JSE/jillclimb" && BZ=("$JSE/bazel/bazel" --output_user_root="$JSE/work/bazel-root") \
+    && "${BZ[@]}" build -c opt --jobs="$JOBS" --color=no --curses=no //tests/conformance/embedder:complyecma_run \
+    && mkdir -p bin-out && cp -fL bazel-bin/tests/conformance/embedder/complyecma_run bin-out/jillclimb-run \
+    && chmod 755 bin-out/jillclimb-run && "${BZ[@]}" shutdown) \
+    >>"$LOG_DIR/jillclimb.log" 2>&1 || { tail -30 "$LOG_DIR/jillclimb.log"; die build; }
+  echo 'print("jillclimb " + (1 + 1))' > "$JSE/work/jillclimb-smoke.js"
+  "$JSE/jillclimb/bin-out/jillclimb-run" "$JSE/work/jillclimb-smoke.js"
+  ;;
+
 beastjs)
   if have x "[ -x $JSE/beastjs/beastjs ]"; then say "already installed"; exit 0; fi
   need curl; need tar
@@ -430,6 +457,15 @@ zig)
     3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a
   tar -xJf "$JSE/work/zig.tar.xz" -C "$JSE/zig" --strip-components=1
   "$JSE/zig/zig" version
+  ;;
+
+bazel)
+  # The version jillclimb pins (.bazelversion), with the checksum of its mise.lock.
+  need curl; mkdir -p "$JSE/bazel"
+  fetch "https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-x86_64" "$JSE/bazel/bazel" \
+    24f30faa845410547a4fdeaa8d083e2eb9e95438b996ca76a0102ff8ef171334
+  chmod +x "$JSE/bazel/bazel"
+  "$JSE/bazel/bazel" --version
   ;;
 
 python2)

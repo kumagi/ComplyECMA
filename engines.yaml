@@ -329,6 +329,57 @@
     only, default intl + temporal features), not the lumen-cli runtime. Native
     $262 and print; default JIT tier. Custom agent (agents/lumen.js).
 
+- id: quickjsoxide
+  name: quickjs-oxide (Rust)
+  homepage: https://quickjs-oxide.pocket.nexus/
+  version: "0.5.0"
+  source: https://github.com/pocket-nexus/quickjs-oxide
+  commit: d0bd0da8af07c2dc9c6bb115c8a27ae335add65a
+  commit_date: "2026-12-21"
+  about: >-
+    quickjs-oxide is an independent rewrite of QuickJS in safe Rust, with no
+    unsafe code. It runs register bytecode with inline caches and follows
+    QuickJS wherever the specification leaves a choice to the engine.
+  family: rust
+  runner: harness
+  host_type: quickjsoxide
+  binary: quickjs-oxide/target/release/qjs
+  install: quickjsoxide
+  status: ready
+  variant_note: >-
+    Leaves out five features by design: the with statement, Symbol.unscopables,
+    Symbol.species, access to local variables from direct eval, and more than one
+    realm. Tests of the first four count as failures; those that need a second
+    realm are not measurable, as for every engine whose shell cannot create one.
+  note: >-
+    pocket-nexus/quickjs-oxide, its qjs built with the test262-host feature, which
+    adds the project's own $262 (--test262). Custom agent (agents/quickjsoxide.js).
+
+- id: jillclimb
+  name: jillclimb (Rust)
+  homepage: https://jillclimb.openai.chatgpt.site/
+  version: "development version"
+  source: https://github.com/openai/jillclimb
+  commit: 0ebfe1cd020ea3e119eb54b6032e7ad606cece77
+  commit_date: "2026-12-21"
+  about: >-
+    jillclimb is an experimental engine from OpenAI for running untrusted
+    JavaScript inside a Rust program. It is written in safe Rust without external
+    dependencies, limits fuel and memory, and can save and restore its state.
+  family: rust
+  runner: harness
+  host_type: jillclimb
+  binary: jillclimb/bin-out/jillclimb-run
+  install: jillclimb
+  status: ready
+  variant_note: >-
+    Its own shell has no clock, modules or test262 functions, so it is measured
+    with the host of the project's own conformance suite, without its quotas.
+  note: >-
+    openai/jillclimb. tools/jillclimb-run runs one file with the services of
+    tests/conformance/embedder, patched to print and to tell the real time
+    (patch.py). Built with Bazel. Custom agent (agents/jillclimb.js).
+
 - id: beastjs
   name: beastjs (pure Go, QuickJS-derived)
   homepage: https://github.com/liustack/beastjs

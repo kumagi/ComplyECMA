@@ -615,7 +615,7 @@ The numbers match the lower band of lights. Select a meter to see what that engi
             body = f"""
 <header class="hero"><div class="crumb"><a href="../index.html">Home</a>/<a href="./">Categories</a>/</div>
 <div class="numbered">{self.dots(self.no[c], "js")}<h1>{esc(name)}</h1></div><p class="lede">{esc(desc)} <b>{len(rows):,} tests</b>.</p></header>
-<ol class="meters">{cells}</ol>
+<ol class="meters" style="--n:{len(self.ids)};--half:{(len(self.ids) + 1) // 2}">{cells}</ol>
 <section><h2>Tests</h2>{self.LIST}</section>
 <section><h2>Where these tests come from</h2>
 <p class="sub">{', '.join(f'{esc(self.src_name(s))} ({k:,})' for s, k in src)}. Licenses: {esc(', '.join(lic))}.</p></section>"""

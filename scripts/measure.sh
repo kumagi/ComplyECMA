@@ -28,7 +28,8 @@ declare -A BIN=([node]=node/bin/node [bun]=bun/bun [goja]=goja/bin/goja
   [rhino]=rhino/run.sh [nova]=nova/target/release/nova_cli [lumen]=lumen/target/release/lumen [llrt]=llrt/llrt
   [duktape]=duktape/duk [jerryscript]=jerryscript/build/bin/jerry
   [mujs]=mujs/build/release/mujs [v7]=v7/v7
-  [graaljs]=graaljs/bin/js [goquickjs]=go-quickjs/bin/goquickjs-run)
+  [graaljs]=graaljs/bin/js [goquickjs]=go-quickjs/bin/goquickjs-run
+  [quickjsoxide]=quickjs-oxide/target/release/qjs [jillclimb]=jillclimb/bin-out/jillclimb-run)
 
 run() {
   local id="${1%%:*}" suite="${1#*:}" out="$OUT/${1%%:*}.${1#*:}" extra=() pat

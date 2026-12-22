@@ -2,7 +2,7 @@
 
 How closely do JavaScript engines follow ECMAScript, and what do they do with
 JavaScript written to break them? ComplyECMA runs the same three test suites on
-22 engines and publishes every single verdict:
+24 engines and publishes every single verdict:
 
 **<https://comply-ecma.kumagi.com/>**
 
@@ -32,8 +32,9 @@ suite and compares the outcome with the published one, test by test. Give a
 second argument for another suite: `enginetests`, or `test262`, which takes from
 minutes to hours depending on the engine. `THREADS=8` uses more cores (default 4).
 
-Some engines need more to build: Boa, Nova and Lumen a Rust toolchain; Hermes and
-JerryScript CMake; Kiesel, Goja and go-quickjs fetch Zig or Go themselves.
+Some engines need more to build: Boa, Nova, Lumen and quickjs-oxide a Rust
+toolchain (rustup); Hermes and JerryScript CMake; Kiesel, Goja and go-quickjs fetch Zig
+or Go themselves. jillclimb fetches Bazel, which brings compilers of its own (several GB).
 Prebuilt and quick to try: `bun`, `llrt`, `graaljs`, `beastjs`, `rhino`, `nashorn`.
 
 Expect the same verdicts, except on a slow machine: a few tests come close to the

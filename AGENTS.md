@@ -17,8 +17,12 @@ README.md explains the pipeline and how to measure; this file is what the code d
   builds exactly that and the site shows it. Change them together with a new measurement.
 - Every host must run the same builds. After changing an engine, copy it to all of them
   and compare checksums: a stale JerryScript on one host once cost it dozens of tests.
+- The same goes for `$JSE/scripts-suite` and `$JSE/enginetests`: before a sweep compare
+  checksums of all files between hosts (`LC_ALL=C sort`), not their number. A host that
+  missed an update once measured jillclimb on 851 old scripts instead of 858.
 - Give every sweep a new run name, or `collect.sh` picks up leftovers of an older one.
 - `measure.sh` shares 10 GB between its jobs on hosts below 24 GB. LLRT needs PARALLEL=1.
+  jillclimb's enginetests were killed there; give them `MEM=16G`.
 - glibc 2.44 rounds cosh/sinh/expm1 near the end of the double range differently from
   2.43, so one scripts test depends on the host for engines that use the system libm.
 
@@ -82,6 +86,16 @@ README.md explains the pipeline and how to measure; this file is what the code d
 - go-quickjs (`goquickjs`) is go-quickjs/go-quickjs, not a cgo binding. Its `qjs` runs
   CommonJS and has no `$262`, so `tools/goquickjs-run` is built inside its tree
   (cmd/goquickjs-run); `bin/goquickjs-run-arm64` is the one for ARM hosts.
+- quickjs-oxide: `qjs --test262` (cargo feature `test262-host`). Its `createRealm` and
+  `$262.agent` exist but only throw, so the agent replaces them with our "not supported"
+  throwers. It prints a thrown Test262Error as a bare `{ message: ... }`.
+- jillclimb: its shell has no clock, modules or `$262`. `tools/jillclimb-run` is built
+  inside its tree with the services of its conformance embedder, which `patch.py` makes
+  print and tell the real time. Agents exclude the module loader there, so the agent
+  passes `--agents` only to tests that use them. Running out of stack or memory ends the
+  run instead of throwing, by design. Its Bazel build takes ten minutes and GBs of
+  `work/bazel-root`.
+- `evalScript` of an agent gets test262-stream's record (`contents`, `attrs`), not a string.
 - `dependencies.js`, `write-sources.js` replace eshost's files of the same name. eshost
   knew fixtures by bare file name and mixed up directories (~140 test262 files wrong on
   every engine); ours goes by path. It copies nothing from above the test's directory.
@@ -94,6 +108,8 @@ README.md explains the pipeline and how to measure; this file is what the code d
 
 - enginetests/scripts-suite includes must stay ES5: an ES6 construct there makes
   every test fail on Duktape, muJS, V7, Nashorn and Rhino.
+- `FAMILY` in gen_report.py names engines that share their origin; an enginetest that only its
+  own family passes is not counted. A new engine can so change the number of tests.
 - Missing `$262` hooks must throw `$262.x is not supported by this engine`;
   gen_report turns exactly that text into "not measurable".
 - `enginetests` files carry `noStrict`/`onlyStrict` and run once.

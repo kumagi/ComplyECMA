@@ -30,7 +30,9 @@ code; `scripts/harvest_embedded.js` made files of them.
 **Portions of our own files.** `corpus/harness/mjsunit.js` follows V8's file of
 that name (BSD-3-Clause), `quickjs.js` QuickJS-NG's `assert.js` (MIT),
 `graaljs.js` GraalJS's `assert.js` (UPL-1.0), `sm-*.js` Mozilla's shell helpers
-(MPL-2.0), and `tools/goquickjs-run/` go-quickjs's test262 runner (MIT). The
+(MPL-2.0), `tools/goquickjs-run/` go-quickjs's test262 runner (MIT), and
+`tools/jillclimb-run/main.rs` jillclimb's conformance embedder (Apache-2.0,
+Copyright 2026 OpenAI). The
 wordmark's outlines are traced from Adwaita Sans (OFL-1.1), and the site's font
 (`scripts/site/font.woff2`) is a subset of it; its license is in `scripts/site/font-OFL.txt`.
 
