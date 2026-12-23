@@ -174,7 +174,7 @@ test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js	fail	error	SyntaxError:
 test/built-ins/ShadowRealm/prototype/importValue/import-value.js	fail	error	TypeError: module not found: ./import-value_FIXTURE.js
 test/built-ins/Temporal/PlainDateTime/from/argument-plaindate-limits.js	fail	error	minimum PlainDate is not representable as PlainDateTime at midnight Expected a RangeError to be thrown but no exception was thrown at all
 test/built-ins/Temporal/ZonedDateTime/prototype/toString/rounding-near-limits.js	fail	error	RangeError: date-time is outside the representable range
-test/built-ins/TypedArrayConstructors/internals/DefineOwnProperty/immutable-buffer.js	fail	error	TypeError: Cannot write to a TypedArray over an immutable ArrayBuffer (Testing with Float64Array and makeImmutableArrayBuffer.)
+test/built-ins/TypedArrayConstructors/internals/DefineOwnProperty/immutable-buffer.js	fail	error	Reflect.defineProperty {"value":"0"} Expected SameValue(«true», «false») to be true (Testing with Float64Array and makeImmutableArrayBuffer.)
 test/built-ins/TypedArrayConstructors/internals/GetOwnProperty/immutable-buffer.js	fail	error	0 descriptor should be enumerable; 0 descriptor should not be writable; 0 descriptor should not be configurable (Testing with Float64Array and makeImmutableArrayBuffer.)
 test/intl402/DateTimeFormat/prototype/format/german-weekday-no-year.js	fail	error	German weekday without year Expected SameValue(«false», «true») to be true
 test/intl402/Locale/prototype/getCalendars/likely-subtags-region.js	fail	error	No suitable test data found in this implementation. Consider updating the candidate list
@@ -275,6 +275,7 @@ test/language/arguments-object/gen-meth-args-trailing-comma-spread-operator.js	f
 test/language/arguments-object/gen-meth-args-trailing-comma-undefined.js	fail	error	TypeError: cannot read property 'length' of undefined
 test/language/expressions/dynamic-import/import-fulfilled-member-of-errored-cycle.js	fail	assert	Test262Error: The import of C should reject Expected SameValue(«null», «null») to be false
 test/language/expressions/yield/arguments-object-attributes.js	fail	error	TypeError: cannot read property of null or undefined
+test/language/expressions/yield/formal-parameters-after-reassignment-strict.js	fail	error	TypeError: cannot set property '0' of undefined
 test/language/statements/await-using/syntax/escaped-await.js	fail	error	Expected test to throw error of type SyntaxError, got Error: uncaught String: Test262: This statement should not be evaluated.
 test/language/statements/await-using/syntax/escaped-using.js	fail	error	Expected test to throw error of type SyntaxError, got Error: uncaught String: Test262: This statement should not be evaluated.
 test/language/statements/for-of/head-using-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: uncaught String: Test262: This statement should not be evaluated.
@@ -285,8 +286,10 @@ test/staging/decorators/class-decl-escaped-static-accessor.js	fail	error	Expecte
 test/staging/decorators/class-expr-escaped-accessor.js	fail	error	Expected test to throw error of type SyntaxError, got Error: uncaught String: Test262: This statement should not be evaluated.
 test/staging/decorators/class-expr-escaped-static-accessor.js	fail	error	Expected test to throw error of type SyntaxError, got Error: uncaught String: Test262: This statement should not be evaluated.
 test/staging/sm/String/string-upper-lower-mapping.js	fail	error	Expected SameValue(«"꟝"», «"ɷ"») to be true
-test/staging/sm/extensions/recursion.js	fail	error	Error: thread 'main' (1682659) has overflowed its stack
+test/staging/sm/extensions/recursion.js	fail	error	Error: thread 'main' (2820493) has overflowed its stack
+test/staging/sm/generators/iteration.js	fail	error	TypeError: cannot set property '0' of undefined
 test/staging/sm/lexical-environment/block-scoped-functions-annex-b-arguments.js	fail	error	Expected SameValue(«"object"», «"function"») to be true
+test/staging/sm/regress/regress-530879.js	fail	error	TypeError: cannot read property 'length' of undefined
 test/staging/sm/regress/regress-602621.js	fail	error	function sub-statement must override arguments Expected SameValue(«"function"», «"object"») to be true
 test/staging/sm/strict/10.4.2.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/strict/10.6.js	fail	error	Expected SameValue(«false», «true») to be true

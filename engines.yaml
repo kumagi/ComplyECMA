@@ -310,10 +310,10 @@
 - id: lumen
   name: Lumen (Rust)
   homepage: https://lumenjs.org/
-  version: "0.1.8"
+  version: "0.1.12"
   source: https://github.com/lucid-softworks/lumen
-  commit: e77da3afbfa25b17a82f64f9845715607fb3dfe5
-  commit_date: "2026-12-21"
+  commit: a8d93a99b4cd7fa45c7acd2ce67302ee9da0e3a0
+  commit_date: "2026-12-23"
   about: >-
     Lumen is a JavaScript engine and runtime written from scratch in Rust using
     only the standard library, with an interpreter, a bytecode VM and a native

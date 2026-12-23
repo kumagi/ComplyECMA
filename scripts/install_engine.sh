@@ -318,6 +318,7 @@ lumen)
   # The standalone engine shell, not lumen-cli (the Node-style runtime).
   if have x "[ -x $JSE/lumen/target/release/lumen ] && grep -q 'complyecma: script loader' $JSE/lumen/crates/lumen/src/bin/lumen.rs"; then say "already installed"; exit 0; fi
   need git; need cargo
+  [ ! -d lumen/.git ] || git -C lumen checkout -q -- crates/lumen/src/bin/lumen.rs   # patched below
   checkout lumen
   # The shell installs a module loader only for --module, so dynamic import()
   # from a script throws "no module loader configured". Wire scripts the way

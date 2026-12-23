@@ -4,12 +4,12 @@ duktape/bi-date/test-bi-date.js	fail	error	TypeError: this is not a Date object
 duktape/bi-error/test-bi-error-prototype-custom.js	fail	error	TypeError: cannot read property 'get' of undefined
 duktape/bi-function/test-bi-function-instance.js	fail	error	output differs at line 10: expected 'true false', got 'true true'
 duktape/bi-function/test-bi-function-proto-apply-side-effects.js	fail	error	output differs at line 5: expected 'TypeError', got 'get 0'
-duktape/bi-function/test-bi-function-proto-apply-tail.js	fail	error	Error: thread 'main' (1620916) has overflowed its stack
+duktape/bi-function/test-bi-function-proto-apply-tail.js	fail	error	RangeError: Maximum call stack size exceeded
 duktape/bi-function/test-bi-function-proto-call-tail.js	fail	error	RangeError: Maximum call stack size exceeded
 duktape/bi-function/test-bi-function-proto-tostring.js	fail	error	output differs at line 1: expected 'SyntaxError', got 'never here: undefined'
 duktape/bi-global/test-bi-global-unescape.js	fail	error	output differs at line 71: expected '55296 627508192', got '55296 719619040'
-duktape/bi-json/test-bi-json-dec-reviver-array-rec.js	fail	error	Error: thread 'main' (1620959) has overflowed its stack
-duktape/bi-json/test-bi-json-dec-reviver-object-rec.js	fail	error	Error: thread 'main' (1620966) has overflowed its stack
+duktape/bi-json/test-bi-json-dec-reviver-array-rec.js	fail	error	Error: thread 'main' (2767535) has overflowed its stack
+duktape/bi-json/test-bi-json-dec-reviver-object-rec.js	fail	error	Error: thread 'main' (2767754) has overflowed its stack
 duktape/bi-math/test-bi-math-hypot.js	fail	error	output differs at line 29: expected '11814043422.538206', got '11814043422.538204'
 duktape/bi-misc/test-bi-properties.js	fail	error	output differs at line 3: expected 'CLASS: global', got 'CLASS: Object INCORRECT, expected: global'
 duktape/bi-number/test-bi-number-proto-toexponential.js	fail	error	output differs at line 54: expected 'RangeError', got '1,21 string -1.000000000000000015903e+100'
@@ -26,7 +26,7 @@ duktape/bi-promise/test-bi-promise-resolve-types.js	fail	assert	Test262Error: ou
 duktape/bi-proxy/test-bi-proxy-construct-newtarget.js	fail	error	output differs at line 1: expected 'function', got '- direct call'
 duktape/bi-proxy/test-bi-proxy-construct.js	fail	error	output differs at line 12: expected 'TypeError', got 'MyConstructor called'
 duktape/bi-proxy/test-bi-proxy-instanceof.js	fail	error	output differs at line 3: expected 'true', got 'false'
-duktape/bi-reflect/test-bi-reflect-apply-tail.js	fail	error	Error: thread 'main' (1621210) has overflowed its stack
+duktape/bi-reflect/test-bi-reflect-apply-tail.js	fail	error	RangeError: Maximum call stack size exceeded
 duktape/bi-reflect/test-bi-reflect-arg-policy.js	fail	error	output differs at line 39: expected 'fileName,length,prototype,test', got 'length,name,prototype,test'
 duktape/bi-regexp/test-bi-regexp-prototype.js	fail	error	output differs at line 15: expected 'undefined', got 'false'
 duktape/bi-string/test-bi-string-caseconversion-single.js	fail	error	output differs at line 2: expected 'uc mismatch at 642 input 282 got a7c5 expected 282', got 'uc mismatch at 411 input 19b got a7dc expected 19b'
@@ -41,25 +41,22 @@ duktape/bi-string/test-bi-string-proto-substr.js	fail	error	output differs at li
 duktape/bug/test-bug-compiler-gh2031.js	fail	error	output differs at line 3: expected 'ReferenceError', got 'SyntaxError'
 duktape/bug/test-bug-func-args-trailing-comma.js	fail	error	output differs at line 1: expected 'SyntaxError', got '1 2'
 duktape/bug/test-bug-getset-func-name.js	fail	error	output differs at line 3: expected 'get.name: foo', got 'get.name: get foo'
-duktape/bug/test-bug-incdec-stale-act-gh1370.js	fail	error	Error: thread 'main' (1621359) has overflowed its stack
-duktape/bug/test-bug-json-reviver-array-recursion.js	fail	error	Error: thread 'main' (1621372) has overflowed its stack
+duktape/bug/test-bug-json-reviver-array-recursion.js	fail	error	Error: thread 'main' (2770505) has overflowed its stack
 duktape/bug/test-bug-object-binding-proxy.js	fail	error	TypeError: Cannot convert a Symbol value to a string
-duktape/bug/test-bug-oom-nested-error-gh2278.js	fail	error	Error: thread 'main' (1621396) has overflowed its stack
 duktape/bug/test-bug-string-endswith-memcmp-overflow.js	fail	error	RangeError: Invalid string length
 duktape/bug/test-bug-string-replace-assert-gh492.js	fail	error	output differs at line 1: expected '', got 'TypeError'
 duktape/bug/test-bug-string-replace-ptr-handling-1.js	fail	error	RangeError: Invalid string length
-duktape/bug/test-bug-valstack-assert-gh2024.js	fail	error	Error: thread 'main' (1621474) has overflowed its stack
 duktape/dev/test-dev-assign-eval-order-5.js	fail	error	output differs at line 15: expected 'lhs1', got 'ReferenceError'
 duktape/dev/test-dev-bufferobject-fastpath.js	fail	error	output differs at line 5: expected '101', got 'undefined'
 duktape/dev/test-dev-cannot-replace-undefined.js	fail	error	output differs at line 5: expected 'number 234', got 'undefined undefined'
-duktape/dev/test-dev-compiler-reclimit1.js	fail	error	Error: thread 'main' (1621541) has overflowed its stack
+duktape/dev/test-dev-compiler-reclimit1.js	fail	error	Error: thread 'main' (2771184) has overflowed its stack
 duktape/dev/test-dev-constructor-tailcall.js	fail	error	RangeError: Maximum call stack size exceeded
 duktape/dev/test-dev-es6-builtin-func-props.js	fail	error	output differs at line 11: expected '.name none', got '.name string get source false false true'
 duktape/dev/test-dev-escaped-char-in-keyword.js	fail	error	output differs at line 2: expected '1', got 'SyntaxError'
-duktape/dev/test-dev-eval-shadowed-ecmatoecma.js	fail	error	Error: thread 'main' (1621576) has overflowed its stack
+duktape/dev/test-dev-eval-shadowed-ecmatoecma.js	fail	error	Error: thread 'main' (2771238) has overflowed its stack
 duktape/dev/test-dev-func-apply.js	fail	error	RangeError: array length exceeds engine limit
 duktape/dev/test-dev-func-call-apply-missing-args.js	fail	error	TypeError: CreateListFromArrayLike called on a non-object
-duktape/dev/test-dev-func-call-apply-no-native-stack.js	fail	error	Error: thread 'main' (1621591) has overflowed its stack
+duktape/dev/test-dev-func-call-apply-no-native-stack.js	fail	error	output differs at line 2: expected 'true', got 'false'
 duktape/dev/test-dev-func-cons-args.js	fail	error	output differs at line 6: expected '6', got 'SyntaxError'
 duktape/dev/test-dev-function-props.js	fail	error	output differs at line 1: expected 'name: true, fileName: true, length: true, caller: false, arguments: false, callee: false, prototype: true', got 'name: true, fileName: false, length: true, caller: false, arguments: false, callee: false, prototype: true'
 duktape/dev/test-dev-getpropc-misc.js	fail	error	output differs at line 3: expected 'TypeError: undefined not callable (property 'noSuch' of [object Array])', got 'TypeError: (intermediate value).noSuch is not a function'
@@ -71,7 +68,6 @@ duktape/dev/test-dev-object-literal-getset.js	fail	error	output differs at line 
 duktape/dev/test-dev-postincdec.js	fail	error	output differs at line 37: expected 'ReferenceError', got 'SyntaxError'
 duktape/dev/test-dev-primary-identifier.js	fail	error	output differs at line 4: expected 'function inner() { [ecmascript code] }', got 'function inner() {'
 duktape/dev/test-dev-propaccess-random.js	fail	timeout	Test timed out
-duktape/dev/test-dev-refzero-long-cascade.js	fail	error	Error: thread 'main' (1621684) has overflowed its stack
 duktape/dev/test-dev-regexp-parse.js	fail	error	output differs at line 4: expected 'ReferenceError', got 'SyntaxError'
 duktape/expr/test-expr-bitop.js	fail	error	output differs at line 70: expected '0 1 -Infinity -1249ad2594c37d0000000000000000000000000000000000000000000000000000000000000000000000 0 0 0', got '0 1 -Infinity -ffffffffffffffff 0 0 0'
 duktape/expr/test-expr-lhs-funccall.js	fail	error	output differs at line 3: expected 'f3 error', got 'invalid assignment target'
@@ -104,7 +100,7 @@ duktape/regexp/test-regexp-invalid-charclass.js	fail	error	output differs at lin
 duktape/regexp/test-regexp-match-properties.js	fail	error	output differs at line 3: expected '2 index number 3 true true true', got '2 groups undefined undefined true true true'
 duktape/regexp/test-regexp-quantifier-copies.js	fail	error	output differs at line 3: expected 'RangeError', got 'SyntaxError'
 duktape/spec/test-spec-redeclare-global-nonconfig-plain.js	fail	error	TypeError: cannot declare global function 'NaN'
-duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: thread 'main' (1621912) has overflowed its stack
+duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: thread 'main' (2771912) has overflowed its stack
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceError', got '7 SyntaxError'
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><56320>bar<55723><57325>quux<55296>baz<56320>quuux<56320><55296>quuuux"', got '"foo<55296><56320>bar<55723><57325>quux\\ud800baz\\udc00quuux\\udc00\\ud800quuuux"'
 duktape/wtf8/test-wtf8-string-replace-surrogate-1.js	fail	error	output differs at line 3: expected '"fooZ<U+DCA9><U+D83D><U+DCA9>bar"', got '"foo<U+D83D><U+DCA9><U+D83D><U+DCA9>bar"'
@@ -123,7 +119,7 @@ goquickjs/earlyerror/TestDirectivePrologueEndsWhereTheExpressionDoes.js	fail	err
 goquickjs/earlyerror/TestEscapedKeywordsAreNames.js	fail	error	case 6: expected a SyntaxError, got 0
 goquickjs/earlyerror/TestLegacySyntaxUnderStrict.js	fail	error	case 20: got 'no throw', expected 'SyntaxError'
 goquickjs/fold/TestUnaryFolds.js	fail	error	case 0: got 'shadowed: true,string,-2,undefined / false,string,-2,undefined', expected ''
-goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: thread 'main' (2899206) has overflowed its stack
+goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	error	Error: thread 'main' (2772489) has overflowed its stack
 goquickjs/intl/TestIntlFormats.js	fail	error	case 3: got '1.234', expected '1234'
 goquickjs/intl/TestIntlLocale.js	fail	error	case 18: got 'RangeError', expected 'TypeError'
 goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 5: got 'false', expected 'true'
@@ -131,7 +127,7 @@ goquickjs/iterator/TestIteratorHelperLimits.js	fail	error	case 4: expected a Ran
 goquickjs/jit/TestJITTailCalls.js	fail	error	case 7: RangeError: Maximum call stack size exceeded
 goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	got ',,false,true', expected '1,2,true,true'
 goquickjs/lexical/TestForHeadLexicalScope.js	fail	error	case 3: got '', expected '1'
-goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (2900931) has overflowed its stack
+goquickjs/nesting/TestLongChains.js	fail	error	Error: thread 'main' (2772871) has overflowed its stack
 goquickjs/numparse/TestNumberParsingMatchesV8.js	fail	error	got '0e+0,NaN,NaN,NaN,1152921504606847000,7.555786372591432e+22,18014398509481984,1.2345678901234568e+29', expected '0e+0,NaN,NaN,NaN,1152921504606847200,7.555786372591434e+22,18014398509481988,1.2345678901234568e+29'
 goquickjs/objcopy/TestObjectCopies.js	fail	error	case 1: got 'a=1,set 1 | {"c":30} | a,b,c', expected 'a=1,set 1 | {"c":30} | a,c'
 goquickjs/promise_subclass/TestPromiseCapabilityResolveThrows.js	fail	assert	Test262Error: got '', expected 'reject h'
@@ -156,10 +152,10 @@ goquickjs/quickjs/TestSurrogateHalvesMeetingAtAJoin.js	fail	error	got 'false', e
 goquickjs/setops/TestRecentBuiltins.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/sharedmem/TestSharedMemoryGrowth.js	fail	error	RangeError: SharedArrayBuffer allocation too large
 goquickjs/stringbuiltins/TestRepeatConvertsAWrapper.js	fail	error	got 'unusedunused|abab|unused|count', expected 'xyxy|abab|unused|string|count'
-goquickjs/tailcall/TestTailCalls.js	fail	error	Error: thread 'main' (2902947) has overflowed its stack
+goquickjs/tailcall/TestTailCalls.js	fail	error	Error: thread 'main' (2773514) has overflowed its stack
 goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	got '2024-08-19[u-ca=hebrew]', expected '2024-08-08[u-ca=hebrew]'
 goquickjs/tree/TestArgumentsReads.js	fail	error	case 1: got 'k | x2 | q2 | 0/undefined | 2 | z2 | 1 | d2 | e | 3 | 2 | 3 | NaN/undefined', expected 'k | x2 | q2 | 0/undefined | a2 | z2 | 1 | d2 | e | 3 | 2 | 3 | NaN/undefined'
-goquickjs/tree/TestArrayAppendThroughTheChain.js	fail	error	Error: thread 'main' (2903118) has overflowed its stack
+goquickjs/tree/TestArrayAppendThroughTheChain.js	fail	error	Error: thread 'main' (2773587) has overflowed its stack
 goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 9: TypeError: TypedArray is out of bounds
 goquickjs/typedarray/TestTypedArrayIterableSources.js	fail	error	RangeError: iterator produced too many values
 goquickjs/typedarray/TestTypedArrayMethods.js	fail	error	case 28: got '{}', expected '{"0":1,"1":2}'
@@ -190,7 +186,7 @@ graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	not the same: e
 graaljs/intl/plural_rules_select_range_notation.js	fail	error	not the same: expected [one], got [other]
 graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	TypeError: Cannot convert a BigInt value to a number
 graaljs/math_hypot.js	fail	error	not the same: expected [1.7976931348623157e+308], got [Infinity]
-graaljs/module/module_namespace_object.js	fail	error	error expected for: () => Object.hasOwn(ns,'answer')
+graaljs/module/module_namespace_object.js	fail	error	expected TypeError, got ReferenceError: cannot access 'answer' before initialization
 graaljs/parser_async_accessor.js	fail	error	SyntaxError: expected ';'
 graaljs/parser_large_integer_literals.js	fail	error	not the same: expected [9223372036854778000], got [0]
 graaljs/parser_legacy_non_octal_float.js	fail	error	error expected for: () => Function('"use strict"; return ' + literal + ';')
@@ -229,7 +225,6 @@ jerryscript/number-prototype-to-fixed.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-precision.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-string.js	fail	assert	assertion failed: false
 jerryscript/object-define-properties.js	fail	assert	assertion failed: false
-jerryscript/object-hasown.js	fail	assert	assertion failed: false
 jerryscript/object-pattern.js	fail	assert	assertion failed: false
 jerryscript/parser-oom.js	fail	assert	assertion failed: false
 jerryscript/parser-oom2.js	fail	assert	assertion failed: false
@@ -237,7 +232,7 @@ jerryscript/promise-all-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-all-settled.js	fail	assert	assertion failed: false
 jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
-jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (2989039) has overflowed its stack
+jerryscript/proxy-evil-recursion.js	fail	error	Error: thread 'main' (2758630) has overflowed its stack
 jerryscript/proxy_call.js	fail	assert	assertion failed: false
 jerryscript/proxy_get_own_property_descriptor.js	fail	error	TypeError: proxy can't report an existing non-configurable property 'configurable' as configurable
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
@@ -248,19 +243,18 @@ jerryscript/regression-test-issue-1556.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2105.js	fail	error	TypeError: cannot declare global binding 'b'
 jerryscript/regression-test-issue-2182.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2190.js	fail	error	SyntaxError: repetition count too large
-jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: thread 'main' (2989196) has overflowed its stack
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3636.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (2989423) has overflowed its stack
+jerryscript/regression-test-issue-3785.js	fail	error	Error: thread 'main' (2760084) has overflowed its stack
 jerryscript/regression-test-issue-3815.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3820.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3836.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4149.js	fail	error	SyntaxError: Identifier 'x' has already been declared
 jerryscript/regression-test-issue-4441.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4466.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (2989547) has overflowed its stack
-jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (2989557) has overflowed its stack
+jerryscript/regression-test-issue-4848.js	fail	error	Error: thread 'main' (2760581) has overflowed its stack
+jerryscript/regression-test-issue-4890.js	fail	error	Error: thread 'main' (2760959) has overflowed its stack
 jerryscript/regression-test-issue-563.js	fail	assert	assertion failed: false
 jerryscript/string-prototype-replace.js	fail	assert	assertion failed: false
 jerryscript/string-raw.js	fail	error	TypeError: raw is not an object
@@ -402,7 +396,6 @@ jillclimb/object_builtin/embedding/intercepted_integrity_2.js	fail	error	Error: 
 jillclimb/object_builtin/embedding/intercepted_key_checks_2.js	fail	error	got 'false', expected 'true'
 jillclimb/object_builtin/embedding/iterable_consumers_3.js	fail	error	got 'false', expected 'true'
 jillclimb/object_builtin/embedding/iterator_step_and_consumer_errors.js	fail	error	got 'false', expected 'true'
-jillclimb/object_builtin/embedding/numeric_names_2.js	fail	error	TypeError: Object.hasOwn called on non-object
 jillclimb/object_environment/protected_methods.js	fail	error	got 'false', expected 'true'
 jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
 jillclimb/object_environment/scope_depth_and_completion_2.js	fail	error	TypeError: Object.prototype.valueOf called on null or undefined
@@ -444,7 +437,7 @@ jillclimb/relative_call/intercepted_inputs.js	fail	error	got 'false', expected '
 jillclimb/relative_call/prototype_before_locales.js	fail	error	got 'false', expected 'true'
 jillclimb/relative_call/revocable_target.js	fail	error	got 'false', expected 'true'
 jillclimb/snapshot_examples/regexp/public_roundtrip.js	fail	error	got 'false', expected 'true'
-jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	Error: thread 'main' (2909028) has overflowed its stack
+jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	Error: thread 'main' (2798873) has overflowed its stack
 jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/nested_replacement_windows.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/raw_nested_calls.js	fail	error	TypeError: raw is not an object
@@ -512,7 +505,7 @@ quickjs/bug633/1.js	fail	error	SyntaxError: Identifier 'undefined' has already b
 quickjs/bug648.js	fail	error	Error: uncaught Error: ok
 quickjs/bug652.js	fail	assert	assertion failed: got |[object Object]|, expected |undefined|
 quickjs/bug775.js	fail	error	RangeError: Maximum call stack size exceeded
-quickjs/bug776.js	fail	error	Error: thread 'main' (1619495) has overflowed its stack
+quickjs/bug776.js	fail	error	RangeError: Maximum call stack size exceeded
 quickjs/bug832.js	fail	error	TypeError: cannot convert object to primitive value
 quickjs/eval-closure-var-limit.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/finalization-registry-unregister.js	fail	assert	assertion failed: got |true|, expected |false|
@@ -581,14 +574,14 @@ spidermonkey-jit/auto-regress/bug690933.js	fail	error	Error: memory allocation o
 spidermonkey-jit/auto-regress/bug691593.js	fail	error	ReferenceError: f is not defined
 spidermonkey-jit/auto-regress/bug710192.js	fail	assert	Expected test to throw error of type Error, got Test262Error: assertEq: got undefined, expected 1234
 spidermonkey-jit/auto-regress/bug726636.js	fail	error	Expected test to throw error of type Error, but did not throw error
-spidermonkey-jit/auto-regress/bug737737.js	fail	error	Error: thread 'main' (1623187) has overflowed its stack
+spidermonkey-jit/auto-regress/bug737737.js	fail	error	Error: thread 'main' (2787280) has overflowed its stack
 spidermonkey-jit/auto-regress/bug743094.js	fail	error	RangeError: Maximum call stack size exceeded
 spidermonkey-jit/auto-regress/bug757428.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' may not be accessed on strict mode functions
 spidermonkey-jit/auto-regress/bug771027.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: function declaration cannot appear in a single-statement context
 spidermonkey-jit/auto-regress/bug790921.js	fail	error	SyntaxError: expected '{'
 spidermonkey-jit/auto-regress/bug811616.js	fail	error	Expected test to throw error of type TypeError, but did not throw error
 spidermonkey-jit/basic/array-tosource.js	fail	error	TypeError: cannot read property 'call' of undefined
-spidermonkey-jit/basic/bug1013922.js	fail	error	Error: thread 'main' (1623295) has overflowed its stack
+spidermonkey-jit/basic/bug1013922.js	fail	error	Error: thread 'main' (2787427) has overflowed its stack
 spidermonkey-jit/basic/bug1106982.js	fail	assert	assertEq: got 3, expected 2
 spidermonkey-jit/basic/bug1170355.js	fail	error	RangeError: array length exceeds engine limit
 spidermonkey-jit/basic/bug1206265.js	fail	assert	assertEq: got true, expected false
@@ -605,7 +598,6 @@ spidermonkey-jit/basic/bug646968-4.js	fail	error	ReferenceError: cannot access '
 spidermonkey-jit/basic/bug674776.js	fail	error	TypeError: undefined is not a constructor
 spidermonkey-jit/basic/bug675889.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' may not be accessed on strict mode functions
 spidermonkey-jit/basic/bug708819.js	fail	assert	assertEq: got Maximum call stack size exceeded, expected too much recursion
-spidermonkey-jit/basic/bug728190.js	fail	error	Error: thread 'main' (1623637) has overflowed its stack
 spidermonkey-jit/basic/bug787309.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: expected ')'
 spidermonkey-jit/basic/bug787848.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: expected ')'
 spidermonkey-jit/basic/bug806522.js	fail	error	TypeError: eval is not a function
@@ -670,7 +662,7 @@ spidermonkey-jit/for-of/semantics-07.js	fail	assert	Error: uncaught Error: Asser
 spidermonkey-jit/gc/bug-1016016.js	fail	error	Expected test to throw error of type ReferenceError, got SyntaxError: expected '{'
 spidermonkey-jit/gc/bug-1218900-2.js	fail	error	Expected test to throw error of type Error, got ReferenceError: startTimingMutator is not defined
 spidermonkey-jit/gc/bug-821551.js	fail	error	ReferenceError: options is not defined
-spidermonkey-jit/gc/bug-913715.js	fail	error	Error: thread 'main' (1624781) has overflowed its stack
+spidermonkey-jit/gc/bug-913715.js	fail	error	Error: thread 'main' (2789637) has overflowed its stack
 spidermonkey-jit/gc/bug-945275.js	fail	error	SyntaxError: expected '{'
 spidermonkey-jit/gc/bug-950927.js	fail	error	ReferenceError: options is not defined
 spidermonkey-jit/gc/bug-961877.js	fail	error	SyntaxError: expected '{'
@@ -761,6 +753,7 @@ spidermonkey/ecma_6/Generators/delegating-yield-2.js	fail	error	TypeError: itera
 spidermonkey/ecma_6/Generators/delegating-yield-3.js	fail	assert	assertEq: got 0, expected [object Object]
 spidermonkey/ecma_6/Generators/delegating-yield-5.js	fail	error	TypeError: iterator result is not an object
 spidermonkey/ecma_6/Generators/delegating-yield-7.js	fail	error	TypeError: iterator result is not an object
+spidermonkey/ecma_6/Generators/iteration.js	fail	error	TypeError: cannot set property '0' of undefined
 spidermonkey/ecma_6/Generators/runtime.js	fail	assert	assertEq: got 1, expected 0
 spidermonkey/ecma_6/Generators/syntax.js	fail	assert	Error: uncaught Error: Assertion failed: expected SyntaxError, but no exception thrown - function* g() { yield (function yield() {}); }
 spidermonkey/ecma_6/LexicalEnvironment/const-declaration-in-for-loop.js	fail	assert	assertEq: got false, expected true: unexpected error: expected SyntaxError, got Error: Congratulations on making for (const … in/of …) work!  Please remove the try/catch and this throw.
@@ -793,16 +786,15 @@ spidermonkey/js1_2/regexp/RegExp_multiline_as_array.js	fail	error	FAILED! RegExp
 spidermonkey/js1_5/Array/regress-313153.js	fail	error	TypeError: cannot read property 'apply' of undefined
 spidermonkey/js1_5/Date/regress-301738-01.js	fail	error	FAILED! month f l : Expected value 'Fri Jan 15 0100 00:00:00 GMT+0000 (Coordinated Universal Time)', Actual value 'Invalid Date'
 spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected value 'Thu Nov 30 1899', Actual value 'Invalid Date'
-spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	Error: thread 'main' (1630371) has overflowed its stack
+spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	Error: thread 'main' (2803224) has overflowed its stack
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value '[3, ,]', Actual value '[3, , ]'
 spidermonkey/js1_5/GC/regress-319980-01.js	fail	error	TypeError: string is not a function
 spidermonkey/js1_5/Regress/regress-179524.js	fail	error	FAILED! [reported from test()] Section 14 of test -  : Expected value 'A', Actual value 'a'
-spidermonkey/js1_5/Regress/regress-256501.js	fail	error	Error: thread 'main' (1630487) has overflowed its stack
+spidermonkey/js1_5/Regress/regress-256501.js	fail	error	Error: thread 'main' (2803418) has overflowed its stack
 spidermonkey/js1_5/Regress/regress-290575.js	fail	error	FAILED! Syntax Error Function to string when more than 65536 arguments : Expected value 'Error', Actual value 'No Error'
 spidermonkey/js1_5/Regress/regress-317476.js	fail	error	FAILED! The error thrown by JS_ReportError should be catchable : Expected value 'error', Actual value 'no error'
 spidermonkey/js1_5/Regress/regress-350268.js	fail	error	FAILED! [reported from test()] new Function with unbalanced braces: } { : Expected value 'SyntaxError', Actual value 'No Error'
-spidermonkey/js1_5/Regress/regress-360969-05.js	fail	timeout	Test timed out
-spidermonkey/js1_5/Regress/regress-96526-002.js	fail	error	Error: thread 'main' (1630787) has overflowed its stack
+spidermonkey/js1_5/Regress/regress-96526-002.js	fail	error	Error: thread 'main' (2803863) has overflowed its stack
 spidermonkey/js1_5/Scope/regress-185485.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value 'function () {}', Actual value 'function() {}'
 spidermonkey/js1_5/extensions/regress-346494-01.js	fail	error	SyntaxError: expected ')'
 spidermonkey/js1_5/extensions/regress-350312-03.js	fail	error	SyntaxError: expected ')'
@@ -883,10 +875,10 @@ v8/es6/proxies-for.js	fail	error	Failure: expected <["t1","t2","p3","p4"]> found
 v8/es6/proxies-get-own-property-descriptor.js	fail	error	TypeError: proxy can't report an existing non-configurable property 'configurable' as configurable
 v8/es6/proxies-get.js	fail	error	Did not throw exception, expected Error
 v8/es6/proxies-integrity.js	fail	error	Failure: expected <6> found <10>
-v8/es6/proxies-json.js	fail	timeout	Test timed out
+v8/es6/proxies-json.js	fail	error	Error: memory allocation of 2147483648 bytes failed
 v8/es6/proxies-ownkeys.js	fail	error	Error: memory allocation of 2147483648 bytes failed
-v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (2990761) has overflowed its stack
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (2990771) has overflowed its stack
+v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: thread 'main' (2790616) has overflowed its stack
+v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: thread 'main' (2790739) has overflowed its stack
 v8/es6/proxies-set.js	fail	error	Did not throw exception, expected TypeError
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"Reflect.construct target is not a constructor">
@@ -939,7 +931,6 @@ v8/harmony/public-static-class-fields.js	fail	error	Did not throw exception, exp
 v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: invalid unicode property WSpace
 v8/harmony/regress/regress-463528051.js	fail	error	Failure: expected <true> found <false>
 v8/hex-parsing.js	fail	error	SyntaxError: invalid numeric literal
-v8/indexed-value-properties.js	fail	error	Failure: expected <0> found <undefined>
 v8/intl-numberformat-formattoparts.js	fail	error	Failure: expected <3> found <2>
 v8/intl-pluralrules-select.js	fail	error	Failure: expected <"2nd"> found <"2th">
 v8/invalid-source-element.js	fail	error	Did not throw exception
@@ -980,27 +971,27 @@ v8/regress/redeclaration-error-types.js	fail	error	Did not throw exception, expe
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006670.js	fail	error	SyntaxError: repetition count too large
-v8/regress/regress-1018871.js	fail	error	Error: thread 'main' (2991286) has overflowed its stack
+v8/regress/regress-1018871.js	fail	error	Error: thread 'main' (2791734) has overflowed its stack
 v8/regress/regress-1062422.js	fail	error	Failure: expected <undefined> found <0>
 v8/regress/regress-10931.js	fail	error	Error: memory allocation of 3200000000 bytes failed
 v8/regress/regress-1122.js	fail	error	Did not throw exception
-v8/regress/regress-1132.js	fail	error	Error: thread 'main' (2991366) has overflowed its stack
+v8/regress/regress-1132.js	fail	error	Error: thread 'main' (2791819) has overflowed its stack
 v8/regress/regress-1158124.js	fail	error	TypeError: (intermediate value).printErr is not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1170.js	fail	error	unreachable
 v8/regress/regress-1176504.js	fail	error	Did not throw exception
 v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
-v8/regress/regress-1207679.js	fail	error	Error: thread 'main' (2991486) has overflowed its stack
+v8/regress/regress-1207679.js	fail	error	Error: thread 'main' (2791967) has overflowed its stack
 v8/regress/regress-1215653.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false>
-v8/regress/regress-1236307.js	fail	error	Error: thread 'main' (2991556) has overflowed its stack
-v8/regress/regress-1236560.js	fail	error	Error: thread 'main' (2991570) has overflowed its stack
+v8/regress/regress-1236307.js	fail	error	Error: thread 'main' (2792070) has overflowed its stack
+v8/regress/regress-1236560.js	fail	error	Error: thread 'main' (2792071) has overflowed its stack
 v8/regress/regress-1238033.js	fail	error	TypeError: String.prototype.matchAll called with a non-global RegExp
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1262478.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-136048.js	fail	error	Failure: expected <"SyntaxError: Invalid regular expression flags"> found <"SyntaxError: expected ';'">
-v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (2991623) has overflowed its stack
+v8/regress/regress-1404863.js	fail	error	Error: thread 'main' (2792209) has overflowed its stack
 v8/regress/regress-1432470.js	fail	error	RangeError: Invalid typed array length
 v8/regress/regress-1472.js	fail	error	SyntaxError: regular expression too large
 v8/regress/regress-1494164.js	fail	error	TypeError: cannot read property 'measureMemory' of undefined
@@ -1011,7 +1002,7 @@ v8/regress/regress-331074427.js	fail	error	RangeError: array length exceeds engi
 v8/regress/regress-336820.js	fail	error	Error: memory allocation of 2000001999 bytes failed
 v8/regress/regress-3404.js	fail	error	TypeError: cannot read property 'get' of undefined
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-353551.js	fail	error	Error: thread 'main' (2991907) has overflowed its stack
+v8/regress/regress-353551.js	fail	error	Error: thread 'main' (2792712) has overflowed its stack
 v8/regress/regress-380416869.js	fail	error	Did not throw exception
 v8/regress/regress-381216375.js	fail	error	Failure: expected <1> found <null>
 v8/regress/regress-396.js	fail	error	Failure: expected <"1995"> found <"NaN">
@@ -1051,21 +1042,20 @@ v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"en">
 v8/regress/regress-674232.js	fail	error	TypeError: cannot define accessor '__ai_target'
 v8/regress/regress-689016.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-693500.js	fail	error	TypeError: Error.prototype.stack getter called on a non-object
-v8/regress/regress-729671.js	fail	error	Error: thread 'main' (2992481) has overflowed its stack
-v8/regress/regress-744292.js	fail	error	Error: thread 'main' (2992503) has overflowed its stack
-v8/regress/regress-7716.js	fail	error	Error: thread 'main' (2992611) has overflowed its stack
+v8/regress/regress-729671.js	fail	error	Error: thread 'main' (2794073) has overflowed its stack
+v8/regress/regress-744292.js	fail	error	Error: thread 'main' (2794096) has overflowed its stack
+v8/regress/regress-7716.js	fail	error	Error: thread 'main' (2794301) has overflowed its stack
 v8/regress/regress-786573.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-791334.js	fail	error	Failure: expected <undefined> found <[object Object]>
 v8/regress/regress-804177.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-857.js	fail	error	Failure: expected <1283326536000> found <null>
-v8/regress/regress-8708.js	fail	error	Error: thread 'main' (2992815) has overflowed its stack
+v8/regress/regress-8708.js	fail	error	Error: thread 'main' (2794510) has overflowed its stack
 v8/regress/regress-896326.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-900966.js	fail	error	Failure: expected <undefined> found <"x">
-v8/regress/regress-904275.js	fail	error	Error: thread 'main' (2992911) has overflowed its stack
+v8/regress/regress-904275.js	fail	error	Error: thread 'main' (2794618) has overflowed its stack
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
-v8/regress/regress-923723.js	fail	error	Error: thread 'main' (2992947) has overflowed its stack
+v8/regress/regress-923723.js	fail	error	Error: thread 'main' (2794763) has overflowed its stack
 v8/regress/regress-builtinbust-6.js	fail	error	Failure: expected <77> found <77>
-v8/regress/regress-crbug-1031479.js	fail	error	Error: thread 'main' (2993050) has overflowed its stack
+v8/regress/regress-crbug-1031479.js	fail	error	Error: thread 'main' (2795070) has overflowed its stack
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
 v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <157> found <-1>
 v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: cannot add a private field to a non-extensible object
@@ -1078,30 +1068,30 @@ v8/regress/regress-crbug-1339722-6.js	fail	error	Object <{}> is not an instance 
 v8/regress/regress-crbug-1339722-8.js	fail	error	ReferenceError: checkHasAccess is not defined
 v8/regress/regress-crbug-1414292.js	fail	error	Failure: expected <"should match '/:\\\\d\\\\d:\\\\d\\\\d [AP]M$/'"> found <"Invalid Date">
 v8/regress/regress-crbug-1415249.js	fail	error	Did not throw exception, expected Error
-v8/regress/regress-crbug-1417495.js	fail	error	Error: thread 'main' (2993163) has overflowed its stack
+v8/regress/regress-crbug-1417495.js	fail	error	Error: thread 'main' (2795405) has overflowed its stack
 v8/regress/regress-crbug-1440685.js	fail	error	TypeError: Error.prototype.stack getter called on a non-object
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: regular expression nested too deeply
-v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (2993217) has overflowed its stack
+v8/regress/regress-crbug-335592004.js	fail	error	Error: thread 'main' (2795509) has overflowed its stack
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: Converting circular structure to JSON
-v8/regress/regress-crbug-352586.js	fail	error	Error: thread 'main' (2993237) has overflowed its stack
+v8/regress/regress-crbug-352586.js	fail	error	Error: thread 'main' (2795541) has overflowed its stack
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
 v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <0> found <null>
 v8/regress/regress-crbug-482998.js	fail	error	RangeError: regular expression execution limit exceeded
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
 v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
-v8/regress/regress-crbug-522380.js	fail	error	Error: thread 'main' (2993313) has overflowed its stack
+v8/regress/regress-crbug-522380.js	fail	error	Error: thread 'main' (2795903) has overflowed its stack
 v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-688567.js	fail	error	Failure: expected <"a,b,c,d,e,f,g,h"> found <"g,f,e,d,c,h,b,a">
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: (intermediate value).defineProperty is not a function
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: undefined is not a constructor
-v8/regress/regress-crbug-808192.js	fail	error	Error: thread 'main' (2993489) has overflowed its stack
+v8/regress/regress-crbug-808192.js	fail	error	Error: thread 'main' (2796358) has overflowed its stack
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-902672.js	fail	error	Object <{}> is not an instance of <TypeError> but of <RangeError>
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: cannot access 'globalThis' before initialization
-v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (2993549) has overflowed its stack
+v8/regress/regress-crbug-913222.js	fail	error	Error: thread 'main' (2796532) has overflowed its stack
 v8/regress/regress-create-exception.js	fail	error	Failure (e: TypeError: cannot add property, object is not extensible): expected <true> found <false>
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object">
 v8/regress/regress-integer-indexed-element.js	fail	error	Failure: expected <undefined> found <10>
