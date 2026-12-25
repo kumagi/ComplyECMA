@@ -231,6 +231,21 @@
 
   /* ---- mount ---- */
   document.querySelectorAll("pre[data-hl]").forEach(p => { p.innerHTML = highlight(p.textContent); });
+  document.querySelectorAll(".mem").forEach(t => {      // memory page: a row opens in place, like a test
+    const toggle = (tr, on) => {
+      tr.nextElementSibling.hidden = !on;
+      tr.querySelector("button").setAttribute("aria-expanded", on);
+    };
+    t.addEventListener("click", e => {
+      const tr = e.target.closest("tr.t");
+      if (!tr) return;
+      const on = tr.nextElementSibling.hidden;
+      toggle(tr, on);
+      try { history.replaceState(null, "", on ? "#" + tr.id : location.pathname); } catch (e) {}   // a link to share
+    });
+    const linked = () => { const tr = document.getElementById(location.hash.slice(1)); if (tr && t.contains(tr)) { toggle(tr, true); tr.scrollIntoView(); } };
+    addEventListener("hashchange", linked); linked();
+  });
   if (P.lists) {           // index: a few short curated lists, switched by tabs
     const box = document.getElementById("list"), tabs = document.querySelectorAll("[data-list]");
     const all = tally(unpack("corpus", P.rows));

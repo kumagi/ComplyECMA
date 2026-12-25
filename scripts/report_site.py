@@ -779,7 +779,7 @@ The last column leaves those out.</p>
             st = [mem_state(x["e"].get(i))[0] for x in self.mem["memory"] if x["group"] != "control"]
             self.mem_score[i] = (st.count("ok"), sum(x != "none" for x in st))
 
-    def mem_table(self, rows, ids, state, foot=""):
+    def mem_table(self, rows, ids, state, kind, foot=""):
         head = "".join(f'<th class="rot"><a href="../engine/{i}/">{esc(self.name[i])}</a></th>' for i in ids)
         out = ""
         for x in rows:
@@ -791,22 +791,53 @@ The last column leaves those out.</p>
                 st, label, tip = state(x["e"].get(i))
                 cells += (f'<td><span class="mc {st}" data-tip="{esc(self.name[i] + ": " + tip)}">{esc(label)}'
                           f'{"" if label else f"<span class=vh>{esc(tip)}</span>"}</span></td>')
-            out += f'<tr><th scope="row"><a href="#{x["id"]}">{esc(x["title"])}</a></th>{cells}</tr>'
+            out += (f'<tr class="t" id="{x["id"]}"><th scope="row"><button type="button" aria-expanded="false">{esc(x["title"])}</button></th>{cells}</tr>'
+                    f'<tr class="det" hidden><td colspan="{len(ids) + 1}">{self.mem_detail(x, ids, state, kind)}</td></tr>')
         return (f'<div class="scroll"><table class="heat mem"><thead><tr><th></th>{head}</tr></thead>'
                 f'<tbody>{foot}{out}</tbody></table></div>')
 
-    @staticmethod
-    def mem_code(rows):
-        return "".join(f'<details class="case" id="{x["id"]}"><summary>{esc(x["title"])}</summary>'
-                       f'<pre class="src" data-hl tabindex="0">{esc(x["code"].strip())}</pre></details>' for x in rows)
+    def mem_detail(self, x, ids, state, kind):
+        """What opens under a row: laid out like detail() in browse.js, results left, source right."""
+        link = lambda i: f'<a href="../engine/{i}/">{esc(self.name[i])}</a>'
+        bad, good, rest = [], [], {}
+        for i in ids:
+            r = x["e"].get(i)
+            st, label, tip = state(r)
+            if st == "ok":
+                good.append(i)
+            elif st == "none":
+                rest.setdefault(tip, []).append(i)
+            else:
+                peak = max(v["mb"] for v in r["runs"].values()) if "runs" in r else r["mb"]
+                size = float("inf") if st == "full" else (r["kept"] if kind == "memory" else r["s"])
+                what = label if st == "full" else f"{label} MiB" if kind == "memory" else f"{label} s"
+                bad.append((-size, f'<tr><td>{link(i)}</td><td data-tip="{esc(tip)}">{esc(what)}</td><td>{peak:,} MiB</td></tr>'))
+        h = ""
+        if bad:
+            t, c = ("What stays", "Per 100 steps") if kind == "memory" else ("Where it takes long", "Time")
+            h += (f'<h4>{t}</h4><table class="kept"><thead><tr><th>Engine</th><th>{c}</th><th>Peak memory</th></tr></thead>'
+                  f'<tbody>{"".join(row for _, row in sorted(bad, key=lambda b: b[0]))}</tbody></table>')
+        li = ""
+        if good:
+            li += f'<li><p><i class="sw"></i>{", ".join(map(link, good))}</p></li>'
+        if li:
+            h += f'<h4>{"Given back" if kind == "memory" else f"Within {SLOW} seconds"}</h4><ul class="errs">{li}</ul>'
+        if rest:
+            h += '<h4>No result</h4><ul class="errs">' + "".join(
+                f'<li><p>{", ".join(map(link, es))}</p><pre class="msg" tabindex="0">{esc(m)}</pre></li>' for m, es in rest.items()) + "</ul>"
+        d = "cases" if kind == "memory" else "slow"
+        hint = ("<code>step</code> runs again and again. What is put into <code>keep</code> is meant to stay, everything else is garbage. "
+                if kind == "memory" else "")
+        return (f'<div class="dg"><div>{h}</div><div><h4>Program</h4><pre class="src" data-hl tabindex="0">{esc(x["code"].strip())}</pre>'
+                f'<p class="from">{hint}<a href="https://github.com/kumagi/ComplyECMA/blob/main/memory/{d}/{x["id"]}.js" '
+                f'target="_blank" rel="noopener">{x["id"]}.js on GitHub</a></p></div></div>')
 
     def memory_page(self):
         mem, ids = self.mem["memory"], self.mem_ids
-        rows, code = [], ""
+        rows = []
         for g, title, text in MEM_GROUPS:
             these = [x for x in mem if x["group"] == g]
             rows += [f"<b>{title}.</b> {text}", *these]
-            code += f'<h3>{title}</h3>{self.mem_code(these)}'
         total = "".join(f"<td>{self.mem_score[i][0]}<small>/{self.mem_score[i][1]}</small></td>" for i in ids)
         n = sum(x["group"] != "control" for x in mem)
         out = ""
@@ -821,14 +852,14 @@ over and over, and the question is whether the process keeps growing.</p>
 and no other engine has had that chance. Nothing here counts towards a score.</p></header>
 <section style="padding-top:0"><h2>What stays behind</h2>
 <p class="sub">A lit cell means the memory came back. A number is what stayed: MiB for every 100 steps of a program, most of which
-make 1 MiB of garbage per step, so 100 is often all of it.</p>
-{self.mem_table(rows, ids, mem_state, f'<tr class="sum"><th scope="row">Cases given back, of those that ran</th>{total}</tr>')}
+make 1 MiB of garbage per step, so 100 is often all of it. Select a row to see its program.</p>
+{self.mem_table(rows, ids, mem_state, "memory", f'<tr class="sum"><th scope="row">Cases given back, of those that ran</th>{total}</tr>')}
 <div class="key"><span><i class="ok"></i>given back</span><span><i class="kept"></i>kept, MiB per 100 steps</span>
 <span><b>full</b> ran out of memory</span><span><b>·</b> not supported, refused or too slow to tell</span></div></section>
 <section><h2>Programs that take too long</h2>
 <p class="sub">{len(self.mem["slow"])} programs that are cheap with the right algorithm and expensive with the obvious one. A lit cell finished within
 {SLOW} seconds, a number is the seconds it took.</p>
-{self.mem_table(self.mem["slow"], [i for i in self.ids if any(i in x["e"] for x in self.mem["slow"])], slow_state)}
+{self.mem_table(self.mem["slow"], [i for i in self.ids if any(i in x["e"] for x in self.mem["slow"])], slow_state, "slow")}
 <div class="key"><span><i class="ok"></i>within {SLOW} seconds</span><span><b>&gt;40</b> stopped after 40 seconds</span><span><b>crash</b> the process died</span>
 <span><b>full</b> ran out of memory</span><span><b>·</b> not supported or refused</span></div></section>
 <section class="prose"><h2>How to read this</h2>
@@ -840,19 +871,14 @@ passed to <code>eval</code>: with a small heap it stops growing. And an engine t
 engine itself cancels out. Every eighth step asks for a garbage collection where the shell has a way to do so. When something stayed, 1,024 steps tell a leak
 from a cache that fills up. Slow engines run 16 and 64 steps. Engines on the JVM get a heap of 300 MiB, and JerryScript has 20 MiB.
 Less than {KEPT} MiB for 100 steps counts as given back.</p>{out}
-<p>Times come from one run on a machine that was running two other programs as well: read them as orders of magnitude.</p></section>
-<section id="code"><h2>The programs</h2><p class="sub"><code>step</code> is called again and again with the number of the step. What is
-put into <code>keep</code> is meant to stay; everything else is garbage. To run them yourself, see
-<a href="https://github.com/kumagi/ComplyECMA/tree/main/memory"><code>memory/</code> in the repository</a>.</p>
-{code}<h3>Programs that take too long</h3>{self.mem_code(self.mem["slow"])}</section>"""
+<p>Times come from one run on a machine that was running two other programs as well: read them as orders of magnitude.</p>
+<p>To run the programs yourself, see <a href="https://github.com/kumagi/ComplyECMA/tree/main/memory"><code>memory/</code> in the repository</a>.</p></section>"""
         rate = [[1000 if mem_state(x["e"].get(i))[0] == "ok" else 0 for x in mem if x["group"] != "control"] for i in ids]
         self.shell("memory/index.html", "Memory | ComplyECMA", body, "memory", og_title="Which JavaScript engines give memory back?",
                    desc=f"{n} small programs that make garbage over and over, run on {len(ids)} JavaScript engines: what is released, and what stays.",
                    card=og.title("Memory", f"<b>{n} programs</b> make garbage over and over.<br>Which engines give it back?",
                                  og.strips(rate, [["all", 0, len(rate[0])]], 196, 2), 110), scripts=(
-                       f'<script>window.PAGE={jdump(self.page_cfg("../"))}</script><script src="../assets/browse.js?v={self.v}"></script>'
-                       "<script>(function(){function o(){var d=document.getElementById(location.hash.slice(1));"
-                       'if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}addEventListener("hashchange",o);o();})()</script>'))
+                       f'<script>window.PAGE={jdump(self.page_cfg("../"))}</script><script src="../assets/browse.js?v={self.v}"></script>'))
 
     # ---------------------------------------------------- engine pages --
 
