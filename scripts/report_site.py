@@ -7,6 +7,7 @@ Styles and client code live as real files in scripts/site/.
   cat/<category>.html               the stress tests of one category
   engine/, engine/<id>/, engine/<id>/tests/<suite>/
   tests/, tests/<suite>/, tests/excluded/, method/
+  memory/                           what engines keep in memory (results/memory.json)
   assets/field.js                   verdicts of all engines, packed, in field order
   assets/paths.js                   the test behind each light, same order
   assets/browse-corpus.js           stress test rows (no sources)
@@ -163,6 +164,58 @@ def median(xs):
     return (xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2) if n else 0
 
 
+MEMDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "memory")
+MEMORY = os.path.join(MEMDIR, "..", "results", "memory.json")
+KEPT, SLOW = 25, 5      # MiB per 100 steps, seconds: from here on a cell is not lit
+MEM_GROUPS = (
+    ("control", "Ordinary garbage", "Every engine should manage these."),
+    ("unreachable", "Out of reach", "The program has no way left to get at it."),
+    ("pending", "Waiting forever", "Something waits for an event that never comes, and holds on to more than it needs."),
+    ("small", "A small thing holds a large one", "The program keeps an object that no longer has a use for the large one."),
+    ("pieces", "A piece of a long string", "The program keeps a few characters. Does the whole string stay?"),
+    ("containers", "Emptied containers", "The contents are gone. Does the space they took stay?"),
+)
+CRASH = re.compile(r"panicked|overflowed its stack|fatal runtime|fatal error|entered unreachable code|dumped core|core dumped|[Ss]egmentation|exit (134|139):")
+NOMEM = re.compile(r"memory|heap (space|size)|exit 10:|[Aa]llocation (of|failed)|alloc failed|OOM")
+
+
+def reason(s):
+    """An engine's own message, short and without the paths of the measuring machine."""
+    s = re.sub(r"^exit \d+: ", "", re.sub(r"\S*/tmp/\S*/", "", s))
+    m = re.search(r"\w*(?:Error|Exception|error): .*", s)
+    s = m[0] if m else "refused with an error"
+    return s if len(s) <= 120 else s[:117] + "..."
+
+
+def mem_state(r):
+    """(class, label, tooltip) of one engine's result in one memory case."""
+    if not r:
+        return "none", "·", "not measured"
+    if "none" in r:
+        return "none", "·", "too slow to tell" if r["none"] == "timeout" else reason(r["none"])
+    if r["kept"] is None:
+        if not (NOMEM.search(r["full"]) or CRASH.search(r["full"])):
+            return "none", "·", reason(r["full"])
+        n = max(int(k) for k in r["runs"])
+        return "full", "full", f"ran out of memory within {n:,} steps"
+    k = max(0, r["kept"])
+    return ("ok", "", f"{k} MiB kept per 100 steps") if k < KEPT else ("kept", f"{k:,}", f"{k:,} MiB kept per 100 steps")
+
+
+def slow_state(r):
+    if not r:
+        return "none", "·", "not measured"
+    if r["ok"]:
+        tip = f'{r["s"]:.1f} seconds, {r["mb"]:,} MiB at most'
+        return ("ok", "", tip) if r["s"] < SLOW else ("kept", f'{r["s"]:.0f}', tip)
+    w = r["why"]
+    if w == "timeout":
+        return "kept", ">40", "stopped after 40 seconds"
+    if NOMEM.search(w):
+        return "full", "full", "ran out of memory"
+    return ("full", "crash", "the process died") if CRASH.search(w) else ("none", "·", reason(w))
+
+
 class Site:
     def __init__(self, out, engines, deferred, data, corpus, t262, code, rev,
                  sources, excluded):
@@ -196,6 +249,7 @@ class Site:
         self._spectrum()
         self._categories()
         self._field()
+        self.load_memory()
 
     # ------------------------------------------------------ aggregation --
 
@@ -346,7 +400,8 @@ class Site:
         nav = "".join(
             f'<a href="{base}{h}"{" aria-current=page" if here == k else ""}>{t}</a>'
             for k, h, t in (("engine", "engine/", "Engines"), ("cat", "cat/", "Categories"),
-                            ("tests", "tests/", "Tests"), ("method", "method/", "Method")))
+                            ("tests", "tests/", "Tests"), ("memory", "memory/", "Memory"),
+                            ("method", "method/", "Method")))
         doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -703,6 +758,102 @@ The last column leaves those out.</p>
                    desc="Which tests count, how they run, how they are sorted, and which builds were measured.",
                    card=og.title("Method", "Which tests count, how they run,<br>and which builds were measured.", self.og_wall(200), 110))
 
+    # ---------------------------------------------------------- memory --
+
+    def load_memory(self):
+        """results/memory.json with the cases' titles and sources (memory/measure.py made it)."""
+        got = json.load(open(MEMORY))
+        self.mem = {"memory": [], "slow": []}
+        for kind, d in (("memory", "cases"), ("slow", "slow")):
+            for c, res in got[kind].items():
+                head, code = re.match(r"/\*---\n(.*?)\n---\*/\n(.*)", open(os.path.join(MEMDIR, d, c + ".js")).read(), re.S).groups()
+                meta = dict(x.split(": ", 1) for x in head.split("\n"))
+                self.mem[kind].append({"id": c, "code": code, "e": res, **meta})
+            self.mem[kind].sort(key=lambda x: x["title"].lower())
+        # An engine that keeps even ordinary garbage says nothing about the other cases.
+        self.mem_out = [i for i in self.ids if any(
+            mem_state(x["e"].get(i))[0] in ("kept", "full") for x in self.mem["memory"] if x["group"] == "control")]
+        self.mem_ids = [i for i in self.ids if i not in self.mem_out and any(i in x["e"] for x in self.mem["memory"])]
+        self.mem_score = {}
+        for i in self.mem_ids:
+            st = [mem_state(x["e"].get(i))[0] for x in self.mem["memory"] if x["group"] != "control"]
+            self.mem_score[i] = (st.count("ok"), sum(x != "none" for x in st))
+
+    def mem_table(self, rows, ids, state, foot=""):
+        head = "".join(f'<th class="rot"><a href="../engine/{i}/">{esc(self.name[i])}</a></th>' for i in ids)
+        out = ""
+        for x in rows:
+            if isinstance(x, str):
+                out += f'<tr class="grp"><th colspan="{len(ids) + 1}" scope="rowgroup">{x}</th></tr>'
+                continue
+            cells = ""
+            for i in ids:
+                st, label, tip = state(x["e"].get(i))
+                cells += (f'<td><span class="mc {st}" data-tip="{esc(self.name[i] + ": " + tip)}">{esc(label)}'
+                          f'{"" if label else f"<span class=vh>{esc(tip)}</span>"}</span></td>')
+            out += f'<tr><th scope="row"><a href="#{x["id"]}">{esc(x["title"])}</a></th>{cells}</tr>'
+        return (f'<div class="scroll"><table class="heat mem"><thead><tr><th></th>{head}</tr></thead>'
+                f'<tbody>{foot}{out}</tbody></table></div>')
+
+    @staticmethod
+    def mem_code(rows):
+        return "".join(f'<details class="case" id="{x["id"]}"><summary>{esc(x["title"])}</summary>'
+                       f'<pre class="src" data-hl tabindex="0">{esc(x["code"].strip())}</pre></details>' for x in rows)
+
+    def memory_page(self):
+        mem, ids = self.mem["memory"], self.mem_ids
+        rows, code = [], ""
+        for g, title, text in MEM_GROUPS:
+            these = [x for x in mem if x["group"] == g]
+            rows += [f"<b>{title}.</b> {text}", *these]
+            code += f'<h3>{title}</h3>{self.mem_code(these)}'
+        total = "".join(f"<td>{self.mem_score[i][0]}<small>/{self.mem_score[i][1]}</small></td>" for i in ids)
+        n = sum(x["group"] != "control" for x in mem)
+        out = ""
+        if self.mem_out:
+            names = " and ".join(self.name[i] for i in self.mem_out)
+            out = (f'<p>{esc(names)} kept even the ordinary garbage of the first group in the way it is run here, so the other cases '
+                   f'would say nothing about it.</p>')
+        body = f"""
+<header class="hero"><h1>Memory</h1><p class="lede">Does an engine give back what a program no longer needs? {n} small programs make garbage
+over and over, and the question is whether the process keeps growing.</p>
+<p class="note">These programs were written while looking for memory problems in Ekuma, so they favor Ekuma: many of the problems have been fixed there,
+and no other engine has had that chance. Nothing here counts towards a score.</p></header>
+<section style="padding-top:0"><h2>What stays behind</h2>
+<p class="sub">A lit cell means the memory came back. A number is what stayed: MiB for every 100 steps of a program, most of which
+make 1 MiB of garbage per step, so 100 is often all of it.</p>
+{self.mem_table(rows, ids, mem_state, f'<tr class="sum"><th scope="row">Cases given back, of those that ran</th>{total}</tr>')}
+<div class="key"><span><i class="ok"></i>given back</span><span><i class="kept"></i>kept, MiB per 100 steps</span>
+<span><b>full</b> ran out of memory</span><span><b>·</b> not supported, refused or too slow to tell</span></div></section>
+<section><h2>Programs that take too long</h2>
+<p class="sub">{len(self.mem["slow"])} programs that are cheap with the right algorithm and expensive with the obvious one. A lit cell finished within
+{SLOW} seconds, a number is the seconds it took.</p>
+{self.mem_table(self.mem["slow"], [i for i in self.ids if any(i in x["e"] for x in self.mem["slow"])], slow_state)}
+<div class="key"><span><i class="ok"></i>within {SLOW} seconds</span><span><b>&gt;40</b> stopped after 40 seconds</span><span><b>crash</b> the process died</span>
+<span><b>full</b> ran out of memory</span><span><b>·</b> not supported or refused</span></div></section>
+<section class="prose"><h2>How to read this</h2>
+<p><b>None of this is conformance.</b> ECMAScript does not say when memory is released, so these results count towards no score.
+Some of what is kept follows from a deliberate choice: a short piece that points into a long string makes <code>slice()</code> fast.</p>
+<p><b>Kept is not always lost.</b> Some engines hold caches that they empty only when memory runs short. Node.js does so with long scripts
+passed to <code>eval</code>: with a small heap it stops growing. And an engine that is lit everywhere can still leak in a way nobody thought of here.</p>
+<p><b>How it is measured.</b> A case runs with 64 and with 256 steps, and the difference in peak memory counts, so the size of the
+engine itself cancels out. Every eighth step asks for a garbage collection where the shell has a way to do so. When something stayed, 1,024 steps tell a leak
+from a cache that fills up. Slow engines run 16 and 64 steps. Engines on the JVM get a heap of 300 MiB, and JerryScript has 20 MiB.
+Less than {KEPT} MiB for 100 steps counts as given back.</p>{out}
+<p>Times come from one run on a machine that was running two other programs as well: read them as orders of magnitude.</p></section>
+<section id="code"><h2>The programs</h2><p class="sub"><code>step</code> is called again and again with the number of the step. What is
+put into <code>keep</code> is meant to stay; everything else is garbage. To run them yourself, see
+<a href="https://github.com/kumagi/ComplyECMA/tree/main/memory"><code>memory/</code> in the repository</a>.</p>
+{code}<h3>Programs that take too long</h3>{self.mem_code(self.mem["slow"])}</section>"""
+        rate = [[1000 if mem_state(x["e"].get(i))[0] == "ok" else 0 for x in mem if x["group"] != "control"] for i in ids]
+        self.shell("memory/index.html", "Memory | ComplyECMA", body, "memory", og_title="Which JavaScript engines give memory back?",
+                   desc=f"{n} small programs that make garbage over and over, run on {len(ids)} JavaScript engines: what is released, and what stays.",
+                   card=og.title("Memory", f"<b>{n} programs</b> make garbage over and over.<br>Which engines give it back?",
+                                 og.strips(rate, [["all", 0, len(rate[0])]], 196, 2), 110), scripts=(
+                       f'<script>window.PAGE={jdump(self.page_cfg("../"))}</script><script src="../assets/browse.js?v={self.v}"></script>'
+                       "<script>(function(){function o(){var d=document.getElementById(location.hash.slice(1));"
+                       'if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}addEventListener("hashchange",o);o();})()</script>'))
+
     # ---------------------------------------------------- engine pages --
 
     def gaps(self, i, suite, base, k=12):
@@ -798,11 +949,15 @@ The last column leaves those out.</p>
                 facts.append(f'<div><a href="tests/{s}/">{self.dots(pct(p, t))}</a><small>of {SUITE_NAME[s]}, #{rank[s].index(i) + 1} of {len(rank[s])}</small>'
                              f'<small>{p:,} of {t:,}{f", {u:,} not measurable" if u else ""}</small></div>')
             note = f'<p class="note">{esc(e["variant_note"])}</p>' if e.get("variant_note") else ""
+            back = ""
+            if i in self.mem_score:
+                back = (f'<p class="muted" style="margin-top:22px">Outside the scores: {esc(self.name[i])} gives memory back in '
+                        f'{self.mem_score[i][0]} of the {self.mem_score[i][1]} <a href="{base}memory/">memory cases</a> it can run.</p>')
             body = f"""
 <header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="../">Engines</a>/</div>
 {self.dots(self.name[i], "js", "h1")}{self.ident(e)}{note}</header>
 <div class="read">{''.join(facts)}{self.compare(i)}</div>
-{self.field_box(base, i)}
+{self.field_box(base, i)}{back}
 <section><div class="two"><div><h2>Stress tests by category</h2><div class="bars">{self.cat_bars(i, base)}</div></div>
 <div><h2>Where test262 failures concentrate</h2><div class="bars">{self.gaps(i, 'test262', base, 16)}</div></div></div>{self.KEY % 'share passing'}</section>
 <section><h2>Every test</h2>{self.LIST}</section>"""
@@ -1008,6 +1163,7 @@ JavaScriptCore, QuickJS and Boa stayed in.</p></section>
         self.engine_pages()
         self.suite_pages()
         self.method_page()
+        self.memory_page()
         self.excluded_page()
         self.license_index()
         print(f"  link previews: {len(self.cards)}, newly drawn: {og.render(os.path.join(self.out, 'og'), self.cards)}")

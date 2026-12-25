@@ -165,6 +165,11 @@ ekuma)
   checkout ekuma
   # Raw results: empty the curated expected-failure list so every failure is reported.
   echo "[]" > "$JSE/ekuma/internal/jstest/testdata/test262-expectations.json"
+  # A command line for memory/measure.py, built inside the tree and kept out of its git status.
+  mkdir -p "$JSE/ekuma/bin" "$JSE/ekuma/cmd/ekuma-run"
+  cp "$HERE/../tools/ekuma-run/main.go" "$JSE/ekuma/cmd/ekuma-run/"
+  (cd "$JSE/ekuma" && CGO_ENABLED=0 GOTOOLCHAIN=local "$JSE/go/bin/go" build -o bin/ekuma-run ./cmd/ekuma-run) \
+    >>"$LOG_DIR/ekuma.log" 2>&1 || { tail -20 "$LOG_DIR/ekuma.log"; die "ekuma-run"; }
   say "ekuma ready (runner invoked via go test, see measure_ekuma.sh)"
   ;;
 

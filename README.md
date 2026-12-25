@@ -62,6 +62,8 @@ python3 -m http.server -d report
 | `suite-src/` | the curated tests, ready to run |
 | `results/summary/` | every verdict and error message, as sorted text: a diff shows what a new version changed |
 | `results/excluded.*.json` | tests left out, with the reason for each |
+| `memory/` | programs that make garbage, and `measure.py`, which checks who gives it back |
+| `results/memory.json` | what `memory/measure.py` found |
 | `agents/` | how to run each engine under [eshost](https://github.com/tc39/eshost) |
 | `corpus/` | harness files the tests load, and the inputs to rebuild the suite |
 | `tools/` | command-line runners for engines without a suitable one |
@@ -106,6 +108,14 @@ Ekuma is a Go library without a command line and goes through its own test
 runner; `run_engine.sh ekuma` starts `measure_ekuma.sh` for that. The `scripts`
 suite comes from its repository, so a new Ekuma means rebuilding that suite
 (`curate_enginetests.py --scripts-only`) and measuring it again on every engine.
+
+### Memory
+
+`python3 memory/measure.py out.json` runs the programs of `memory/` on every
+engine under `$JSE` and needs GNU time. Copy the result to `results/memory.json`
+and run `gen_report.py`. These results are shown on a page of their own and count
+towards no score. A new case is one file: `step(i)` handles about 1 MiB that
+nothing needs afterwards.
 
 ### Adding an engine
 

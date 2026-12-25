@@ -150,6 +150,20 @@ README.md explains the pipeline and how to measure; this file is what the code d
   `nonstandard` → "Duktape-only API"; `skip`, `duktape_config`, `timezone` →
   "Disabled or host-bound upstream" (`upstream_excluded()` in curate).
 
+## Memory page
+
+- `memory/measure.py` judges by peak memory with 64 and 256 steps (then 1,024). `driver.js` asks
+  for a collection every eighth step; without that, lazy collectors look like leaks (an early
+  version blamed Lumen and Node.js for garbage they do release).
+- `--part i/n` splits by case, so every engine meets a case on the same machine. Merge with `--merge`.
+  Keep `--jobs` low enough that nothing is killed: a leaking case peaks at 1 to 2 GB.
+- The slow cases want `--kind slow --jobs 3`: they are timed.
+- An engine that keeps even the control cases (Nova, whose shell never collects here) is left
+  out of the matrix by `load_memory()` in report_site.py, not by name.
+- Ekuma runs through `tools/ekuma-run`, built by `install_engine.sh ekuma`; copy it to every host.
+- After changing an engine's version, measure its memory again too (`--engines id`, then `--merge`
+  with the old file first).
+
 ## Verification
 
 - `python3 -c "import yaml; yaml.safe_load(open('engines.yaml'))"` — registry sanity.

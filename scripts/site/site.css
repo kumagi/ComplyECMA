@@ -183,6 +183,15 @@ a.h:hover,a.few:hover{box-shadow:0 0 0 2px var(--cyan)}
 .heat.areas tbody th{font:13px var(--mono);overflow:hidden;text-overflow:ellipsis}
 .scale{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2);margin-top:16px}
 .scale i{display:block;width:140px;height:10px;background:linear-gradient(in oklab 90deg,var(--off),var(--js))}
+/* memory: lit = given back, a number = what stayed */
+.heat.mem{table-layout:fixed;min-width:1120px}.heat.mem th:first-child{width:336px}
+.heat.mem .rot a{font-size:14px;font-weight:500}.heat.mem tbody th{white-space:normal;line-height:1.3;font-size:14px}
+.heat.mem td{min-width:0}.heat.mem td>.mc{padding:0;height:26px;line-height:26px;font-size:12px;letter-spacing:-.02em}
+.mc.ok{background:var(--js)}.mc.kept,.mc.full{background:var(--off);color:var(--pink);font-weight:650}.mc.none{color:var(--ink3)}
+.mem .grp th{position:static;padding:26px 0 8px;font-size:15px;color:var(--ink2);max-width:none}.mem .grp b{color:var(--ink)}
+.mem .sum td{padding:8px 0;font-weight:650;font-size:14px}.mem .sum small{color:var(--ink2);font-weight:400;font-size:11px}
+.key i.ok{background:var(--js)!important;width:10px!important}.key i.kept{background:var(--off)!important;width:10px!important}.key b{color:var(--ink);margin-right:4px}
+.case{border-top:1px solid var(--line);padding:9px 0}.case .src{padding:16px 18px;margin:10px 0 8px}#code h3{margin:34px 0 12px;font-size:18px}
 details summary{cursor:pointer}details summary:hover{color:var(--js)}
 
 /* ---------- plain data tables ---------- */
@@ -258,7 +267,7 @@ details summary{cursor:pointer}details summary:hover{color:var(--js)}
 }
 @media (max-width:700px){
   .wrap{padding:0 16px}
-  .top .wrap{padding-top:14px}.brand{width:100%}.top nav{width:100%;justify-content:space-between;gap:8px}
+  .top .wrap{padding-top:14px}.brand{width:100%}.top nav{width:100%;justify-content:space-between;gap:4px;font-size:clamp(14px,4vw,16px)}
   header.hero,.hero.big{padding:24px 0 26px}section{padding-top:52px}
   .read{gap:18px 30px}.read .dots{--u:4px}h1.dots{--u:5px}.cmp{margin-left:0;width:100%}
   .field canvas{aspect-ratio:1/1.8}
@@ -268,6 +277,8 @@ details summary{cursor:pointer}details summary:hover{color:var(--js)}
   .filters{position:static}.filters label{flex:1 1 44%}.filters select{max-width:none;width:100%}
   .spec .src{font-size:13px;padding:18px}
   .eq .fm{display:none}
+  .heat.mem{min-width:980px}.heat.mem th:first-child{width:180px}.heat.mem tbody th{font-size:13px}
+  .mem .grp th>*,.mem .grp th{position:sticky;left:0}
   .eq tbody th,.eq thead th:first-child{position:sticky;left:0;background:var(--page);z-index:1}
 }
 @media print{.filters,.more,.top nav{display:none}}
