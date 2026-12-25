@@ -3543,7 +3543,6 @@ jillclimb/format_object/embedding/guest_errors_8.js
 jillclimb/format_object/embedding/guest_errors_9.js
 jillclimb/format_object/embedding/isolated_formatters.js
 jillclimb/format_object/embedding/native_stack.js
-jillclimb/format_object/embedding/no_ambient_clock.js
 jillclimb/format_object/embedding/range_conversion_order.js
 jillclimb/format_object/embedding/range_conversion_order_6.js
 jillclimb/format_object/embedding/resolved_options_are_own_data.js

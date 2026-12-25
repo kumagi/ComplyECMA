@@ -1,3 +1,4 @@
+array-methods/splice-of-long-arrays.js	fail	error	RangeError: spread function argument count exceeds limit
 array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=,x,x, expected=,x
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
@@ -32,7 +33,7 @@ general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values dif
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	the arguments of a nested trap of an inner proxy that evaluate returns: actual=OUTER, expected=undefined
 general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000
 general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: regular expression not supported
-general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	SyntaxError: regular expression not supported
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
 general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Array length: actual=4, expected=3
 global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=4, expected=3

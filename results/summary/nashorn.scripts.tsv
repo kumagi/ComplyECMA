@@ -13,9 +13,11 @@ arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=3, expecte
 arguments/optional-apply.js	fail	error	SyntaxError: Expected an operand but found .
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Values differ: actual=y, expected=written
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: expected arrow function parameter list
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	Error: ES6 function rest parameter declaration is not yet implemented
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Expected an operand but found .
 arguments/with-binding-in-forwarding-call.js	fail	error	Error: ES6 spread operator is not yet implemented
 array-length/indices-around-int32-limit.js	fail	error	Error: ES6 destructuring is not yet implemented
+array-length/sparse-single-step-decrement.js	fail	error	Expected an exception
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: Expected an operand but found *
 array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: Expected an operand but found *
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Array length: actual=1, expected=3
@@ -27,10 +29,13 @@ array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	er
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	SyntaxError: Expected an operand but found *
 array-methods/filter-over-changing-match-rates.js	fail	error	TypeError: Array(131072).fill is not a function
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Error: ES6 destructuring is not yet implemented
+array-methods/pop-and-method-call-add-fusion.js	fail	error	TypeError: Number.isNaN is not a function
+array-methods/push-pop-storage-transitions.js	fail	error	TypeError: Object.is is not a function
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	TypeError: Object.hasOwn is not a function
 array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	TypeError: f0.fill is not a function
 array-methods/shift-on-sparse-private-arrays.js	fail	error	Values differ: actual=false, expected=true
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Array.from is not a function
+array-methods/splice-of-long-arrays.js	fail	error	Error: ES6 destructuring is not yet implemented
 array-methods/spread-string-fast-path.js	fail	error	Error: ES6 spread operator is not yet implemented
 array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: test.js Error: $262.createRealm is not supported by this engine
 array-methods/to-locale-string.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -42,14 +47,18 @@ assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-ge
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: Expected an operand but found =
 assignment/append-plain-object-index.js	fail	error	TypeError: Object.hasOwn is not a function
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: Expected an operand but found =
+assignment/compound-add-accessors.js	fail	error	Error: ES6 generator is not yet implemented
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: Missing space after numeric literal
 assignment/destructuring-resolves-global-before-getter.js	fail	error	ReferenceError: "globalThis" is not defined
 assignment/destructuring-rhs-retains-result.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/destructuring-source-assigned-to-target.js	fail	error	Error: ES6 destructuring is not yet implemented
+assignment/direct-single-arg-call.js	fail	error	Error: ES6 generator is not yet implemented
 assignment/failed-strict-store-converts-key-once.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: Expected an operand but found =
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: Expected an operand but found =
 assignment/member-reference-before-getter.js	fail	error	Error: ES6 destructuring is not yet implemented
 assignment/member-reference-before-value.js	fail	error	SyntaxError: Expected an operand but found ?
+assignment/packed-int-compound-updates.js	fail	error	TypeError: Object.is is not a function
 assignment/strict-global-reference-before-coercion.js	fail	error	ReferenceError: "globalThis" is not defined
 assignment/unresolvable-name-before-global-lexical.js	fail	error	ReferenceError: "globalThis" is not defined
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -64,6 +73,7 @@ bigint/map-and-set-keys.js	fail	error	SyntaxError: Missing space after numeric l
 bigint/multiplication-results.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: Missing space after numeric literal
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: Missing space after numeric literal
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: Expected ( but found {
 captured-variables/catch-parameter-declared-again-by-var.js	fail	error	Error: ES6 destructuring is not yet implemented
 captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
@@ -84,6 +94,7 @@ class-fields/cached-definition-receivers.js	fail	error	SyntaxError: Expected ( b
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: Expected ( but found =
 class-fields/literal-initializers.js	fail	error	SyntaxError: Expected ( but found =
 class-inline-new/inline-new.js	fail	error	SyntaxError: Expected ident but found error
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	Error: ES6 destructuring is not yet implemented
 concatenation-deque/deque.js	fail	error	TypeError: pe.padEnd is not a function
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: Invalid hex digit
 constant-array-literals/array-methods.js	fail	error	Error: ES6 spread operator is not yet implemented
@@ -196,6 +207,7 @@ general/destructuring-declaration-source-survives-its-bindings.js	fail	error	Err
 general/destructuring-source-survives-nested-targets.js	fail	error	Error: ES6 destructuring is not yet implemented
 general/destructuring.js	fail	error	SyntaxError: Expected ident but found ...
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	Error: ES6 spread operator is not yet implemented
+general/empty-counting-loops.js	fail	error	SyntaxError: Missing space after numeric literal
 general/exact-ties-finer-than-one-ulp.js	fail	error	SyntaxError: Expected an operand but found *
 general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	SyntaxError: Expected ( but found =
 general/fill-of-holes-and-past-the-elements.js	fail	error	TypeError: a.fill is not a function
@@ -375,6 +387,7 @@ global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Erro
 global-variables/enumeration-of-the-global-object.js	fail	error	ReferenceError: "globalThis" is not defined
 global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	TypeError: c.op.includes is not a function
 global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	Error: ES6 spread operator is not yet implemented
+global-variables/single-arg-global-call-fusion.js	fail	error	ReferenceError: "globalThis" is not defined
 global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	ReferenceError: "globalThis" is not defined
 global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	ReferenceError: "globalThis" is not defined
 increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: Missing space after numeric literal
@@ -541,8 +554,11 @@ regexp-modified/reentrant-match-all.js	fail	error	TypeError: Cannot read propert
 regexp-modified/species-constructor.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/species-getter-of-regexp.js	fail	error	Error: ES6 spread operator is not yet implemented
 regexp-modified/subclass.js	fail	error	Error: ES6 spread operator is not yet implemented
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	SyntaxError: Unsupported RegExp flag: y
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=ééééééééééééééééx
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: Unsupported RegExp flag: u
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Unsupported RegExp flag: d
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
@@ -554,6 +570,7 @@ string-appends/assignments-between-appends.js	fail	error	Error: ES6 destructurin
 string-appends/conversions-and-reads-of-prepends.js	fail	error	Error: ES6 generator is not yet implemented
 string-appends/conversions-of-appended-values.js	fail	error	Values differ: actual=0123456789abcdefghijklmnopqrstuvwxyzxz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object]xz[object Object], expected=0123456789abcdefghijklmnopqrstuvwxyzxz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7xz7
 string-appends/generators-and-async-functions.js	fail	error	SyntaxError: Expected ; but found function
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: Invalid hex digit
 string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: Invalid hex digit
 string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: Invalid hex digit
 string-appends/text-of-appends.js	fail	error	SyntaxError: Invalid hex digit
@@ -611,6 +628,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: Expected an operand but found )
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	Error: ES6 destructuring is not yet implemented
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: Expected an operand but found .
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: "Temporal" is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: "Temporal" is not defined

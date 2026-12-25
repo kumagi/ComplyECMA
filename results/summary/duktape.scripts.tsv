@@ -14,6 +14,7 @@ arguments/mapped-unmap-and-delete.js	fail	error	SyntaxError: unterminated statem
 arguments/optional-apply.js	fail	error	SyntaxError: unterminated statement
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	SyntaxError: invalid object literal
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: parse error
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	SyntaxError: expected identifier
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: invalid token
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: parse error
 array-length/indices-around-int32-limit.js	fail	error	SyntaxError: parse error
@@ -30,9 +31,11 @@ array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	S
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	SyntaxError: parse error
 array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: parse error
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: undefined not callable (property 'from' of [object Function])
+array-methods/splice-of-long-arrays.js	fail	error	SyntaxError: invalid token
 array-methods/spread-string-fast-path.js	fail	error	SyntaxError: parse error
 array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: unterminated statement
 array-methods/to-locale-string.js	fail	error	SyntaxError: invalid number literal
+array-methods/unshift-of-long-arrays.js	fail	error	SyntaxError: parse error
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: unterminated statement
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: unterminated statement
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: invalid object literal
@@ -41,11 +44,14 @@ assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-ge
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: invalid object literal
 assignment/append-plain-object-index.js	fail	error	SyntaxError: invalid object literal
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: unterminated statement
+assignment/compound-add-accessors.js	fail	error	SyntaxError: parse error
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: invalid number literal
 assignment/compound-coercion-and-setter.js	fail	error	SyntaxError: unterminated statement
 assignment/computed-read-after-key-coercion.js	fail	error	SyntaxError: unterminated statement
 assignment/destructuring-resolves-global-before-getter.js	fail	error	SyntaxError: parse error
 assignment/destructuring-rhs-retains-result.js	fail	error	SyntaxError: unterminated statement
 assignment/destructuring-source-assigned-to-target.js	fail	error	SyntaxError: unterminated statement
+assignment/direct-single-arg-call.js	fail	error	SyntaxError: parse error
 assignment/failed-strict-store-converts-key-once.js	fail	error	SyntaxError: empty expression not allowed
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: unterminated statement
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: unterminated statement
@@ -69,6 +75,7 @@ bigint/map-and-set-keys.js	fail	error	SyntaxError: parse error
 bigint/multiplication-results.js	fail	error	SyntaxError: parse error
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: invalid number literal
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: unterminated statement
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: invalid regexp flags
 captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: parse error
 captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: unterminated statement
 captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: unterminated statement
@@ -80,7 +87,7 @@ captured-variables/generator-loop-and-outer-cells.js	fail	error	SyntaxError: fun
 captured-variables/generator-suspended-across-an-assignment.js	fail	error	SyntaxError: function name required
 captured-variables/let-read-before-its-initialization.js	fail	error	SyntaxError: empty expression not allowed
 captured-variables/let-whose-initialization-a-switch-skips.js	fail	error	SyntaxError: unterminated statement
-captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: parse error
+captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: unterminated statement
 captured-variables/locals-of-a-script-assigned-by-a-closure.js	fail	error	SyntaxError: unterminated statement
 captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	SyntaxError: invalid variable declaration
 captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	SyntaxError: unterminated statement
@@ -104,6 +111,7 @@ class-fields/cached-definition-receivers.js	fail	error	SyntaxError: parse error
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: parse error
 class-fields/literal-initializers.js	fail	error	SyntaxError: parse error
 class-inline-new/inline-new.js	fail	error	SyntaxError: parse error
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	SyntaxError: empty expression not allowed
 concatenation-deque/deque.js	fail	error	TypeError: undefined not callable (property 'padEnd' of '')
 concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: invalid token
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: invalid token
@@ -241,6 +249,7 @@ general/destructuring-declaration-source-survives-its-bindings.js	fail	error	Syn
 general/destructuring-source-survives-nested-targets.js	fail	error	SyntaxError: unterminated statement
 general/destructuring.js	fail	error	SyntaxError: invalid variable declaration
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	SyntaxError: parse error
+general/empty-counting-loops.js	fail	error	SyntaxError: invalid number literal
 general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	SyntaxError: parse error
 general/empty-string-search-inside-surrogate-pair.js	fail	error	Error: Error: Values differ: actual=2, expected=1
 general/exact-ties-finer-than-one-ulp.js	fail	error	RangeError: number outside range
@@ -266,6 +275,7 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: function name required
 general/function-own-keys-after-an-assignment.js	fail	error	Error: Error: Array length: actual=5, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Error: Array length: actual=4, expected=5
+general/fused-call-return-frame-reuse.js	fail	error	SyntaxError: unterminated statement
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: parse error
 general/generator-nested-return.js	fail	error	SyntaxError: function name required
 general/generator-return-runs-finally.js	fail	error	SyntaxError: function name required
@@ -379,7 +389,7 @@ general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fa
 general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	SyntaxError: invalid token
 general/shortest-nondecimal-number-strings.js	fail	error	Error: Error: Values differ: actual=0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 general/sloppy-deletes-of-non-configurable-properties-of-arrays-and-string-objects-return-false.js	fail	error	SyntaxError: unterminated statement
-general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Error: Error: Array length: actual=4, expected=2
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	Error: Error: Array length: actual=5, expected=2
 general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: parse error
 general/spread-and-rest.js	fail	error	SyntaxError: expected identifier
 general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	SyntaxError: invalid object literal
@@ -435,6 +445,7 @@ global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Erro
 global-variables/enumeration-of-the-global-object.js	fail	error	SyntaxError: parse error
 global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	SyntaxError: invalid token
 global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	SyntaxError: unterminated statement
+global-variables/single-arg-global-call-fusion.js	fail	error	SyntaxError: invalid object literal
 global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	SyntaxError: empty expression not allowed
 global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: invalid object literal
 increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: invalid object literal
@@ -611,10 +622,13 @@ regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: unterminated stat
 regexp-modified/species-constructor.js	fail	error	SyntaxError: parse error
 regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: parse error
 regexp-modified/subclass.js	fail	error	SyntaxError: parse error
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: invalid regexp flags
 regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	SyntaxError: invalid regexp flags
 regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	TypeError: cannot read property 1 of null
 regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	TypeError: cannot read property 1 of null
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: invalid regexp flags
 regexp-non-ascii/legacy-static-getters.js	fail	error	Error: Error: Values differ: actual=undefined, expected=é
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: parse error
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: parse error
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: parse error
 regexp-result-storage/legacy-statics-groups.js	fail	error	SyntaxError: parse error
@@ -631,6 +645,7 @@ string-appends/assignments-between-appends.js	fail	error	SyntaxError: parse erro
 string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: parse error
 string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: parse error
 string-appends/generators-and-async-functions.js	fail	error	SyntaxError: function name required
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: unterminated statement
 string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: unterminated statement
 string-appends/reads-before-appends.js	fail	error	SyntaxError: unterminated statement
 string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: invalid token
@@ -689,6 +704,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: parse error
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: identifier 'Temporal' undefined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	SyntaxError: unterminated statement
+temporal-time-zones/iana-dot-segments.js	fail	error	SyntaxError: parse error
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: parse error
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: unterminated statement
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: identifier 'Temporal' undefined

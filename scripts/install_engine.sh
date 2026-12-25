@@ -2,7 +2,7 @@
 # install_engine.sh — build or download one engine on this machine, below $JSE,
 # in exactly the version that engines.yaml records (x86-64 Linux).
 #   install_engine.sh <engine-id> [--force]
-# Also: jre (for nashorn, rhino), go, zig, bazel (for jillclimb), python2 (for spidermonkey).
+# Also: jre (for nashorn, rhino), go, zig, bazel (for jillclimb).
 set -uo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
@@ -161,10 +161,10 @@ goja)
 ekuma)
   # Requires Go >= 1.27 (go.mod).
   toolchain go go/bin/go
-  [ ! -d ekuma/.git ] || git -C ekuma checkout -q -- internal/jstest/testdata/test262-failures.txt   # emptied below
+  [ ! -d ekuma/.git ] || git -C ekuma checkout -q -- internal/jstest/testdata   # emptied below
   checkout ekuma
   # Raw results: empty the curated expected-failure list so every failure is reported.
-  : > "$JSE/ekuma/internal/jstest/testdata/test262-failures.txt"
+  echo "[]" > "$JSE/ekuma/internal/jstest/testdata/test262-expectations.json"
   say "ekuma ready (runner invoked via go test, see measure_ekuma.sh)"
   ;;
 
@@ -206,48 +206,16 @@ kiesel)
   ;;
 
 spidermonkey)
-  if have x '[ -x $JSE/spidermonkey/bin/js ]'; then say "already installed"; exit 0; fi
-  need curl; need tar; need bzip2; need make; need perl
-  # archive.mozilla.org layout: releases/<ver>/mozjs-<ver>.tar.bz2
-  toolchain python2 bin/python2
-  BASE="https://archive.mozilla.org/pub/spidermonkey/releases"
-  MOZJS="mozjs-$VER.tar.bz2"
-  say "mozjs $VER"
-  SRCDIR="$JSE/spidermonkey/mozjs-$VER"
-  if [ ! -f "$SRCDIR/js/src/configure" ]; then
-    fetch "$BASE/$VER/$MOZJS" "$JSE/work/$MOZJS"
-    mkdir -p "$JSE/spidermonkey" && tar -xjf "$JSE/work/$MOZJS" -C "$JSE/spidermonkey"
-  else
-    say "source tree already extracted, skipping fetch"
-  fi
-  # mozjs-45 configure has a GNU-sed-incompatible class `[:space:]` (single
-  # brackets) in the ICU version probe; GNU sed errors out and configure dies.
-  # Rewrite it to the intended POSIX class `[[:space:]]` (idempotent).
-  python3 - "$SRCDIR/js/src/configure" <<'PYEOF'
-import sys
-p = sys.argv[1]
-s = open(p).read()
-old = "s/^[:space:]*#[[:space:]]*define"
-new = "s/^[[:space:]]*#[[:space:]]*define"
-if old in s:
-    open(p, "w").write(s.replace(old, new, 1))
-    print("patched configure ICU version sed")
-PYEOF
-  # mozjs-45 requires Python 2.7 (not 3) for its mozbuild scripts; a py2.7
-  # built into $JSE/python2 provides $JSE/bin/python2.
-  mkdir -p "$SRCDIR/js/src/obj"
-  cd "$SRCDIR/js/src/obj"
-  # --disable-jemalloc: bundled jemalloc needs sys/sysctl.h, removed from
-  # modern glibc. System malloc is fine for a test shell.
-  PYTHON="$JSE/bin/python2" \
-  CFLAGS="-std=gnu89" CXXFLAGS="-std=gnu++98" \
-    ../configure --disable-jemalloc >>"$LOG_DIR/mozjs.log" 2>&1 \
-    && make -j "$JOBS" >>"$LOG_DIR/mozjs.log" 2>&1 \
-    || { tail -30 "$LOG_DIR/mozjs.log"; die build; }
-  find "$SRCDIR" -name js -type f -path '*shell*' | head -3
-  # Canonical binary location for run_engine.sh / engines.yaml.
-  JSBIN=$(find "$SRCDIR" -name js -type f -path '*obj*shell*' | head -1)
-  [ -n "$JSBIN" ] && { mkdir -p "$JSE/spidermonkey/bin"; cp "$JSBIN" "$JSE/spidermonkey/bin/js"; }
+  # Mozilla publishes the js shell of every Firefox release; checksum from its SHA256SUMS.
+  if have x '[ "$(cat $JSE/spidermonkey/VERSION 2>/dev/null)" = "$VER" ]'; then say "already installed"; exit 0; fi
+  need curl; need unzip
+  fetch "https://archive.mozilla.org/pub/firefox/releases/$VER/jsshell/jsshell-linux-x86_64.zip" "$JSE/work/jsshell.zip" \
+    d1f61b8d847833afb8bfc768fd5b5262e8232750c9c1f52533d0a241183d3881
+  mkdir -p "$JSE/spidermonkey/bin"
+  unzip -oq "$JSE/work/jsshell.zip" -d "$JSE/spidermonkey/bin"
+  chmod +x "$JSE/spidermonkey/bin/js"
+  "$JSE/spidermonkey/bin/js" -e 'print("spidermonkey " + (1 + 1))' || die "smoke test"
+  echo "$VER" > "$JSE/spidermonkey/VERSION"
   ;;
 
 nashorn)
@@ -292,15 +260,18 @@ PY
 rhino)
   toolchain jre jre/bin/java; export PATH="$JSE/jre/bin:$PATH"
   mkdir -p "$JSE/rhino"
-  # 1.7.15.1 is the newest jar that still bundles the shell (tools.shell.Main).
-  if [ ! -f "$JSE/rhino/rhino.jar" ]; then
+  # The shell (tools.shell.Main) has a jar of its own since 1.8. rhino-all 1.9.3 is empty.
+  if [ "$(cat "$JSE/rhino/VERSION" 2>/dev/null)" != "$VER" ]; then
     say "rhino $VER"
     fetch "https://repo1.maven.org/maven2/org/mozilla/rhino/$VER/rhino-$VER.jar" \
-      "$JSE/rhino/rhino.jar"
+      "$JSE/rhino/rhino.jar" 9c10e8b14d3bc777093d115dd2899b05e831d810efc8bd00aaa55f7812d0fb8f
+    fetch "https://repo1.maven.org/maven2/org/mozilla/rhino-tools/$VER/rhino-tools-$VER.jar" \
+      "$JSE/rhino/rhino-tools.jar" 01dd3c0ab6bd6b4da30cf1e2ff2f3c5df631f45ebae9d4496be44ad17bd6d5f1
+    echo "$VER" > "$JSE/rhino/VERSION"
   fi
   cp "$HERE/../wrappers/rhino-run.sh" "$JSE/rhino/run.sh"; chmod +x "$JSE/rhino/run.sh"
   echo 'print("rhino " + (1 + 1))' > "$JSE/work/rhino-smoke.js"
-  java -XX:ArchiveClassesAtExit="$JSE/rhino/app.jsa" -XX:+UseSerialGC -cp "$JSE/rhino/rhino.jar" \
+  java -XX:ArchiveClassesAtExit="$JSE/rhino/app.jsa" -XX:+UseSerialGC -cp "$JSE/rhino/rhino.jar:$JSE/rhino/rhino-tools.jar" \
     org.mozilla.javascript.tools.shell.Main "$JSE/work/rhino-smoke.js" >/dev/null 2>&1
   "$JSE/rhino/run.sh" "$JSE/work/rhino-smoke.js" || die "smoke test"
   ;;
@@ -374,7 +345,7 @@ beastjs)
   mkdir -p "$JSE/beastjs"
   say "beastjs $VER"
   fetch "https://github.com/liustack/beastjs/releases/download/v$VER/beastjs-linux-amd64.tar.gz" \
-    "$JSE/work/beastjs.tar.gz"
+    "$JSE/work/beastjs.tar.gz" 8e40fbd563f9b999ea1615b840dc31937cd63faa33de95e27e078ea3c72185e3
   tar -xzf "$JSE/work/beastjs.tar.gz" -C "$JSE/beastjs" --strip-components=1
   chmod +x "$JSE/beastjs/beastjs"
   "$JSE/beastjs/beastjs" --version
@@ -400,7 +371,7 @@ llrt)
   mkdir -p "$JSE/llrt"
   say "llrt $VER"
   fetch "https://github.com/awslabs/llrt/releases/download/v$VER/llrt-linux-x64.zip" \
-    "$JSE/work/llrt.zip" 4883f29b82dc26ec109ebf77f75edea8464c36970a5fd6fba67a3dae8c8c7cdd
+    "$JSE/work/llrt.zip" 0b4d15c05e43073b5884c3486705caa22a69276c09fb34e8475110dd8ee0c7d6
   unzip -oq "$JSE/work/llrt.zip" -d "$JSE/work/llrt-x"
   cp "$(find "$JSE/work/llrt-x" -name llrt -type f | head -1)" "$JSE/llrt/llrt"
   chmod +x "$JSE/llrt/llrt"
@@ -468,18 +439,6 @@ bazel)
     24f30faa845410547a4fdeaa8d083e2eb9e95438b996ca76a0102ff8ef171334
   chmod +x "$JSE/bazel/bazel"
   "$JSE/bazel/bazel" --version
-  ;;
-
-python2)
-  # mozjs-45's build scripts predate Python 3.
-  need curl; need tar; need make; need cc
-  fetch "https://www.python.org/ftp/python/2.7.18/Python-2.7.18.tgz" "$JSE/work/Python-2.7.18.tgz" \
-    da3080e3b488f648a3d7a4560ddee895284c3380b11d6de75edb986526b9a814
-  tar -xzf "$JSE/work/Python-2.7.18.tgz" -C "$JSE/work"
-  (cd "$JSE/work/Python-2.7.18" && ./configure --prefix="$JSE/python2" CFLAGS="-O2 -std=gnu89" && make -j "$JOBS" && make install) \
-    >>"$LOG_DIR/python2.log" 2>&1 || { tail -20 "$LOG_DIR/python2.log"; die build; }
-  mkdir -p "$JSE/bin"; ln -sf "$JSE/python2/bin/python2.7" "$JSE/bin/python2"
-  "$JSE/bin/python2" --version
   ;;
 
 *)

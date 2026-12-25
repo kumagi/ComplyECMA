@@ -38,6 +38,8 @@ run() {
   # more address space than any data limit allows, so only the cgroup below bounds it.
   local mem='ulimit -d 3000000;' cage=()
   [ "$id" = llrt ] && mem=
+  # Of the limit, SpiderMonkey's reservation for compiled code alone takes 2 GB.
+  [ "$id" = spidermonkey ] && mem='ulimit -d 5000000;'
   if systemd-run --user --scope -q true 2>/dev/null; then
     cage=(systemd-run --user --scope -q -p MemoryMax="$MEM" -p MemorySwapMax=0 -p OOMPolicy=continue)
   elif [ "$id" = llrt ]; then echo "SKIP $1 (no cgroup to bound its memory)"; return; fi

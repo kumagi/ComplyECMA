@@ -13,12 +13,12 @@ duktape/bi-date/test-bi-date.js	fail	error	TypeError: [object Object] is not a D
 duktape/bi-error/test-bi-error-instance.js	fail	error	output differs at line 9: expected 'gotMessage: true string 13', got 'gotMessage: true string 24'
 duktape/bi-error/test-bi-error-prototype-custom.js	fail	error	TypeError: Cannot convert undefined to Object
 duktape/bi-function/test-bi-function-instance.js	fail	error	output differs at line 10: expected 'true false', got 'true true'
-duktape/bi-function/test-bi-function-proto-apply-hugeargs.js	fail	error	Error: thread 547643 panic: integer does not fit in destination type
+duktape/bi-function/test-bi-function-proto-apply-hugeargs.js	fail	error	Error: thread 3340971 panic: integer does not fit in destination type
 duktape/bi-function/test-bi-function-proto-apply-tail.js	fail	error	Error: Uncaught exception: Error: Stack overflow
-duktape/bi-function/test-bi-function-proto-call-hugeargs.js	fail	error	Error: thread 548469 panic: integer does not fit in destination type
+duktape/bi-function/test-bi-function-proto-call-hugeargs.js	fail	error	Error: thread 3341044 panic: integer does not fit in destination type
 duktape/bi-function/test-bi-function-proto-call-tail.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 duktape/bi-function/test-bi-function-proto-tostring.js	fail	error	output differs at line 1: expected 'SyntaxError', got 'never here: undefined'
-duktape/bi-global/test-bi-global-transform-random.js	fail	error	Error: thread 554662 panic: reached unreachable code
+duktape/bi-global/test-bi-global-transform-random.js	fail	error	Error: thread 3341173 panic: reached unreachable code
 duktape/bi-global/test-bi-global-uri-bruteforce.js	fail	error	Error: killed by SIGKILL
 duktape/bi-json/test-bi-json-dec-reviver-array-rec.js	fail	error	output differs at line 1: expected 'RangeError', got 'Error'
 duktape/bi-json/test-bi-json-dec-reviver-object-rec.js	fail	error	output differs at line 1: expected 'RangeError', got 'Error'
@@ -50,7 +50,7 @@ duktape/bug/test-bug-date-timeval-edges.js	fail	error	output differs at line 2: 
 duktape/bug/test-bug-func-args-trailing-comma.js	fail	error	output differs at line 1: expected 'SyntaxError', got '1 2'
 duktape/bug/test-bug-getset-func-name.js	fail	error	output differs at line 3: expected 'get.name: foo', got 'get.name: get foo'
 duktape/bug/test-bug-incdec-stale-act-gh1370.js	fail	error	output differs at line 1: expected 'RangeError', got 'Error'
-duktape/bug/test-bug-json-reviver-array-recursion.js	fail	error	Error: Segmentation fault at address 0x7ffe7ac97db8
+duktape/bug/test-bug-json-reviver-array-recursion.js	fail	error	Error: = try internalizeJSONProperty(
 duktape/bug/test-bug-numconv-denorm-toprec.js	fail	error	output differs at line 2: expected '9.8813129168249308835e-324', got 'i.nfe-324'
 duktape/bug/test-bug-object-binding-proxy.js	fail	error	TypeError: Cannot convert Symbol to string
 duktape/bug/test-bug-scope-segv-gh2448.js	fail	error	output differs at line 1: expected 'RangeError', got 'Error'
@@ -58,9 +58,9 @@ duktape/bug/test-bug-shuffle-gh115.js	fail	error	Error: killed by SIGKILL
 duktape/bug/test-bug-string-replace-assert-gh492.js	fail	error	output differs at line 1: expected '', got 'TypeError'
 duktape/bug/test-bug-try-catch-endfin.js	fail	error	output differs at line 3: expected 'finally', got '123'
 duktape/dev/test-dev-assign-eval-order-5.js	fail	error	output differs at line 15: expected 'lhs1', got 'ReferenceError'
-duktape/dev/test-dev-bound-func-many-args.js	fail	error	Error: thread 1444288 panic: integer overflow
+duktape/dev/test-dev-bound-func-many-args.js	fail	error	Error: thread 3347400 panic: integer overflow
 duktape/dev/test-dev-break-continue-cases.js	fail	error	output differs at line 16: expected 'finally', got 'end of function'
-duktape/dev/test-dev-compiler-reclimit1.js	fail	error	Error: Segmentation fault at address 0x7ffc3764df48
+duktape/dev/test-dev-compiler-reclimit1.js	fail	error	Error: Segmentation fault at address 0x7fff74cd6fa8
 duktape/dev/test-dev-constructor-tailcall.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 duktape/dev/test-dev-constructor-tryfinally.js	fail	error	output differs at line 1: expected 'finally', got 'object undefined'
 duktape/dev/test-dev-ctrl-breakcont.js	fail	error	output differs at line 5: expected 'break caught by finally', got 'broke out'
@@ -96,7 +96,7 @@ duktape/lex/test-lex-legacy-octal-string.js	fail	error	output differs at line 5:
 duktape/lex/test-lex-regexp-stmts.js	fail	error	output differs at line 57: expected 'true             - try { throw 123 } catch (e) { /foo/.test("bar") } finally { /foo/.test("foo") }', got 'false            - try { throw 123 } catch (e) { /foo/.test("bar") } finally { /foo/.test("foo") }'
 duktape/lex/test-lex-unterminated-hex-uni-escape.js	fail	error	output differs at line 2: expected '1 u', got 'SyntaxError: Invalid escape sequence (eval:1:1)'
 duktape/misc/test-misc-large-expressions.js	fail	error	Error: killed by SIGKILL
-duktape/misc/test-misc-strings-overflows.js	fail	error	Error: thread 1625760 panic: integer overflow
+duktape/misc/test-misc-strings-overflows.js	fail	error	Error: thread 3351477 panic: integer overflow
 duktape/numconv/test-numconv-tostring-fixed.js	fail	error	output differs at line 12: expected '0', got '-0'
 duktape/numconv/test-numconv-tostring-gen.js	fail	error	Error: killed by SIGKILL
 duktape/numconv/test-numconv-tostring-prec.js	fail	error	output differs at line 3: expected '1.00', got '0.1000'
@@ -112,10 +112,10 @@ duktape/regexp/test-regexp-invalid-charclass.js	fail	error	output differs at lin
 duktape/regexp/test-regexp-match-properties.js	fail	error	output differs at line 3: expected '2 index number 3 true true true', got '2 groups undefined undefined true true true'
 duktape/regexp/test-regexp-quantifier-copies.js	fail	error	output differs at line 3: expected 'RangeError', got 'null object'
 duktape/spec/test-spec-redeclare-global-nonconfig-plain.js	fail	error	TypeError: Cannot declare 'NaN' in global environment
-duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: Segmentation fault at address 0x7ffd224ade70
+duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: ^
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceError', got '7 SyntaxError'
 duktape/stmt/test-stmt-func-stmt-nonstrict.js	fail	error	ReferenceError: 'a' is not defined
-duktape/stmt/test-stmt-labelled.js	fail	error	Error: thread 1687028 panic: reached unreachable code
+duktape/stmt/test-stmt-labelled.js	fail	error	Error: thread 3353519 panic: reached unreachable code
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><56320>bar<55723><57325>quux<55296>baz<56320>quuux<56320><55296>quuuux"', got '"foo<55296><56320>bar<55723><57325>quux\\ud800baz\\udc00quuux\\udc00\\ud800quuuux"'
 duktape/wtf8/test-wtf8-string-lastindexof-2.js	fail	error	output differs at line 1: expected '7', got '0'
 goquickjs/annexb/TestAnnexB.js	fail	error	case 17: got 'undefined', expected 'function'
@@ -127,7 +127,7 @@ goquickjs/annexb/TestBlockFunctionAliasKeepsItsBinding.js	fail	error	case 1: Ref
 goquickjs/annexb/TestLabelledFunctionDeclarations.js	fail	error	case 3: got '3,undefined', expected '3,function'
 goquickjs/annexb/TestNodeQuirksLanguage.js	fail	error	SyntaxError: Unexpected token 'identifier' (test.js)
 goquickjs/arrayfixed/TestArrayFillFastPath.js	fail	error	Error: Out of memory
-goquickjs/arraylike/TestJoinCycle.js	fail	error	Error: Segmentation fault at address 0x7fff06c9dd88
+goquickjs/arraylike/TestJoinCycle.js	fail	error	Error: l/src/types/language/Object.zig:1117:41: 0x2ce379e in call (kiesel)
 goquickjs/arrayspecies/TestArrayToLocaleString-1.js	fail	error	got 'N, N,2', expected 'N,N,2'
 goquickjs/arrayspecies/TestArrayToLocaleString-2.js	fail	error	got '1, , 2', expected '1,,2'
 goquickjs/arrayspecies/TestArrayToLocaleString-3.js	fail	error	got '1, , 2', expected '1,,2'
@@ -136,7 +136,7 @@ goquickjs/arrayspecies/TestArrayToLocaleString-6.js	fail	error	got '1, 2, 3', ex
 goquickjs/arrayspecies/TestArrayToLocaleString.js	fail	error	case 0: got 'N, N,2', expected 'N,N,2'
 goquickjs/assign/TestAssignmentToComputedMemberOrder.js	fail	error	case 4: got 'toString,operand,toString|3', expected 'toString,operand|3'
 goquickjs/assign/TestCompoundAssignmentEvaluatesOnce.js	fail	error	case 0: got '6,2', expected '6,1'
-goquickjs/assign/TestObjectRestEvaluatesComputedKeysOnce.js	fail	error	Error: thread 4088345 panic: reached unreachable code
+goquickjs/assign/TestObjectRestEvaluatesComputedKeysOnce.js	fail	error	Error: thread 3354670 panic: reached unreachable code
 goquickjs/assign/TestParenthesizedTargetHasNoName.js	fail	error	case 0: got '"fn"', expected '""'
 goquickjs/atomics/TestAtomics.js	fail	error	case 4: got 'TypeError,TypeError,RangeError,TypeError,TypeError', expected 'TypeError,TypeError,RangeError,TypeError,TypeError,TypeError'
 goquickjs/atoms/TestAtomsSharedAcrossRuntimes.js	fail	error	got '4,length,prototype,zzOwnName,4294967295,Symbol(mine),Symbol(shared),Symbol(Symbol.iterator)|zzOwnName,toString,valueOf,nested|{"zzOwnName":1,"toString":2,"valueOf":3,"nested":{"length":4}}|45|sym|for|it|3|lead|lead|big|true|function', expected '4,length,prototype,zzOwnName,04,4294967295,Symbol(mine),Symbol(shared),Symbol(Symbol.iterator)|zzOwnName,toString,valueOf,nested|{"zzOwnName":1,"toString":2,"valueOf":3,"nested":{"length":4}}|45|sym|for|it|3|four|lead|big|true|function'
@@ -223,8 +223,8 @@ goquickjs/lexical/TestFinallyCopiesKeepOuterClauses.js	fail	error	got ' |  |  | 
 goquickjs/lexical/TestForHeadPerIterationBindings.js	fail	error	case 0: got 'inside,inside,inside,inside', expected 'outside,inside,inside,inside'
 goquickjs/lexical/TestJumpsOutOfBlocksCloseCapturedBindings.js	fail	error	case 28: got '0:3,1:3,2:3', expected '0:0,1:1,2:2'
 goquickjs/lexical/TestStrictAssignmentToAnUnresolvableName.js	fail	error	case 0: got 'no throw', expected 'ReferenceError'
-goquickjs/mapcompact/TestMapCompaction.js	fail	error	case 9: got '600,299,,299,false,false', expected '450,299,299,299,false,false'
-goquickjs/nesting/TestLongChains.js	fail	error	Error: Segmentation fault at address 0x7ffc7262dc20
+goquickjs/mapcompact/TestMapCompaction.js	fail	error	case 9: got '599,299,,299,false,false', expected '450,299,299,299,false,false'
+goquickjs/nesting/TestLongChains.js	fail	error	Error: terpreter/Ir/Builder.zig:3308:74: 0x30ac7de in lowerExpression (kiesel)
 goquickjs/numparse/TestNumberParsingMatchesV8.js	fail	error	got '0e+0,NaN,NaN,NaN,1152921504606847200,7.555786372591432e+22,NaN,1.2345678901234566e+29', expected '0e+0,NaN,NaN,NaN,1152921504606847200,7.555786372591434e+22,18014398509481988,1.2345678901234568e+29'
 goquickjs/promise_subclass/TestPromiseSubclassThenSettlesInItsTurn-6.js	fail	assert	Test262Error: got 'await P,await I,a,b,c', expected 'await I,a,b,await P,c'
 goquickjs/proxyinvariant/TestGlobalProxyTrapErrors.js	fail	error	got 'threw boom () | threw boom () | 5 (has qfound, has qfound, get qfound) | threw ReferenceError (has qmissing) | number (has qfound, has qfound, get qfound) | undefined (has qmissing)', expected 'threw boom () | threw boom () | 5 (has qfound, get qfound) | threw ReferenceError (has qmissing) | number (has qfound, get qfound) | undefined (has qmissing)'
@@ -239,7 +239,7 @@ goquickjs/quickjs/TestBigIntWrapCall.js	fail	error	Error: Out of memory
 goquickjs/quickjs/TestBuiltinsDoNotForward-5.js	fail	error	got '5 14 1901', expected '5 15 1901'
 goquickjs/quickjs/TestBuiltinsDoNotForward.js	fail	error	case 2: got '99,false,99', expected '100,true,99'
 goquickjs/quickjs/TestClosureCapturesPerIteration.js	fail	error	got '3,3,3', expected '0,1,2'
-goquickjs/quickjs/TestConvertingValuesThatReferToThemselves.js	fail	error	Error: Segmentation fault at address 0x7fffd7281e08
+goquickjs/quickjs/TestConvertingValuesThatReferToThemselves.js	fail	error	Error: /Value.zig:820:51: 0x2d0ae07 in toPrimitiveImpl (kiesel)
 goquickjs/quickjs/TestDateComponentArithmetic.js	fail	error	case 13: got '2020,5,15,5,30', expected '2020,5,15,12,30'
 goquickjs/quickjs/TestDateParsing.js	fail	error	case 4: got '1000,NaN,NaN,4000,NaN', expected '1000,2000,3000,4000,NaN'
 goquickjs/quickjs/TestDeepRecursionDoesNotCorruptFrames.js	fail	error	Error: Uncaught exception: Error: Stack overflow
@@ -254,15 +254,15 @@ goquickjs/quickjs/TestGeneratorResumesIntoItsHandlers-1.js	fail	error	got 'early
 goquickjs/quickjs/TestGeneratorThrowAndReturn.js	fail	error	case 0: x
 goquickjs/quickjs/TestJSONEscapesLoneSurrogates.js	fail	error	SyntaxError: Invalid JSON document
 goquickjs/quickjs/TestLabeledBreakAndContinue.js	fail	error	case 2: Error: looped
-goquickjs/quickjs/TestLoopLabelSets.js	fail	error	Error: thread 4168023 panic: reached unreachable code
+goquickjs/quickjs/TestLoopLabelSets.js	fail	error	Error: thread 3361977 panic: reached unreachable code
 goquickjs/quickjs/TestNumberFormatting.js	fail	error	case 14: got '1.5e+0', expected '1.4e+0'
 goquickjs/quickjs/TestOptionalChainCalls.js	fail	error	case 1: TypeError: Cannot convert undefined to Object
 goquickjs/quickjs/TestOptionalChainEdges.js	fail	error	case 5: got 'ReferenceError', expected 'SyntaxError'
 goquickjs/quickjs/TestRegExpTestUsesExec.js	fail	error	case 5: got '2 undefined', expected '2 b'
 goquickjs/quickjs/TestSpreadArguments.js	fail	error	case 14: got 'pq1', expected 'pq2'
-goquickjs/quickjs/TestStackOverflowIsAnErrorNotACrash.js	fail	error	Error: Segmentation fault at address 0x7ffcf8e50ce8
+goquickjs/quickjs/TestStackOverflowIsAnErrorNotACrash.js	fail	error	Error: Segmentation fault at address 0x7ffe9ecebed8
 goquickjs/quickjs/TestSurrogateHalvesMeetingAtAJoin.js	fail	error	got 'fffd', expected 'd83d'
-goquickjs/quickjs/TestTryFinally.js	fail	error	Error: thread 4173955 panic: integer overflow
+goquickjs/quickjs/TestTryFinally.js	fail	error	Error: thread 3363119 panic: integer overflow
 goquickjs/quickjs/TestYieldStarForwardsEveryResumption.js	fail	error	case 2: got '|9|true', expected 'f|9|true'
 goquickjs/regexpcache/TestRegExpsShareCompiledPatterns.js	fail	error	case 3: got 'true (?:) \\\\/', expected 'true (?:) \\/'
 goquickjs/regexpfast/TestRegExpLiteralArgReuse.js	fail	error	got '[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab;3,3,true;21,12;3,3;6,6;a1b3c,a1b3c,a1b3c,a+b,a=b,1,a+b,a=b,1,a,a,b,1,a,a,b,1,,,,,aTb,aTTb,aTb,aTTb|6;9,9;4,4,8,1111', expected '[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab,[b][b],3,2,0,Ybab;3,3,true;21,12;3,3;6,6;a1b3c,a1b3c,a1b3c,a+b,a=b,1,a+b,a=b,1,a,a,b,1,a,a,b,1,2,q2,2,q2,aTb,aTTb,aTb,aTTb|6;9,9;4,4,8,1111'
@@ -271,7 +271,7 @@ goquickjs/regexpflags/TestGlobalReplaceLeavesWhatItsExecsWould.js	fail	error	got
 goquickjs/regexpflags/TestReplaceWithTheBuiltInExec.js	fail	error	got '["a[11null16undefined]b[22null36undefined][22null46undefined]c","-a-b-c-",".😀.","aaaa","TypeError","aXb",2,"aa","a!a!","objectobject","exec","ac",0]', expected '["a[11undefined162]b[22undefined362][22undefined462]c","-a-b-c-",".😀.","aaaa","TypeError","aXb",2,"aa","a!a!","objectobject","exec","ac",0]'
 goquickjs/regexpflags/TestSplitWithTheBuiltInExec.js	fail	error	got '[["a","b","","c"],["a","1",null,"b","2",null,"","2",null,"c"],["a","b","c"],["a","b","c"],["a","b"],["a","1"],[""],[],["😀","x","😀"],["a","b","c"],["a","c"],null,null,["a","b"]]', expected '[["a","b","","c"],["a","1",null,"b","2",null,"","2",null,"c"],["a","b","c"],["a","b","c"],["a","b"],["a","1"],[""],[],["😀","x","😀"],["a","b","c"],["a","c"],"2","2",["a","b"]]'
 goquickjs/regexpmatch/TestRegExpSearchAgreesWithNode.js	fail	error	got '1|3|-1|2|0|2|-1|0|3|2|1|0|1|object|1|TypeError|1||||2|sub abc', expected '1|3|-1|2|0|2|-1|0|3|2|1|0|1|object|1|TypeError|1|1|1|x|2|sub abc'
-goquickjs/regexpmod/TestRegExpClassSets.js	fail	error	Error: thread 4177637 panic: null pointer passed as argument 2, which is declared to never be null
+goquickjs/regexpmod/TestRegExpClassSets.js	fail	error	Error: thread 3363688 panic: null pointer passed as argument 2, which is declared to never be null
 goquickjs/regexpproto/TestRegExpAccessors.js	fail	error	case 14: got '\\\\/', expected '\\/'
 goquickjs/regexpproto/TestRegExpBuiltinShortcuts.js	fail	error	case 6: got '[["ab","a","ab"],0,null,null]', expected '[["ab","a","ab"],0,"ab","b"]'
 goquickjs/regexpproto/TestRegExpDuplicateNamedGroups.js	fail	error	case 10: got '/(?:(?<x>a)|b)(?<x>c)/', expected 'SyntaxError'
@@ -281,8 +281,7 @@ goquickjs/regexpreplace/TestRegExpSplitPieces.js	fail	error	got '["a","b","","c"
 goquickjs/shortbigint/TestShortBigInt.js	fail	timeout	Test timed out
 goquickjs/tailcall/TestTailCalls.js	fail	error	case 6: expected a RangeError, got Error: Stack overflow
 goquickjs/temporal/TestTemporalDurationIntlFormatting.js	fail	error	RangeError: Invalid duration string "P1Y2M3W4DT5H6M7.00800901S"
-goquickjs/temporal/TestTemporalPlainDateFoundation.js	fail	error	got '2021-03-14T01:30:00-05:00[America/New_York]', expected '2021-03-14T03:30:00-04:00[America/New_York]'
-goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	got '2021-11-07T01:30:00-05:00[America/New_York]', expected '2021-11-07T01:30:00-04:00[America/New_York]'
+goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	got 'false', expected 'true'
 goquickjs/tostring/TestFunctionToStringAfterAByteOrderMark.js	fail	error	case 4: got '— fir', expected '() => 3'
 goquickjs/tostring/TestNormalizeForms.js	fail	error	case 19: got 'no', expected 'yes'
 goquickjs/tree/TestPlaceUpdateNotAnUpdate.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
@@ -307,7 +306,7 @@ goquickjs/with/TestWithSpreadCallReceiver.js	fail	error	case 0: got 'NaN,NaN,tru
 goquickjs/with/TestWithStatement.js	fail	error	case 9: got 'false', expected 'true'
 graaljs/GR-1714.js	fail	error	Error: killed by SIGKILL
 graaljs/GR-30873.js	fail	error	not the same: expected [1], got [0]
-graaljs/GR-31265.js	fail	error	Error: thread 947916 panic: attempt to use null value
+graaljs/GR-31265.js	fail	error	Error: thread 3312762 panic: attempt to use null value
 graaljs/GR-33277.js	fail	error	TypeError: undefined is not an Object
 graaljs/GR-33563.js	fail	error	error expected for: () => new Function(`let a = 0; lbl: { for (;;) { if (a == 0) { break } else { a += 1; continue lbl; } } }`)
 graaljs/GR-34150.js	fail	error	SyntaxError: Unexpected newline (test.js)
@@ -328,12 +327,12 @@ graaljs/GR-73292.js	fail	error	Error: killed by SIGKILL
 graaljs/GR-74733.js	fail	error	not the same: expected [2], got [0]
 graaljs/array_sort.js	fail	error	not the same: expected [5], got [2]
 graaljs/array_splice_large_length.js	fail	timeout	Test timed out
-graaljs/array_splice_remove_range_offset.js	fail	error	Error: killed by SIGKILL
+graaljs/array_splice_remove_range_offset.js	fail	timeout	Test timed out
 graaljs/arrow_function_in_for_statement_head.js	fail	error	error expected for: () => Function(code)
 graaljs/arrow_parameters_yield_await.js	fail	error	SyntaxError: Identifier reference named 'await' not allowed in async functions or class static blocks (test.js)
-graaljs/async_generator_indirect_reentrant_yield.js	fail	error	Error: thread 968752 panic: reached unreachable code
-graaljs/async_generator_reentrant_resume.js	fail	error	Error: thread 968779 panic: reached unreachable code
-graaljs/async_generator_reentrant_then_getter_order.js	fail	error	Error: thread 971717 panic: reached unreachable code
+graaljs/async_generator_indirect_reentrant_yield.js	fail	error	Error: thread 3314406 panic: reached unreachable code
+graaljs/async_generator_reentrant_resume.js	fail	error	Error: thread 3314419 panic: reached unreachable code
+graaljs/async_generator_reentrant_then_getter_order.js	fail	error	Error: thread 3314440 panic: reached unreachable code
 graaljs/class_name_tdz.js	fail	error	expected ReferenceError, got TypeError: undefined is not a constructor
 graaljs/class_strict_evaluation.js	fail	error	error expected for: () => {
 graaljs/const_reassign_ident_global.js	fail	error	TypeError: Left-hand side and right-hand side of numeric binary expression must have the same type
@@ -347,7 +346,7 @@ graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	TypeError: unde
 graaljs/intl/GR-65931.js	fail	error	not the same: expected [-1], got [1]
 graaljs/intl/plural_rules_select_range_notation.js	fail	error	not the same: expected [many], got [one]
 graaljs/math_hypot.js	fail	error	not the same: expected [1.7976931348623157e+308], got [Infinity]
-graaljs/module/GR-46575.js	fail	error	Error: thread 1128527 panic: reached unreachable code
+graaljs/module/GR-46575.js	fail	error	Error: thread 3365959 panic: reached unreachable code
 graaljs/numeric_literal_missing_digit.js	fail	error	error expected for: () => BigInt(snippet)
 graaljs/parser_class_hash_constructor_name.js	fail	error	SyntaxError: Unexpected token 'return' (Function:1:1)
 graaljs/parser_compound_assignment_names.js	fail	error	not the same: expected [target], got []
@@ -371,7 +370,7 @@ jerryscript/array-prototype-tolocalestring.js	fail	assert	assertion failed: fals
 jerryscript/arrow-assignment.js	fail	assert	assertion failed: false
 jerryscript/async-from-sync-iterator.js	fail	assert	Test262Error: assertion failed: false
 jerryscript/bigint1.js	fail	assert	assertion failed: false
-jerryscript/bigint8.js	fail	error	Error: killed by SIGKILL
+jerryscript/bigint8.js	fail	timeout	Test timed out
 jerryscript/class-fields2.js	fail	assert	assertion failed: false
 jerryscript/class-with.js	fail	assert	assertion failed: false
 jerryscript/class.js	fail	assert	assertion failed: false
@@ -384,7 +383,7 @@ jerryscript/date-prototype-toprimitive.js	fail	assert	assertion failed: false
 jerryscript/date-setters.js	fail	assert	assertion failed: false
 jerryscript/date-tostring.js	fail	assert	assertion failed: false
 jerryscript/es.next/optional-chaining.js	fail	assert	assertion failed: false
-jerryscript/es.next/regression-test-issue-4870.js	fail	error	Error: Segmentation fault at address 0x7ffd0036dd98
+jerryscript/es.next/regression-test-issue-4870.js	fail	error	Error: Segmentation fault at address 0x7ffca1cfef68
 jerryscript/es.next/regression-test-issue-4924.js	fail	assert	assertion failed: false
 jerryscript/exponentiation.js	fail	assert	assertion failed: false
 jerryscript/for-await-of-iterator-close.js	fail	assert	Test262Error: assertion failed: false
@@ -433,14 +432,14 @@ jerryscript/number-prototype-to-precision.js	fail	assert	assertion failed: false
 jerryscript/number-prototype-to-string.js	fail	assert	assertion failed: false
 jerryscript/object-pattern.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 jerryscript/object-pattern2.js	fail	error	SyntaxError: Invalid 'for in'/'for of' loop initializer expression (test.js)
-jerryscript/parser-oom.js	fail	error	Error: Segmentation fault at address 0x7ffdb4f95a70
-jerryscript/parser-oom2.js	fail	error	Error: Segmentation fault at address 0x7ffdfad8b820
+jerryscript/parser-oom.js	fail	error	Error: _expr.lhs_expression)) |lhs| {
+jerryscript/parser-oom2.js	fail	error	Error: | {
 jerryscript/private_fields.js	fail	assert	assertion failed: false
 jerryscript/promise-all-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-all-settled.js	fail	assert	assertion failed: false
 jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
-jerryscript/proxy-evil-recursion.js	fail	error	Error: Segmentation fault at address 0x7ffdf7b21fb0
+jerryscript/proxy-evil-recursion.js	fail	error	Error: proxy.zig:593:44: 0x36dfd8d in get (kiesel)
 jerryscript/proxy_get_own_property_descriptor.js	fail	error	TypeError: Proxy 'getOwnPropertyDescriptor' trap must not return 'writable: false' for non-configurable but writable property on target
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
 jerryscript/realms3.js	fail	assert	Test262Error: assertion failed: false
@@ -451,9 +450,9 @@ jerryscript/regexp-unicode.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-1556.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-1974.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2105.js	fail	error	TypeError: Cannot declare 'b' in global environment
-jerryscript/regression-test-issue-2182.js	fail	error	Error: thread 1004839 panic: integer does not fit in destination type
+jerryscript/regression-test-issue-2182.js	fail	error	Error: thread 3321723 panic: integer does not fit in destination type
 jerryscript/regression-test-issue-2190.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: Segmentation fault at address 0x7ffd2deace20
+jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: tins/json.zig:594:46: 0x35205c8 in serializeJSONProperty (kiesel)
 jerryscript/regression-test-issue-2409.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2487.js	fail	error	Test did not run to completion
@@ -464,16 +463,16 @@ jerryscript/regression-test-issue-2602.js	fail	error	Test did not run to complet
 jerryscript/regression-test-issue-2603.js	fail	error	Test did not run to completion
 jerryscript/regression-test-issue-2693.js	fail	error	Test did not run to completion
 jerryscript/regression-test-issue-2770.js	fail	error	
-jerryscript/regression-test-issue-2905.js	fail	error	Error: Segmentation fault at address 0x7ffdd9862860
+jerryscript/regression-test-issue-2905.js	fail	error	Error: Segmentation fault at address 0x7ffd01593f80
 jerryscript/regression-test-issue-3063.js	fail	error	Error: Out of memory
 jerryscript/regression-test-issue-3097.js	fail	error	ReferenceError: '$' is not defined
 jerryscript/regression-test-issue-3348.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
-jerryscript/regression-test-issue-341.js	fail	error	Error: thread 1014621 panic: Invalid UTF-8
+jerryscript/regression-test-issue-341.js	fail	error	Error: thread 3324038 panic: Invalid UTF-8
 jerryscript/regression-test-issue-3455.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3608.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3636.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-3785.js	fail	error	Error: Segmentation fault at address 0x7ffef4a67fe8
+jerryscript/regression-test-issue-3785.js	fail	error	Error: kiesel)
 jerryscript/regression-test-issue-3815.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3820.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3836.js	fail	assert	assertion failed: false
@@ -488,15 +487,15 @@ jerryscript/regression-test-issue-4149.js	fail	error	SyntaxError: Global environ
 jerryscript/regression-test-issue-4341.js	fail	error	Error: Uncaught exception: Error: Cannot right-shift BigInt by more than 18446744073709551615 bits
 jerryscript/regression-test-issue-4464.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4747.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-4848.js	fail	error	Error: Segmentation fault at address 0x7fffa2d8bef8
+jerryscript/regression-test-issue-4848.js	fail	error	Error: try internalizeJSONProperty(
 jerryscript/regression-test-issue-4890.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-4901.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-5101.js	fail	error	Error: Segmentation fault at address 0x7ffccc6bbfe0
+jerryscript/regression-test-issue-5101.js	fail	error	Error: 2:41: 0x2ce1b75 in builtinCallOrConstruct (kiesel)
 jerryscript/regression-test-issue-563.js	fail	assert	assertion failed: false
 jerryscript/stack-limit.js	fail	assert	assertion failed: false
 jerryscript/strict.js	fail	assert	assertion failed: false
 jerryscript/strict2.js	fail	assert	assertion failed: false
-jerryscript/string-prototype-lastindexof.js	fail	error	Error: thread 1027713 panic: integer overflow
+jerryscript/string-prototype-lastindexof.js	fail	error	Error: thread 3327020 panic: integer overflow
 jerryscript/string-prototype-replace.js	fail	assert	assertion failed: false
 jerryscript/string-upper-lower-case-conversion.js	fail	assert	assertion failed: false
 jerryscript/super-assignment.js	fail	assert	assertion failed: false
@@ -513,8 +512,8 @@ jillclimb/activation_snapshot/nested_destructuring_of_one_iterator_init.js	fail	
 jillclimb/activation_snapshot/parked_completions_share_live_heap_links_setup.js	fail	error	Error: Uncaught exception: [object Object]
 jillclimb/activation_snapshot/parked_with_initializer_rechecks_only_the_iteration_setup.js	fail	error	SyntaxError: Unexpected token 'function' (test.js)
 jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:6)
-jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
-jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	timeout	Test timed out
 jillclimb/array_from/public/nested_mappers.js	fail	error	got '0', expected '395'
 jillclimb/array_from_async/public/async_iterator_order.js	fail	error	got 'false', expected 'true'
 jillclimb/array_from_async/public/frozen_iterator_as_destination.js	fail	error	got 'false', expected 'true'
@@ -526,7 +525,7 @@ jillclimb/array_from_async/public/nested_mapper.js	fail	error	got 'false', expec
 jillclimb/array_from_async/public/rejected_steps.js	fail	error	got 'false', expected 'true'
 jillclimb/array_from_async/public/rejected_trap_awaits_close.js	fail	error	got 'false', expected 'true'
 jillclimb/array_from_async/public/restore_dormant_mapper.js	fail	error	got 'false', expected 'true'
-jillclimb/array_iterator/public/length_reentry.js	fail	error	Error: thread 124088 panic: access of union field 'state' while field 'completed' is active
+jillclimb/array_iterator/public/length_reentry.js	fail	error	Error: thread 3454098 panic: access of union field 'state' while field 'completed' is active
 jillclimb/array_join/public/borrowed_locale_length.js	fail	error	got 'false', expected 'true'
 jillclimb/array_join/public/intercepted_locale_method.js	fail	error	got 'false', expected 'true'
 jillclimb/array_join/public/locale_result_order.js	fail	error	got 'false', expected 'true'
@@ -557,7 +556,7 @@ jillclimb/compatibility/corpus/language.js	fail	error	ReferenceError: Binding fo
 jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
 jillclimb/compatibility/corpus/staged.js	fail	error	got 'false', expected 'true'
 jillclimb/compatibility/corpus/styles.js	fail	error	Error: Uncaught exception: compat
-jillclimb/copy_properties/execute/excluded_keys.js	fail	error	Error: thread 134215 panic: reached unreachable code
+jillclimb/copy_properties/execute/excluded_keys.js	fail	error	Error: thread 3456236 panic: reached unreachable code
 jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	got '-1', expected '520'
 jillclimb/date_builtin/embedding/constructor_fields.js	fail	error	got 'false', expected 'true'
 jillclimb/date_builtin/embedding/inherited_options.js	fail	error	got 'false', expected 'true'
@@ -572,7 +571,7 @@ jillclimb/date_parts/stable_offset.js	fail	error	TypeError: undefined is not an 
 jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	Error: Uncaught exception: Error: Unsupported Intl.DisplayNames type 'calendar'
 jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	got 'false', expected 'true'
 jillclimb/duration_format_builtin/brands_and_options.js	fail	error	got 'false', expected 'true'
-jillclimb/duration_format_builtin/nested_reads.js	fail	error	Error: Segmentation fault at address 0x7ffd19869ed8
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	Error: Segmentation fault at address 0x7ffe1f1b3fe8
 jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	RangeError: Invalid duration string "PT2S"
 jillclimb/duration_format_builtin/proxy_target.js	fail	error	RangeError: Invalid duration string "PT1S"
 jillclimb/duration_format_builtin/read_order.js	fail	error	Error: Uncaught exception: Error: Duration formatting not implemented
@@ -584,9 +583,8 @@ jillclimb/environment/providers/independent_provider_on_execution_and_restore.js
 jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, nothing was thrown
 jillclimb/format_object/embedding/isolated_formatters.js	fail	error	TypeError: undefined is not an Object
 jillclimb/format_object/embedding/native_stack.js	fail	error	got 'false', expected 'true'
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	got '2026-12-22', expected '12/22/2026'
 jillclimb/forward/dense/fixed_indices.js	fail	error	got 'false', expected 'true'
-jillclimb/function_source/retained_marker_boundary.js	fail	error	Error: thread 19472 panic: Invalid UTF-8
+jillclimb/function_source/retained_marker_boundary.js	fail	error	Error: thread 3369033 panic: Invalid UTF-8
 jillclimb/guest_realm/embedding/deferred_job_between_awaits.js	fail	error	got 'false', expected 'true'
 jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	got 'false', expected 'true'
 jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	got 'false', expected '16'
@@ -660,14 +658,14 @@ jillclimb/lower_resource/resource/throw_through_pattern_and_resource.js	fail	err
 jillclimb/lower_stmt/statement/captured_loop_cells.js	fail	error	got '1110', expected '200'
 jillclimb/lower_stmt/statement/captured_loop_cells_2.js	fail	error	got '22', expected '1'
 jillclimb/lower_stmt/statement/classic_loop_resources_6.js	fail	error	got '0', expected '1'
-jillclimb/lower_stmt/statement/labeled_iteration_2.js	fail	error	Error: thread 188638 panic: reached unreachable code
-jillclimb/lower_stmt/statement/loop_scopes_2.js	fail	error	Error: thread 189370 panic: integer overflow
+jillclimb/lower_stmt/statement/labeled_iteration_2.js	fail	error	Error: thread 3459223 panic: reached unreachable code
+jillclimb/lower_stmt/statement/loop_scopes_2.js	fail	error	Error: thread 3459273 panic: integer overflow
 jillclimb/lower_stmt/statement/statement_values.js	fail	error	got 'undefined', expected '7'
 jillclimb/lower_stmt/statement/statement_values_13.js	fail	error	got 'undefined', expected '1'
 jillclimb/lower_try/completion/completions_3.js	fail	error	got 'undefined', expected '7'
 jillclimb/lower_try/completion/completions_4.js	fail	error	got 'undefined', expected '8'
 jillclimb/lower_try/completion/completions_5.js	fail	error	got 'undefined', expected '8'
-jillclimb/math_sum/public/integer_rounding_at_overflow.js	fail	error	Error: thread 198418 panic: start index 15 is larger than end index 4
+jillclimb/math_sum/public/integer_rounding_at_overflow.js	fail	error	Error: thread 3459697 panic: start index 15 is larger than end index 4
 jillclimb/math_sum/public/nested_sums.js	fail	error	got '0', expected '101'
 jillclimb/method/script/class_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/method/script/computed_names.js	fail	error	got 'false', expected 'true'
@@ -677,7 +675,7 @@ jillclimb/method/super/computed_order_2.js	fail	error	TypeError: Cannot convert 
 jillclimb/method/super/delayed_receiver.js	fail	error	got 'false', expected 'true'
 jillclimb/method/super/null_base_2.js	fail	error	got 'undefined', expected 'true'
 jillclimb/method/super/original_home.js	fail	error	got 'false', expected 'true'
-jillclimb/module_import/bounded_stack.js	fail	error	Error: Segmentation fault at address 0x7ffdce0b9dd8
+jillclimb/module_import/bounded_stack.js	fail	error	Error: Segmentation fault at address 0x7fff43b92fb8
 jillclimb/number_format_call/reflection.js	fail	error	TypeError: undefined is not an Object
 jillclimb/number_options/guest/arabic_affixes.js	fail	error	TypeError: undefined is not an Object
 jillclimb/number_options/guest/combined_precision.js	fail	error	got 'false', expected 'true'
@@ -701,7 +699,7 @@ jillclimb/object_environment/recheck_after_effects_4.js	fail	error	ReferenceErro
 jillclimb/object_environment/scope_depth_and_completion_2.js	fail	error	TypeError: This value must be a string or String object
 jillclimb/object_environment/strict_class_reads_in_sloppy_frames_10.js	fail	error	ReferenceError: 'n' is not defined
 jillclimb/observations/bound_is_distinct_from_host_failure.js	fail	error	Error: Out of memory
-jillclimb/operand/hooks/recursive_membership_trap.js	fail	error	got 'false', expected 'true'
+jillclimb/operand/hooks/recursive_membership_trap.js	fail	error	Error: Segmentation fault at address 0x7fff5c4eafc8
 jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/parse_context/constructor_ancestry_2.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parse_scope/private_membership_scope.js	fail	error	expected a SyntaxError, nothing was thrown
@@ -715,7 +713,7 @@ jillclimb/parser/cover_grammar_errors_10.js	fail	error	expected a SyntaxError, g
 jillclimb/parser/identifier_contexts_3.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parser/lexical_contexts_12.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parser/lexical_contexts_13.js	fail	error	expected a SyntaxError, got ReferenceError: 'B' is not defined
-jillclimb/parser/lexical_contexts_15.js	fail	error	Error: thread 39683 panic: access of union field 'function_environment' while field 'global_environment' is active
+jillclimb/parser/lexical_contexts_15.js	fail	error	Error: thread 3372838 panic: access of union field 'function_environment' while field 'global_environment' is active
 jillclimb/parser/member_grammar_12.js	fail	error	expected a SyntaxError, got ReferenceError: 'f' is not defined
 jillclimb/parser/member_grammar_13.js	fail	error	expected a SyntaxError, got ReferenceError: 'f' is not defined
 jillclimb/parser/member_grammar_14.js	fail	error	expected a SyntaxError, got ReferenceError: 'f' is not defined
@@ -734,11 +732,11 @@ jillclimb/parser/restricted_expressions_5.js	fail	error	expected a SyntaxError, 
 jillclimb/parser/restricted_expressions_6.js	fail	error	expected a SyntaxError, got ReferenceError: 'a' is not defined
 jillclimb/parser/restricted_expressions_7.js	fail	error	expected a SyntaxError, got ReferenceError: 'b' is not defined
 jillclimb/parser/script_declarations_33.js	fail	error	expected a SyntaxError, nothing was thrown
-jillclimb/parser/statement_contexts_32.js	fail	error	Error: thread 45989 panic: reached unreachable code
-jillclimb/parser/statement_contexts_33.js	fail	error	Error: thread 46077 panic: reached unreachable code
-jillclimb/parser/statement_contexts_36.js	fail	error	Error: thread 46115 panic: attempt to use null value
+jillclimb/parser/statement_contexts_32.js	fail	error	Error: thread 3374102 panic: reached unreachable code
+jillclimb/parser/statement_contexts_33.js	fail	error	Error: thread 3374126 panic: reached unreachable code
+jillclimb/parser/statement_contexts_36.js	fail	error	Error: thread 3374151 panic: attempt to use null value
 jillclimb/parser/statement_contexts_37.js	fail	error	expected a SyntaxError, nothing was thrown
-jillclimb/parser/statement_contexts_39.js	fail	error	Error: thread 46443 panic: attempt to use null value
+jillclimb/parser/statement_contexts_39.js	fail	error	Error: thread 3374216 panic: attempt to use null value
 jillclimb/parser/statement_contexts_40.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parser/statement_contexts_41.js	fail	error	expected a SyntaxError, got ReferenceError: 'x' is not defined
 jillclimb/parser/statement_contexts_48.js	fail	error	expected a SyntaxError, got ReferenceError: 'x' is not defined
@@ -766,7 +764,7 @@ jillclimb/regexp/replace_script/replacement_window_after_coercion.js	fail	error	
 jillclimb/regexp/replace_script/source_escapes.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/script/native_match_history.js	fail	error	Error: Uncaught exception: 1
 jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: thread 249762 panic: integer overflow
+jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: thread 3463436 panic: integer overflow
 jillclimb/relative_call/inherited_options.js	fail	error	TypeError: undefined is not an Object
 jillclimb/relative_call/intercepted_inputs.js	fail	error	Error: Uncaught exception: Error: Duration formatting not implemented
 jillclimb/relative_call/nested_callbacks.js	fail	error	got 'false', expected 'true'
@@ -779,8 +777,8 @@ jillclimb/string_builtin/public/locale_case_order.js	fail	error	got 'false', exp
 jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
 jillclimb/tail_call/strict_returns_3.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 jillclimb/tail_call/strict_returns_5.js	fail	error	got '8', expected '7'
-jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	Error: Segmentation fault at address 0x7ffe9743afb8
-jillclimb/temporal_compare/nested_comparisons.js	fail	error	Error: Segmentation fault at address 0x7ffffc430ff8
+jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	Error: Uncaught exception: Error: Stack overflow
+jillclimb/temporal_compare/nested_comparisons.js	fail	error	got '99', expected '0'
 jillclimb/temporal_display/nested_option_getters.js	fail	error	got 'false', expected 'true'
 jillclimb/temporal_input/legacy_city_links.js	fail	error	got 'false', expected 'true'
 jillclimb/temporal_input/nested_fields.js	fail	error	got 'false', expected 'true'
@@ -789,7 +787,7 @@ jillclimb/typed_visit/small_stack.js	fail	error	Error: Uncaught exception: Error
 jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	SyntaxError: Invalid base64 string
 jillclimb/uint8_builtin/script/codec_aliases.js	fail	error	SyntaxError: Invalid base64 string
 jillclimb/uint8_builtin/script/malformed_suffix.js	fail	error	got 'false', expected 'true'
-jillclimb/view_reference/bounded_stack.js	fail	error	Error: Segmentation fault at address 0x7fff0a1b3810
+jillclimb/view_reference/bounded_stack.js	fail	error	Error: Segmentation fault at address 0x7ffcb6d9ef60
 jillclimb/view_reference/delete_element.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reference/indices_and_names.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/intercepted_descriptor.js	fail	error	got 'false', expected 'true'
@@ -860,7 +858,7 @@ lumen/bytecode/object_literal/literal_closures_preserve_captured_values_and_acce
 lumen/cached_batch_rechecks_fixed_and_indexed_inputs_in_execution_order.js	fail	assert	Error: Uncaught exception: Error: assertion failed
 lumen/cached_replace_guards_stateful_regexp_and_indexed_prototype.js	fail	assert	Error: Uncaught exception: Error: assertion failed
 lumen/cached_search_rechecks_live_inputs_and_publishes_last_success.js	fail	assert	Error: Uncaught exception: Error: assertion failed
-lumen/captured_for_vars_share_one_binding_across_iterations_and_labels.js	fail	error	Error: thread 4073708 panic: reached unreachable code
+lumen/captured_for_vars_share_one_binding_across_iterations_and_labels.js	fail	error	Error: thread 3328567 panic: reached unreachable code
 lumen/captured_slots_keep_ownership_across_recursion_and_reassignment.js	fail	error	TypeError: undefined is not an Object
 lumen/char_at_retains_units_and_rechecks_the_method_and_operands.js	fail	error	TypeError: undefined is not an Object
 lumen/control_heads_can_be_followed_by_regexp_statements.js	fail	error	SyntaxError: Unexpected token 'identifier' (test.js)
@@ -881,7 +879,7 @@ lumen/global_captures_are_fresh_and_keep_legacy_state.js	fail	assert	Error: Unca
 lumen/indexed_search_prefix_rechecks_storage_and_replays_aliases_once.js	fail	assert	Error: Uncaught exception: Error: assertion failed
 lumen/interpreter/arrays/regexp_capture_arrays_keep_descriptors_indices_and_unicode_values.js	fail	error	TypeError: undefined is not an Object
 lumen/jit/local_slot/local_property_get_preserves_reentrant_gc_and_thrown_values.js	fail	error	TypeError: undefined is not an Object
-lumen/labelled_break_closes_iterator_and_preserves_outer_handler.js	fail	error	Error: thread 4078109 panic: integer overflow
+lumen/labelled_break_closes_iterator_and_preserves_outer_handler.js	fail	error	Error: thread 3329645 panic: integer overflow
 lumen/object_stacks_keep_identity_across_spills_holes_and_reflection.js	fail	error	TypeError: undefined is not an Object
 lumen/parsed_identifiers_outlive_temporary_sources_and_relexing.js	fail	error	SyntaxError: Unexpected token 'function' (test.js)
 lumen/postfix_updates_allow_division.js	fail	error	SyntaxError: Unexpected token 'identifier' (test.js)
@@ -920,12 +918,12 @@ lumen/tests/jit_literal_test_concat_append_and_remainder_guards.js	fail	error	Er
 lumen/tests/jit_map_unary_arrow_preserves_identity_captures_and_throws.js	fail	error	TypeError: undefined is not an Object
 lumen/tests/jit_regexp_array_guard_rechecks_elements_bounds_and_program.js	fail	error	Error: Uncaught exception: warm
 lumen/tests/jit_regexp_batch_keeps_match_order_and_replays_guard_misses.js	fail	error	Error: Uncaught exception: reset
-lumen/tests/lastindexof_bounds_match_starts_in_utf16_units.js	fail	error	Error: thread 96006 panic: integer overflow
+lumen/tests/lastindexof_bounds_match_starts_in_utf16_units.js	fail	error	Error: thread 3385881 panic: integer overflow
 lumen/tests/lexical_substatement.js	fail	error	ReferenceError: 'f' is not defined
 lumen/tests/listformat_to_parts_and_temporal_removed_methods.js	fail	error	TypeError: undefined is not an Object
 lumen/tests/locale_canonicalization_and_likely_subtags.js	fail	error	got 'hy-arevmda', expected 'hyw'
 lumen/tests/named_eval_defaults.js	fail	error	got '', expected 'm'
-lumen/tests/native_calls_preserve_receivers_search_positions_and_proxy_errors.js	fail	error	Error: thread 97046 panic: integer overflow
+lumen/tests/native_calls_preserve_receivers_search_positions_and_proxy_errors.js	fail	error	Error: thread 3386201 panic: integer overflow
 lumen/tests/number_methods_fixed.js	fail	error	got '-0', expected '0'
 lumen/tests/object_methods_keep_home_for_arrows_parameters_and_eval.js	fail	error	got '2,4,4,4,7,simple,get prop,set prop,plain,true,true', expected '2,4,4,4,7,simple,get prop,set prop,plain,true,false'
 lumen/tests/object_to_locale_string.js	fail	error	got '1, 2', expected '1,2'
@@ -945,23 +943,23 @@ lumen/tests/typed_array_intrinsic.js	fail	error	case 0: got '1, 2, 3', expected 
 lumen/warmed_push_respects_prevent_extensions_on_shared_literals.js	fail	error	got '3/3/true/1,2', expected 'TypeError/2/false/1,2'
 nova/destructuringDefault.test.js	fail	assert	assertThrowsReferenceError:
 quickjs/array-sort-identical-values.js	fail	assert	assertion failed: got |0,1,2,3|, expected |3,2,1,0|
-quickjs/async-generator-reentry.js	fail	error	Error: thread 486863 panic: reached unreachable code
+quickjs/async-generator-reentry.js	fail	error	Error: thread 3331252 panic: reached unreachable code
 quickjs/atom-string-slice.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/atomics-store-leak.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1354.js	fail	error	SyntaxError: Invalid RegExp pattern: unexpected end
-quickjs/bug1355.js	fail	error	Error: thread 487350 panic: reached unreachable code
+quickjs/bug1355.js	fail	error	Error: thread 3331410 panic: reached unreachable code
 quickjs/bug1591.js	fail	assert	assertion failed: got |Invalid RegExp pattern: duplicate group name|, expected |too many named groups|
 quickjs/bug1661.js	fail	assert	assertion failed: got |false|, expected |true| (saved is undefined)
-quickjs/bug1672/Array.prototype.every.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.filter.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.every.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.filter.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.find.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.findIndex.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.findLast.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.findLastIndex.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.forEach.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.forEach.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.includes.js	fail	timeout	Test timed out
-quickjs/bug1672/Array.prototype.indexOf.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.indexOf.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.map.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.reduce.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.reduceRight.js	fail	timeout	Test timed out
@@ -974,8 +972,8 @@ quickjs/bug633/0.js	fail	error	SyntaxError: Global object already has a non-conf
 quickjs/bug633/1.js	fail	error	SyntaxError: Global object already has a non-configurable property 'undefined'
 quickjs/bug648.js	fail	error	Error: Uncaught exception: Error: ok
 quickjs/bug652.js	fail	assert	assertion failed: got |[object Object]|, expected |undefined|
-quickjs/bug741.js	fail	error	Error: killed by SIGKILL
-quickjs/bug775.js	fail	error	Error: Segmentation fault at address 0x7ffeb312fdd8
+quickjs/bug741.js	fail	timeout	Test timed out
+quickjs/bug775.js	fail	error	Error: Segmentation fault at address 0x7ffc472e2c88
 quickjs/bug776.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 quickjs/bug832.js	fail	error	TypeError: Could not convert object to string
 quickjs/eval-closure-var-limit.js	fail	assert	assertion failed: got |false|, expected |true|
@@ -1051,16 +1049,15 @@ spidermonkey-jit/auto-regress/bug690933.js	fail	error	Error: Out of memory
 spidermonkey-jit/auto-regress/bug691593.js	fail	error	ReferenceError: 'f' is not defined
 spidermonkey-jit/auto-regress/bug710192.js	fail	assert	Expected test to throw error of type Error, got Test262Error: assertEq: got undefined, expected 1234
 spidermonkey-jit/auto-regress/bug726636.js	fail	error	Expected test to throw error of type Error, but did not throw error
-spidermonkey-jit/auto-regress/bug735313.js	fail	error	Error: Segmentation fault at address 0x7fff49ec2fb0
+spidermonkey-jit/auto-regress/bug735313.js	fail	error	Error: /Value.zig:820:51: 0x2d0ae07 in toPrimitiveImpl (kiesel)
 spidermonkey-jit/auto-regress/bug743094.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 spidermonkey-jit/auto-regress/bug757428.js	fail	error	TypeError: Forbidden property access
 spidermonkey-jit/auto-regress/bug771027.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: Unexpected token 'identifier' (test.js)
-spidermonkey-jit/auto-regress/bug782129.js	fail	error	Error: Segmentation fault at address 0x7fff21a48f48
 spidermonkey-jit/auto-regress/bug790921.js	fail	error	SyntaxError: Unexpected token 'function' (evalScript:2:8)
 spidermonkey-jit/auto-regress/bug811616.js	fail	error	Expected test to throw error of type TypeError, but did not throw error
 spidermonkey-jit/basic/array-tosource.js	fail	error	TypeError: Cannot convert undefined to Object
 spidermonkey-jit/basic/bug-826124.js	fail	assert	assertEq: got 1, expected 2
-spidermonkey-jit/basic/bug1013922.js	fail	error	Error: Segmentation fault at address 0x7ffec4664ce0
+spidermonkey-jit/basic/bug1013922.js	fail	error	Error: ssion)) |lhs| {
 spidermonkey-jit/basic/bug1106982.js	fail	assert	assertEq: got 3, expected 2
 spidermonkey-jit/basic/bug1170355.js	fail	timeout	Test timed out
 spidermonkey-jit/basic/bug510655.js	fail	error	SyntaxError: Unexpected token '[' (eval:1:1)
@@ -1077,7 +1074,7 @@ spidermonkey-jit/basic/bug646968-4.js	fail	error	ReferenceError: Binding for 'x'
 spidermonkey-jit/basic/bug674776.js	fail	error	TypeError: undefined is not a constructor
 spidermonkey-jit/basic/bug675889.js	fail	error	TypeError: Forbidden property access
 spidermonkey-jit/basic/bug691797-regexp-2.js	fail	assert	assertEq: got ad, expected undefined
-spidermonkey-jit/basic/bug708819.js	fail	error	Error: Segmentation fault at address 0x7ffeb0ab4ae0
+spidermonkey-jit/basic/bug708819.js	fail	error	Error: . Return ? func.[[Call]](thisValue, argList).
 spidermonkey-jit/basic/bug786114.js	fail	assert	assertEq: got [object Object][object Object][object Object], expected o!o!o!
 spidermonkey-jit/basic/bug787309.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: Unexpected token 'try' (test.js)
 spidermonkey-jit/basic/bug787848.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: Unexpected token 'try' (test.js)
@@ -1087,7 +1084,7 @@ spidermonkey-jit/basic/bug827104.js	fail	assert	assertEq: got TypeError: Cannot 
 spidermonkey-jit/basic/bug832203.js	fail	error	SyntaxError: Unexpected token '(' (eval:1:1)
 spidermonkey-jit/basic/bug839420.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/bug854124.js	fail	assert	assertEq: got undefined, expected p
-spidermonkey-jit/basic/bug882416.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 2886931 panic: attempt to use null value
+spidermonkey-jit/basic/bug882416.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3403434 panic: attempt to use null value
 spidermonkey-jit/basic/bug920484.js	fail	error	TypeError: [object Object] is not a Intl.Collator object
 spidermonkey-jit/basic/bug934997.js	fail	assert	assertEq: got TypeError: undefined is not an Object, expected TypeError: "foo".b is not a function
 spidermonkey-jit/basic/destructuring-default.js	fail	assert	Error: Uncaught exception: Error: Assertion failed: expected exception SyntaxError, no exception thrown
@@ -1255,7 +1252,7 @@ spidermonkey/ecma/String/15.5.4.12-5.js	fail	error	FAILED! var s = new String( S
 spidermonkey/ecma/TypeConversion/9.3.1-3.js	fail	error	FAILED! parseInt(s1,10) == 1.7976931348623157e+308 || parseInt(s1,10) == Infinity = false expected: true
 spidermonkey/ecma_2/Statements/try-003.js	fail	error	FAILED! eval( throw "boo" ) = FAIL: DID NOT HIT INNER FINALLY BLOCK expected: PASS
 spidermonkey/ecma_2/Statements/try-006.js	fail	error	FAILED! TryWith( hello ) = Exception thrown:: [object Object] expected: Exception thrown:: hello
-spidermonkey/ecma_3/Array/regress-322135-02.js	fail	error	Error: killed by SIGKILL
+spidermonkey/ecma_3/Array/regress-322135-02.js	fail	timeout	Test timed out
 spidermonkey/ecma_3/Array/regress-387501.js	fail	assert	assertEq: got f, o, o, expected f,o,o: Array.prototype.toString|toLocaleString|toSource are generic
 spidermonkey/ecma_3/Date/15.9.3.2-1.js	fail	error	FAILED! Section 0 of test -  11/69/2004 : Expected value '0', Actual value 'NaN'
 spidermonkey/ecma_3/Date/15.9.5.3.js	fail	error	FAILED! (Date.parse(now.toDateString()) - (midnight(now)).valueOf()) == 0 = false expected: true
@@ -1287,7 +1284,7 @@ spidermonkey/ecma_5/Object/object-toString-01.js	fail	error	TypeError: Could not
 spidermonkey/ecma_5/RegExp/exec.js	fail	assert	assertEq: got -17, expected 0
 spidermonkey/ecma_5/RegExp/instance-property-storage-introspection.js	fail	error	TypeError: Cannot convert undefined to Object
 spidermonkey/ecma_5/RegExp/regexp-space-character-class.js	fail	error	FAILED! [reported from test()] Correct space character class in regexes : Expected value 'true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false', Actual value 'true,true,true,true,true,true,false,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false'
-spidermonkey/ecma_5/String/replace-math.js	fail	error	Error: thread 3325999 panic: integer overflow
+spidermonkey/ecma_5/String/replace-math.js	fail	error	Error: thread 3487072 panic: integer overflow
 spidermonkey/ecma_5/String/string-space-trim.js	fail	assert	assertEq: got ᠎, expected
 spidermonkey/ecma_5/String/string-upper-lower-mapping.js	fail	assert	assertEq: got 83, expected 223
 spidermonkey/ecma_5/eval/line-terminator-paragraph-terminator.js	fail	assert	assertEq: got false, expected true: U+2028 is not a valid string character
@@ -1384,22 +1381,22 @@ spidermonkey/js1_2/regexp/RegExp_multiline_as_array.js	fail	error	FAILED! RegExp
 spidermonkey/js1_2/regexp/RegExp_rightContext.js	fail	error	FAILED! 'abc123xyz'.match(/123/); RegExp.rightContext = undefined expected: xyz
 spidermonkey/js1_2/regexp/RegExp_rightContext_as_array.js	fail	error	FAILED! 'abc123xyz'.match(/123/); RegExp['$''] = undefined expected: xyz
 spidermonkey/js1_5/Array/regress-313153.js	fail	error	TypeError: Cannot convert undefined to Object
-spidermonkey/js1_5/Array/regress-350256-01.js	fail	error	Error: thread 3361821 panic: integer does not fit in destination type
+spidermonkey/js1_5/Array/regress-350256-01.js	fail	error	Error: thread 3494969 panic: integer does not fit in destination type
 spidermonkey/js1_5/Date/regress-301738-01.js	fail	error	FAILED! month f l : Expected value 'Thu Jan 14 0100 16:07:02 GMT-0752', Actual value 'Invalid Date'
 spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected value 'Wed Nov 29 1899', Actual value 'Invalid Date'
 spidermonkey/js1_5/Date/regress-346363.js	fail	error	FAILED! [reported from test()] Date.prototype.setFullYear() : Expected value 'true', Actual value 'false'
-spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	Error: Segmentation fault at address 0x7fffb0c80cd0
+spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	Error: nt_folding.zig:349:25: 0x30969f7 in constantFoldLogicalExpression (kiesel)
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value '[3, ,]', Actual value '[3, , ]'
 spidermonkey/js1_5/Function/regress-364023.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/GC/regress-319980-01.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/Regress/regress-104077.js	fail	error	FAILED! [reported from test()] Section 11 of test -  : Expected value '8', Actual value '6'
 spidermonkey/js1_5/Regress/regress-179524.js	fail	error	FAILED! [reported from test()] Section 14 of test -  : Expected value 'A', Actual value 'a'
-spidermonkey/js1_5/Regress/regress-192414.js	fail	error	Error: Segmentation fault at address 0x7ffef5fcbf00
-spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 42.120'
+spidermonkey/js1_5/Regress/regress-192414.js	fail	error	Error: ^
+spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 41.890'
 spidermonkey/js1_5/Regress/regress-248444.js	fail	error	FAILED! toString/toSource of RegExp should escape slashes Section 1 of test -  : Expected value '/[^\\/]+$/', Actual value '/[^\\\\/]+$/'
-spidermonkey/js1_5/Regress/regress-256501.js	fail	error	Error: Segmentation fault at address 0x7fffeeb4dce0
+spidermonkey/js1_5/Regress/regress-256501.js	fail	error	Error: el/src/language/Parser.zig:2513:107: 0x2f587db in acceptStatement (kiesel)
 spidermonkey/js1_5/Regress/regress-290575.js	fail	error	FAILED! Syntax Error Function to string when more than 65536 arguments : Expected value 'Error', Actual value 'No Error'
-spidermonkey/js1_5/Regress/regress-311629.js	fail	error	Error: Segmentation fault at address 0x7ffc9dc0efb0
+spidermonkey/js1_5/Regress/regress-311629.js	fail	error	Error: Segmentation fault at address 0x7ffe83a95fc0
 spidermonkey/js1_5/Regress/regress-317476.js	fail	error	FAILED! The error thrown by JS_ReportError should be catchable : Expected value 'error', Actual value 'no error'
 spidermonkey/js1_5/Regress/regress-321971.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/Regress/regress-330352.js	fail	error	TypeError: Cannot convert undefined to Object
@@ -1407,7 +1404,7 @@ spidermonkey/js1_5/Regress/regress-350312.js	fail	error	FAILED! [reported from t
 spidermonkey/js1_5/Regress/regress-352208.js	fail	error	FAILED! [reported from test()] new Function("setter/*
 spidermonkey/js1_5/Regress/regress-366122.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/Regress/regress-58116.js	fail	error	FAILED! Compute Daylight savings time correctly regardless of year Section 3 of test -  0000-07-1  : Expected value '420', Actual value '480'
-spidermonkey/js1_5/Regress/regress-96526-002.js	fail	error	Error: Segmentation fault at address 0x7ffd86ce2f60
+spidermonkey/js1_5/Regress/regress-96526-002.js	fail	error	Error: Segmentation fault at address 0x7fff526339f0
 spidermonkey/js1_5/Scope/regress-184107.js	fail	error	ReferenceError: 'f' is not defined
 spidermonkey/js1_5/Scope/regress-185485.js	fail	error	FAILED! [reported from test()] Section 4 of test -  : Expected value 'function', Actual value 'undefined'
 spidermonkey/js1_5/extensions/regress-346494-01.js	fail	error	SyntaxError: Unexpected token '(' (eval:1:1)
@@ -1429,7 +1426,7 @@ spidermonkey/js1_8/regress/regress-467495-03.js	fail	error	FAILED! [reported fro
 spidermonkey/js1_8/regress/regress-467495-05.js	fail	error	FAILED! [reported from test()] TCF_FUN_CLOSURE_VS_VAR is necessary : Expected value 'function x() {}', Actual value '1'
 spidermonkey/js1_8/regress/regress-467495-06.js	fail	error	Error: Uncaught exception: Bad r[1]
 spidermonkey/js1_8/regress/regress-469625-03.js	fail	assert	FAILED! [reported from test()] Do not assert: script->objectsOffset != 0 : Expected value 'TypeError: (intermediate value)[Symbol.iterator](...).next(...).value is null', Actual value 'TypeError: Cannot convert null to Object'
-spidermonkey/js1_8/regress/regress-476655.js	fail	error	Error: thread 3473965 panic: integer overflow
+spidermonkey/js1_8/regress/regress-476655.js	fail	error	Error: thread 3504481 panic: integer overflow
 spidermonkey/js1_8_1/extensions/regress-477187.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	error	Error: killed by SIGKILL
@@ -1456,13 +1453,13 @@ spidermonkey/js1_8_5/regress/regress-665355.js	fail	assert	assertEq: got false, 
 spidermonkey/js1_8_5/regress/regress-694306.js	fail	assert	assertEq: got false, expected true
 v8/accessors-no-prototype.js	fail	error	Failure: expected <false> found <true>
 v8/array-concat.js	fail	error	Error: killed by SIGKILL
-v8/array-isarray.js	fail	error	Error: Segmentation fault at address 0x7ffce5dc5ff8
-v8/array-join.js	fail	error	Error: Segmentation fault at address 0x7ffdbb0c8e88
+v8/array-isarray.js	fail	error	Error: Segmentation fault at address 0x7fffb2565ff8
+v8/array-join.js	fail	error	Error: Segmentation fault at address 0x7fff6a961d28
 v8/array-tolocalestring.js	fail	error	Failure: expected <"1,"> found <"1,[object Object]">
-v8/array-tostring-stack-overflow.js	fail	error	Error: Segmentation fault at address 0x7ffec60d0e78
+v8/array-tostring-stack-overflow.js	fail	error	Error: Segmentation fault at address 0x7ffc70d68b18
 v8/array-tostring.js	fail	error	Failure: expected <"1,2,3,4"> found <"1, 2, 3, 4">
-v8/ascii-regexp-subject.js	fail	error	Error: killed by SIGKILL
-v8/big-array-literal.js	fail	error	Error: Segmentation fault at address 0x7ffeccd73c70
+v8/ascii-regexp-subject.js	fail	timeout	Test timed out
+v8/big-array-literal.js	fail	error	Error: Segmentation fault at address 0x7ffdd3225f48
 v8/big-object-literal.js	fail	error	Error: killed by SIGKILL
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined>
 v8/bugs/bug-617.js	fail	error	TypeError: [object Object] is not callable
@@ -1494,7 +1491,7 @@ v8/es6/destructuring-assignment.js	fail	error	SyntaxError: Invalid left-hand sid
 v8/es6/destructuring.js	fail	error	Failure: expected <1> found <undefined>
 v8/es6/for-each-in-catch.js	fail	error	Failure: expected <true> found <false>
 v8/es6/function-name.js	fail	error	Failure: expected <"42"> found <"">
-v8/es6/generator-destructuring.js	fail	error	Error: thread 1158534 panic: reached unreachable code
+v8/es6/generator-destructuring.js	fail	error	Error: thread 3421463 panic: reached unreachable code
 v8/es6/generators-iteration.js	fail	error	TypeError: undefined is not an Object
 v8/es6/generators-parsing.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es6/generators-states.js	fail	error	TypeError: Cannot convert undefined to Object
@@ -1505,13 +1502,13 @@ v8/es6/math-expm1.js	fail	error	Failure: expected <2.7182818284590455> found <2.
 v8/es6/math-hypot.js	fail	error	Failure: expected <"5e+300 +- 1e+285"> found <null>
 v8/es6/object-tostring.js	fail	error	Failure: expected <"[object global]"> found <"[object Object]">
 v8/es6/promise-all-overflow-1.js	fail	error	Error: killed by SIGKILL
-v8/es6/promise-lookup-getter-setter.js	fail	error	Error: thread 1162536 panic: attempt to use null value
+v8/es6/promise-lookup-getter-setter.js	fail	error	Error: thread 3422018 panic: attempt to use null value
 v8/es6/proxies-accesschecks.js	fail	assert	Object <{"message":"unreachable"}> is not an instance of <TypeError> but of <Test262Error>
 v8/es6/proxies-for.js	fail	error	Failure: expected <[]> found <["p3","p4"]>
 v8/es6/proxies-json.js	fail	error	Error: Out of memory
 v8/es6/proxies-ownkeys.js	fail	error	Error: Out of memory
-v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: Segmentation fault at address 0x7ffcd6236f18
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: Segmentation fault at address 0x7ffc43ceafb0
+v8/es6/proxies-prototype-handler-stackoverflow.js	fail	error	Error: esel/src/builtins/ordinary.zig:500:23: 0x3242b21 in get (kiesel)
+v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: kiesel)
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/proxies-with.js	fail	error	Failure: expected <{}> found <[object Object]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"[object Object] is not a constructor">
@@ -1526,6 +1523,7 @@ v8/es6/regress-static-field-await-identifier.js	fail	error	Did not throw excepti
 v8/es6/regress-strict-octal-after-rbrace.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es6/regress/regress-4211.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es6/regress/regress-576662.js	fail	error	Did not throw exception
+v8/es6/regress/regress-crbug-465671-null.js	fail	error	Error: Segmentation fault at address 0x7fff75528db8
 v8/es6/sloppy-restrictive-block-function.js	fail	error	ReferenceError: 'f' is not defined
 v8/es6/string-endswith.js	fail	error	Failure: expected <"String.prototype.endsWith() argument must not be a regular expression"> found <"First argument to String.prototype.endsWith must not be a regular expression">
 v8/es6/string-iterator.js	fail	error	TypeError: undefined is not an Object
@@ -1535,8 +1533,7 @@ v8/es6/templates.js	fail	error	Failure: expected <"\\n\\n\\n"> found <"\\\\\\n\\
 v8/es6/unicode-regexp-ignore-case-noi18n.js	fail	error	Failure: expected <false> found <true>
 v8/es7/exponentiation-operator.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es8/async-await-interleaved.js	fail	assert	Test262Error: Failure: expected <7> found <0>
-v8/es8/regress/regress-624300.js	fail	error	Error: Segmentation fault at address 0x7ffe625bafd8
-v8/es9/object-rest-basic.js	fail	error	Error: thread 1170591 panic: reached unreachable code
+v8/es9/object-rest-basic.js	fail	error	Error: thread 3424095 panic: reached unreachable code
 v8/extinction/array.js	fail	error	Failure: expected <undefined> found <undefined>
 v8/for-in.js	fail	error	SyntaxError: Unexpected token '(' (test.js)
 v8/function-call.js	fail	error	Failure: expected <true> found <false>
@@ -1553,10 +1550,10 @@ v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	assert	
 v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	assert	Test262Error: Failure: expected <"0,44,1,42,2"> found <"0,1,2,3,4,5,6,7,8,9,44,42">
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	Failure: expected <2048> found <2046>
 v8/harmony/bigint/div-special-cases.js	fail	error	Error: killed by SIGKILL
-v8/harmony/bigint/exp.js	fail	timeout	Test timed out
-v8/harmony/bigint/misc.js	fail	error	Error: killed by SIGKILL
+v8/harmony/bigint/exp.js	fail	error	Error: killed by SIGKILL
+v8/harmony/bigint/misc.js	fail	timeout	Test timed out
 v8/harmony/bigint/regress-fftmul-2.js	fail	error	Error: killed by SIGKILL
-v8/harmony/bigint/regressions.js	fail	timeout	Test timed out
+v8/harmony/bigint/regressions.js	fail	error	Error: killed by SIGKILL
 v8/harmony/bigint/sar.js	fail	error	Error: Uncaught exception: Error: Cannot right-shift BigInt by more than 18446744073709551615 bits
 v8/harmony/bigint/shl.js	fail	error	Error: Uncaught exception: Error: Cannot left-shift BigInt by more than 18446744073709551615 bits
 v8/harmony/bigint/tonumber.js	fail	error	Failure: expected <"fffffffffffff"> found <"4503599627370495">
@@ -1568,14 +1565,14 @@ v8/harmony/harmony-string-pad-start.js	fail	error	Did not throw exception, expec
 v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0>
 v8/harmony/iterator-helpers.js	fail	error	Error: Uncaught exception: Error: Throw return
 v8/harmony/logical-assignment-function-name.js	fail	error	Failure: expected <""> found <"x">
-v8/harmony/modules-async-error-parent-entry.js	fail	error	Error: thread 1173795 panic: reached unreachable code
+v8/harmony/modules-async-error-parent-entry.js	fail	error	Error: thread 3425120 panic: reached unreachable code
 v8/harmony/modules-import-attributes-4.js	fail	assert	SyntaxError: Import attribute 'notARealAssertion' is not supported
 v8/harmony/modules-import-meta.js	fail	error	TypeError: Cannot convert undefined to Object
-v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	Error: thread 1174936 panic: attempt to use null value
-v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	Error: thread 1174977 panic: attempt to use null value
-v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	Error: thread 1176010 panic: attempt to use null value
-v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	Error: thread 1176626 panic: attempt to use null value
-v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	Error: thread 1177010 panic: attempt to use null value
+v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	Error: thread 3425418 panic: attempt to use null value
+v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	Error: thread 3425446 panic: attempt to use null value
+v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	Error: thread 3425534 panic: attempt to use null value
+v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	Error: thread 3425602 panic: attempt to use null value
+v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	Error: thread 3425637 panic: attempt to use null value
 v8/harmony/modules-import-rqstd-order-top-level-await-8.js	fail	error	Failure: expected <["1_udir_a","1_udir_b","1_uind","2"]> found <["1_udir_a","1_udir_b","2","1_uind"]>
 v8/harmony/nullish.js	fail	error	Did not throw exception, expected SyntaxError
 v8/harmony/optional-chaining-this-private.js	fail	error	Failure: expected <undefined> found <undefined>
@@ -1583,7 +1580,7 @@ v8/harmony/optional-chaining-this.js	fail	error	Failure: expected <undefined> fo
 v8/harmony/optional-chaining.js	fail	error	Failure: expected <0> found <undefined>
 v8/harmony/private-accessors.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 v8/harmony/private-fields-nonextensible-global-proxy-no-lazy-feedback.js	fail	error	TypeError: [object Object] is not extensible
-v8/harmony/private-methods.js	fail	error	Error: thread 1179653 panic: attempt to use null value
+v8/harmony/private-methods.js	fail	error	Error: thread 3426377 panic: attempt to use null value
 v8/harmony/private-name-scopes.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:5)
 v8/harmony/promise-any-overflow-1.js	fail	error	Error: killed by SIGKILL
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
@@ -1595,24 +1592,24 @@ v8/harmony/regress/regress-369010108.js	fail	assert	Test262Error: Object <{}> is
 v8/harmony/regress/regress-369652654.js	fail	assert	Test262Error: Object <{}> is not an instance of <RangeError> but of <Error>
 v8/harmony/regress/regress-436181695.js	fail	assert	Test262Error: Failure (array length): expected <7> found <10>
 v8/harmony/regress/regress-454630441.js	fail	error	Failure: expected <8> found <16>
-v8/harmony/set-difference.js	fail	error	Error: thread 1181088 panic: integer part of floating point value out of bounds
-v8/harmony/set-intersection.js	fail	error	Error: thread 1181112 panic: integer part of floating point value out of bounds
-v8/harmony/set-is-disjoint-from.js	fail	error	Error: thread 1181119 panic: integer part of floating point value out of bounds
-v8/harmony/set-is-subset-of.js	fail	error	Error: thread 1181588 panic: integer part of floating point value out of bounds
-v8/harmony/set-is-superset-of.js	fail	error	Error: thread 1182277 panic: integer part of floating point value out of bounds
+v8/harmony/set-difference.js	fail	error	Error: thread 3426728 panic: integer part of floating point value out of bounds
+v8/harmony/set-intersection.js	fail	error	Error: thread 3426741 panic: integer part of floating point value out of bounds
+v8/harmony/set-is-disjoint-from.js	fail	error	Error: thread 3426767 panic: integer part of floating point value out of bounds
+v8/harmony/set-is-subset-of.js	fail	error	Error: thread 3426768 panic: integer part of floating point value out of bounds
+v8/harmony/set-is-superset-of.js	fail	error	Error: thread 3426832 panic: integer part of floating point value out of bounds
 v8/harmony/static-private-methods.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:6)
 v8/intl-numberformat-formattoparts.js	fail	error	TypeError: undefined is not an Object
 v8/iterator-helpers/regress-513276110.js	fail	error	Did not throw exception, expected TypeError
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"Invalid JSON document">
-v8/json-parser-recursive.js	fail	error	Error: Segmentation fault at address 0x7fffbbb6af78
+v8/json-parser-recursive.js	fail	error	Error: ^
 v8/json-stringify-recursive.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
 v8/json.js	fail	error	Failure: expected <"1979-01-11T08:00:00.000Z"> found <null>
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.7160234575585908>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.6665747292454055>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not an Object
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
-v8/modules-init4.js	fail	error	Error: thread 1078000 panic: reached unreachable code
+v8/modules-init4.js	fail	error	Error: thread 3336660 panic: reached unreachable code
 v8/modules-this.js	fail	error	Failure: expected <undefined> found <[object Object]>
 v8/number-tostring-big-integer.js	fail	error	Failure: expected <"314404114120101444444424000000000000000"> found <"1.2345e+27">
 v8/number-tostring-func.js	fail	error	Failure: expected <"5a.1eb851eb852"> found <"90.12">
@@ -1634,9 +1631,8 @@ v8/regexp-capture.js	fail	error	Failure: expected <"undefined"> found <"null">
 v8/regexp-duplicate-named-groups.js	fail	error	Did not throw exception while parsing
 v8/regexp-global.js	fail	error	Failure: expected <true> found <false>
 v8/regexp-indexof.js	fail	error	Failure (lastMatch): expected <"abc"> found <undefined>
-v8/regexp-stack-overflow.js	fail	error	Error: Segmentation fault at address 0x7ffde7ec9cf8
 v8/regexp-static.js	fail	error	Failure: expected <"abc123.456def"> found <undefined>
-v8/regexp-unicode-sets.js	fail	error	Error: thread 1108352 panic: null pointer passed as argument 2, which is declared to never be null
+v8/regexp-unicode-sets.js	fail	error	Error: thread 3338531 panic: null pointer passed as argument 2, which is declared to never be null
 v8/regexp/drain.js	fail	timeout	Test timed out
 v8/regress-367066330.js	fail	error	
 v8/regress/redeclaration-error-types.js	fail	error	Object <{}> is not an instance of <SyntaxError> but of <TypeError>
@@ -1655,13 +1651,13 @@ v8/regress/regress-1176504.js	fail	error	Did not throw exception
 v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
 v8/regress/regress-1213516.js	fail	error	Failure: expected <1> found <0>
-v8/regress/regress-1215653.js	fail	error	Error: Segmentation fault at address 0x7ffd6a17fff8
+v8/regress/regress-1215653.js	fail	error	Error: Segmentation fault at address 0x7ffd75b5bf70
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false>
-v8/regress/regress-1236560.js	fail	error	Error: Segmentation fault at address 0x7ffef0d59c88
+v8/regress/regress-1236560.js	fail	error	Error: Segmentation fault at address 0x7ffdf81eb958
 v8/regress/regress-1243989.js	fail	error	TypeError: Cannot convert undefined to Object
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-136048.js	fail	error	Failure: expected <"SyntaxError: Invalid regular expression flags"> found <"SyntaxError: Invalid RegExp flags '\\\\u0069' (eval:1:6)">
-v8/regress/regress-1404863.js	fail	error	Error: Segmentation fault at address 0x7ffd422cbf80
+v8/regress/regress-1404863.js	fail	error	Error: Segmentation fault at address 0x7ffd51288f68
 v8/regress/regress-1432470.js	fail	error	RangeError: Cannot allocate buffer of size 1073741824
 v8/regress/regress-1494164.js	fail	error	TypeError: Cannot convert undefined to Object
 v8/regress/regress-1980.js	fail	error	Failure: expected <"Method Error.prototype.toString called on incompatible receiver invalid"> found <"\\"invalid\\" is not an Object">
@@ -1683,6 +1679,7 @@ v8/regress/regress-386487312.js	fail	error	Failure: expected <"-0.00000123449999
 v8/regress/regress-396.js	fail	error	Failure: expected <"1995"> found <"NaN">
 v8/regress/regress-3976.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-398067539.js	fail	error	Failure: expected <"{\\"-∞\\":-9007199254740992}"> found <"{\\"-Infinity\\":-9007199254740992}">
+v8/regress/regress-411210.js	fail	error	Error: Segmentation fault at address 0x7ffdee9f1d78
 v8/regress/regress-4214.js	fail	error	Failure: expected <{}> found <[object Object]>
 v8/regress/regress-438523582.js	fail	error	Did not throw exception
 v8/regress/regress-444805.js	fail	error	Error: Uncaught exception: Error: just error
@@ -1690,7 +1687,7 @@ v8/regress/regress-450328966.js	fail	error	TypeError: 34212362 is not an Object
 v8/regress/regress-4640.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-4693.js	fail	error	SyntaxError: Lexical declaration has duplicate binding 'f' (test.js)
 v8/regress/regress-472504.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
-v8/regress/regress-481519344.js	fail	error	Error: Segmentation fault at address 0x7ffc9acbcfc8
+v8/regress/regress-481519344.js	fail	error	Error: Segmentation fault at address 0x7ffc24eadc88
 v8/regress/regress-484904778.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-485267831.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-494306044.js	fail	error	Failure: expected <28> found <29>
@@ -1703,13 +1700,14 @@ v8/regress/regress-509312809.js	fail	error	RangeError: Cannot allocate buffer of
 v8/regress/regress-514732056.js	fail	error	Did not throw exception, expected Error
 v8/regress/regress-522126182.js	fail	error	Error: Out of memory
 v8/regress/regress-525472602.js	fail	error	Error: Out of memory
+v8/regress/regress-543994.js	fail	error	Error: Segmentation fault at address 0x7ffefa863be8
 v8/regress/regress-549231120.js	fail	error	Failure: expected <"en-u-va-posix"> found <"en-posix">
 v8/regress/regress-5566.js	fail	error	TypeError: Cannot convert undefined to Object
 v8/regress/regress-557076207.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-566974791.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-567222737-2.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 v8/regress/regress-567222737-5.js	fail	error	SyntaxError: Unexpected token '{' (test.js)
-v8/regress/regress-567827593.js	fail	error	Error: thread 1799476 panic: attempt to unwrap error: Limit
+v8/regress/regress-567827593.js	fail	error	Error: thread 2413309 panic: attempt to unwrap error: Limit
 v8/regress/regress-573037572.js	fail	error	TypeError: undefined is not an Object
 v8/regress/regress-573263262.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-573962535.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:27)
@@ -1724,7 +1722,7 @@ v8/regress/regress-578775.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-581.js	fail	timeout	Test timed out
 v8/regress/regress-582760202.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-586878505.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-587416477.js	fail	error	Error: Segmentation fault at address 0x7ffed15f73c0
+v8/regress/regress-587416477.js	fail	error	Error: Segmentation fault at address 0x7ffcf9a1fcc0
 v8/regress/regress-592046877.js	fail	assert	Test262Error: Failure: expected <true> found <false>
 v8/regress/regress-592302376.js	fail	error	Failure: expected <70> found <68>
 v8/regress/regress-5927.js	fail	error	Did not throw exception, expected TypeError
@@ -1734,32 +1732,31 @@ v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue state
 v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"und">
 v8/regress/regress-655573.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-678917.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-681984.js	fail	error	Error: Segmentation fault at address 0x7ffec4ae5c98
-v8/regress/regress-689016.js	fail	error	Error: thread 1515336 panic: integer does not fit in destination type
+v8/regress/regress-681984.js	fail	error	Error: Segmentation fault at address 0x7fffa131afb8
+v8/regress/regress-689016.js	fail	error	Error: thread 3439709 panic: integer does not fit in destination type
 v8/regress/regress-693500.js	fail	error	TypeError: 0 is not an Object
 v8/regress/regress-696332.js	fail	error	ReferenceError: 'foo' is not defined
 v8/regress/regress-720247.js	fail	error	ReferenceError: 'a' is not defined
-v8/regress/regress-729671.js	fail	error	Error: Segmentation fault at address 0x7ffcc4763fd0
+v8/regress/regress-729671.js	fail	error	Error: ^
 v8/regress/regress-748069.js	fail	error	Error: Out of memory
-v8/regress/regress-7716.js	fail	error	Error: Segmentation fault at address 0x7ffd7eaf4ff8
+v8/regress/regress-7716.js	fail	error	Error: c/builtins/proxy.zig:949:27: 0x36d45d6 in call (kiesel)
 v8/regress/regress-779407.js	fail	error	Error: Out of memory
-v8/regress/regress-786573.js	fail	error	Error: thread 1519716 panic: integer does not fit in destination type
+v8/regress/regress-786573.js	fail	error	Error: thread 3440959 panic: integer does not fit in destination type
 v8/regress/regress-791334.js	fail	error	Failure: expected <undefined> found <[object Object]>
-v8/regress/regress-796427.js	fail	error	Error: Segmentation fault at address 0x7ffcd99cde38
-v8/regress/regress-797481.js	fail	error	Error: Segmentation fault at address 0x7ffe490b7fb8
-v8/regress/regress-8033.js	fail	error	Error: thread 1522500 panic: reached unreachable code
+v8/regress/regress-796427.js	fail	error	Error: /src/builtins/builtin_function.zig:102:34: 0x2ce11f7 in call (kiesel)
+v8/regress/regress-797481.js	fail	error	Error: n_function.zig:232:41: 0x2ce1b75 in builtinCallOrConstruct (kiesel)
+v8/regress/regress-8033.js	fail	error	Error: thread 3441214 panic: reached unreachable code
 v8/regress/regress-852258.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-852765.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <SyntaxError>
 v8/regress/regress-857.js	fail	error	Failure: expected <1283326536000> found <null>
 v8/regress/regress-8630.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 v8/regress/regress-8708.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
-v8/regress/regress-896326.js	fail	error	Error: thread 1524386 panic: integer does not fit in destination type
+v8/regress/regress-896326.js	fail	error	Error: thread 3442075 panic: integer does not fit in destination type
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
 v8/regress/regress-91.js	fail	error	Failure: expected <126> found <125>
 v8/regress/regress-91008.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-91120.js	fail	error	ReferenceError: 'g' is not defined
 v8/regress/regress-921382.js	fail	error	Object <{}> is not an instance of <SyntaxError> but of <ReferenceError>
-v8/regress/regress-923723.js	fail	error	Error: Segmentation fault at address 0x7fff96dffb78
 v8/regress/regress-944.js	fail	error	Failure: expected <1290722550500> found <null>
 v8/regress/regress-9560.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 v8/regress/regress-980891.js	fail	error	SyntaxError: Invalid RegExp pattern: too many captures
@@ -1783,41 +1780,41 @@ v8/regress/regress-crbug-1415249.js	fail	error	Did not throw exception, expected
 v8/regress/regress-crbug-1426357.js	fail	error	Failure: expected <4> found <0>
 v8/regress/regress-crbug-1440685.js	fail	error	TypeError: false is not an Object
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
-v8/regress/regress-crbug-1500898.js	fail	error	Error: Segmentation fault at address 0x7ffe4a4318c0
+v8/regress/regress-crbug-1500898.js	fail	error	Error: n ? func.[[Call]](thisValue, argList).
 v8/regress/regress-crbug-158185.js	fail	error	Failure: expected <"0023456"> found <"23456">
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: Invalid RegExp pattern: too many captures
-v8/regress/regress-crbug-335592004.js	fail	error	Error: Segmentation fault at address 0x7fff86ccaea0
+v8/regress/regress-crbug-335592004.js	fail	error	Error: ig:583:23: 0x3242aa9 in set (kiesel)
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: Cannot serialize cyclic object to JSON
 v8/regress/regress-crbug-352586.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
 v8/regress/regress-crbug-357052.js	fail	error	Error: Out of memory
 v8/regress/regress-crbug-357137.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
-v8/regress/regress-crbug-387031.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <0> found <null>
 v8/regress/regress-crbug-451013.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
 v8/regress/regress-crbug-482998.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
 v8/regress/regress-crbug-515897.js	fail	error	Failure: expected <"\\\\\\\\\\\\/"> found <"\\\\\\\\\\\\\\\\/">
-v8/regress/regress-crbug-516592.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-522380.js	fail	error	Object <{}> is not an instance of <RangeError> but of <Error>
 v8/regress/regress-crbug-523308.js	fail	error	Failure: expected <"Error: reference_error is not defined"> found <"Error: 'reference_error' is not defined">
 v8/regress/regress-crbug-592340.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-614727.js	fail	error	Error: thread 1541040 panic: integer does not fit in destination type
+v8/regress/regress-crbug-614727.js	fail	error	Error: thread 3448254 panic: integer does not fit in destination type
 v8/regress/regress-crbug-621611.js	fail	error	Failure: expected <2.718281828459045> found <2.7182818284590455>
 v8/regress/regress-crbug-627934.js	fail	error	Error: Out of memory
 v8/regress/regress-crbug-688567.js	fail	error	Failure: expected <"a,b,c,d,e,f,g,h"> found <"">
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: undefined is not an Object
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: undefined is not a constructor
 v8/regress/regress-crbug-740591.js	fail	error	ReferenceError: 'c' is not defined
-v8/regress/regress-crbug-779344.js	fail	error	Error: Segmentation fault at address 0x7ffda0964ff8
+v8/regress/regress-crbug-779344.js	fail	error	Error: proxy.zig:956:21: 0x36d4817 in call (kiesel)
 v8/regress/regress-crbug-808192.js	fail	error	Error: Uncaught exception: Error: Stack overflow
-v8/regress/regress-crbug-892472-1.js	fail	error	Error: Segmentation fault at address 0x7ffdd9547f38
-v8/regress/regress-crbug-892472-2.js	fail	error	Error: Segmentation fault at address 0x7ffc84ce3ff0
+v8/regress/regress-crbug-892472-1.js	fail	error	Error: 0x2e79ccc in test (kiesel)
+v8/regress/regress-crbug-892472-2.js	fail	error	Error: ^
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-902672.js	fail	error	Error: Out of memory
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: Binding for 'globalThis' is not initialized
-v8/regress/regress-crbug-913222.js	fail	error	Error: Segmentation fault at address 0x7ffe19350df0
+v8/regress/regress-crbug-913222.js	fail	error	Error: .function => if (self.acceptFunctionExpression()) |function_expression|
 v8/regress/regress-crbug-918301.js	fail	error	Error: Out of memory
 v8/regress/regress-create-exception.js	fail	error	Failure (e: TypeError: Could not set property): expected <true> found <false>
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object">
@@ -1827,6 +1824,7 @@ v8/regress/regress-v8-10602.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12472.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12671.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12705.js	fail	error	Did not throw exception, expected TypeError
+v8/stackoverflow-underapplication.js	fail	error	Error: Segmentation fault at address 0x7ffcaa7eaf18
 v8/str-to-num.js	fail	error	Failure: expected <7.922816251426436e+28> found <7.922816251426434e+28>
 v8/strict-mode-eval.js	fail	error	Failure: expected <true> found <false>
 v8/string-match.js	fail	error	Failure (Nonglobal-$&): expected <"A"> found <undefined>

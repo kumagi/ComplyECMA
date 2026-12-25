@@ -12,12 +12,12 @@ array-methods/to-locale-string.js	fail	error	Error: Error: Values differ: actual
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Error: Error: Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	Error: Error: events[1]: actual=expr target, expected=key source
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: with statement is not supported
+assignment/compound-add-super-instructions.js	fail	error	Error: Error: Values differ: actual=2, expected=1
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Error: Error: Values differ: actual=false, expected=true
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Error: Error: Values differ: actual=5, expected=3
 assignment/strict-global-reference-before-coercion.js	fail	error	Error: Error: Values differ: actual=false, expected=true
 assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	Error: Error: Values differ: actual=undefined, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Error: Error: Values differ: actual=2, expected=1
-bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: BigInt is too small for the operation result
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Error: Error: Values differ: actual=false, expected=true
 bigint/int64-boundaries.js	fail	error	Error: Error: Values differ: actual=undefined, expected=true
 bigint/literals-across-word-boundaries.js	fail	error	Error: Error: Values differ: actual=undefined, expected=1
@@ -52,7 +52,7 @@ direct-eval/generator-arguments.js	fail	error	ReferenceError: Property 'argument
 direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	Error: Error: Values differ: actual=function, expected=undefined
 direct-eval/one-source-at-one-site-sees-the-current-values.js	fail	error	ReferenceError: Property 'x' doesn't exist
 direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	Error: Error: Values differ: actual=none, expected=param
-direct-eval/spread-calls-of-eval.js	fail	error	SyntaxError: Invalid expression encountered
+direct-eval/spread-calls-of-eval.js	fail	error	Error: Error: Values differ: actual=global, expected=local
 direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: with statement is not supported
 direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: async generators are unsupported
@@ -261,7 +261,6 @@ proxy/for-in-over-a-proxy.js	fail	error	Error: Error: Array length: actual=4, ex
 proxy/global-assignment-around-getter.js	fail	error	TypeError: Cannot set prototype of immutable prototype object
 proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	TypeError: Cannot set prototype of immutable prototype object
 reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: using declarations are not yet supported
-reentry/array-arguments.js	fail	error	Error: Error: Values differ: actual=, expected=TypeError
 reentry/array-elements.js	fail	error	Error: Error: Values differ: actual=1, expected=3
 reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	SyntaxError: with statement is not supported
 reentry/objects.js	fail	error	SyntaxError: 1:19:with statement is not supported
@@ -280,7 +279,6 @@ regexp-modified/species-constructor.js	fail	error	Error: Error: Array length: ac
 regexp-modified/species-getter-of-regexp.js	fail	error	Error: Error: Array length: actual=0, expected=2
 regexp-modified/subclass.js	fail	error	Error: Error: Array length: actual=3, expected=6
 sort/short-length-returns-without-element-access.js	fail	error	TypeError: Cannot assign to read-only property
-spread-arguments/lone-spread.js	fail	error	SyntaxError: Invalid expression encountered
 string-appends/hidden-readers-see-every-append.js	fail	error	ReferenceError: Property 'r' doesn't exist
 string-mappings/html-attribute-quotes.js	fail	error	TypeError: undefined is not a function
 string-mappings/locale-case.js	fail	error	Error: Error: Values differ: actual=I, expected=İ
@@ -328,6 +326,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	Error: Error: ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist

@@ -17,7 +17,7 @@ import sys
 JSE = os.path.expanduser(os.environ.get("JSE", "~/develop/jsengines"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 out = os.path.abspath(sys.argv[1])
-work = os.path.join(JSE, "work/retry")
+work = os.path.join(JSE, "work/retry", os.path.basename(out))   # so that runs do not collide
 env = dict(os.environ, PARALLEL="1", THREADS="4", TIMEOUT="60000")
 ROOT = {"test262": JSE + "/test262/test", "enginetests": JSE + "/enginetests/tests",
         "scripts": JSE + "/scripts-suite/testdata/scripts"}

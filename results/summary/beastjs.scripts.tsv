@@ -2,12 +2,14 @@ arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=o
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: expecting ';'
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+array-methods/splice-of-long-arrays.js	fail	error	RangeError: too many arguments in function call (only 65534 allowed)
 array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=2, expected=1
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: actual=false, expected=true
+builtins/regexp-literal-fastpath.js	fail	error	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
@@ -153,6 +155,7 @@ reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error
 reentry/array-elements.js	fail	error	Values differ: actual=b, expected=a
 regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=2, expected=4
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	Error: killed by SIGKILL
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0

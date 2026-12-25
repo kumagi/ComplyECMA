@@ -19,10 +19,12 @@ arguments/reads-after-a-forwarding-call-exposes-the-object.js	fail	error	SyntaxE
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Error: not implemented
 arguments/reads-of-the-length-and-elements.js	fail	error	Error: Array[5]: actual=undefined, expected=1
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: Syntax error
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	SyntaxError: Syntax error
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Syntax error
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: Syntax error
 array-hole-store/hole-store.js	fail	error	Error: Values differ: actual=false, expected=true
 array-length/indices-around-int32-limit.js	fail	error	SyntaxError: Syntax error
+array-length/sparse-single-step-decrement.js	fail	error	Error: Values differ: actual=true, expected=false
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: Syntax error
 array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: Syntax error
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	SyntaxError: Syntax error
@@ -34,37 +36,49 @@ array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	er
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	SyntaxError: Syntax error
 array-methods/filter-over-changing-match-rates.js	fail	error	SyntaxError: Syntax error
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	SyntaxError: Syntax error
+array-methods/pop-and-method-call-add-fusion.js	fail	error	Error: not implemented
+array-methods/push-pop-storage-transitions.js	fail	error	Error: Values differ: actual=0, expected=1
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	SyntaxError: Syntax error
 array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: Syntax error
 array-methods/shift-on-sparse-private-arrays.js	fail	error	Error: Values differ: actual=2128, expected=3079
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Array.from is not a function
+array-methods/splice-of-long-arrays.js	fail	error	SyntaxError: Syntax error
 array-methods/spread-string-fast-path.js	fail	error	SyntaxError: Syntax error
 array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: Syntax error
 array-methods/to-locale-string.js	fail	error	SyntaxError: Syntax error
+array-methods/unshift-of-long-arrays.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	SyntaxError: Syntax error
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: Syntax error
+assignment/add-inc-loop-fusion.js	fail	error	Error: Array[0]: actual=4, expected=6
 assignment/append-plain-object-index.js	fail	error	Error: not implemented
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: Syntax error
+assignment/compound-add-accessors.js	fail	error	SyntaxError: Syntax error
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: Syntax error
 assignment/compound-coercion-and-setter.js	fail	error	SyntaxError: Syntax error
 assignment/computed-read-after-key-coercion.js	fail	error	SyntaxError: Syntax error
 assignment/destructuring-resolves-global-before-getter.js	fail	error	SyntaxError: Syntax error
 assignment/destructuring-rhs-retains-result.js	fail	error	SyntaxError: Syntax error
 assignment/destructuring-source-assigned-to-target.js	fail	error	SyntaxError: Syntax error
+assignment/direct-single-arg-call.js	fail	error	SyntaxError: Syntax error
 assignment/failed-strict-store-converts-key-once.js	fail	error	SyntaxError: Syntax error
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: Syntax error
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: Syntax error
 assignment/member-reference-before-getter.js	fail	error	SyntaxError: Syntax error
 assignment/member-reference-before-value.js	fail	error	SyntaxError: Syntax error
+assignment/packed-int-compound-updates.js	fail	error	TypeError: Object.is is not a function
+assignment/same-property-compound-updates.js	fail	error	SyntaxError: Syntax error
 assignment/setter-observes-old-destination.js	fail	error	SyntaxError: Syntax error
 assignment/strict-global-reference-before-coercion.js	fail	error	SyntaxError: Syntax error
 assignment/throwing-setter-preserves-destination.js	fail	error	SyntaxError: Syntax error
 assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	SyntaxError: Syntax error
 assignment/unresolvable-name-before-global-lexical.js	fail	error	SyntaxError: Syntax error
 assignment/updates-of-literal-indices.js	fail	error	Error: not implemented
+assignment/warm-element-updates.js	fail	error	ReferenceError: [Float64Array] is not defined
+assignment/warm-property-updates.js	fail	error	SyntaxError: Syntax error
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: Syntax error
 bigint/a-sum-accumulated-in-a-loop-carries-past-512-bits.js	fail	error	SyntaxError: Syntax error
 bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	SyntaxError: Syntax error
@@ -77,6 +91,7 @@ bigint/map-and-set-keys.js	fail	error	SyntaxError: Syntax error
 bigint/multiplication-results.js	fail	error	SyntaxError: Syntax error
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: Syntax error
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: Syntax error
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: Syntax error
 captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: Syntax error
 captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: Syntax error
 captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: Syntax error
@@ -112,6 +127,7 @@ class-fields/cached-definition-receivers.js	fail	error	SyntaxError: Syntax error
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: Syntax error
 class-fields/literal-initializers.js	fail	error	SyntaxError: Syntax error
 class-inline-new/inline-new.js	fail	error	SyntaxError: Syntax error
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	SyntaxError: Syntax error
 concatenation-deque/deque.js	fail	error	TypeError: paired.codePointAt is not a function
 concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: Syntax error
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: Syntax error
@@ -203,6 +219,7 @@ general/array-length-after-a-cached-property-store.js	fail	error	SyntaxError: Sy
 general/array-literal-spread-of-each-kind-of-array.js	fail	error	SyntaxError: Syntax error
 general/array-methods.js	fail	error	SyntaxError: Syntax error
 general/array-rest-observes-getters-and-throwing-steps.js	fail	error	SyntaxError: Syntax error
+general/array-skip-holes-proto-and-arraylike.js	fail	error	SyntaxError: Syntax error
 general/array-with-a-few-holes.js	fail	error	Error: Array[0]: actual=34, expected=4
 general/arrow-function-own-keys.js	fail	error	SyntaxError: Syntax error
 general/assignment-result-survives-a-setter.js	fail	error	SyntaxError: Syntax error
@@ -270,6 +287,7 @@ general/destructuring-source-survives-nested-targets.js	fail	error	SyntaxError: 
 general/destructuring.js	fail	error	SyntaxError: Syntax error
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	SyntaxError: Syntax error
 general/dollar-substitutions-in-string-replacement.js	fail	error	SyntaxError: Syntax error
+general/empty-counting-loops.js	fail	error	SyntaxError: Syntax error
 general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	SyntaxError: Syntax error
 general/exact-ties-finer-than-one-ulp.js	fail	error	SyntaxError: Syntax error
 general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	SyntaxError: Syntax error
@@ -296,6 +314,7 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: Syntax error
 general/function-own-keys-after-an-assignment.js	fail	error	Error: Array length: actual=2, expected=6
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Array length: actual=2, expected=5
+general/fused-call-return-frame-reuse.js	fail	error	SyntaxError: Syntax error
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: Syntax error
 general/generator-nested-return.js	fail	error	SyntaxError: Syntax error
 general/generator-return-runs-finally.js	fail	error	SyntaxError: Syntax error
@@ -481,7 +500,7 @@ general/toexponential-rounding-and-exponents.js	fail	error	Error: Values differ:
 general/tofixed-and-toprecision-truncate-their-digit-counts.js	fail	error	SyntaxError: Syntax error
 general/tofixed-rounding-and-long-fractions.js	fail	error	SyntaxError: Syntax error
 general/tolowercase-of-a-long-string-keeps-its-characters-whole.js	fail	error	TypeError: repeat is not a function
-general/toprecision-fixed-maximum-precision.js	fail	error	Error: Values differ: actual=-1.100000000000000056102041415262426937715645181015133857727050781250000000000000000000000000000000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000��, expected=-0.000001100000000000000056102041415262426937715645181015133857727050781250000000000000000000000000000000000
+general/toprecision-fixed-maximum-precision.js	fail	error	Error: Values differ: actual=-1.100000000000000056102041415262426937715645181015133857727050781250000000000000000000000000000000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000F:, expected=-0.000001100000000000000056102041415262426937715645181015133857727050781250000000000000000000000000000000000
 general/toprecision-fixed-rounding-and-exponent-carry.js	fail	error	Error: Values differ: actual=1.25e+00, expected=1.3
 general/toprecision-rounding-of-integer-and-fraction-digits.js	fail	error	SyntaxError: Syntax error
 general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	TypeError: sameValue.toWellFormed is not a function
@@ -518,6 +537,7 @@ global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Erro
 global-variables/enumeration-of-the-global-object.js	fail	error	SyntaxError: Syntax error
 global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	SyntaxError: Syntax error
 global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	SyntaxError: Syntax error
+global-variables/single-arg-global-call-fusion.js	fail	error	Error: not implemented
 global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	SyntaxError: Syntax error
 global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: Syntax error
 increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: Syntax error
@@ -713,10 +733,14 @@ regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: Syntax error
 regexp-modified/species-constructor.js	fail	error	SyntaxError: Syntax error
 regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: Syntax error
 regexp-modified/subclass.js	fail	error	SyntaxError: Syntax error
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: Syntax error
 regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	SyntaxError: Syntax error
 regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	TypeError: cannot read property '0' of null
 regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Error: Values differ: actual=, expected=undefined
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: Syntax error
 regexp-non-ascii/legacy-static-getters.js	fail	error	TypeError: repeat is not a function
+regexp-non-ascii/nested-alt-dispatch-limit.js	fail	error	TypeError: repeat is not a function
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: Syntax error
 regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Error: Values differ: actual=������, expected=����
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: Syntax error
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Syntax error
@@ -736,6 +760,7 @@ string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: Synt
 string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: Syntax error
 string-appends/generators-and-async-functions.js	fail	error	SyntaxError: Syntax error
 string-appends/hidden-readers-see-every-append.js	fail	error	TypeError: long.repeat is not a function
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: Syntax error
 string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: Syntax error
 string-appends/reads-before-appends.js	fail	error	SyntaxError: Syntax error
 string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: Syntax error
@@ -801,6 +826,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	SyntaxError:
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: Syntax error
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	SyntaxError: Syntax error
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	SyntaxError: Syntax error
+temporal-time-zones/iana-dot-segments.js	fail	error	SyntaxError: Syntax error
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: Syntax error
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: Syntax error
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	SyntaxError: Syntax error

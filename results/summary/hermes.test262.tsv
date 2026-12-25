@@ -357,10 +357,6 @@ test/built-ins/Array/fromAsync/thisarg-omitted-sloppy.js	fail	error	TypeError: u
 test/built-ins/Array/fromAsync/thisarg-omitted-strict.js	fail	error	TypeError: undefined is not a function
 test/built-ins/Array/fromAsync/thisarg-primitive-sloppy.js	fail	error	TypeError: undefined is not a function
 test/built-ins/Array/fromAsync/thisarg-primitive-strict.js	fail	error	TypeError: undefined is not a function
-test/built-ins/Array/length/define-own-prop-length-coercion-order-set.js	fail	error	`"use strict"; array.length = length` throws a TypeError exception Expected a TypeError to be thrown but no exception was thrown at all
-test/built-ins/Array/length/define-own-prop-length-coercion-order.js	fail	error	Object.defineProperty(array, "length", {value: length, writable: true}) throws a TypeError exception Expected a TypeError to be thrown but no exception was thrown at all
-test/built-ins/Array/length/define-own-prop-length-error.js	fail	error	Expected a RangeError but got a TypeError
-test/built-ins/Array/length/define-own-prop-length-overflow-order.js	fail	error	Object.defineProperty([], "length", {value: -1, configurable: true}) throws a RangeError exception Expected a RangeError but got a TypeError
 test/built-ins/Array/length/define-own-prop-length-overflow-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/Array/of/proto-from-ctor-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/Array/proto-from-ctor-realm-one.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -7285,22 +7281,10 @@ test/built-ins/TypedArrayConstructors/internals/Get/key-is-out-of-bounds.js	fail
 test/built-ins/TypedArrayConstructors/internals/GetOwnProperty/BigInt/detached-buffer-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/TypedArrayConstructors/internals/GetOwnProperty/detached-buffer-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/TypedArrayConstructors/internals/GetOwnProperty/immutable-buffer.js	fail	error	no arg factories match include immutable and exclude undefined
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/abrupt-from-ordinary-has-parent-hasproperty.js	fail	error	(Testing with BigInt64Array and makePassthrough.)
 test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/detached-buffer-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/infinity-with-detached-buffer.js	fail	error	SyntaxError: with statement is not supported
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/inherited-property.js	fail	error	42 Expected SameValue(«true», «false») to be true (Testing with BigInt64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/key-is-greater-than-last-index.js	fail	error	Reflect.has(sample, "1") must return false Expected SameValue(«true», «false») to be true (Testing with BigInt64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/key-is-lower-than-zero.js	fail	error	Reflect.has(sample, "-1") must return false Expected SameValue(«true», «false») to be true (Testing with BigInt64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/key-is-minus-zero.js	fail	error	Reflect.has(sample, "-0") must return false Expected SameValue(«true», «false») to be true (Testing with BigInt64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/BigInt/key-is-not-integer.js	fail	error	1.1 Expected SameValue(«true», «false») to be true (Testing with BigInt64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/abrupt-from-ordinary-has-parent-hasproperty.js	fail	error	(Testing with Float64Array and makePassthrough.)
 test/built-ins/TypedArrayConstructors/internals/HasProperty/detached-buffer-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/built-ins/TypedArrayConstructors/internals/HasProperty/infinity-with-detached-buffer.js	fail	error	SyntaxError: with statement is not supported
-test/built-ins/TypedArrayConstructors/internals/HasProperty/inherited-property.js	fail	error	42 Expected SameValue(«true», «false») to be true (Testing with Float64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/key-is-greater-than-last-index.js	fail	error	Reflect.has(sample, "1") must return false Expected SameValue(«true», «false») to be true (Testing with Float64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/key-is-lower-than-zero.js	fail	error	Reflect.has(sample, "-1") must return false Expected SameValue(«true», «false») to be true (Testing with Float64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/key-is-minus-zero.js	fail	error	Reflect.has(sample, "-0") must return false Expected SameValue(«true», «false») to be true (Testing with Float64Array and makePassthrough.)
-test/built-ins/TypedArrayConstructors/internals/HasProperty/key-is-not-integer.js	fail	error	1.1 Expected SameValue(«true», «false») to be true (Testing with Float64Array and makePassthrough.)
 test/built-ins/TypedArrayConstructors/internals/HasProperty/resizable-array-buffer-auto.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
 test/built-ins/TypedArrayConstructors/internals/HasProperty/resizable-array-buffer-fixed.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
 test/built-ins/TypedArrayConstructors/internals/OwnPropertyKeys/integer-indexes-resizable-array-buffer-auto.js	fail	error	Expected SameValue(«"undefined"», «"function"») to be true
@@ -11631,10 +11615,9 @@ test/language/expressions/async-generator/yield-thenable-create-resolving-functi
 test/language/expressions/await/async-generator-interleaved.js	fail	error	SyntaxError: async generators are unsupported
 test/language/expressions/await/for-await-of-interleaved.js	fail	error	SyntaxError: async generators are unsupported
 test/language/expressions/call/eval-realm-indirect.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-test/language/expressions/call/eval-spread-empty-leading.js	fail	error	SyntaxError: Invalid expression encountered
-test/language/expressions/call/eval-spread-empty-trailing.js	fail	error	SyntaxError: Invalid expression encountered
-test/language/expressions/call/eval-spread-empty.js	fail	error	SyntaxError: Invalid expression encountered
-test/language/expressions/call/eval-spread.js	fail	error	SyntaxError: Invalid expression encountered
+test/language/expressions/call/eval-spread-empty-leading.js	fail	error	Expected SameValue(«"local"», «0») to be true
+test/language/expressions/call/eval-spread-empty-trailing.js	fail	error	Expected SameValue(«"local"», «0») to be true
+test/language/expressions/call/eval-spread.js	fail	error	Expected SameValue(«"local"», «1») to be true
 test/language/expressions/call/eval-strictness-inherit-non-strict.js	fail	error	SyntaxError: 1:1:with statement is not supported
 test/language/expressions/call/tco-call-args.js	fail	error	RangeError: Maximum call stack size exceeded
 test/language/expressions/call/tco-member-args.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -17056,9 +17039,6 @@ test/staging/sm/Array/from_primitive.js	fail	error	Expected SameValue(«true», 
 test/staging/sm/Array/from_realms.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/Array/getter-name.js	fail	error	TypeError: Cannot read property 'get' of undefined
 test/staging/sm/Array/isArray.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-test/staging/sm/Array/redefine-nonwritable-length-custom-conversion-call-counts.js	fail	error	TypeError: property is not writable
-test/staging/sm/Array/redefine-nonwritable-length-custom-conversion-throw.js	fail	error	Expected a SyntaxError but got a TypeError
-test/staging/sm/Array/redefine-nonwritable-length-nonnumeric.js	fail	error	TypeError: property is not writable
 test/staging/sm/Array/species.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/Array/splice-species-changes-length.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
 test/staging/sm/Array/to-length.js	fail	error	Expected SameValue(«RangeError: invalid array length», «"invoked"») to be true
@@ -17078,7 +17058,6 @@ test/staging/sm/Date/non-iso.js	fail	error	Expected SameValue(«NaN», «8578451
 test/staging/sm/Date/time-components-negative-zero.js	fail	error	Expected SameValue(«-0», «0») to be true
 test/staging/sm/Date/to-temporal-instant.js	fail	error	TypeError: undefined is not a function
 test/staging/sm/Error/AggregateError.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-test/staging/sm/Error/constructor-ordering.js	fail	error	Expected SameValue(«1», «0») to be true
 test/staging/sm/Function/10.2.1.1.6.js	fail	error	SyntaxError: with statement is not supported
 test/staging/sm/Function/arguments-iterator.js	fail	error	Expected [10, 20, 30] to be structurally equal to [10, 40, 30].
 test/staging/sm/Function/arguments-parameter-shadowing.js	fail	error	Expected SameValue(«true», «false») to be true
@@ -17168,7 +17147,6 @@ test/staging/sm/TypedArray/filter-species.js	fail	error	Expected Int8Array {0: 2
 test/staging/sm/TypedArray/forEach.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/TypedArray/from_realms.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/TypedArray/getter-name.js	fail	error	TypeError: Cannot read property 'get' of undefined
-test/staging/sm/TypedArray/has-property-op.js	fail	error	Expected SameValue(«true», «false») to be true
 test/staging/sm/TypedArray/includes.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/TypedArray/iterator-next-with-detached.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 test/staging/sm/TypedArray/iterator.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine

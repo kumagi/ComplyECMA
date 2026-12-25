@@ -9,8 +9,8 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 | suite | what | tests |
 |---|---|---|
 | `test262` | the official conformance suite, at a [pinned revision](results/test262-revision.txt) | 54,110 |
-| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 889 |
-| `enginetests` | regression tests of twelve engine projects, [curated](enginetests/SOURCES.md) | 13,631 |
+| `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 915 |
+| `enginetests` | regression tests of twelve engine projects, [curated](enginetests/SOURCES.md) | 13,635 |
 
 The site shows the last two together as "stress tests", sorted into 16 categories by what
 they test (`scripts/categories.py`).
@@ -100,8 +100,7 @@ python3 scripts/gen_report.py
 
 To spread the work over several machines, copy `scripts/hosts.example.sh` to
 `scripts/hosts.local.sh`; `install_engine.sh` and `retry_timeouts.py` run on the
-machine itself. SpiderMonkey 45 is the hard one to build: it needs Python 2.7,
-which the installer compiles.
+machine itself.
 
 Ekuma is a Go library without a command line and goes through its own test
 runner; `run_engine.sh ekuma` starts `measure_ekuma.sh` for that. The `scripts`

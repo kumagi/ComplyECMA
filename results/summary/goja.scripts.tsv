@@ -6,10 +6,11 @@ array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Erro
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: Object has no member 'resize' at test.js(12)
 array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1 at sameValue (test.js(51))
-bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Error: killed by SIGKILL
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	timeout	Test timed out
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'd' at test.js
 captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function at sameValue (test.js(51))
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Unexpected identifier at test.js
-class-inline-new/inline-new.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
+class-inline-new/inline-new.js	fail	error	Error: killed by SIGKILL
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0 at sameValue (test.js(51))
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000 at sameValue (test.js(51))
 date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z at sameValue (test.js(51))
@@ -205,7 +206,10 @@ regexp-literal-lending/symbol-methods.js	fail	error	Values differ: actual=2, exp
 regexp-modified/length-of-the-result-of-exec.js	fail	error	Values differ: actual=RangeError: Invalid array or string length, expected=stop at sameValue (test.js(51))
 regexp-modified/prototype-modified-during-split.js	fail	error	Array length: actual=2, expected=1 at sameValue (test.js(51))
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b at sameValue (test.js(51))
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'iv' at test.js
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'iv' at test.js
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é at sameValue (test.js(51))
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'iv' at test.js
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'dg' at test.js(51)
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'dg' at test.js(51)
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo at sameValue (test.js(51))
@@ -251,6 +255,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: Temporal is not defined at checkDifference (test.js(1))
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: Temporal is not defined at test.js(39)
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true at sameValue (test.js(51))
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: Temporal is not defined at test.js(43)
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: Temporal is not defined at test.js(39)
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Temporal is not defined at test.js(40)
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Temporal is not defined at transition (test.js(1))

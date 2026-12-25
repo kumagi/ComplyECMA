@@ -1,4 +1,5 @@
 arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object,arrow, expected=undefined,arrow
+array-methods/splice-of-long-arrays.js	fail	timeout	Test timed out
 array-methods/to-locale-string-cross-realm.js	fail	error	InternalError: host failure
 class-inline-new/inline-new.js	fail	error	InternalError: host failure
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
@@ -56,6 +57,7 @@ intl-segmenter/word-and-grapheme-indices.js	fail	error	Array length: actual=21, 
 intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
 promises/allsettled-custom-resolve.js	fail	error	TypeError:
 regexp-modified/length-of-the-result-of-exec.js	fail	error	InternalError: host failure
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	timeout	Test timed out
 sort/short-length-returns-without-element-access.js	fail	error	TypeError:
 string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
 tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=expected a function, expected=1 is not a function

@@ -442,11 +442,11 @@ test/built-ins/Number/prototype/toExponential/return-values.js	fail	error	Expect
 test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 239, col 8
 test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 239, col 8
 test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 237, col 8
-test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 237, col 8
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 238, col 8
 test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-u-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 251, col 8
-test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 251, col 8
+test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 252, col 8
 test/built-ins/RegExp/buffer-boundaries/syntax/u-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 236, col 1
-test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 236, col 1
+test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid character escape at line 237, col 1
 test/built-ins/RegExp/named-groups/duplicate-names-exec.js	fail	error	Actual [b, undefined, b] and expected [bb, undefined, b] should have the same contents.
 test/built-ins/RegExp/named-groups/duplicate-names-match.js	fail	error	Actual [b, undefined, b] and expected [bb, undefined, b] should have the same contents.
 test/built-ins/RegExp/named-groups/duplicate-names-test.js	fail	error	Expected SameValue(«true», «false») to be true
@@ -1367,21 +1367,21 @@ test/language/expressions/class/elements/escaped-get-field-asi-before-comment.js
 test/language/expressions/class/elements/escaped-get-field-asi-before-computed-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-get-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-get-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
-test/language/expressions/class/elements/escaped-get-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
+test/language/expressions/class/elements/escaped-get-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
 test/language/expressions/class/elements/escaped-get-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-set-field-asi-before-comment.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-set-field-asi-before-computed-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-set-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
-test/language/expressions/class/elements/escaped-set-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
-test/language/expressions/class/elements/escaped-set-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/expressions/class/elements/escaped-set-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/expressions/class/elements/escaped-set-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-set-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/expressions/class/elements/escaped-static-field-asi-before-comment.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 6
 test/language/expressions/class/elements/escaped-static-field-asi-before-computed-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
-test/language/expressions/class/elements/escaped-static-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/expressions/class/elements/escaped-static-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 238, col 3
 test/language/expressions/class/elements/escaped-static-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
 test/language/expressions/class/elements/escaped-static-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
 test/language/expressions/class/elements/escaped-static-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
-test/language/expressions/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected token ';', got '$' in expected semicolon at line 233, col 12
+test/language/expressions/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected token ';', got '$' in expected semicolon at line 232, col 12
 test/language/expressions/coalesce/tco-pos-null.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/expressions/coalesce/tco-pos-undefined.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/expressions/comma/tco-final.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1400,7 +1400,7 @@ test/language/expressions/tagged-template/tco-member.js	fail	error	RuntimeLimitE
 test/language/expressions/tco-pos.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/global-code/script-decl-lex-deletion.js	fail	error	ReferenceError: test262let is not defined (test.js)
 test/language/global-code/script-decl-lex-var-declared-via-eval.js	fail	error	ReferenceError: test262Var is not defined (test.js)
-test/language/global-code/script-decl-lex.js	fail	error	ReferenceError: test262let is not defined (test.js)
+test/language/global-code/script-decl-lex.js	fail	error	ReferenceError: cannot assign to uninitialized global property `test262let` (test.js)
 test/language/identifier-resolution/assign-to-global-undefined.js	fail	error	Expected test to throw error of type ReferenceError, but did not throw error
 test/language/import/import-attributes/text-empty.js	fail	error	TypeError: unsupported module type `text` for module `./text-empty_FIXTURE`
 test/language/import/import-attributes/text-javascript.js	fail	error	TypeError: unsupported module type `text` for module `./text-javascript_FIXTURE.js`
@@ -1412,7 +1412,7 @@ test/language/import/import-bytes/bytes-from-js.js	fail	error	TypeError: unsuppo
 test/language/import/import-bytes/bytes-from-json.js	fail	error	TypeError: module `./bytes-from-json_FIXTURE.json` needs an import attribute of type "json"
 test/language/import/import-bytes/bytes-from-png.js	fail	error	TypeError: unsupported module type `bytes` for module `./bytes-from-png_FIXTURE.png`
 test/language/import/import-bytes/bytes-from-txt.js	fail	error	TypeError: unsupported module type `bytes` for module `./bytes-from-txt_FIXTURE.txt`
-test/language/import/import-defer/deferred-namespace-object/exotic-object-behavior.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 824, col 14
+test/language/import/import-defer/deferred-namespace-object/exotic-object-behavior.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 825, col 14
 test/language/import/import-defer/deferred-namespace-object/identity.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 249, col 14
 test/language/import/import-defer/deferred-namespace-object/json-module.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 822, col 14
 test/language/import/import-defer/deferred-namespace-object/reexport-deferred-ns-evaluation.js	fail	error	SyntaxError: could not parse module `./deferred_ns_export_FIXTURE.js`
@@ -1427,7 +1427,7 @@ test/language/import/import-defer/errors/get-self-while-evaluating.js	fail	error
 test/language/import/import-defer/errors/module-throws/defer-import-after-evaluation.js	fail	error	SyntaxError: could not parse module `./import-defer-throws_FIXTURE.js`
 test/language/import/import-defer/errors/module-throws/third-party-evaluation-after-defer-import.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 375, col 14
 test/language/import/import-defer/errors/module-throws/trigger-evaluation.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 647, col 14
-test/language/import/import-defer/evaluation-sync/import-defer-does-not-evaluate.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 255, col 14
+test/language/import/import-defer/evaluation-sync/import-defer-does-not-evaluate.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 256, col 14
 test/language/import/import-defer/evaluation-sync/module-imported-defer-and-eager.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 269, col 14
 test/language/import/import-defer/evaluation-top-level-await/async-cycle-dependency-of-deferred-module/main.js	fail	error	SyntaxError: could not parse module `./middle_FIXTURE.js`
 test/language/import/import-defer/evaluation-top-level-await/flattening-order/main.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 296, col 14
@@ -1437,19 +1437,19 @@ test/language/import/import-defer/evaluation-top-level-await/sync-dependency-of-
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-defineOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-delete.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-getOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-define.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 259, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-set-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 286, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-set-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 287, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-getPrototypeOf.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 232, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-isExtensible.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 232, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-defineOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-delete.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-getOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
@@ -1461,10 +1461,10 @@ test/language/import/import-defer/evaluation-triggers/ignore-private-name-access
 test/language/import/import-defer/evaluation-triggers/ignore-set-string-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 232, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-set-string-not-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 232, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-setPrototypeOf.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 232, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-defineOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-defineOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 249, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-delete.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-getOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
@@ -1473,11 +1473,11 @@ test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-set-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 286, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-defineOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-delete.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-getOwnProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty-in-prototype.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 248, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-property-define.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 259, col 14
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-property-set-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 286, col 14
@@ -1501,9 +1501,9 @@ test/language/import/import-defer/evaluation-triggers/trigger-not-exported-strin
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-get.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 247, col 14
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-define.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 259, col 14
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-set-exported.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 286, col 14
-test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKey-names.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 233, col 14
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKey-names.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 234, col 14
 test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys-symbols.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 233, col 14
-test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 234, col 14
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 233, col 14
 test/language/import/import-defer/syntax/import-attributes.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 235, col 14
 test/language/import/import-defer/syntax/valid-defer-namespace.js	fail	error	SyntaxError: expected token 'from', got '*' in import declaration at line 235, col 14
 test/language/literals/regexp/S7.8.5_A1.4_T2.js	fail	error	Code unit: 2f Expected SameValue(«\\
@@ -1517,9 +1517,9 @@ test/language/statements/await-using/Symbol.asyncDispose-getter.js	fail	error	Sy
 test/language/statements/await-using/Symbol.asyncDispose-method-called-with-correct-this.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 395, col 11
 test/language/statements/await-using/Symbol.asyncDispose-method-not-async.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 397, col 11
 test/language/statements/await-using/Symbol.dispose-getter.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 428, col 11
-test/language/statements/await-using/Symbol.dispose-method-called-with-correct-this.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 395, col 11
+test/language/statements/await-using/Symbol.dispose-method-called-with-correct-this.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 396, col 11
 test/language/statements/await-using/await-using-Symbol.asyncDispose-allows-non-promise-return-value.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 388, col 11
-test/language/statements/await-using/await-using-Symbol.asyncDispose-allows-promiselike-return-value.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 393, col 11
+test/language/statements/await-using/await-using-Symbol.asyncDispose-allows-promiselike-return-value.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 394, col 11
 test/language/statements/await-using/await-using-allows-null-initializer.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 388, col 9
 test/language/statements/await-using/await-using-allows-undefined-initializer.js	fail	error	Error: The application panicked (crashed).
 test/language/statements/await-using/await-using-does-not-imply-await-if-not-evaluated.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 433, col 13
@@ -1527,40 +1527,40 @@ test/language/statements/await-using/await-using-implies-await-if-evaluated.js	f
 test/language/statements/await-using/block-local-closure-get-before-initialization.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 365, col 9
 test/language/statements/await-using/block-local-use-before-initialization-in-declaration-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 13
 test/language/statements/await-using/fn-name-arrow.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 941, col 9
-test/language/statements/await-using/fn-name-class.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 939, col 11
+test/language/statements/await-using/fn-name-class.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 940, col 11
 test/language/statements/await-using/fn-name-cover.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 942, col 9
-test/language/statements/await-using/fn-name-fn.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 941, col 11
+test/language/statements/await-using/fn-name-fn.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 942, col 11
 test/language/statements/await-using/fn-name-gen.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 941, col 11
-test/language/statements/await-using/function-local-closure-get-before-initialization.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 365, col 9
+test/language/statements/await-using/function-local-closure-get-before-initialization.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 366, col 9
 test/language/statements/await-using/function-local-use-before-initialization-in-declaration-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 11
 test/language/statements/await-using/gets-initializer-Symbol.asyncDispose-property-once.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 428, col 11
-test/language/statements/await-using/gets-initializer-Symbol.dispose-after-Symbol.asyncDispose-is-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 832, col 11
-test/language/statements/await-using/gets-initializer-Symbol.dispose-after-Symbol.asyncDispose-is-undefined.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 833, col 11
+test/language/statements/await-using/gets-initializer-Symbol.dispose-after-Symbol.asyncDispose-is-null.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 833, col 11
+test/language/statements/await-using/gets-initializer-Symbol.dispose-after-Symbol.asyncDispose-is-undefined.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 832, col 11
 test/language/statements/await-using/gets-initializer-Symbol.dispose-property-once.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 428, col 11
 test/language/statements/await-using/gets-initializer-does-not-read-Symbol.dispose-if-Symbol.asyncDispose-exists.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 832, col 11
-test/language/statements/await-using/global-closure-get-before-initialization.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 364, col 9
+test/language/statements/await-using/global-closure-get-before-initialization.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 365, col 9
 test/language/statements/await-using/global-use-before-initialization-in-declaration-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 360, col 11
-test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-asyncfunctionbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 426, col 13
-test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-asyncgeneratorbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 424, col 13
-test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-block.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 397, col 11
+test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-asyncfunctionbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 425, col 13
+test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-asyncgeneratorbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 425, col 13
+test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-block.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 398, col 11
 test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-each-iteration-of-forofstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 420, col 14
 test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-forstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 400, col 14
-test/language/statements/await-using/initializer-Symbol.asyncDispose-called-if-subsequent-initializer-throws-in-forstatement-head.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 407, col 16
+test/language/statements/await-using/initializer-Symbol.asyncDispose-called-if-subsequent-initializer-throws-in-forstatement-head.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 406, col 16
 test/language/statements/await-using/initializer-Symbol.asyncDispose-called-if-subsequent-initializer-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 401, col 11
 test/language/statements/await-using/initializer-Symbol.asyncDispose-disposed-at-end-of-imported-module.js	fail	error	SyntaxError: could not parse module `./initializer-Symbol.asyncDispose-disposed-at-end-of-imported-module_FIXTURE.js`
 test/language/statements/await-using/initializer-Symbol.asyncDispose-disposed-at-end-of-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 257, col 7
 test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-asyncfunctionbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 425, col 13
-test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-asyncgeneratorbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 424, col 13
+test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-asyncgeneratorbody.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 425, col 13
 test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-block.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 397, col 11
-test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-each-iteration-of-forofstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 420, col 14
+test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-each-iteration-of-forofstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 421, col 14
 test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-forstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 399, col 14
 test/language/statements/await-using/initializer-Symbol.dispose-called-if-subsequent-initializer-throws-in-forstatement-head.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 406, col 16
 test/language/statements/await-using/initializer-Symbol.dispose-called-if-subsequent-initializer-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 401, col 11
 test/language/statements/await-using/initializer-Symbol.dispose-disposed-at-end-of-imported-module.js	fail	error	SyntaxError: could not parse module `./initializer-Symbol.dispose-disposed-at-end-of-imported-module_FIXTURE.js`
-test/language/statements/await-using/initializer-Symbol.dispose-disposed-at-end-of-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 257, col 7
+test/language/statements/await-using/initializer-Symbol.dispose-disposed-at-end-of-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 258, col 7
 test/language/statements/await-using/multiple-resources-disposed-in-reverse-order.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 395, col 11
-test/language/statements/await-using/puts-initializer-on-top-of-disposableresourcestack-multiple-bindings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 411, col 11
-test/language/statements/await-using/puts-initializer-on-top-of-disposableresourcestack-subsequent-usings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 406, col 11
+test/language/statements/await-using/puts-initializer-on-top-of-disposableresourcestack-multiple-bindings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 412, col 11
+test/language/statements/await-using/puts-initializer-on-top-of-disposableresourcestack-subsequent-usings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 405, col 11
 test/language/statements/await-using/syntax/await-using-allowed-at-top-level-of-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 233, col 7
 test/language/statements/await-using/syntax/await-using-allows-bindingidentifier.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 356, col 9
 test/language/statements/await-using/syntax/await-using-allows-multiple-bindings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 226, col 9
@@ -1569,7 +1569,7 @@ test/language/statements/await-using/syntax/await-using-invalid-arraybindingpatt
 test/language/statements/await-using/syntax/await-using-invalid-assignment-next-expression-for.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 16
 test/language/statements/await-using/syntax/await-using-invalid-assignment-statement-body-for-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 16
 test/language/statements/await-using/syntax/await-using-outer-inner-using-bindings.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 364, col 11
-test/language/statements/await-using/syntax/await-using-valid-for-await-using-of-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 226, col 14
+test/language/statements/await-using/syntax/await-using-valid-for-await-using-of-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 225, col 14
 test/language/statements/await-using/syntax/await-using.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 226, col 7
 test/language/statements/await-using/syntax/with-initializer-case-expression-statement-list.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
 test/language/statements/await-using/syntax/with-initializer-default-statement-list.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
@@ -1586,15 +1586,15 @@ test/language/statements/await-using/throws-suppressederror-if-multiple-errors-d
 test/language/statements/block/tco-stmt-list.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/statements/block/tco-stmt.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/statements/class/decorator/syntax/class-valid/decorator-member-expr-private-identifier.js	fail	error	SyntaxError: unexpected '@' at line 261, col 5
-test/language/statements/class/decorator/syntax/valid/class-element-decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 271, col 3
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 272, col 3
 test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: unexpected '@' at line 263, col 3
 test/language/statements/class/decorator/syntax/valid/class-element-decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 260, col 3
-test/language/statements/class/decorator/syntax/valid/class-element-decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 273, col 3
+test/language/statements/class/decorator/syntax/valid/class-element-decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 274, col 3
 test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected '@' at line 259, col 1
 test/language/statements/class/decorator/syntax/valid/decorator-call-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 266, col 1
 test/language/statements/class/decorator/syntax/valid/decorator-member-expr-decorator-member-expr.js	fail	error	SyntaxError: unexpected '@' at line 258, col 1
 test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected '@' at line 248, col 1
-test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 255, col 1
+test/language/statements/class/decorator/syntax/valid/decorator-member-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 256, col 1
 test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference-yield.js	fail	error	SyntaxError: unexpected '@' at line 266, col 1
 test/language/statements/class/decorator/syntax/valid/decorator-parenthesized-expr-identifier-reference.js	fail	error	SyntaxError: unexpected '@' at line 268, col 1
 test/language/statements/class/elements/escaped-async-field-asi-before-comment.js	fail	error	SyntaxError: Keyword must not contain escaped characters at line 236, col 3
@@ -1603,7 +1603,7 @@ test/language/statements/class/elements/escaped-async-field-asi-before-field.js	
 test/language/statements/class/elements/escaped-async-field-asi-before-generator.js	fail	error	SyntaxError: Keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-async-field-asi-before-method.js	fail	error	SyntaxError: Keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-async-field-asi-before-private-field.js	fail	error	SyntaxError: Keyword must not contain escaped characters at line 236, col 3
-test/language/statements/class/elements/escaped-get-field-asi-before-comment.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
+test/language/statements/class/elements/escaped-get-field-asi-before-comment.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
 test/language/statements/class/elements/escaped-get-field-asi-before-computed-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-get-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-get-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
@@ -1614,22 +1614,22 @@ test/language/statements/class/elements/escaped-set-field-asi-before-computed-fi
 test/language/statements/class/elements/escaped-set-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-set-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-set-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
-test/language/statements/class/elements/escaped-set-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/statements/class/elements/escaped-set-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 236, col 3
 test/language/statements/class/elements/escaped-static-field-asi-before-comment.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 6
 test/language/statements/class/elements/escaped-static-field-asi-before-computed-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
-test/language/statements/class/elements/escaped-static-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/statements/class/elements/escaped-static-field-asi-before-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 238, col 3
 test/language/statements/class/elements/escaped-static-field-asi-before-generator.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
-test/language/statements/class/elements/escaped-static-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 238, col 3
-test/language/statements/class/elements/escaped-static-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
-test/language/statements/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected token ';', got '$' in expected semicolon at line 232, col 12
+test/language/statements/class/elements/escaped-static-field-asi-before-method.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 237, col 3
+test/language/statements/class/elements/escaped-static-field-asi-before-private-field.js	fail	error	SyntaxError: keyword must not contain escaped characters at line 238, col 3
+test/language/statements/class/elements/syntax/valid/grammar-field-accessor.js	fail	error	SyntaxError: expected token ';', got '$' in expected semicolon at line 233, col 12
 test/language/statements/continue/labeled-continue-label-set-nested.js	fail	timeout	Test timed out
 test/language/statements/continue/labeled-continue-label-set.js	fail	timeout	Test timed out
 test/language/statements/do-while/tco-body.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/statements/for-in/dstr/obj-rest-before-comma-invalid.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
 test/language/statements/for-of/dstr/obj-rest-before-comma-invalid.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
-test/language/statements/for-of/head-await-using-bound-names-fordecl-tdz.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 358, col 16
-test/language/statements/for-of/head-await-using-fresh-binding-per-iteration.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 232, col 12
-test/language/statements/for-of/head-using-bound-names-fordecl-tdz.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 227, col 8
+test/language/statements/for-of/head-await-using-bound-names-fordecl-tdz.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 16
+test/language/statements/for-of/head-await-using-fresh-binding-per-iteration.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 233, col 12
+test/language/statements/for-of/head-using-bound-names-fordecl-tdz.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 226, col 8
 test/language/statements/for-of/head-using-fresh-binding-per-iteration.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 231, col 6
 test/language/statements/for/tco-const-body.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 test/language/statements/for/tco-let-body.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
@@ -1651,7 +1651,7 @@ test/language/statements/using/gets-initializer-Symbol.dispose-property-once.js	
 test/language/statements/using/initializer-disposed-at-end-of-asyncfunctionbody.js	fail	error	Error: The application panicked (crashed).
 test/language/statements/using/initializer-disposed-at-end-of-asyncgeneratorbody.js	fail	error	Error: The application panicked (crashed).
 test/language/statements/using/initializer-disposed-at-end-of-block.js	fail	error	Expected resource to have been disposed Expected SameValue(«false», «true») to be true
-test/language/statements/using/initializer-disposed-at-end-of-forstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 267, col 6
+test/language/statements/using/initializer-disposed-at-end-of-forstatement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 268, col 6
 test/language/statements/using/initializer-disposed-at-end-of-functionbody.js	fail	error	Error: The application panicked (crashed).
 test/language/statements/using/initializer-disposed-at-end-of-generatorbody.js	fail	error	Error: The application panicked (crashed).
 test/language/statements/using/initializer-disposed-at-end-of-imported-module.js	fail	error	resource should be disposed once imported module evaluation finishes
@@ -1663,10 +1663,10 @@ test/language/statements/using/puts-initializer-on-top-of-disposableresourcestac
 test/language/statements/using/puts-initializer-on-top-of-disposableresourcestack-subsequent-usings.js	fail	error	Expected SameValue(«2», «0») to be true
 test/language/statements/using/syntax/using-declaring-let-split-across-two-lines.js	fail	error	SyntaxError: 'let' is disallowed as a lexically bound name at line 230, col 3
 test/language/statements/using/syntax/using-for-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 224, col 6
-test/language/statements/using/syntax/using-for-using-of-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 225, col 6
+test/language/statements/using/syntax/using-for-using-of-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 226, col 6
 test/language/statements/using/syntax/using-invalid-arraybindingpattern-does-not-break-element-access.js	fail	error	SyntaxError: destructuring patterns are not allowed in using declarations at line 228, col 8
-test/language/statements/using/syntax/using-invalid-assignment-next-expression-for.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 227, col 8
-test/language/statements/using/syntax/using-invalid-assignment-statement-body-for-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 227, col 8
+test/language/statements/using/syntax/using-invalid-assignment-next-expression-for.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 228, col 8
+test/language/statements/using/syntax/using-invalid-assignment-statement-body-for-of.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 228, col 8
 test/language/statements/using/syntax/using-invalid-switchstatement-caseclause.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
 test/language/statements/using/syntax/using-invalid-switchstatement-defaultclause.js	fail	error	Expected test to throw error of type SyntaxError, got Error: "Test262: This statement should not be evaluated."
 test/language/statements/using/syntax/using-not-allowed-at-top-level-of-eval.js	fail	error	Error: The application panicked (crashed).
@@ -1699,24 +1699,24 @@ test/staging/explicit-resource-management/async-disposable-stack-dispose.js	fail
 test/staging/explicit-resource-management/async-disposable-stack-disposed-getter.js	fail	error	ReferenceError: AsyncDisposableStack is not defined
 test/staging/explicit-resource-management/async-disposable-stack-move.js	fail	error	ReferenceError: AsyncDisposableStack is not defined (test.js)
 test/staging/explicit-resource-management/async-disposable-stack-use.js	fail	error	use() is called on non-object Expected a TypeError but got a ReferenceError
-test/staging/explicit-resource-management/async-disposal-from-sync-method-returning-a-promise.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 377, col 11
+test/staging/explicit-resource-management/async-disposal-from-sync-method-returning-a-promise.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 376, col 11
 test/staging/explicit-resource-management/await-using-dispose-method-throws-after-await.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
 test/staging/explicit-resource-management/await-using-dispose-method-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
 test/staging/explicit-resource-management/await-using-in-async-function-call-with-await.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
 test/staging/explicit-resource-management/await-using-in-async-function-call-without-await.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
 test/staging/explicit-resource-management/await-using-in-async-generator-body.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 366, col 13
-test/staging/explicit-resource-management/await-using-in-block.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 368, col 11
+test/staging/explicit-resource-management/await-using-in-block.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
 test/staging/explicit-resource-management/await-using-in-for-in-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
-test/staging/explicit-resource-management/await-using-in-for-of-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 369, col 11
-test/staging/explicit-resource-management/await-using-in-for-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 368, col 11
-test/staging/explicit-resource-management/await-using-in-top-level-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 225, col 7
-test/staging/explicit-resource-management/await-using-mixed-async-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 358, col 11
-test/staging/explicit-resource-management/await-using-mixed-sync-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 358, col 11
+test/staging/explicit-resource-management/await-using-in-for-of-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 368, col 11
+test/staging/explicit-resource-management/await-using-in-for-statement.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
+test/staging/explicit-resource-management/await-using-in-top-level-module.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 224, col 7
+test/staging/explicit-resource-management/await-using-mixed-async-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
+test/staging/explicit-resource-management/await-using-mixed-sync-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
 test/staging/explicit-resource-management/await-using-mixed-throws-suppressed-error-from-sync-and-async-disposals.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 366, col 11
 test/staging/explicit-resource-management/await-using-mixed-throws-suppressed-error.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 367, col 11
 test/staging/explicit-resource-management/await-using-throws-from-symbol-dispose.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
-test/staging/explicit-resource-management/await-using-throws-suppressed-error-from-disposals.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 362, col 11
-test/staging/explicit-resource-management/await-using-throws-suppressed-error-from-try-and-disposal.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 360, col 11
+test/staging/explicit-resource-management/await-using-throws-suppressed-error-from-disposals.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 363, col 11
+test/staging/explicit-resource-management/await-using-throws-suppressed-error-from-try-and-disposal.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 11
 test/staging/explicit-resource-management/await-using-throws-suppressed-error-of-undefined.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 359, col 11
 test/staging/explicit-resource-management/await-using-user-code-throws-after.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 357, col 11
 test/staging/explicit-resource-management/await-using-user-code-throws-before.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 358, col 11
@@ -1754,14 +1754,14 @@ test/staging/sm/RegExp/replace-local-tolength-recompilation.js	fail	error	Expect
 test/staging/sm/RegExp/source.js	fail	error	Expected SameValue(«\\
 test/staging/sm/RegExp/toString.js	fail	error	Expected SameValue(«\\
 test/staging/sm/RegExp/unicode-back-reference.js	fail	error	Expected SameValue(«foo\\\\uD834bar\\\\uD834,\\\\uD834», «null») to be true
-test/staging/sm/RegExp/unicode-braced.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid quantifier at line 389, col 18
+test/staging/sm/RegExp/unicode-braced.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid quantifier at line 388, col 18
 test/staging/sm/RegExp/unicode-class-lead-trail.js	fail	error	Actual argument [null] shouldn't be primitive.
 test/staging/sm/RegExp/unicode-ignoreCase-escape.js	fail	error	Actual argument [null] shouldn't be primitive.
 test/staging/sm/RegExp/unicode-lead-trail.js	fail	error	SyntaxError: Invalid regular expression literal: Invalid atom character at line 416, col 21
 test/staging/sm/Set/intersection.js	fail	error	Expected SameValue(«2», «3») to be true
 test/staging/sm/Set/is-subset-of.js	fail	error	Expected SameValue(«1», «0») to be true
 test/staging/sm/String/internalUsage.js	fail	error	Expected SameValue(«false», «true») to be true
-test/staging/sm/String/replace-math.js	fail	timeout	Test timed out
+test/staging/sm/String/replace-math.js	fail	error	Error: memory allocation of 2147483648 bytes failed
 test/staging/sm/String/string-upper-lower-mapping.js	fail	error	Expected SameValue(«\\
 test/staging/sm/TypedArray/toLocaleString-detached.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
 test/staging/sm/WeakMap/symbols.js	fail	error	TypeError: WeakMap.set: expected target argument of type `object`, got target of type `symbol` (test.js)
@@ -1777,7 +1777,7 @@ test/staging/sm/class/stringConstructor.js	fail	error	Expected SameValue(«true�
 test/staging/sm/class/superPropDelete.js	fail	error	Expected SameValue(«0», «1») to be true
 test/staging/sm/class/superPropOrdering.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
 test/staging/sm/destructuring/order-super.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 708, col 7
-test/staging/sm/destructuring/order.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 719, col 3
+test/staging/sm/destructuring/order.js	fail	error	SyntaxError: Invalid left-hand side in assignment at line 720, col 3
 test/staging/sm/expressions/destructuring-array-done.js	fail	error	Expected SameValue(«\\
 test/staging/sm/expressions/destructuring-pattern-parenthesized.js	fail	error	SyntaxError: failed to parse function body: Invalid left-hand side in assignment at line 2, col 20 (test.js)
 test/staging/sm/expressions/optional-chain.js	fail	error	Expected a SyntaxError but got a TypeError
@@ -1814,6 +1814,7 @@ test/staging/sm/regress/regress-586482-3.js	fail	error	TypeError: 'caller', 'cal
 test/staging/sm/regress/regress-586482-4.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them (test.js)
 test/staging/sm/regress/regress-586482-5.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them (test.js)
 test/staging/sm/regress/regress-602621.js	fail	error	function sub-statement must override arguments Expected SameValue(«\\
+test/staging/sm/regress/regress-610026.js	fail	error	Error: memory allocation of 464 bytes failed
 test/staging/sm/statements/regress-642975.js	fail	error	Expected SameValue(«undefined», «\\
 test/staging/sm/strict/10.4.2.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/strict/10.6.js	fail	error	Expected SameValue(«false», «true») to be true

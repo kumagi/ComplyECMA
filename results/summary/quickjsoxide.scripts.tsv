@@ -4,6 +4,7 @@ arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: with statem
 array-length/indices-around-int32-limit.js	fail	error	Error: memory allocation of 17181966336 bytes failed
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Values differ: actual=,,,,,,,,,,, expected=,,,,,,,,,,
+array-methods/splice-of-long-arrays.js	fail	error	RangeError: too many arguments in function call (only 65534 allowed)
 array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
@@ -12,6 +13,7 @@ assignment/destructuring-resolves-global-before-getter.js	fail	error	Values diff
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: actual=false, expected=true
+builtins/regexp-literal-fastpath.js	fail	error	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ
 captured-variables/distinct-functions-without-upvalues.js	fail	error	SyntaxError: with statements are not supported
 captured-variables/parameter-assigned-by-eval-in-a-nested-function.js	fail	error	Values differ: actual=1, expected=5
 captured-variables/parameter-assigned-by-eval.js	fail	error	Values differ: actual=1, expected=4
@@ -49,7 +51,7 @@ general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-objec
 general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: redeclaration of 'f'
 general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	ReferenceError: 'x' is not defined
 general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 160303 bytes failed
+general/a-long-chain-of-bound-functions.js	fail	error	Error: memory allocation of 320594 bytes failed
 general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	Values differ: actual=y, expected=
 general/accessor-import-meta.js	fail	error	SyntaxError: expecting ';'
 general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: with statements are not supported
@@ -226,6 +228,7 @@ regexp-modified/reentrant-match-all.js	fail	error	Array[0]: actual=b, expected=
 regexp-modified/species-constructor.js	fail	error	Array length: actual=0, expected=2
 regexp-modified/species-getter-of-regexp.js	fail	error	Array length: actual=0, expected=2
 regexp-modified/subclass.js	fail	error	Array length: actual=3, expected=6
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	timeout	Test timed out
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
@@ -273,6 +276,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: 'Temporal' is not defined

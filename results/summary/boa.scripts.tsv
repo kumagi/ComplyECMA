@@ -8,13 +8,14 @@ array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values dif
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Values differ: actual=true, expected=false
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	Values differ: actual=398, expected=198
 array-methods/to-locale-string-cross-realm.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
-array-methods/to-locale-string.js	fail	error	Values differ: actual=1.234,5, 1, expected=1.234,5,1
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1.234,5 1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=2, expected=1
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: Maximum BigInt size exceeded (test.js)
 bigint/int64-boundaries.js	fail	error	RangeError: Maximum BigInt size exceeded (test.js)
+builtins/regexp-literal-fastpath.js	fail	error	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: unexpected token 'using', primary expression at line 54, col 7
 class-inline-new/inline-new.js	fail	error	RuntimeLimitError: reached the maximum number of recursive calls on this execution
 date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=0
@@ -155,7 +156,10 @@ reentry/collections.js	fail	error	Values differ: actual=1, expected=2
 reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
 regexp-modified/reentrant-match-all.js	fail	error	BorrowError:
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	Error: memory allocation of 2684354560 bytes failed
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	TypeError: cannot convert 'null' or 'undefined' to object (test.js)
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	Values differ: actual=true, expected=false
 regexp-result-storage/1-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, expected=true
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo

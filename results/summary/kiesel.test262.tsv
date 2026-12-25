@@ -496,16 +496,16 @@ test/built-ins/AsyncFromSyncIteratorPrototype/throw/throw-undefined-return-not-o
 test/built-ins/AsyncFromSyncIteratorPrototype/throw/throw-undefined-return-object.js	fail	assert	Test262Error: Promise should be rejected Expected a TypeError to be thrown asynchronously but thrown value was not an object
 test/built-ins/AsyncFromSyncIteratorPrototype/throw/throw-undefined.js	fail	assert	Test262Error: Promise should be rejected Expected a TypeError to be thrown asynchronously but thrown value was not an object
 test/built-ins/AsyncGeneratorPrototype/next/request-queue-await-order.js	fail	assert	Test262Error: All next requests have been proccessed. Expected SameValue(«1», «2») to be true
-test/built-ins/AsyncGeneratorPrototype/next/request-queue-order-state-executing.js	fail	error	Error: thread 2804560 panic: reached unreachable code
+test/built-ins/AsyncGeneratorPrototype/next/request-queue-order-state-executing.js	fail	error	Error: thread 3877194 panic: reached unreachable code
 test/built-ins/AsyncGeneratorPrototype/next/request-queue-order.js	fail	assert	Test262Error: Expected SameValue(«1», «3») to be true
 test/built-ins/AsyncGeneratorPrototype/next/request-queue-promise-resolve-order.js	fail	assert	Test262Error: Expected SameValue(«1», «3») to be true
-test/built-ins/AsyncGeneratorPrototype/return/request-queue-order-state-executing.js	fail	error	Error: thread 2804971 panic: reached unreachable code
+test/built-ins/AsyncGeneratorPrototype/return/request-queue-order-state-executing.js	fail	error	Error: thread 3877622 panic: reached unreachable code
 test/built-ins/AsyncGeneratorPrototype/return/return-suspendedYield-broken-promise-try-catch.js	fail	error	TypeError: Cannot convert undefined to Object
 test/built-ins/AsyncGeneratorPrototype/return/return-suspendedYield-promise.js	fail	assert	Test262Error: AsyncGeneratorResolve(generator, resultValue, true) Expected SameValue(«[object Promise]», «"unwrapped-value"») to be true
 test/built-ins/AsyncGeneratorPrototype/return/return-suspendedYield-try-finally-return.js	fail	assert	Test262Error: AsyncGeneratorResolve(generator, resultValue, true) Expected SameValue(«"sent-value"», «"done"») to be true
 test/built-ins/AsyncGeneratorPrototype/return/return-suspendedYield-try-finally-throw.js	fail	error	[object Object]
 test/built-ins/AsyncGeneratorPrototype/return/return-suspendedYield-try-finally.js	fail	assert	Test262Error: Yield in finally block Expected SameValue(«"sent-value"», «2») to be true
-test/built-ins/AsyncGeneratorPrototype/throw/request-queue-order-state-executing.js	fail	error	Error: thread 2805517 panic: reached unreachable code
+test/built-ins/AsyncGeneratorPrototype/throw/request-queue-order-state-executing.js	fail	error	Error: thread 3878328 panic: reached unreachable code
 test/built-ins/AsyncGeneratorPrototype/throw/throw-suspendedYield-try-catch.js	fail	error	Error: boop
 test/built-ins/AsyncGeneratorPrototype/throw/throw-suspendedYield-try-finally-return.js	fail	error	Error:
 test/built-ins/AsyncGeneratorPrototype/throw/throw-suspendedYield-try-finally-throw.js	fail	assert	Test262Error: AsyncGeneratorReject(generator, resultValue) Expected SameValue(«Error: superceded», «Error: boop») to be true
@@ -831,7 +831,6 @@ test/built-ins/ShadowRealm/prototype/importValue/throws-typeerror-import-throws.
 test/built-ins/ShadowRealm/prototype/importValue/validates-realm-object.js	fail	error	ReferenceError: 'ShadowRealm' is not defined
 test/built-ins/ShadowRealm/prototype/proto.js	fail	error	ReferenceError: 'ShadowRealm' is not defined
 test/built-ins/SharedArrayBuffer/prototype/slice/zero-length-buffer.js	fail	error	TypeError: Species constructor must return a new buffer
-test/built-ins/Temporal/Duration/from/argument-duration-out-of-range.js	fail	error	string with days = 2^64 - 1 is out of range Expected a RangeError to be thrown but no exception was thrown at all
 test/built-ins/Temporal/Duration/from/argument-string-invalid.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
 test/built-ins/Temporal/Duration/prototype/total/relativeto-calendar-units-depend-on-relative-date.js	fail	error	Expected SameValue(«"1.354838709677419"», «"1.354838709677420"») to be true
 test/built-ins/Temporal/Duration/prototype/total/throws-if-unit-property-missing.js	fail	error	Expected a RangeError but got a TypeError
@@ -1483,7 +1482,6 @@ test/intl402/Temporal/Instant/prototype/toLocaleString/options-conflict.js	fail	
 test/intl402/Temporal/Instant/prototype/toLocaleString/options-undefined.js	fail	error	TypeError: Cannot convert Temporal.Instant to primitive value
 test/intl402/Temporal/Instant/prototype/toLocaleString/respect-timezone-after-formatting-plaindatetime.js	fail	error	Expected SameValue(«"2026-03-29T01:30:15Z"», «"6:30:15 PM PDT"») to be true
 test/intl402/Temporal/PlainDate/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/PlainDate/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainDate/prototype/toLocaleString/basic.js	fail	error	TypeError: Cannot convert Temporal.PlainDate to primitive value
 test/intl402/Temporal/PlainDate/prototype/toLocaleString/calendar-mismatch.js	fail	error	toLocaleString() succeeds when instance has the ISO calendar Expected SameValue(«"2000-05-02"», «"2000-05-02[u-ca=gregory]"») to be true
 test/intl402/Temporal/PlainDate/prototype/toLocaleString/dateStyle-timeStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainDate to primitive value
@@ -1497,7 +1495,6 @@ test/intl402/Temporal/PlainDate/prototype/toLocaleString/options-conflict.js	fai
 test/intl402/Temporal/PlainDate/prototype/toLocaleString/options-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainDate to primitive value
 test/intl402/Temporal/PlainDate/prototype/toLocaleString/resolved-time-zone.js	fail	error	Expected SameValue(«"2021-08-04"», «"8/4/2021"») to be true
 test/intl402/Temporal/PlainDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/PlainDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/basic.js	fail	error	TypeError: Cannot convert Temporal.PlainDateTime to primitive value
 test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/calendar-mismatch.js	fail	error	toLocaleString() succeeds when instance has the ISO calendar Expected SameValue(«"2000-05-02T12:34:56.987654321"», «"2000-05-02T12:34:56.987654321[u-ca=gregory]"») to be true
 test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/dateStyle-timeStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainDateTime to primitive value
@@ -1512,7 +1509,6 @@ test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/options-conflict.js
 test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/options-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainDateTime to primitive value
 test/intl402/Temporal/PlainDateTime/prototype/toLocaleString/resolved-time-zone.js	fail	error	Expected SameValue(«"2021-08-04T00:30:45.123456789"», «"8/4/2021, 00:30:45"») to be true
 test/intl402/Temporal/PlainMonthDay/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/PlainMonthDay/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainMonthDay/prototype/toLocaleString/basic.js	fail	error	TypeError: Cannot convert Temporal.PlainMonthDay to primitive value
 test/intl402/Temporal/PlainMonthDay/prototype/toLocaleString/calendar-mismatch.js	fail	error	calendar mismatch Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainMonthDay/prototype/toLocaleString/dateStyle-timeStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainMonthDay to primitive value
@@ -1536,7 +1532,6 @@ test/intl402/Temporal/PlainTime/prototype/toLocaleString/options-undefined.js	fa
 test/intl402/Temporal/PlainTime/prototype/toLocaleString/resolved-time-zone.js	fail	error	Expected SameValue(«"00:30:45.123456789"», «"00:30:45"») to be true
 test/intl402/Temporal/PlainTime/prototype/toLocaleString/timeStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainTime to primitive value
 test/intl402/Temporal/PlainYearMonth/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/PlainYearMonth/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/basic.js	fail	error	TypeError: Cannot convert Temporal.PlainYearMonth to primitive value
 test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/calendar-mismatch.js	fail	error	calendar mismatch Expected a RangeError to be thrown but no exception was thrown at all
 test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/dateStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainYearMonth to primitive value
@@ -1549,10 +1544,6 @@ test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/options-conflict.j
 test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/options-undefined.js	fail	error	TypeError: Cannot convert Temporal.PlainYearMonth to primitive value
 test/intl402/Temporal/PlainYearMonth/prototype/toLocaleString/resolved-time-zone.js	fail	error	Expected SameValue(«"2021-08-01[u-ca=gregory]"», «"8/2021"») to be true
 test/intl402/Temporal/ZonedDateTime/from/calendar-invalid-era-empty-string.js	fail	error	missing eraYear with era present in calendar buddhist Expected a TypeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/ZonedDateTime/from/islamic.js	fail	error	fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal Expected a RangeError to be thrown but no exception was thrown at all
-test/intl402/Temporal/ZonedDateTime/prototype/equals/canonical-not-equal.js	fail	error	America/Chicago does not equal CST6CDT
-test/intl402/Temporal/ZonedDateTime/prototype/equals/equal-time-zones-matching-offsets.js	fail	error	America/New_York and EST5EDT are equal but have different offsets at 1966-07-01T00:00Z Expected SameValue(«"-05:00"», «"-04:00"») to be true
-test/intl402/Temporal/ZonedDateTime/prototype/since/equal-time-zones-matching-durations.js	fail	error	America/New_York and EST5EDT are equal but give different durations from 1966-04-23T18:00Z: hours result: Expected SameValue(«0», «-1») to be true
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/calendar-mismatch.js	fail	error	toLocaleString() succeeds when instance has the ISO calendar Expected SameValue(«"1970-01-01T00:00:00+00:00[UTC]"», «"1970-01-01T00:00:00+00:00[UTC][u-ca=gregory]"») to be true
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/dateStyle-timeStyle-undefined.js	fail	error	TypeError: Cannot convert Temporal.Instant to primitive value
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/dateStyle.js	fail	error	dateStyle: long writes month of March out in full
@@ -1567,7 +1558,6 @@ test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/options-timeZone.js
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/options-timeZoneName-affects-instance-time-zone.js	fail	error	formats with different timeZoneName options should be different Expected SameValue(«"1970-01-01T01:00:00+01:00[Europe/Vienna]"», «"1970-01-01T01:00:00+01:00[Europe/Vienna]"») to be false
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/options-undefined.js	fail	error	TypeError: Cannot convert Temporal.Instant to primitive value
 test/intl402/Temporal/ZonedDateTime/prototype/toLocaleString/time-zone-canonicalized.js	fail	error	Time zone names are canonicalized before passing to DateTimeFormat Expected SameValue(«"1970-01-01T05:30:00+05:30[Asia/Kolkata]"», «"1970-01-01T05:30:00+05:30[Asia/Calcutta]"») to be true
-test/intl402/Temporal/ZonedDateTime/prototype/until/equal-time-zones-matching-durations.js	fail	error	America/New_York and EST5EDT are equal but give different durations from 1966-04-23T18:00Z: hours result: Expected SameValue(«0», «1») to be true
 test/intl402/default-locale-is-supported.js	fail	error	TypeError: undefined is not an Object (Testing with Collator.)
 test/intl402/language-tags-canonicalized.js	fail	error	TypeError: undefined is not an Object (Testing with Collator.)
 test/intl402/supportedLocalesOf-consistent-with-resolvedOptions.js	fail	error	TypeError: undefined is not an Object (Testing with Collator.)
@@ -1664,13 +1654,13 @@ test/language/expressions/assignment/dstr/obj-id-simple-strict.js	fail	error	Exp
 test/language/expressions/assignment/dstr/obj-prop-elem-target-obj-literal-prop-ref-init-active.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 test/language/expressions/assignment/dstr/obj-prop-elem-target-obj-literal-prop-ref-init.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
 test/language/expressions/assignment/dstr/obj-prop-elem-target-obj-literal-prop-ref.js	fail	error	SyntaxError: Invalid left-hand side in assignment expression (test.js)
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1.js	fail	error	Error: thread 3832428 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1dot.js	fail	error	Error: thread 3832429 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1dot0.js	fail	error	Error: thread 3832431 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1e0.js	fail	error	Error: thread 3832554 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-array-1.js	fail	error	Error: thread 3832616 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-array-1e0.js	fail	error	Error: thread 3832657 panic: reached unreachable code
-test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-string-1.js	fail	error	Error: thread 3832699 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1.js	fail	error	Error: thread 655256 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1dot.js	fail	error	Error: thread 655302 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1dot0.js	fail	error	Error: thread 655335 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-1e0.js	fail	error	Error: thread 655498 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-array-1.js	fail	error	Error: thread 655541 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-array-1e0.js	fail	error	Error: thread 655687 panic: reached unreachable code
+test/language/expressions/assignment/dstr/obj-rest-non-string-computed-property-string-1.js	fail	error	Error: thread 655736 panic: reached unreachable code
 test/language/expressions/assignment/dstr/syntax-error-ident-ref-implements-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/expressions/assignment/dstr/syntax-error-ident-ref-interface-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/expressions/assignment/dstr/syntax-error-ident-ref-let-escaped.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
@@ -1952,7 +1942,7 @@ test/language/expressions/dynamic-import/import-defer/import-defer-transitive-as
 test/language/expressions/dynamic-import/import-defer/import-defer-transitive-async-module/promise-prototype-then-not-called.js	fail	error	SyntaxError: Unexpected token 'var' (promise-prototype-then-not-called.js:289:19)
 test/language/expressions/dynamic-import/import-defer/sync-dependency-of-deferred-async-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:311:29)
 test/language/expressions/dynamic-import/import-defer/sync/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:285:29)
-test/language/expressions/dynamic-import/imported-self-update.js	fail	error	Error: thread 690216 panic: reached unreachable code
+test/language/expressions/dynamic-import/imported-self-update.js	fail	error	Error: thread 4152189 panic: reached unreachable code
 test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-assignment-expression-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/expressions/dynamic-import/syntax/invalid/nested-arrow-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/expressions/dynamic-import/syntax/invalid/nested-async-arrow-function-await-no-new-call-expression-prop-access.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
@@ -2094,7 +2084,7 @@ test/language/expressions/logical-assignment/lgcl-or-assignment-operator-namedev
 test/language/expressions/logical-assignment/lgcl-or-assignment-operator-topropertykey-once.js	fail	error	ToPropertyKey(prop) is performed once Expected SameValue(«2», «1») to be true
 test/language/expressions/logical-or/tco-right.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/expressions/object/computed-property-name-topropertykey-before-value-evaluation.js	fail	error	Expected SameValue(«"bad"», «"ok"») to be true
-test/language/expressions/object/dstr/object-rest-proxy-gopd-not-called-on-excluded-keys.js	fail	error	Error: thread 3996335 panic: reached unreachable code
+test/language/expressions/object/dstr/object-rest-proxy-gopd-not-called-on-excluded-keys.js	fail	error	Error: thread 818039 panic: reached unreachable code
 test/language/expressions/object/fn-name-accessor-get.js	fail	error	name descriptor value should be get ; name value should be get
 test/language/expressions/object/fn-name-accessor-set.js	fail	error	name descriptor value should be set ; name value should be set
 test/language/expressions/object/fn-name-arrow.js	fail	error	name descriptor value should be [test262]; name value should be [test262]
@@ -2212,7 +2202,7 @@ test/language/import/import-bytes/bytes-from-json.js	fail	error	Error: Uncaught 
 test/language/import/import-bytes/bytes-from-png.js	fail	error	Error: Uncaught exception: Error: Failed to import './bytes-from-png_FIXTURE.png' with unknown module type 'bytes'
 test/language/import/import-bytes/bytes-from-txt.js	fail	error	Error: Uncaught exception: Error: Failed to import './bytes-from-txt_FIXTURE.txt' with unknown module type 'bytes'
 test/language/import/import-defer/deferred-namespace-object/exotic-object-behavior.js	fail	error	SyntaxError: Unexpected token 'import' (exotic-object-behavior.js:797:2)
-test/language/import/import-defer/deferred-namespace-object/identity.js	fail	error	SyntaxError: Unexpected token 'import' (identity.js:247:45)
+test/language/import/import-defer/deferred-namespace-object/identity.js	fail	error	SyntaxError: Unexpected token 'import' (identity.js:248:45)
 test/language/import/import-defer/deferred-namespace-object/json-module.js	fail	error	SyntaxError: Unexpected token 'import' (json-module.js:789:2)
 test/language/import/import-defer/deferred-namespace-object/reexport-deferred-ns-evaluation.js	fail	error	SyntaxError: Unexpected token 'import' (deferred_ns_export_FIXTURE.js:4:29)
 test/language/import/import-defer/deferred-namespace-object/to-string-tag.js	fail	error	SyntaxError: Unexpected token 'import' (to-string-tag.js:789:2)
@@ -2220,7 +2210,7 @@ test/language/import/import-defer/errors/get-other-while-dep-evaluating-async/ma
 test/language/import/import-defer/errors/get-other-while-dep-evaluating/main.js	fail	error	SyntaxError: Unexpected token 'import' (dep-1_FIXTURE.js:1:1)
 test/language/import/import-defer/errors/get-other-while-evaluating-async/main.js	fail	error	SyntaxError: Unexpected token 'import' (dep-1.1_FIXTURE.js:4:94)
 test/language/import/import-defer/errors/get-other-while-evaluating/main.js	fail	error	SyntaxError: Unexpected token 'import' (dep_FIXTURE.js:1:1)
-test/language/import/import-defer/errors/get-self-while-defer-evaluating/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:213:2)
+test/language/import/import-defer/errors/get-self-while-defer-evaluating/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:214:2)
 test/language/import/import-defer/errors/get-self-while-evaluating-async/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:236:2)
 test/language/import/import-defer/errors/get-self-while-evaluating.js	fail	error	SyntaxError: Unexpected token 'import' (get-self-while-evaluating.js:213:2)
 test/language/import/import-defer/errors/module-throws/defer-import-after-evaluation.js	fail	error	SyntaxError: Unexpected token 'import' (import-defer-throws_FIXTURE.js:1:1)
@@ -2230,52 +2220,52 @@ test/language/import/import-defer/evaluation-sync/import-defer-does-not-evaluate
 test/language/import/import-defer/evaluation-sync/module-imported-defer-and-eager.js	fail	error	SyntaxError: Unexpected token 'import' (module-imported-defer-and-eager.js:267:29)
 test/language/import/import-defer/evaluation-top-level-await/async-cycle-dependency-of-deferred-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (middle_FIXTURE.js:1:1)
 test/language/import/import-defer/evaluation-top-level-await/flattening-order/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:295:29)
-test/language/import/import-defer/evaluation-top-level-await/import-defer-async-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:293:29)
+test/language/import/import-defer/evaluation-top-level-await/import-defer-async-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:294:29)
 test/language/import/import-defer/evaluation-top-level-await/import-defer-transitive-async-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:293:29)
 test/language/import/import-defer/evaluation-top-level-await/sync-dependency-of-deferred-async-module/main.js	fail	error	SyntaxError: Unexpected token 'import' (main.js:293:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-defineOwnProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-delete.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-delete.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-get-in-prototype.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-get-in-prototype.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-get.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-getOwnProperty.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-hasProperty-in-prototype.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-hasProperty.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-hasProperty-in-prototype.js:246:29)
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-hasProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-super-get.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-super-property-define.js:257:29)
+test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-super-property-define.js:258:29)
 test/language/import/import-defer/evaluation-triggers/ignore-exported-then-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-exported-then-super-property-set-exported.js:284:29)
 test/language/import/import-defer/evaluation-triggers/ignore-getPrototypeOf.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-getPrototypeOf.js:230:29)
-test/language/import/import-defer/evaluation-triggers/ignore-isExtensible.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-isExtensible.js:231:29)
+test/language/import/import-defer/evaluation-triggers/ignore-isExtensible.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-isExtensible.js:230:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-defineOwnProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-delete.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-delete.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-get-in-prototype.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-get.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-getOwnProperty.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-hasProperty-in-prototype.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-hasProperty.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-hasProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-super-get.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-super-property-define.js:257:29)
-test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-super-property-set-exported.js:284:29)
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-super-property-define.js:258:29)
+test/language/import/import-defer/evaluation-triggers/ignore-not-exported-then-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-not-exported-then-super-property-set-exported.js:285:29)
 test/language/import/import-defer/evaluation-triggers/ignore-preventExtensions.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-preventExtensions.js:230:29)
-test/language/import/import-defer/evaluation-triggers/ignore-private-name-access.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-private-name-access.js:241:29)
-test/language/import/import-defer/evaluation-triggers/ignore-set-string-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-set-string-exported.js:230:29)
+test/language/import/import-defer/evaluation-triggers/ignore-private-name-access.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-private-name-access.js:242:29)
+test/language/import/import-defer/evaluation-triggers/ignore-set-string-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-set-string-exported.js:231:29)
 test/language/import/import-defer/evaluation-triggers/ignore-set-string-not-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-set-string-not-exported.js:230:29)
-test/language/import/import-defer/evaluation-triggers/ignore-setPrototypeOf.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-setPrototypeOf.js:230:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-defineOwnProperty.js:246:29)
+test/language/import/import-defer/evaluation-triggers/ignore-setPrototypeOf.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-setPrototypeOf.js:231:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-defineOwnProperty.js:247:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-delete.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-delete.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-get-in-prototype.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-get-in-prototype.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-get.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-getOwnProperty.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-hasProperty-in-prototype.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-hasProperty-in-prototype.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-hasProperty.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-super-get.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-super-get.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-super-property-define.js:257:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-super-property-set-exported.js:284:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-other-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-other-super-property-set-exported.js:285:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-defineOwnProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-delete.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-delete.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-get-in-prototype.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-get.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-getOwnProperty.js:245:29)
-test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-hasProperty-in-prototype.js:245:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-getOwnProperty.js:246:29)
+test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-hasProperty-in-prototype.js:246:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-hasProperty.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-super-get.js:245:29)
 test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (ignore-symbol-toStringTag-super-property-define.js:257:29)
@@ -2283,28 +2273,28 @@ test/language/import/import-defer/evaluation-triggers/ignore-symbol-toStringTag-
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-defineOwnProperty.js:246:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-delete.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-delete.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-get-in-prototype.js:245:29)
-test/language/import/import-defer/evaluation-triggers/trigger-exported-string-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-get.js:245:29)
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-get.js:246:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-getOwnProperty.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-hasProperty-in-prototype.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-hasProperty.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-super-get.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-super-property-define.js:257:29)
-test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-super-property-set-exported.js:284:29)
-test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-defineOwnProperty.js:246:29)
+test/language/import/import-defer/evaluation-triggers/trigger-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-exported-string-super-property-set-exported.js:285:29)
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-defineOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-defineOwnProperty.js:247:29)
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-delete.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-delete.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-get-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-get-in-prototype.js:245:29)
-test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-get.js:245:29)
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-get.js:246:29)
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-getOwnProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-getOwnProperty.js:245:29)
-test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-hasProperty-in-prototype.js:246:29)
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-hasProperty-in-prototype.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-hasProperty-in-prototype.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-hasProperty.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-hasProperty.js:245:29)
 test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-get.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-super-get.js:245:29)
-test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-super-property-define.js:257:29)
-test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-super-property-set-exported.js:284:29)
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-define.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-super-property-define.js:258:29)
+test/language/import/import-defer/evaluation-triggers/trigger-not-exported-string-super-property-set-exported.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-not-exported-string-super-property-set-exported.js:285:29)
 test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKey-names.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-ownPropertyKey-names.js:231:29)
 test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys-symbols.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-ownPropertyKeys-symbols.js:231:29)
-test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-ownPropertyKeys.js:231:29)
+test/language/import/import-defer/evaluation-triggers/trigger-ownPropertyKeys.js	fail	error	SyntaxError: Unexpected token 'import' (trigger-ownPropertyKeys.js:232:29)
 test/language/import/import-defer/syntax/import-attributes.js	fail	error	SyntaxError: Unexpected token 'import' (import-attributes.js:213:2)
-test/language/import/import-defer/syntax/valid-defer-namespace.js	fail	error	SyntaxError: Unexpected token 'import' (valid-defer-namespace.js:213:2)
+test/language/import/import-defer/syntax/valid-defer-namespace.js	fail	error	SyntaxError: Unexpected token 'import' (valid-defer-namespace.js:214:2)
 test/language/literals/regexp/S7.8.5_A1.4_T2.js	fail	error	Code unit: 2f Expected SameValue(«"\\\\\\\\/"», «"\\\\/"») to be true
 test/language/literals/regexp/S7.8.5_A2.4_T2.js	fail	error	Code unit: 2f Expected SameValue(«"a\\\\\\\\/"», «"a\\\\/"») to be true
 test/language/literals/string/S7.8.4_A4.3_T1.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
@@ -2350,13 +2340,13 @@ test/language/module-code/source-phase-import/import-source.js	fail	assert	Test2
 test/language/module-code/source-phase-import/reexport-source-binding-named-import.js	fail	error	SyntaxError: Unexpected token 'import' (reexport-source-binding_FIXTURE.js:1:1)
 test/language/module-code/source-phase-import/reexport-source-binding-namespace-get.js	fail	error	SyntaxError: Unexpected token 'import' (reexport-source-binding_FIXTURE.js:1:1)
 test/language/module-code/top-level-await/async-module-does-not-block-sibling-modules.js	fail	error	Expected SameValue(«true», «false») to be true
-test/language/module-code/top-level-await/fulfillment-order.js	fail	error	Error: thread 702605 panic: reached unreachable code
-test/language/module-code/top-level-await/rejection-order.js	fail	error	Error: thread 706591 panic: reached unreachable code
+test/language/module-code/top-level-await/fulfillment-order.js	fail	error	Error: thread 26890 panic: reached unreachable code
+test/language/module-code/top-level-await/rejection-order.js	fail	error	Error: thread 27543 panic: reached unreachable code
 test/language/module-code/top-level-await/syntax/early-does-not-propagate-to-fn-declaration-params.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/module-code/top-level-await/syntax/early-does-not-propagate-to-fn-expr-params.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/module-code/top-level-await/top-level-ticks-2.js	fail	assert	Test262Error: Actual [await 1, tick 1, tick 2, tick 3, tick 4] and expected [await 1, tick 1, await 2, tick 2, await 3, tick 3, await 4, tick 4] should have the same contents. Ticks for top level await and promises
 test/language/module-code/top-level-await/top-level-ticks.js	fail	assert	Test262Error: Actual [tick 1, tick 2, tick 3, tick 4] and expected [tick 1, await 1, tick 2, await 2, tick 3, await 3, tick 4, await 4] should have the same contents. Ticks for top level await and promises
-test/language/module-code/top-level-await/unobservable-global-async-evaluation-count-reset.js	fail	error	Error: thread 708803 panic: reached unreachable code
+test/language/module-code/top-level-await/unobservable-global-async-evaluation-count-reset.js	fail	error	Error: thread 27676 panic: reached unreachable code
 test/language/statements/async-function/early-errors-declaration-formals-body-duplicate.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/async-function/syntax-declaration-no-line-terminator.js	fail	error	SyntaxError: Unexpected newline (test.js)
 test/language/statements/async-function/try-return-finally-reject.js	fail	error	early-return
@@ -2378,7 +2368,7 @@ test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-e
 test/language/statements/await-using/initializer-Symbol.asyncDispose-called-at-end-of-asyncgeneratorbody.js	fail	assert	Test262Error: Expected resource to not have been disposed while async generator function is suspended during await Expected SameValue(«true», «false») to be true
 test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-asyncfunctionbody.js	fail	assert	Test262Error: Expected resource to not have been disposed while async function is suspended during await Expected SameValue(«true», «false») to be true
 test/language/statements/await-using/initializer-Symbol.dispose-called-at-end-of-asyncgeneratorbody.js	fail	assert	Test262Error: Expected resource to not have been disposed while async generator function is suspended during await Expected SameValue(«true», «false») to be true
-test/language/statements/block/labeled-continue.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3230028 panic: reached unreachable code
+test/language/statements/block/labeled-continue.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 35895 panic: reached unreachable code
 test/language/statements/block/tco-stmt-list.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/statements/block/tco-stmt.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/statements/break/S12.8_A5_T1.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
@@ -2436,7 +2426,7 @@ test/language/statements/class/elements/gen-private-method-static/yield-as-ident
 test/language/statements/class/elements/gen-private-method/yield-as-identifier-reference.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/class/elements/private-async-generator-method-name.js	fail	error	Expected SameValue(«"method"», «"#method"») to be true
 test/language/statements/class/elements/private-async-method-name.js	fail	error	Expected SameValue(«"method"», «"#method"») to be true
-test/language/statements/class/elements/private-field-is-visible-in-computed-properties.js	fail	error	Error: thread 4123012 panic: attempt to use null value
+test/language/statements/class/elements/private-field-is-visible-in-computed-properties.js	fail	error	Error: thread 945941 panic: attempt to use null value
 test/language/statements/class/elements/private-field-visible-to-direct-eval-on-initializer.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:6)
 test/language/statements/class/elements/private-field-visible-to-direct-eval.js	fail	error	SyntaxError: Private identifier is only allowed in class body (eval:1:6)
 test/language/statements/class/elements/private-generator-method-name.js	fail	error	Expected SameValue(«"method"», «"#method"») to be true
@@ -2524,12 +2514,12 @@ test/language/statements/class/subclass/derived-class-return-override-catch-fina
 test/language/statements/class/subclass/derived-class-return-override-finally-super-arrow.js	fail	error	ReferenceError: Function this binding is uninitialized
 test/language/statements/class/subclass/derived-class-return-override-finally-super.js	fail	error	ReferenceError: Function this binding is uninitialized
 test/language/statements/class/super/in-constructor-superproperty-evaluation.js	fail	assert	`super[super()]` via `new Derived()` throws a ReferenceError Expected a ReferenceError but got a Test262Error
-test/language/statements/continue/S12.7_A5_T1.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3241989 panic: reached unreachable code
-test/language/statements/continue/S12.7_A5_T2.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3242006 panic: reached unreachable code
-test/language/statements/continue/S12.7_A5_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3242085 panic: reached unreachable code
+test/language/statements/continue/S12.7_A5_T1.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 45203 panic: reached unreachable code
+test/language/statements/continue/S12.7_A5_T2.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 45232 panic: reached unreachable code
+test/language/statements/continue/S12.7_A5_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 45261 panic: reached unreachable code
 test/language/statements/continue/S12.7_A6.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
-test/language/statements/continue/labeled-continue-label-set-nested.js	fail	error	Error: thread 3242606 panic: reached unreachable code
-test/language/statements/continue/labeled-continue-label-set.js	fail	error	Error: thread 3243231 panic: reached unreachable code
+test/language/statements/continue/labeled-continue-label-set-nested.js	fail	error	Error: thread 45685 panic: reached unreachable code
+test/language/statements/continue/labeled-continue-label-set.js	fail	error	Error: thread 45718 panic: reached unreachable code
 test/language/statements/do-while/labelled-fn-stmt.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/do-while/tco-body.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/statements/for-await-of/async-from-sync-iterator-continuation-abrupt-completion-get-constructor.js	fail	assert	Test262Error: Actual [start, tick 1, tick 2] and expected [start, tick 1, tick 2, catch] should have the same contents.
@@ -2576,13 +2566,13 @@ test/language/statements/for-of/dstr/obj-id-simple-strict.js	fail	error	Expected
 test/language/statements/for-of/dstr/obj-prop-elem-target-obj-literal-prop-ref-init-active.js	fail	error	SyntaxError: Invalid 'for in'/'for of' loop initializer expression (test.js)
 test/language/statements/for-of/dstr/obj-prop-elem-target-obj-literal-prop-ref-init.js	fail	error	SyntaxError: Invalid 'for in'/'for of' loop initializer expression (test.js)
 test/language/statements/for-of/dstr/obj-prop-elem-target-obj-literal-prop-ref.js	fail	error	SyntaxError: Invalid 'for in'/'for of' loop initializer expression (test.js)
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1.js	fail	error	Error: thread 4170735 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1dot.js	fail	error	Error: thread 4170738 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1dot0.js	fail	error	Error: thread 4170739 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1e0.js	fail	error	Error: thread 4170862 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-array-1.js	fail	error	Error: thread 4170924 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-array-1e0.js	fail	error	Error: thread 4170965 panic: reached unreachable code
-test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-string-1.js	fail	error	Error: thread 4171007 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1.js	fail	error	Error: thread 994543 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1dot.js	fail	error	Error: thread 994558 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1dot0.js	fail	error	Error: thread 994605 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-1e0.js	fail	error	Error: thread 994741 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-array-1.js	fail	error	Error: thread 994794 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-array-1e0.js	fail	error	Error: thread 994936 panic: reached unreachable code
+test/language/statements/for-of/dstr/obj-rest-non-string-computed-property-string-1.js	fail	error	Error: thread 994971 panic: reached unreachable code
 test/language/statements/for-of/generator-close-via-break.js	fail	error	Generator is closed after `break` statement Expected SameValue(«0», «1») to be true
 test/language/statements/for-of/generator-close-via-continue.js	fail	error	Generator is closed after `continue` statement Expected SameValue(«0», «1») to be true
 test/language/statements/for-of/generator-close-via-return.js	fail	error	Generator is closed after `return` statement Expected SameValue(«0», «1») to be true
@@ -2596,10 +2586,10 @@ test/language/statements/for-of/labelled-fn-stmt-let.js	fail	error	Expected test
 test/language/statements/for-of/labelled-fn-stmt-lhs.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/for-of/labelled-fn-stmt-var.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/for-of/throw-from-finally.js	fail	error	Expected SameValue(«2», «1») to be true
-test/language/statements/for/S12.6.3_A11.1_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3247571 panic: reached unreachable code
-test/language/statements/for/S12.6.3_A11_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3247682 panic: reached unreachable code
-test/language/statements/for/S12.6.3_A12.1_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3247814 panic: reached unreachable code
-test/language/statements/for/S12.6.3_A12_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3248005 panic: reached unreachable code
+test/language/statements/for/S12.6.3_A11.1_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 48284 panic: reached unreachable code
+test/language/statements/for/S12.6.3_A11_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 48403 panic: reached unreachable code
+test/language/statements/for/S12.6.3_A12.1_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 48556 panic: reached unreachable code
+test/language/statements/for/S12.6.3_A12_T3.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 48742 panic: reached unreachable code
 test/language/statements/for/labelled-fn-stmt-const.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/for/labelled-fn-stmt-expr.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/for/labelled-fn-stmt-let.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
@@ -2626,7 +2616,7 @@ test/language/statements/if/labelled-fn-stmt-lone.js	fail	error	Expected test to
 test/language/statements/if/labelled-fn-stmt-second.js	fail	error	Expected test to throw error of type SyntaxError, got Error: Uncaught exception: Test262: This statement should not be evaluated.
 test/language/statements/if/tco-else-body.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/statements/if/tco-if-body.js	fail	error	Error: Uncaught exception: Error: Stack overflow
-test/language/statements/labeled/continue.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 3318489 panic: reached unreachable code
+test/language/statements/labeled/continue.js	fail	error	Expected test to throw error of type SyntaxError, got Error: thread 105168 panic: reached unreachable code
 test/language/statements/labeled/tco.js	fail	error	Error: Uncaught exception: Error: Stack overflow
 test/language/statements/let/syntax/let-closure-inside-condition.js	fail	error	Expected SameValue(«0», «5») to be true
 test/language/statements/let/syntax/let-closure-inside-initialization.js	fail	error	Expected SameValue(«0», «5») to be true
@@ -2652,9 +2642,9 @@ test/language/statements/try/S12.14_A10_T5.js	fail	error	#1.4: "finally" block m
 test/language/statements/try/S12.14_A11_T2.js	fail	timeout	Test timed out
 test/language/statements/try/S12.14_A11_T3.js	fail	timeout	Test timed out
 test/language/statements/try/S12.14_A11_T4.js	fail	timeout	Test timed out
-test/language/statements/try/S12.14_A12_T2.js	fail	error	Error: thread 3324695 panic: reached unreachable code
-test/language/statements/try/S12.14_A12_T3.js	fail	error	Error: thread 3324742 panic: reached unreachable code
-test/language/statements/try/S12.14_A12_T4.js	fail	error	Error: thread 3325989 panic: reached unreachable code
+test/language/statements/try/S12.14_A12_T2.js	fail	error	Error: thread 113433 panic: reached unreachable code
+test/language/statements/try/S12.14_A12_T3.js	fail	error	Error: thread 113478 panic: reached unreachable code
+test/language/statements/try/S12.14_A12_T4.js	fail	error	Error: thread 113694 panic: reached unreachable code
 test/language/statements/try/S12.14_A13_T2.js	fail	error	#1.2: "finally" block must be evaluated
 test/language/statements/try/S12.14_A13_T3.js	fail	error	#1.4: "finally" block must be evaluated
 test/language/statements/try/S12.14_A15.js	fail	error	#2.4: "finally" block must be evaluated
@@ -2687,7 +2677,7 @@ test/staging/decorators/public-auto-accessor.js	fail	error	SyntaxError: Unexpect
 test/staging/explicit-resource-management/await-using-in-async-function-call-without-await.js	fail	assert	Test262Error: Actual [43, 42] and expected [43] should have the same contents.
 test/staging/sm/Array/toLocaleString-01.js	fail	error	Expected SameValue(«"7, baz"», «"7,baz"») to be true
 test/staging/sm/AsyncGenerators/for-await-of-error.js	fail	error	for await (... of ...) is only valid in Expected a SyntaxError to be thrown but no exception was thrown at all
-test/staging/sm/BigInt/Number-conversion-rounding.js	fail	error	Error: thread 3353641 panic: start index 15 is larger than end index 4
+test/staging/sm/BigInt/Number-conversion-rounding.js	fail	error	Error: thread 131954 panic: start index 15 is larger than end index 4
 test/staging/sm/BigInt/large-bit-length.js	fail	error	Error: Out of memory
 test/staging/sm/BigInt/property-name.js	fail	error	Expected SameValue(«""», «"1"») to be true
 test/staging/sm/Date/dst-offset-caching-2-of-8.js	fail	timeout	Test timed out
@@ -2725,14 +2715,14 @@ test/staging/sm/RegExp/lastIndex-match-or-replace.js	fail	timeout	Test timed out
 test/staging/sm/RegExp/lastIndex-search.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
 test/staging/sm/RegExp/source.js	fail	error	Expected SameValue(«"\\\\\\\\/"», «"\\\\/"») to be true
 test/staging/sm/RegExp/toString.js	fail	error	Expected SameValue(«"/\\\\\\\\//"», «"/\\\\//"») to be true
-test/staging/sm/Set/difference.js	fail	error	Error: thread 3365060 panic: integer part of floating point value out of bounds
-test/staging/sm/Set/intersection.js	fail	error	Error: thread 3365108 panic: integer part of floating point value out of bounds
-test/staging/sm/Set/is-disjoint-from.js	fail	error	Error: thread 3365139 panic: integer part of floating point value out of bounds
+test/staging/sm/Set/difference.js	fail	error	Error: thread 149826 panic: integer part of floating point value out of bounds
+test/staging/sm/Set/intersection.js	fail	error	Error: thread 149894 panic: integer part of floating point value out of bounds
+test/staging/sm/Set/is-disjoint-from.js	fail	error	Error: thread 150112 panic: integer part of floating point value out of bounds
 test/staging/sm/Set/is-subset-of.js	fail	error	Expected SameValue(«1», «0») to be true
-test/staging/sm/Set/is-superset-of.js	fail	error	Error: thread 3365217 panic: integer part of floating point value out of bounds
+test/staging/sm/Set/is-superset-of.js	fail	error	Error: thread 150299 panic: integer part of floating point value out of bounds
 test/staging/sm/String/internalUsage.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/String/regress-369778.js	fail	error	Expected SameValue(«undefined», «null») to be true
-test/staging/sm/String/replace-math.js	fail	error	Error: thread 3366632 panic: integer overflow
+test/staging/sm/String/replace-math.js	fail	error	Error: thread 151464 panic: integer overflow
 test/staging/sm/String/string-upper-lower-mapping.js	fail	error	Expected SameValue(«"꟝"», «"ɷ"») to be true
 test/staging/sm/TypedArray/indexOf-and-lastIndexOf.js	fail	error	Expected SameValue(«1», «0») to be true
 test/staging/sm/TypedArray/set-with-receiver.js	fail	error	TypeError: [object Object] is not an ArrayBuffer object
@@ -2817,7 +2807,7 @@ test/staging/sm/regress/regress-586482-5.js	fail	error	TypeError: Forbidden prop
 test/staging/sm/regress/regress-592556-c35.js	fail	error	TypeError: undefined is not an Object
 test/staging/sm/regress/regress-596103.js	fail	error	TypeError: undefined is not an Object
 test/staging/sm/regress/regress-602621.js	fail	error	function sub-statement must override arguments Expected SameValue(«"function"», «"object"») to be true
-test/staging/sm/regress/regress-610026.js	fail	error	Error: killed by SIGKILL
+test/staging/sm/regress/regress-610026.js	fail	timeout	Test timed out
 test/staging/sm/regress/regress-694306.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/statements/arrow-function-in-for-statement-head.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
 test/staging/sm/statements/for-in-with-declaration.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all

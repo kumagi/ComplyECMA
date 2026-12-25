@@ -23,6 +23,10 @@
 "detail": "Date.parse of strings outside the standard format",
 "reason": "Ekuma's own implementation choices"
 },
+"date/parse-legacy-formats.js": {
+"detail": "Date.parse of strings outside the standard format",
+"reason": "Ekuma's own implementation choices"
+},
 "decorator-metadata/fresh-object-per-evaluation.js": {
 "detail": "decorators",
 "reason": "Proposal that is not part of ECMAScript"
@@ -163,6 +167,18 @@
 "detail": "decorators",
 "reason": "Proposal that is not part of ECMAScript"
 },
+"direct-eval/nested-closures-dynamic-scopes.js": {
+"detail": "e.arguments",
+"reason": "Legacy Function.arguments / Function.caller"
+},
+"ekuma/error-messages/direct-single-arg-call-error-message.js": {
+"detail": "ekuma/error-messages/direct-single-arg-call-error-message.js",
+"reason": "Ekuma's own implementation choices"
+},
+"ekuma/instanceof-deep-chain-and-boxed-setlength.js": {
+"detail": "ekuma/instanceof-deep-chain-and-boxed-setlength.js",
+"reason": "Ekuma's own implementation choices"
+},
 "ekuma/limits/a-generator-resumed-at-the-depth-limit-is-not-left-running.js": {
 "detail": "ekuma/limits/a-generator-resumed-at-the-depth-limit-is-not-left-running.js",
 "reason": "Ekuma's own implementation choices"
@@ -173,6 +189,10 @@
 },
 "ekuma/limits/apply-index-zero.js": {
 "detail": "ekuma/limits/apply-index-zero.js",
+"reason": "Ekuma's own implementation choices"
+},
+"ekuma/limits/array-concat-overflow-and-length-limit.js": {
+"detail": "ekuma/limits/array-concat-overflow-and-length-limit.js",
 "reason": "Ekuma's own implementation choices"
 },
 "ekuma/limits/array-flat-depth-limit.js": {
@@ -207,6 +227,10 @@
 "detail": "ekuma/limits/bigint-results-beyond-the-size-limit.js",
 "reason": "Ekuma's own implementation choices"
 },
+"ekuma/limits/compound-add-accessor-recursion.js": {
+"detail": "ekuma/limits/compound-add-accessor-recursion.js",
+"reason": "Ekuma's own implementation choices"
+},
 "ekuma/limits/generator-default-param-recursion-throws-rangeerror.js": {
 "detail": "ekuma/limits/generator-default-param-recursion-throws-rangeerror.js",
 "reason": "Ekuma's own implementation choices"
@@ -231,6 +255,10 @@
 "detail": "ekuma/limits/native-function-calls-nested-too-deeply.js",
 "reason": "Ekuma's own implementation choices"
 },
+"ekuma/limits/non-tail-apply-and-call-depth.js": {
+"detail": "ekuma/limits/non-tail-apply-and-call-depth.js",
+"reason": "Ekuma's own implementation choices"
+},
 "ekuma/limits/non-tail-call-overflow-async-generator-return.js": {
 "detail": "ekuma/limits/non-tail-call-overflow-async-generator-return.js",
 "reason": "Ekuma's own implementation choices"
@@ -253,6 +281,10 @@
 },
 "ekuma/limits/proxy-chain-of-proxies.js": {
 "detail": "ekuma/limits/proxy-chain-of-proxies.js",
+"reason": "Ekuma's own implementation choices"
+},
+"ekuma/limits/proxy-cyclic-prototype-walks.js": {
+"detail": "ekuma/limits/proxy-cyclic-prototype-walks.js",
 "reason": "Ekuma's own implementation choices"
 },
 "ekuma/limits/proxy-on-prototype-chain-of-target.js": {
@@ -391,9 +423,17 @@
 "detail": "ekuma/stack-traces/super-inline-stack-frames.js",
 "reason": "Ekuma's own implementation choices"
 },
+"for-in/array-mutation-during-enumeration.js": {
+"detail": "for-in visiting properties added on the way, which the standard leaves open",
+"reason": "Ekuma's own implementation choices"
+},
 "general/arguments-of-a-sloppy-function.js": {
 "detail": "f.arguments",
 "reason": "Legacy Function.arguments / Function.caller"
+},
+"general/array-tolocalestring-join-cycle.js": {
+"detail": "one cycle check for join and toLocaleString; the standard has none",
+"reason": "Ekuma's own implementation choices"
 },
 "general/binary-global-descriptors-and-own-keys.js": {
 "detail": "order of the global properties",
@@ -430,6 +470,10 @@
 "iteration-without-results/native-next-frame.js": {
 "detail": ".stack",
 "reason": "Engine-specific stack trace or error text"
+},
+"json/stringify-proxy-huge-length.js": {
+"detail": "throws before reading elements the standard reads",
+"reason": "Ekuma's own implementation choices"
 },
 "proxy/a-call-through-a-proxy-keeps-the-caller.js": {
 "detail": "f.caller",

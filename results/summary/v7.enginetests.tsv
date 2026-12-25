@@ -3052,7 +3052,6 @@ jillclimb/format_object/embedding/guest_errors_8.js	fail	error	ReferenceError: e
 jillclimb/format_object/embedding/guest_errors_9.js	fail	error	ReferenceError: expected a TypeError, got Error: [Intl] is not defined
 jillclimb/format_object/embedding/isolated_formatters.js	fail	error	SyntaxError: Syntax error
 jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: [Intl] is not defined
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: [Intl] is not defined
 jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: [Intl] is not defined
 jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	SyntaxError: Syntax error
 jillclimb/forward/dense/code_point_blocks.js	fail	error	SyntaxError: Syntax error

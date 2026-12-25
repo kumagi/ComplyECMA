@@ -55,8 +55,11 @@ README.md explains the pipeline and how to measure; this file is what the code d
   `corpus/recordings/`), copy `$JSE/enginetests/` to every measurement host, and let
   `collect.sh` bring it back into `suite-src/`, which is what git tracks.
 - After a sweep, run `retry_timeouts.py $JSE/results/<run>` on each host, but only
-  after the sweep itself has finished: two retry runs at once share `work/retry/`
-  and report "retry failed".
+  after the sweep itself has finished. It works through one engine at a time; to share the
+  work, give an idle host its own results directory with copies of some files.
+- Before publishing, look at what passed before and fails now with a timeout, a crash or a lack
+  of memory, and run those alone (`THREADS=1`, `tree=`/`etree=`/`stree=`): neighbours in
+  the same sweep once cost jillclimb 17 tests.
 - `measure.sh` itself prints `ALL-DONE` when its sweep ends; a chained job must wait
   on its own distinct marker, or it fires before the retries have run.
 
@@ -102,6 +105,13 @@ README.md explains the pipeline and how to measure; this file is what the code d
   passes `--agents` only to tests that use them. Running out of stack or memory ends the
   run instead of throwing, by design. Its Bazel build takes ten minutes and GBs of
   `work/bazel-root`.
+- SpiderMonkey: Mozilla's own jsshell of a Firefox release, with that release's settings
+  (features behind `--enable-*` stay off). The shell ignores the delay of `setTimeout`, and
+  its workers end with their script; `jsshell.js` mends both, or `Atomics.waitAsync` hangs.
+  The mozjs 45 sources are now only where the Mozilla tests were harvested from
+  (`harvest_enginetests*.py`); nothing downloads them any more.
+- Rhino: engine and shell are two jars since 1.8. The shell ends with status 3 and a line on
+  stdout after an unhandled rejection; `rhino.js` ignores that, as for the others.
 - `evalScript` of an agent gets test262-stream's record (`contents`, `attrs`), not a string.
 - `dependencies.js`, `write-sources.js` replace eshost's files of the same name. eshost
   knew fixtures by bare file name and mixed up directories (~140 test262 files wrong on

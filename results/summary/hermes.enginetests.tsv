@@ -143,7 +143,6 @@ goquickjs/arraylike/TestArrayFromAsync-6.js	fail	error	TypeError: undefined is n
 goquickjs/arraylike/TestArrayFromAsync-7.js	fail	error	TypeError: undefined is not a function
 goquickjs/arraylike/TestArrayFromAsync-8.js	fail	error	TypeError: undefined is not a function
 goquickjs/arraylike/TestArrayFromAsync-9.js	fail	error	TypeError: undefined is not a function
-goquickjs/arraylike/TestArrayLengthCoercionOrder.js	fail	error	case 3: got ',2', expected 'TypeError,2'
 goquickjs/arrayspecies/TestArraySpecies.js	fail	error	case 0: got 'false', expected 'true'
 goquickjs/arrayspecies/TestFlatAndFlatMap.js	fail	error	case 8: got 'false', expected 'true'
 goquickjs/arrow_newtarget/TestArrowNewTargetEval.js	fail	error	SyntaxError: 1:1:'new.target' not in a function
@@ -167,7 +166,6 @@ goquickjs/branch/TestSwitchDeadZone.js	fail	error	SyntaxError: invalid assignmen
 goquickjs/buffers/TestNewArrayBuffer.js	fail	error	got 'function (a0) { [bytecode] }', expected '(b) => { const t = b.transfer(); new Uint8Array(t)[0] = 6; return [b.detached, new Uint8Array(t)[0]].join(" ") }'
 goquickjs/buffers/TestNewTypedArray.js	fail	error	got 'function (a0) { [bytecode] }', expected '(a) => { "use strict"; try { a[0] = 5; return "wrote" } catch (e) { return e.name } }'
 goquickjs/buffers_go127/TestNewTypedArrayMethod.js	fail	error	got 'function (a0) { [bytecode] }', expected '(a) => { a[0] = 4; return a.constructor.name + " " + a.length }'
-goquickjs/builtinorder/TestBoundFunctionInstanceOf.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/callerror/TestCallContext.js	fail	error	got 'function () { [bytecode] }', expected 'function () { throw new RangeError("boom") }'
 goquickjs/callerror/TestErrorStaysInItsRuntime.js	fail	error	got 'function () { [bytecode] }', expected 'function () { const e = new RangeError("from A"); e.secret = {x: 1}; throw e }'
 goquickjs/callerror/TestErrorUnwrapsToTheGoError.js	fail	error	got 'function () { [bytecode] }', expected 'function () { fail() }'
@@ -218,7 +216,7 @@ goquickjs/eval/TestDirectEvalNewTargetScope.js	fail	error	case 1: SyntaxError: 1
 goquickjs/eval/TestDirectEvalVarBelongsToTheCaller-9.js	fail	error	got 'number', expected 'undefined'
 goquickjs/eval/TestDirectEvalVarBelongsToTheCaller.js	fail	error	case 0: got '7,number', expected '7,undefined'
 goquickjs/eval/TestDirectEvalVarShadowsAnOuterBinding.js	fail	error	case 0: got '12,12', expected '2,12'
-goquickjs/eval/TestDirectEvalWithSpreadArguments.js	fail	error	SyntaxError: Invalid expression encountered
+goquickjs/eval/TestDirectEvalWithSpreadArguments.js	fail	error	case 0: got 'local', expected '0'
 goquickjs/eval/TestEvalFunctionReplacesACallerBinding.js	fail	error	case 0: TypeError: undefined is not a function
 goquickjs/eval/TestEvalInAParameterDefault.js	fail	error	case 0: expected a SyntaxError, nothing was thrown
 goquickjs/fastpath/TestMathCallFastPaths.js	fail	error	case 0: got '-2,-0,-2,3,-0,0,NaN,-0,5.5,NaN,NaN,3.0000000000000004', expected '-2,-0,-2,3,-0,0,NaN,-0,5.5,NaN,NaN,3'
@@ -278,7 +276,6 @@ goquickjs/lexical/TestParametersBindInOrder.js	fail	error	case 16: expected a Re
 goquickjs/lexical/TestStrictAssignmentToAnUnresolvableName.js	fail	error	case 0: got 'no throw', expected 'ReferenceError'
 goquickjs/lexical/TestWithScopesAreCapturedPerClosure.js	fail	error	SyntaxError: with statement is not supported
 goquickjs/loader_error/TestLoaderErrors.js	fail	error	got 'function () { [bytecode] }', expected '() => { throw Object.assign(new Error("from script"), { code: "E_SCRIPT" }) }'
-goquickjs/mapkey/TestMapSetKeepPlusZero.js	fail	error	got '0,0,0,-0,0,-0,-0,-0,x', expected '0,0,0,0,0,0,0,-0,x'
 goquickjs/nesting/TestLongChains.js	fail	error	case 0: SyntaxError: 1:2061:Too many nested expressions/statements/declarations
 goquickjs/promise_subclass/TestPromiseSubclassThenSettlesInItsTurn-2.js	fail	assert	Test262Error: got 'I,P', expected 'P,I'
 goquickjs/promise_subclass/TestPromiseSubclassThenSettlesInItsTurn-3.js	fail	assert	Test262Error: got 'I4,P4', expected 'P4,I4'
@@ -345,7 +342,6 @@ goquickjs/regexpmatch/TestRegExpSearchAgreesWithNode.js	fail	error	TypeError: Ca
 goquickjs/regexpproto/TestRegExpBuiltinShortcuts.js	fail	error	case 10: TypeError: undefined is not a function
 goquickjs/regexpproto/TestRegExpLegacyStatics.js	fail	error	case 0: got '|isPrototypeOf|Object.prototype.isPrototypeOf', expected '||'
 goquickjs/resizable_arraybuffer/TestResizableArrayBuffer.js	fail	error	case 0: TypeError: undefined is not a function
-goquickjs/setops/TestCollectionConstructorUsesAdder.js	fail	error	case 4: got '1,-0,NaN,a,1|5', expected '1,0,NaN,a,1|5'
 goquickjs/setops/TestIteratorMethodIdentity.js	fail	error	SyntaxError: async generators are unsupported
 goquickjs/setops/TestRecentBuiltins.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/shape/TestGlobalReadCache.js	fail	error	case 2: got 'global,global,eval,eval', expected 'global,global,eval,global'
@@ -382,12 +378,11 @@ goquickjs/typedarray/TestTypedArrayDefineRefusals.js	fail	error	case 1: got 'tru
 goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 0: TypeError: undefined is not a function
 goquickjs/typedarray/TestTypedArrayFromMapsIntoTheResult.js	fail	error	case 2: TypeError: undefined is not a function
 goquickjs/typedarray/TestTypedArrayIndexThroughReceiver.js	fail	error	case 0: got '[object Object]', expected 'undefined'
-goquickjs/typedarray/TestTypedArrayIndicesAreNotProperties.js	fail	error	case 4: got 'undefined,true', expected 'undefined,false'
+goquickjs/typedarray/TestTypedArrayIndicesAreNotProperties.js	fail	error	case 9: got '7', expected 'undefined'
 goquickjs/typedarray/TestTypedArrayMethodDetails.js	fail	error	case 0: TypeError: undefined is not a function
 goquickjs/typedarray/TestTypedArrayMethods.js	fail	error	case 9: TypeError: undefined is not a function
 goquickjs/typedarray/TestTypedArrayNumberKeys.js	fail	error	case 2: Error: set
 goquickjs/typedarray/TestTypedArraySearchesAfterCoercion.js	fail	error	case 0: TypeError: undefined is not a function
-goquickjs/typedarray/TestTypedArraySetOrder.js	fail	error	case 3: got 'undefined', expected 'TypeError'
 goquickjs/typedarray/TestTypedArraySliceSpecies.js	fail	error	case 0: got '7,8,9,a', expected '7,7f812345,80000000,a'
 goquickjs/typedarray/TestTypedArraySortOwnsItsValues.js	fail	error	case 0: TypeError: undefined is not a function
 goquickjs/typedarray/TestTypedArraySpecies.js	fail	error	case 0: got 'false', expected 'true'
@@ -432,7 +427,7 @@ graaljs/GR-47574.js	fail	error	ReferenceError: Property 'Temporal' doesn't exist
 graaljs/GR-48463.js	fail	error	expected TypeError, got ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 graaljs/GR-53727_match.js	fail	error	not the same: expected [1], got [3]
 graaljs/GR-53727_split.js	fail	error	not the same: expected [2], got [3]
-graaljs/GR-53897.js	fail	error	RangeError: BigInt is too small for the operation result
+graaljs/GR-53897.js	fail	error	RangeError: Maximum BigInt size exceeded
 graaljs/GR-54110-typed-array-elements.js	fail	error	error expected for: function () { [bytecode] }
 graaljs/GR-54881.js	fail	error	TypeError: undefined is not a function
 graaljs/GR-56527.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
@@ -450,7 +445,6 @@ graaljs/GR-75118.js	fail	error	not the same: expected [8], got [undefined]
 graaljs/GR-78894.js	fail	error	error expected for: function () { [bytecode] }
 graaljs/array_constructor.js	fail	error	not the same: expected [true], got [false]
 graaljs/array_splice_elementwise.js	fail	error	not the same: expected [get(constructor)], got [has(0)]
-graaljs/array_splice_integrity.js	fail	error	not the same: expected [4], got [1]
 graaljs/array_splice_large_length.js	fail	timeout	Test timed out
 graaljs/array_splice_remove_range_offset.js	fail	error	RangeError: Requested an array size that fails to allocate: Requested elements = 2147483646
 graaljs/arraybuffer-transfer.js	fail	error	TypeError: Cannot read property 'name' of undefined
@@ -489,12 +483,12 @@ graaljs/module/import_syntax.js	fail	error	SyntaxError: 'identifier' expected in
 graaljs/module/module_namespace_object.js	fail	error	SyntaxError: 'import' statement requires module mode
 graaljs/module/test_import_binding.js	fail	error	SyntaxError: 'import' statement requires module mode
 graaljs/parser_class_hash_constructor_name.js	fail	error	SyntaxError: 1:49:async generators are unsupported
-graaljs/parser_compound_assignment_names.js	fail	error	not the same: expected [], got [target]
+graaljs/parser_compound_assignment_names.js	fail	error	SyntaxError: 1:40:async generators are unsupported
 graaljs/parser_labelled_block_functions.js	fail	error	SyntaxError: 5:21:Function declaration not allowed as body of labeled statement
 graaljs/parser_strict_directive.js	fail	error	SyntaxError: 1:17:with statement is not supported
 graaljs/parser_web_compat_call_target.js	fail	error	SyntaxError: 1:26:invalid assignment left-hand side
 graaljs/realm/generator_resume_realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-graaljs/revocable_proxy.js	fail	error	not the same: expected [true], got [false]
+graaljs/revocable_proxy.js	fail	error	TypeError: Proxy handler is null
 graaljs/setmutablebinding_global.js	fail	error	TypeError: Cannot set prototype of immutable prototype object
 graaljs/setmutablebinding_with.js	fail	error	SyntaxError: with statement is not supported
 graaljs/species_constructor_not_an_object.js	fail	error	TypeError: Constructor must be an object if it is not undefined
@@ -558,7 +552,6 @@ jerryscript/function-await1.js	fail	assert	assertion failed: false
 jerryscript/function-expr-named.js	fail	assert	assertion failed: false
 jerryscript/function-if.js	fail	error	SyntaxError: Function declaration not allowed as body of labeled statement
 jerryscript/function-name.js	fail	assert	assertion failed: false
-jerryscript/function-new-target.js	fail	assert	assertion failed: false
 jerryscript/function-param-init2.js	fail	error	ReferenceError: Property 'a' doesn't exist
 jerryscript/function-param-init4.js	fail	assert	assertion failed: false
 jerryscript/function-pattern1.js	fail	assert	assertion failed: false
@@ -601,7 +594,6 @@ jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-species.js	fail	assert	assertion failed: false
 jerryscript/proxy_delete.js	fail	error	SyntaxError: with statement is not supported
-jerryscript/proxy_flags.js	fail	assert	assertion failed: false
 jerryscript/proxy_get_own_property_descriptor.js	fail	error	TypeError: getOwnPropertyDescriptor trap result is non-configurable and non-writable but target property 'configurable' is writable
 jerryscript/proxy_has.js	fail	error	SyntaxError: with statement is not supported
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
@@ -629,7 +621,6 @@ jerryscript/regression-test-issue-3106.js	fail	error	SyntaxError: with statement
 jerryscript/regression-test-issue-3271.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3306.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3355.js	fail	error	SyntaxError: invalid expression
-jerryscript/regression-test-issue-3364.js	fail	error	SyntaxError: Invalid expression encountered
 jerryscript/regression-test-issue-3381.js	fail	error	SyntaxError: Function declaration not allowed as body of labeled statement
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3628.js	fail	error	SyntaxError: 1:1:super() call only allowed in derived class constructor
@@ -675,10 +666,7 @@ jillclimb/arguments/guest/parameter_environments_10.js	fail	error	TypeError: Can
 jillclimb/arguments/guest/parameter_environments_11.js	fail	error	got '1', expected '2'
 jillclimb/arguments/guest/parameter_environments_12.js	fail	error	got '0', expected '1'
 jillclimb/arguments/guest/parameter_environments_3.js	fail	error	got '6', expected '8'
-jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	got 'false', expected 'true'
-jillclimb/array_builtin/public/freeze_during_length_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/array_builtin/public/rejected_slice_length.js	fail	error	got 'false', expected 'true'
-jillclimb/array_builtin/public/revoke_during_prototype_get.js	fail	error	got 'false', expected 'true'
 jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	RangeError: Requested an array size that fails to allocate: Requested elements = 3000000004
 jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	got 'false', expected 'true'
 jillclimb/array_builtin/public/species.js	fail	error	got 'false', expected 'true'
@@ -749,7 +737,6 @@ jillclimb/buffer_builtin/script/species_effects_2.js	fail	error	got 'false', exp
 jillclimb/buffer_builtin/script/species_effects_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 jillclimb/buffer_builtin/script/species_removes_source_range.js	fail	error	got 'false', expected 'true'
 jillclimb/builtin/script/constructor_getters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
-jillclimb/builtin/script/forwarded_instance.js	fail	error	got 'false', expected 'true'
 jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/builtin/script/nested_indices.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/builtin/script/nested_names.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
@@ -796,14 +783,12 @@ jillclimb/compatibility/shared/magnitudes.js	fail	error	TypeError: undefined is 
 jillclimb/data_builtin/abrupt_access.js	fail	error	got 'false', expected 'true'
 jillclimb/data_builtin/constructor_effects.js	fail	error	TypeError: undefined is not a function
 jillclimb/data_builtin/intercepted_prototype.js	fail	error	got 'false', expected 'true'
-jillclimb/data_builtin/intercepted_prototype_2.js	fail	error	got 'false', expected 'true'
 jillclimb/data_builtin/invalid_view_precedes_invalid_span.js	fail	error	TypeError: undefined is not a function
 jillclimb/data_builtin/numeric_order.js	fail	error	TypeError: undefined is not a function
 jillclimb/data_builtin/prototype_effects.js	fail	error	got 'false', expected 'true'
 jillclimb/data_builtin/shrunk_view.js	fail	error	got 'false', expected 'true'
 jillclimb/date_builtin/embedding/inherited_options.js	fail	error	TypeError: Cannot read property 'valueOf' of undefined
 jillclimb/date_builtin/embedding/option_failures.js	fail	error	got 'false', expected 'true'
-jillclimb/date_builtin/embedding/revoked_constructor.js	fail	error	got 'false', expected 'true'
 jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
 jillclimb/date_format_call/constructor_getters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/date_format_call/option_order.js	fail	error	got 'false', expected 'true'
@@ -847,7 +832,6 @@ jillclimb/enumerate/embedding/mutation.js	fail	error	got 'false', expected 'true
 jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
 jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/environment/providers/independent_provider_on_execution_and_restore.js	fail	error	got '4', expected '3'
-jillclimb/error_builtin/script/revoked_new_target.js	fail	error	got 'false', expected 'true'
 jillclimb/error_builtin/script/suppressed_values.js	fail	error	ReferenceError: Property 'SuppressedError' doesn't exist
 jillclimb/format_object/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
 jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
@@ -862,7 +846,6 @@ jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeEr
 jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Property 'Intl' doesn't exist
 jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/function_source/retained_marker_boundary.js	fail	error	got 'false', expected 'true'
@@ -1001,7 +984,6 @@ jillclimb/module_import/attribute_collection.js	fail	error	SyntaxError: Invalid 
 jillclimb/module_import/bounded_stack.js	fail	error	SyntaxError: Invalid expression encountered
 jillclimb/module_import/rejection_timing_and_identity.js	fail	error	SyntaxError: Invalid expression encountered
 jillclimb/module_jobs/import_permission_at_admission.js	fail	error	SyntaxError: 2:3:Invalid expression encountered
-jillclimb/number_builtin/hooks/intercepted_wrapper_prototypes.js	fail	error	got 'false', expected 'true'
 jillclimb/number_builtin/hooks/number_errors_8.js	fail	error	expected a TypeError, got 23
 jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
 jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got ReferenceError: Property 'Intl' doesn't exist
@@ -1050,9 +1032,10 @@ jillclimb/object_environment/scope_depth_and_completion_6.js	fail	error	SyntaxEr
 jillclimb/object_environment/strict_class_reads_in_sloppy_frames_10.js	fail	error	SyntaxError: 7:1:with statement is not supported
 jillclimb/object_environment/strict_class_reads_in_sloppy_frames_11.js	fail	error	SyntaxError: 1:1:with statement is not supported
 jillclimb/operand/hooks/inherited_typed_references.js	fail	error	TypeError: undefined is not a function
-jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	got 'false', expected 'true'
+jillclimb/operand/hooks/typed_membership_after_key_conversion.js	fail	error	TypeError: undefined is not a function
 jillclimb/oracles/differential/computed_reference_effects_5.js	fail	error	got 'false', expected 'true'
 jillclimb/parser/identifier_contexts_19.js	fail	error	expected a SyntaxError, nothing was thrown
+jillclimb/parser/member_grammar_23.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 jillclimb/parser/script_declarations_17.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parser/script_declarations_31.js	fail	error	expected a SyntaxError, nothing was thrown
 jillclimb/parser/statement_contexts_55.js	fail	timeout	Test timed out
@@ -1068,11 +1051,10 @@ jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result
 jillclimb/promise_builtin/guest/finally_on_a_guest_receiver.js	fail	error	TypeError: undefined is not a function
 jillclimb/promise_builtin/guest/finally_uses_the_guest_species.js	fail	error	TypeError: undefined is not a function
 jillclimb/promise_builtin/guest/primitive_species_stops_chaining.js	fail	error	TypeError: Cannot read property 'get' of undefined
-jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	Error: 3
+jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	got 'false', expected 'true'
 jillclimb/promise_builtin/guest/then_calls_custom_species.js	fail	error	TypeError: Object cannot be used as a constructor.
 jillclimb/promise_builtin/guest/try_identity_and_order.js	fail	error	got 'false', expected 'true'
 jillclimb/property_index/mapped_receiver.js	fail	error	got 'false', expected 'true'
-jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	Error: 6
 jillclimb/proxy_call/revoke_during_lookup.js	fail	error	TypeError: Proxy handler is null
 jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	got 'false', expected 'true'
 jillclimb/reflect_builtin/proxy/descriptor_observation_order_4.js	fail	error	TypeError: Invalid property descriptor. Getter must be a function.
@@ -1109,7 +1091,6 @@ jillclimb/regexp/script/split_with_rejected_writes_and_revocation.js	fail	error	
 jillclimb/regexp_builtin/proxy/executable_hook.js	fail	error	TypeError: RegExp function called on non-RegExp object
 jillclimb/regexp_builtin/proxy/nested_test.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/proxy/primitive_input_precedes_exec_lookup.js	fail	error	TypeError: RegExp function called on non-RegExp object
-jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/derived_order.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/guest_constructor_and_compile.js	fail	error	TypeError: undefined is not a function
 jillclimb/regexp_builtin/script/guest_exec.js	fail	error	got 'false', expected 'true'
@@ -1124,7 +1105,6 @@ jillclimb/relative_call/prototype_before_locales.js	fail	error	ReferenceError: P
 jillclimb/relative_call/revocable_target.js	fail	error	ReferenceError: Property 'Intl' doesn't exist
 jillclimb/snapshot/states/locale_methods_survive_restore.js	fail	error	got 'false', expected 'true'
 jillclimb/stack/array_from_async.js	fail	error	TypeError: undefined is not a function
-jillclimb/string_builtin/public/constructor_revocation_during_prototype_read.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/html_attribute_coercion.js	fail	error	TypeError: Cannot read property 'call' of undefined
 jillclimb/string_builtin/public/html_ignores_unused_arguments.js	fail	error	TypeError: Cannot read property 'call' of undefined
 jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	got 'false', expected 'true'
@@ -1289,7 +1269,6 @@ jillclimb/typed_mutation/copy_within_resize.js	fail	error	TypeError: undefined i
 jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/fill_original_indices.js	fail	error	TypeError: undefined is not a function
 jillclimb/typed_mutation/set_live_extent.js	fail	error	TypeError: undefined is not a function
-jillclimb/typed_mutation/set_overlapping_views.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/set_validation_order.js	fail	error	TypeError: undefined is not a function
 jillclimb/typed_slice/abrupt_bounds.js	fail	error	TypeError: undefined is not a function
 jillclimb/typed_slice/constructor_effects.js	fail	error	got 'false', expected 'true'
@@ -1366,7 +1345,6 @@ jillclimb/view_reflect/numeric_spelling_boundaries_2.js	fail	error	got 'false', 
 jillclimb/view_reflect/ordered_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/ordered_keys_2.js	fail	error	TypeError: undefined is not a function
 jillclimb/view_reflect/ordered_keys_3.js	fail	error	TypeError: undefined is not a function
-jillclimb/view_reflect/own_element_3.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/prevent_extensions_2.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/prevent_extensions_3.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 jillclimb/view_reflect/prevent_extensions_4.js	fail	error	TypeError: undefined is not a function
@@ -1401,22 +1379,14 @@ jillclimb/vm_dynamic/eval_inherits_derived_constructor_through_arrow.js	fail	err
 jillclimb/vm_dynamic/eval_parameter_environments.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_dynamic/eval_parameter_environments_3.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_dynamic/eval_parameter_environments_5.js	fail	error	SyntaxError: 1:5:'new.target' not allowed in arrow function in global scope
-jillclimb/vm_dynamic/eval_spread.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_10.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_2.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_3.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_4.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_7.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_8.js	fail	error	SyntaxError: Invalid expression encountered
-jillclimb/vm_dynamic/eval_spread_9.js	fail	error	SyntaxError: Invalid expression encountered
+jillclimb/vm_dynamic/eval_spread.js	fail	error	ReferenceError: Property 'q' doesn't exist
+jillclimb/vm_dynamic/eval_spread_2.js	fail	error	ReferenceError: Property 'x' doesn't exist
+jillclimb/vm_dynamic/eval_spread_3.js	fail	error	ReferenceError: Property 'x' doesn't exist
+jillclimb/vm_dynamic/eval_spread_7.js	fail	error	got 'false', expected 'true'
+jillclimb/vm_dynamic/eval_spread_8.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_dynamic/function_constructor_7.js	fail	error	SyntaxError: 2:1:')' expected at end of function parameter list
 jillclimb/vm_dynamic/generator_constructor.js	fail	error	ReferenceError: Property 'x' doesn't exist
-jillclimb/vm_dynamic/isolated_capabilities_2.js	fail	error	SyntaxError: 2:8:Invalid expression encountered
 jillclimb/vm_dynamic/nested_evaluation.js	fail	error	ReferenceError: Property 'n' doesn't exist
-jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: 2
-jillclimb/vm_forward/bound_instance_method.js	fail	error	Error: 3
-jillclimb/vm_forward/construct_reads_prototype_once.js	fail	error	got '1235', expected '12345'
-jillclimb/vm_forward/revoked_new_target.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_function/heritage_lookup_2.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_function/installed_private_methods.js	fail	error	SyntaxError: Cannot store to a private name that defines a method.
@@ -1517,7 +1487,6 @@ lumen/numeric_view_stores_preserve_conversion_bounds_and_aliases.js	fail	error	T
 lumen/outer_name_reads_follow_shadowing_reallocation_and_receiver_changes.js	fail	error	got 'true|true|true|true|true|true|true|11', expected 'true|true|true|true|true|true|true|37'
 lumen/packed_shift_and_dispatch_with_live_proxies.js	fail	error	Error: Error: check failed
 lumen/reentry_resets_tdz_and_continue_targets_outer_loop.js	fail	assert	Error: Error: assertion
-lumen/same_value_zero_and_identity_keys.js	fail	assert	Error: Error: assertion failed
 lumen/scatter_stores_recheck_field_views_on_each_entry.js	fail	error	Error: invalid keys
 lumen/search_respects_view_bounds_and_exact_element_values.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 lumen/search_revalidates_after_from_index_coercion.js	fail	error	TypeError: undefined is not a function
@@ -1535,7 +1504,6 @@ lumen/tests/array_from_async-1.js	fail	error	TypeError: undefined is not a funct
 lumen/tests/array_from_async-2.js	fail	error	TypeError: undefined is not a function
 lumen/tests/array_from_async-3.js	fail	error	TypeError: undefined is not a function
 lumen/tests/array_from_async-4.js	fail	error	SyntaxError: async generators are unsupported
-lumen/tests/array_length_set_coercion_order.js	fail	error	got 'true:number,number:0', expected 'false:number,number:3'
 lumen/tests/array_map_custom_species_observes_each_write.js	fail	error	got 'false,1,NaN,NaN', expected 'true,1,3,6'
 lumen/tests/array_species_result_uses_create_data_prop_or_throw.js	fail	error	got 'no', expected 'TypeError'
 lumen/tests/arraybuffer_accessor_getters.js	fail	error	got ',', expected 'true,16'
@@ -1611,7 +1579,7 @@ lumen/tests/with_statement.js	fail	error	SyntaxError: with statement is not supp
 lumen/throws_captures_and_tdz_keep_original_semantics.js	fail	assert	Error: Error: assertion failed
 lumen/typed_allocations_use_byte_limits_and_large_stores_wrap.js	fail	error	TypeError: undefined is not a function
 lumen/typedarray_constructor_copies_internal_elements.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
-lumen/typedarray_set_preserves_bytes_overlap_and_validation.js	fail	error	Error: Error: typedarray set mismatch
+lumen/typedarray_set_preserves_bytes_overlap_and_validation.js	fail	error	TypeError: undefined is not a function
 lumen/whitespace_and_comments_preserve_asi_and_function_source.js	fail	error	SyntaxError: 1:1:invalid expression (possible JSX: pass -parse-jsx to parse)
 nova/blockFunctionDeclaration.test.js	fail	error	Error: Error: TDZ before initialisation: expected true, got false
 nova/destructuringDefault.test.js	fail	error	Error: Error: default before binding: expected ReferenceError, got no error
@@ -1641,8 +1609,8 @@ quickjs/bug1672/Array.prototype.reduceRight.js	fail	error	TypeError: Array.proto
 quickjs/bug1691.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
 quickjs/bug1735.js	fail	assert	assertion failed: got |String.prototype.repeat result exceeds limit|, expected |string too long|
 quickjs/bug1795.js	fail	error	SyntaxError: ';' expected
-quickjs/bug1865.js	fail	assert	assertion failed: got |1|, expected |7|
-quickjs/bug1908.js	fail	error	SyntaxError: Invalid expression encountered
+quickjs/bug1865.js	fail	assert	assertion failed: got |false|, expected |true|
+quickjs/bug1908.js	fail	error	SyntaxError: 1:17:'new.target' not in a function
 quickjs/bug39/2.js	fail	error	SyntaxError: ';' expected
 quickjs/bug39/3.js	fail	error	SyntaxError: ';' expected
 quickjs/bug492.js	fail	error	TypeError: undefined is not a function
@@ -1669,6 +1637,7 @@ quickjs/function_source.js	fail	error	Error: Error: function f() { [bytecode] }
 quickjs/import-attributes-identity.js	fail	error	SyntaxError: ';' expected
 quickjs/json-parse-source-many-keys.js	fail	error	TypeError: Cannot read property 'source' of undefined
 quickjs/module-failed-resolution.js	fail	error	SyntaxError: ')' expected at end of function call
+quickjs/new-super.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 quickjs/null_or_undefined.js	fail	assert	assertion failed: got |Cannot read property 'x' of null|, expected |cannot read property 'x' of null|
 quickjs/reexport-error-module.js	fail	error	SyntaxError: ';' expected
 quickjs/regexp-delete-lastindex-recompile.js	fail	assert	assertion failed: got |a|, expected |b|
@@ -1917,8 +1886,6 @@ spidermonkey-jit/basic/letTDZDelete.js	fail	assert	assertEq: got false, expected
 spidermonkey-jit/basic/letTDZEffectful.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/letTDZSwitchClosure.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/object-shorthand.js	fail	assert	Error: Error: Assertion failed: expected exception SyntaxError, no exception thrown
-spidermonkey-jit/basic/splice-675164.js	fail	assert	assertEq: got [object Object], expected undefined
-spidermonkey-jit/basic/splice-delete-non-configurable-during-shrink.js	fail	assert	assertEq: got 4, expected 6
 spidermonkey-jit/basic/spread-array-decompile.js	fail	assert	assertEq: got function f() { [bytecode] }, expected function f() {
 spidermonkey-jit/basic/spread-call-invalid-syntax.js	fail	error	ReferenceError: Property 'f' doesn't exist
 spidermonkey-jit/basic/spread-call-setcall.js	fail	error	SyntaxError: 1:14:invalid assignment left-hand side
@@ -1968,7 +1935,7 @@ spidermonkey-jit/basic/testGlobalOptimize-5.js	fail	error	SyntaxError: with stat
 spidermonkey-jit/basic/testGlobalOptimize-6.js	fail	error	SyntaxError: with statement is not supported
 spidermonkey-jit/basic/testInitSingletons.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/testIteratorReification.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-spidermonkey-jit/basic/testManyVars.js	fail	error	SyntaxError: 1:1:Error encoding bytecode
+spidermonkey-jit/basic/testManyVars.js	fail	error	RangeError: Maximum call stack size exceeded
 spidermonkey-jit/basic/testNewWithClone.js	fail	error	SyntaxError: with statement is not supported
 spidermonkey-jit/basic/testOverwrittenArgumentsWithUndefined.js	fail	error	SyntaxError: invalid assignment left-hand side
 spidermonkey-jit/basic/testReplaceWithLambda.js	fail	error	SyntaxError: with statement is not supported
@@ -2133,9 +2100,6 @@ spidermonkey/ecma_3/Unicode/uc-003.js	fail	error	ReferenceError: Property 'A' do
 spidermonkey/ecma_3/Unicode/uc-005.js	fail	error	FAILED! [reported from test()] Section 2 of test -  : Type mismatch, expected type string, actual type undefined Expected value '\\u02B2', Actual value 'undefined'
 spidermonkey/ecma_3/extensions/regress-327170.js	fail	error	TypeError: undefined is not a function
 spidermonkey/ecma_3/extensions/regress-368516.js	fail	error	FAILED! [reported from test()] Treat unicode BOM characters as whitespace: 0 : Expected value 'howdie', Actual value 'SyntaxError: 1:4:unrecognized Unicode character \\ufffe'
-spidermonkey/ecma_5/Array/redefine-nonwritable-length-custom-conversion-call-counts.js	fail	error	TypeError: property is not writable
-spidermonkey/ecma_5/Array/redefine-nonwritable-length-custom-conversion-throw.js	fail	assert	assertEq: got false, expected true: expected SyntaxError, got TypeError: property is not configurable
-spidermonkey/ecma_5/Array/redefine-nonwritable-length-nonnumeric.js	fail	error	TypeError: property is not writable
 spidermonkey/ecma_5/Array/unshift-01.js	fail	assert	assertEq: got 4294967296, expected 4294967295
 spidermonkey/ecma_5/Date/15.9.4.2.js	fail	error	FAILED! [reported from test()] Date.parse('T19:53:21.001+12:00') == '1970-01-01T07:53:21.001Z' : Expected value '28401001', Actual value 'NaN'
 spidermonkey/ecma_5/Date/defaultvalue.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -2302,7 +2266,6 @@ spidermonkey/js1_4/Regress/function-002.js	fail	error	FAILED! f1.toString() == d
 spidermonkey/js1_5/Array/regress-313153.js	fail	error	TypeError: Cannot read property 'apply' of undefined
 spidermonkey/js1_5/Date/regress-301738-01.js	fail	error	FAILED! month f l : Expected value 'Fri Jan 15 0100 00:00:00 GMT-0752', Actual value 'Invalid Date'
 spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected value 'Thu Nov 30 1899', Actual value 'Invalid Date'
-spidermonkey/js1_5/Error/constructor-ordering.js	fail	assert	assertEq: got 1, expected 0
 spidermonkey/js1_5/Exceptions/regress-273931.js	fail	error	SyntaxError: with statement is not supported
 spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	SyntaxError: 1:344909:Too many nested expressions/statements/declarations
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value '[3, ,]', Actual value '[3, , ]'
@@ -2313,7 +2276,7 @@ spidermonkey/js1_5/Regress/regress-146596.js	fail	error	SyntaxError: with statem
 spidermonkey/js1_5/Regress/regress-162392.js	fail	error	ReferenceError: Property 'arguments' doesn't exist
 spidermonkey/js1_5/Regress/regress-168347.js	fail	error	FAILED! [reported from test()] Section 1 of test -  : Expected value 'functionF(){varf=arguments.callee;f.i=0;try{f.i=f.i+1;print("i=i+1succeededi="+f.i);}catch(e){print(', Actual value 'functionF(){[bytecode]}'
 spidermonkey/js1_5/Regress/regress-179524.js	fail	error	FAILED! [reported from test()] Section 14 of test -  : Expected value 'A', Actual value 'a'
-spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 41.040'
+spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 41.010'
 spidermonkey/js1_5/Regress/regress-252892.js	fail	error	SyntaxError: with statement is not supported
 spidermonkey/js1_5/Regress/regress-276103.js	fail	error	TypeError: undefined is not a function
 spidermonkey/js1_5/Regress/regress-290575.js	fail	error	FAILED! Syntax Error Function to string when more than 65536 arguments : Expected value 'Error', Actual value 'No Error'
@@ -2385,7 +2348,7 @@ spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	timeout	Test timed out
-spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-509354.js	fail	error	FAILED! part 1 : Expected value ' function ( [ arguments ] ) { return arguments ; } ', Actual value ' function ( a0 ) { [ bytecode ] } '
 spidermonkey/js1_8_1/strict/generator-eval-arguments.js	fail	assert	assertEq: got false, expected true
 spidermonkey/js1_8_5/extensions/decompile-for-of.js	fail	assert	assertEq: got iterator method is not callable, expected x is not iterable
@@ -2430,7 +2393,6 @@ v8/array-destructuring-hole-check-elision.js	fail	error	Did not throw exception,
 v8/array-feedback.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/array-isarray.js	fail	error	Did not throw exception, expected RangeError
 v8/array-join.js	fail	error	RangeError: Requested an array size that fails to allocate: Requested elements = 4294967295
-v8/array-length.js	fail	error	Failure: expected <0> found <1>
 v8/arrow-with.js	fail	error	SyntaxError: with statement is not supported
 v8/async-stack-traces-prepare-stacktrace-2.js	fail	assert	Test262Error: Failure: expected <"two"> found <"?anon_0_two">
 v8/big-array-literal.js	fail	error	TypeError: undefined is not a function
@@ -2592,7 +2554,6 @@ v8/harmony/await-using-valid-assignments-in-for-loop.js	fail	error	SyntaxError: 
 v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	error	SyntaxError: using declarations are not yet supported
 v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	error	SyntaxError: using declarations are not yet supported
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
-v8/harmony/bigint/as-int-n.js	fail	error	RangeError: BigInt is too small for the operation result
 v8/harmony/bigint/div-special-cases.js	fail	error	RangeError: Maximum BigInt size exceeded
 v8/harmony/bigint/misc.js	fail	error	RangeError: Maximum BigInt size exceeded
 v8/harmony/bigint/property-names.js	fail	error	Failure: expected <1> found <undefined>
@@ -2682,7 +2643,7 @@ v8/keyed-ic.js	fail	error	Failure: expected <undefined> found <99>
 v8/lazy-inner-functions.js	fail	error	ReferenceError: Property 'outer_var' doesn't exist
 v8/local-load-from-eval.js	fail	error	ReferenceError: Property 'x' doesn't exist
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.07045333674061767>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.44810732949866716>
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	SyntaxError: 'import' statement requires module mode
 v8/modules-cycle.js	fail	error	SyntaxError: 'import' statement requires module mode
@@ -2738,7 +2699,6 @@ v8/number-tostring-big-integer.js	fail	error	Failure: expected <"314404114120101
 v8/number-tostring-subnormal.js	fail	error	Failure: expected <"0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 …
 v8/object-create.js	fail	error	Failure: expected <true> found <false>
 v8/object-define-properties.js	fail	error	Failure: expected <true> found <false>
-v8/object-define-property-length.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
 v8/object-get-own-property-names.js	fail	error	Failure: expected <true> found <false>
 v8/override-read-only-property.js	fail	error	SyntaxError: with statement is not supported
 v8/parser/array-literal-fast-path.js	fail	error	TypeError: undefined is not a function
@@ -2778,6 +2738,7 @@ v8/regress/regress-1033966.js	unmeasurable		Error: Error: $262.createRealm is no
 v8/regress/regress-1038588.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1075514.js	fail	error	Failure: expected <""> found <"a">
 v8/regress/regress-10931.js	fail	timeout	Test timed out
+v8/regress/regress-1122.js	fail	error	Did not throw exception
 v8/regress/regress-1125.js	fail	error	SyntaxError: with statement is not supported
 v8/regress/regress-11274.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-1132.js	fail	error	Error: LLVM ERROR: out of memory
@@ -2902,7 +2863,7 @@ v8/regress/regress-588770818.js	fail	error	SyntaxError: with statement is not su
 v8/regress/regress-592302376.js	fail	error	ReferenceError: Property 'SharedArrayBuffer' doesn't exist
 v8/regress/regress-5927.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-595319.js	fail	error	Did not throw exception, expected MyException
-v8/regress/regress-595917745.js	fail	error	SyntaxError: Invalid expression encountered
+v8/regress/regress-595917745.js	fail	error	ReferenceError: Property 'secret' doesn't exist
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"1:15:'continue' label 'a' is not a loop label">
 v8/regress/regress-6223.js	fail	error	Failure: expected <10> found <-1>
 v8/regress/regress-649067.js	fail	error	ReferenceError: Property 'arguments' doesn't exist

@@ -545,19 +545,19 @@ quickjs/bug1591.js	fail	assert	assertion failed: got |undefined|, expected |too 
 quickjs/bug1625.js	fail	assert	assertion failed: got |false|, expected |true| (wrong error class)
 quickjs/bug1626.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
 quickjs/bug1661.js	fail	error	ReferenceError: 'AsyncDisposableStack' is not defined
-quickjs/bug1672/Array.prototype.every.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.filter.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.every.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.filter.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.find.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.findIndex.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.findLast.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.findLastIndex.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.forEach.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.includes.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.findIndex.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.findLast.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.findLastIndex.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.forEach.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.includes.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.indexOf.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.map.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.reduce.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.reduceRight.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.reduceRight.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.some.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1690.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
 quickjs/bug1795.js	fail	error	SyntaxError: expecting ';'
@@ -630,7 +630,7 @@ spidermonkey-jit/arguments/defaults-with-rest.js	fail	error	ReferenceError: rest
 spidermonkey-jit/arguments/destructuring-after-defaults.js	fail	error	ReferenceError: a is not initialized
 spidermonkey-jit/arguments/destructuring-default-value-scope.js	fail	assert	assertEq: got 1, expected 3
 spidermonkey-jit/arguments/rest-basic.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-spidermonkey-jit/arrays/too-long-array-splice.js	fail	error	Error: killed by SIGKILL
+spidermonkey-jit/arrays/too-long-array-splice.js	fail	timeout	Test timed out
 spidermonkey-jit/asm.js	none		
 spidermonkey-jit/auto-regress/bug1147907.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/auto-regress/bug488015.js	fail	error	TypeError: not a function
@@ -866,7 +866,7 @@ spidermonkey/ecma/Date/15.9.4.2-1.js	fail	error	FAILED! new Date('1/1/1999 13:30
 spidermonkey/ecma/Statements/12.6.3-2.js	fail	error	FAILED! Boolean.prototype.foo = 34; for ( j in Boolean ) Boolean[j] = undefined expected: 34
 spidermonkey/ecma/String/15.5.4.12-3.js	fail	error	FAILED! var s = new String( String.fromCharCode(4304) ); s.toUpperCase().charCodeAt(0) = 7312 expected: 4304
 spidermonkey/ecma/String/15.5.4.12-5.js	fail	error	FAILED! var s = new String( String.fromCharCode(1415) ); s.toUpperCase().charCodeAt(0) = 1333 expected: 1415
-spidermonkey/ecma_3/Array/regress-322135-02.js	fail	error	Error: killed by SIGKILL
+spidermonkey/ecma_3/Array/regress-322135-02.js	fail	timeout	Test timed out
 spidermonkey/ecma_3/Array/regress-387501.js	fail	error	TypeError: cannot read property 'call' of undefined
 spidermonkey/ecma_3/Date/15.9.3.2-1.js	fail	error	FAILED! Section 0 of test -  11/69/2004 : Expected value '0', Actual value 'NaN'
 spidermonkey/ecma_3/Function/15.3.4.4-1.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -1016,13 +1016,13 @@ spidermonkey/js1_8/regress/regress-467495-05.js	fail	error	FAILED! [reported fro
 spidermonkey/js1_8/regress/regress-467495-06.js	fail	error	FAILED! [reported from test()] TCF_FUN_CLOSURE_VS_VAR is necessary : Expected value '', Actual value 'Bad r[0]'
 spidermonkey/js1_8/regress/regress-469625-03.js	fail	assert	FAILED! [reported from test()] Do not assert: script->objectsOffset != 0 : Expected value 'TypeError: (intermediate value)[Symbol.iterator](...).next(...).value is null', Actual value 'TypeError: cannot read property 'Symbol.iterator' of null'
 spidermonkey/js1_8_1/extensions/regress-466905-04.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-spidermonkey/js1_8_1/extensions/regress-477187.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/extensions/regress-477187.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/strict/generator-eval-arguments.js	fail	assert	assertEq: got false, expected true
 spidermonkey/js1_8_5/extensions/decompile-for-of.js	fail	assert	assertEq: got value is not iterable, expected x is not iterable
 spidermonkey/js1_8_5/extensions/proxy-proto-setter.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -1045,7 +1045,7 @@ spidermonkey/js1_8_5/regress/regress-610026.js	fail	assert	assertEq: got fail: e
 spidermonkey/js1_8_5/regress/regress-636364.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 spidermonkey/js1_8_5/regress/regress-642247.js	fail	assert	assertEq: got undefined, expected number
 spidermonkey/js1_8_5/regress/regress-665355.js	fail	assert	assertEq: got false, expected true
-v8/array-concat.js	fail	error	Error: killed by SIGKILL
+v8/array-concat.js	fail	timeout	Test timed out
 v8/array-constructor.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/array-feedback.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/array-join.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -1087,7 +1087,7 @@ v8/es6/proxies-accesschecks.js	unmeasurable		Error: Error: $262.createRealm is n
 v8/es6/proxies-construct.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/es6/proxies-for.js	fail	error	Failure: expected <[]> found <["p3","p4"]>
 v8/es6/proxies-json.js	fail	error	Error: beastjs: the script ran out of memory under its limit of 1GiB (--memory-limit)
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	error	Error: killed by SIGKILL
+v8/es6/proxies-prototype-target-stackoverflow.js	fail	timeout	Test timed out
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/proxy-function-tostring.js	fail	error	Failure: expected <"function () {\\n    [native code]\\n}"> found <"function () { [native code] }">
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <" is not a constructor">
@@ -1188,7 +1188,7 @@ v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at 
 v8/json-parser-recursive.js	fail	error	RangeError: JSON nesting too deep
 v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: unsupported keyword: export
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.8431416272473198>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.3240003929536781>
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	SyntaxError: expecting '('
 v8/modules-cycle.js	fail	error	SyntaxError: expecting '('
@@ -1274,7 +1274,7 @@ v8/regress/regress-1158124.js	fail	error	TypeError: not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1170.js	fail	error	unreachable
 v8/regress/regress-1176504.js	fail	error	Did not throw exception
-v8/regress/regress-1185072.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-1185072.js	fail	timeout	Test timed out
 v8/regress/regress-1199637.js	fail	error	Failure: expected <5678> found <undefined>
 v8/regress/regress-12256.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-1255368.js	fail	error	Did not throw exception, expected SyntaxError
@@ -1340,7 +1340,7 @@ v8/regress/regress-667603.js	fail	error	Error: beastjs: the script ran out of me
 v8/regress/regress-6677.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-6681.js	fail	error	SyntaxError: expecting '('
 v8/regress/regress-6733.js	fail	error	Failure: expected <false> found <true>
-v8/regress/regress-678917.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-678917.js	fail	timeout	Test timed out
 v8/regress/regress-681984.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-732836.js	fail	error	RangeError: too many arguments in function call (only 65534 allowed)
 v8/regress/regress-779407.js	fail	error	Error: beastjs: the script ran out of memory under its limit of 1GiB (--memory-limit)
@@ -1354,7 +1354,7 @@ v8/regress/regress-944.js	fail	error	Failure: expected <1290722550999> found <nu
 v8/regress/regress-crbug-1011596-module.js	fail	error	SyntaxError: unsupported keyword: export
 v8/regress/regress-crbug-1011596.js	fail	error	SyntaxError: expecting '('
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <169> found <-1>
+v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <171> found <-1>
 v8/regress/regress-crbug-1216261.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1321899-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-1321899-4.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
@@ -1368,7 +1368,7 @@ v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> fou
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: circular reference
 v8/regress/regress-crbug-364422411.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-387031.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <null> found <0>
 v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine

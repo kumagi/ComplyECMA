@@ -2,6 +2,7 @@ arguments/annex-b-block-function-arguments.js	fail	assert	Values differ: actual=
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: expecting ';'
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	assert	Values differ: actual=true, expected=false", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+array-methods/splice-of-long-arrays.js	fail	error	RangeError: too many arguments in function call (only 65534 allowed)
 array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
 array-methods/to-locale-string.js	fail	assert	Values differ: actual=1234.5,1, expected=1.234,5,1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	assert	Array length: actual=2, expected=3", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
@@ -11,6 +12,7 @@ assignment/unresolvable-name-before-global-lexical.js	fail	assert	Values differ:
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 bigint/comparisons-with-numbers.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 bigint/int64-boundaries.js	fail	assert	Values differ: actual=-1, expected=18446744073709551615", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+builtins/regexp-literal-fastpath.js	fail	assert	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	assert	Array[0]: actual=3, expected=1", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at compareArray (test.js)\\n    at <eval> (test.js)\\n
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
 class-inline-new/inline-new.js	fail	assert	Values differ: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at expectThrows (test.js)\\n    at <eval> (test.js)\\n
@@ -201,6 +203,7 @@ reentry/array-elements.js	fail	assert	Values differ: actual=b, expected=a", stac
 reentry/objects.js	fail	assert	Values differ: actual=3, expected=2", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at assertEqual (test.js)\\n    at assertEqual (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 regexp-literal-lending/receiver-used-by-script-code.js	fail	assert	Values differ: actual=2, expected=4", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at check (test.js)\\n    at <eval> (test.js)\\n
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	assert	Values differ: actual=undefined, expected=b", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	timeout	Test timed out
 regexp-non-ascii/legacy-static-getters.js	fail	assert	Values differ: actual=undefined, expected=é", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 regexp-result-storage/legacy-statics-groups.js	fail	assert	Values differ: actual=undefined, expected=foo", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
 sort/default-comparison-coercion.js	fail	assert	Values differ: actual=1, expected=0", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
@@ -247,6 +250,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	assert	ZonedDateTime.from: actual=false, expected=true", stack: "    at Test262Error (test.js)\\n    at sameValue (test.js)\\n    at <eval> (test.js)\\n
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: 'Temporal' is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: 'Temporal' is not defined

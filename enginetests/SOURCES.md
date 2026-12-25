@@ -9,7 +9,7 @@ Regression tests of twelve engine projects, converted to test262's format.
 | v8 | 2,815 | BSD-3-Clause | 1abfef6957fa | [V8](https://chromium.googlesource.com/v8/v8) `test/mjsunit`, without tests of V8 internals |
 | spidermonkey | 2,585 | MPL-2.0 | mozjs 45.0.2 | `js/src/tests`: `js1_*`, `ecma_*` |
 | spidermonkey-jit | 2,037 | MPL-2.0; one GPL-2.0-or-later | mozjs 45.0.2 | `js/src/jit-test`, without the directories about JIT internals |
-| jillclimb | 2,189 | Apache-2.0 | 0ebfe1cd020e | [jillclimb](https://github.com/openai/jillclimb) `tests/suites`: scripts beside its Rust tests |
+| jillclimb | 2,188 | Apache-2.0 | 0ebfe1cd020e | [jillclimb](https://github.com/openai/jillclimb) `tests/suites`: scripts beside its Rust tests |
 | jerryscript | 1,030 | Apache-2.0 | b7069350c2e5 | [JerryScript](https://github.com/jerryscript-project/jerryscript) `tests/jerry` |
 | lumen | 1,008 | MIT | e77da3afbfa2 | [Lumen](https://github.com/lucid-softworks/lumen): scripts inside its Rust tests |
 | duktape | 901 | MIT | 3afa016bbe6e | [Duktape](https://github.com/svaarala/duktape) `tests/ecmascript` |

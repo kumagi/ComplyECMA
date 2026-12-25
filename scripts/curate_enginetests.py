@@ -488,11 +488,18 @@ def convert(key, src, rel, info, body, scan, parses=True):
 
 # Scripts read one by one and found to ask for more than ECMAScript does. That only Ekuma
 # passes a test is no reason by itself: many of those show real bugs of the others.
+DATED = {"jillclimb/format_object/embedding/no_ambient_clock.js"}
 SCRIPTS_OUT = {
     "temporal-namespace/string-and-json.js": (EK, "order of the properties of Temporal"),
     "general/binary-global-descriptors-and-own-keys.js": (EK, "order of the global properties"),
     "general/lazy-globals-and-prototypes.js": (EK, "order of the global properties"),
     "date/parse-24h-submillisecond.js": (EK, "Date.parse of strings outside the standard format"),
+    "date/parse-legacy-formats.js": (EK, "Date.parse of strings outside the standard format"),
+    "for-in/array-mutation-during-enumeration.js":
+        (EK, "for-in visiting properties added on the way, which the standard leaves open"),
+    "general/array-tolocalestring-join-cycle.js":
+        (EK, "one cycle check for join and toLocaleString; the standard has none"),
+    "json/stringify-proxy-huge-length.js": (EK, "throws before reading elements the standard reads"),
     "class-fields/private-is-extensible-order.js":
         (PROP, "decorators, private names on non-extensible objects"),
     "general/private-elements-consult-a-proxy-s-isextensible-trap.js":
@@ -603,6 +610,8 @@ def main():
             why = (SYN, s.get("err", "")[:60])
         if not why and key in consensus:
             why = (CONS, consensus[key])
+        if not why and key in DATED:
+            why = (UP, "expects the date it was recorded on")
         if not why:
             out, why = convert(key, src, rel, info, body, s, syntax.get(key, True))
         if why:

@@ -79,10 +79,7 @@ test/staging/decorators/public-auto-accessor.js	fail	error	SyntaxError: expected
 test/staging/sm/Array/species.js	fail	error	Expected SameValue(«"get:concat,get:length,get:constructor,c-get:Symbol(Symbol.species),get:Symbol(Symbol.isConcatSpreadable),get:length,get:0,define:0:1:true:true:true,get:1,define:1:2:true:true:true,get:2,define:2:3:true:true:true,get:3,define:3:4:true:true:true,get:4,define:4:5:true:true:true,set:length:5,"», «"get:concat,get:constructor,c-get:Symbol(Symbol.species),get:Symbol(Symbol.isConcatSpreadable),get:length,get:0,define:0:1:true:true:true,get:1,define:1:2:true:true:true,get:2,define:2:3:true:true:true,get:3,define:3:4:true:true:true,get:4,define:4:5:true:true:true,set:length:5,"») to be true
 test/staging/sm/ArrayBuffer/slice-species.js	fail	error	TypeError: the species is not a constructor
 test/staging/sm/BigInt/property-name.js	fail	error	SyntaxError: expected "," but found bigint "3" (test.js)
-test/staging/sm/Error/constructor-ordering.js	fail	error	Expected SameValue(«0», «1») to be true
 test/staging/sm/Function/arguments-extra-property.js	fail	error	Expected SameValue(«20», «30») to be true
-test/staging/sm/Function/bound-length-and-name.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-test/staging/sm/Function/bound-non-constructable.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 test/staging/sm/Function/constructor-binding.js	fail	error	Expected SameValue(«"function"», «"undefined"») to be true
 test/staging/sm/Function/function-bind.js	fail	error	Conforms to NativeFunction Syntax: "function bound unbound() { [native code] }"
 test/staging/sm/Function/function-caller-restrictions.js	fail	error	Expected SameValue(«function*() {
@@ -97,7 +94,6 @@ test/staging/sm/Iterator/from/proxy-wrap-return.js	fail	error	Actual [get: Symbo
 test/staging/sm/Iterator/prototype/map/proxy-accesses.js	fail	error	Expected SameValue(«"get: map\\nget: next\\nget: value\\nget: value\\ngetOwnPropertyDescriptor: value\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\ndefineProperty: value\\nset: value,1\\nget: value\\nget: value\\ngetOwnPropertyDescriptor: value\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurable\\nhas: value\\nget: value\\nhas: writable\\nget: writable\\nhas: get\\nhas: set\\nhas: enumerable\\nget: enumerable\\nhas: configurable\\nget: configurabl …
 test/staging/sm/Reflect/apply.js	fail	error	Expected a TypeError but got a ReferenceError
 test/staging/sm/Reflect/defineProperty.js	fail	error	Expected SameValue(«false», «true») to be true
-test/staging/sm/RegExp/constructor-ordering-2.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/RegExp/escape.js	fail	error	Expected SameValue(«"\\\\\\n"», «"\\\\n"») to be true
 test/staging/sm/RegExp/match-local-tolength-recompilation.js	fail	error	Expected SameValue(«false», «true») to be true
 test/staging/sm/RegExp/replace-local-tolength-recompilation.js	fail	error	Expected SameValue(«"b"», «"pass"») to be true
@@ -107,9 +103,6 @@ test/staging/sm/RegExp/unicode-class-braced.js	fail	error	Error: Uncaught Error:
 test/staging/sm/TypedArray/iterator.js	fail	error	Expected SameValue(«true», «false») to be true
 test/staging/sm/TypedArray/slice-bitwise-same.js	fail	error	Expected SameValue(«2143289344», «2139095041») to be true
 test/staging/sm/async-functions/async-contains-unicode-escape.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
-test/staging/sm/class/boundFunctionSubclassing.js	fail	error	Expected SameValue(«false», «true») to be true
-test/staging/sm/class/innerBinding.js	fail	error	Expected a ReferenceError to be thrown but no exception was thrown at all
-test/staging/sm/class/strictExecution.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
 test/staging/sm/class/superCallOrder.js	fail	error	TypeError: "super" is only valid in a derived constructor
 test/staging/sm/class/superPropOrdering.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
 test/staging/sm/destructuring/iterator-primitive.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
@@ -121,7 +114,6 @@ test/staging/sm/extensions/function-properties.js	fail	error	TypeError: this pro
 test/staging/sm/fields/await-identifier-script.js	fail	error	SyntaxError: "await" is reserved here (test.js)
 test/staging/sm/lexical-environment/block-scoped-functions-annex-b-arguments.js	fail	error	Expected SameValue(«"object"», «"function"») to be true
 test/staging/sm/lexical-environment/for-loop.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
-test/staging/sm/lexical-environment/var-in-catch-body-annex-b-eval.js	fail	error	Expected SameValue(«"8g"», «"42g"») to be true
 test/staging/sm/misc/future-reserved-words.js	fail	error	implements: strict label Expected a SyntaxError to be thrown but no exception was thrown at all
 test/staging/sm/object/property-descriptor-order.js	fail	error	Actual [configurable, set] and expected [set, configurable] should have the same contents.
 test/staging/sm/regress/regress-602621.js	fail	error	function sub-statement must override arguments Expected SameValue(«"function"», «"object"») to be true

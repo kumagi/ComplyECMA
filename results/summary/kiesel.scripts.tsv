@@ -1,11 +1,12 @@
 arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
 arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	Values differ: actual=true, expected=false
-array-methods/to-locale-string-cross-realm.js	fail	error	Error: Segmentation fault at address 0x7ffdf0007f00
+array-methods/to-locale-string-cross-realm.js	fail	error	Error: Segmentation fault at address 0x7fff32f21f30
 array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5, 1, expected=1.234,5,1
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[2]: actual=get, expected=expr target
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14
+assignment/compound-add-super-instructions.js	fail	error	Values differ: actual=2, expected=1
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=5, expected=3
 assignment/member-reference-before-getter.js	fail	error	Values differ: actual=undefined, expected=1
@@ -14,6 +15,7 @@ assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: 
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	Error: Out of memory
 bigint/int64-boundaries.js	fail	timeout	Test timed out
 bigint/map-and-set-keys.js	fail	error	Values differ: actual=undefined, expected=pos
+builtins/regexp-literal-fastpath.js	fail	error	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ
 captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
 captured-variables/generator-loop-and-outer-cells.js	fail	error	Array[0]: actual=3, expected=1
 captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
@@ -49,7 +51,7 @@ general/block-level-function-arguments-and-parameter-expressions.js	fail	error	V
 general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
 general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	Array[0]: actual=3, expected=0
 general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
-general/cross-realm-join-cycle.js	fail	error	Error: Segmentation fault at address 0x7fff66678b58
+general/cross-realm-join-cycle.js	fail	error	Error: Segmentation fault at address 0x7fff5aeb3f00
 general/delete-of-a-super-property-before-super.js	fail	error	Array length: actual=2, expected=1
 general/exact-ties-finer-than-one-ulp.js	fail	error	Values differ: actual=0.45000000000000000000000000000000000000000000000000000, expected=0.45000000000000001110223024625156540423631668090820313
 general/fill-through-a-setter-on-the-prototype.js	fail	error	Values differ: actual=true, expected=false
@@ -69,10 +71,10 @@ general/getter-of-caller.js	fail	error	TypeError: Cannot convert undefined to Ob
 general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	the trap called by push: actual=23, expected=234
 general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
 general/let-per-iteration-and-closures.js	fail	error	Array[0]: actual=3, expected=0
-general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 557-415558-415559-415560-415561-415562-415563-415564-415565-415566-415567-415568-415569-415570-415571-415572-415573-415574-415575-415576-415577-415578-415579-415580-415581-415582-415583-415584-415585-415586-415587-415588-415589-415590-415591-415592-415593-415594-415595-415596-415597-415598-415599-41
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: 25106-425107-425108-425109-425110-425111-425112-425113-425114-425115-425116-425117-425118-425119-425120-425121-425122-425123-425124-425125-425126-425127-425128-425129-425130-425131-425132-425133-425134-425135-425136-425137-425138-425139-425140-425141-425142-425143-425144-425145-425146-425147-425148-
 general/lone-surrogates-join-into-a-pair.js	fail	error	Values differ: actual=false, expected=true
 general/many-top-level-declarations-and-private-names.js	fail	error	Values differ: actual=undefined, expected=function
-general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=68, expected=38
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=70, expected=38
 general/math-functions-near-the-ends-of-the-double-range.js	fail	error	Values differ: actual=1.1169973830808555e+308, expected=1.1169973830808557e+308
 general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=�é�, expected=�é�
 general/number-formatting.js	fail	error	Values differ: actual=1.01, expected=1.00
@@ -179,6 +181,7 @@ reentry/collections.js	fail	error	Values differ: actual=1, expected=2
 reentry/objects.js	fail	error	Values differ: actual=-82680000, expected=3720000
 regexp-modified/length-of-the-result-of-exec.js	fail	error	Error: Out of memory
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	Error: killed by SIGKILL
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
 string-mappings/html-attribute-quotes.js	fail	error	Values differ: actual=<a href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa …
@@ -202,10 +205,10 @@ temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actu
 temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=false, expected=true
 temporal-namespace/date-to-instant.js	fail	error	Values differ: actual=1970-01-01T00:00:00Z, expected=1/1/1970, 12:00:00 AM
 temporal-namespace/locale-string.js	fail	error	Values differ: actual=2024-03-01, expected=1.3.2024
-temporal-time-zones/differences-across-a-dst-fallback.js	fail	assert	Error: thread 2436493 panic: temporal_rs assertion failed
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	assert	Error: thread 2381640 panic: temporal assertion failed
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: DateDuration and TimeDuration must agree if both are not zero.
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H
-temporal-time-zones/nudge-across-skipped-day.js	fail	assert	Error: thread 2439694 panic: temporal_rs assertion failed
+temporal-time-zones/nudge-across-skipped-day.js	fail	assert	Error: thread 2381896 panic: temporal assertion failed
 typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	Values differ: actual=8, expected=4
 typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: undefined is not an Object
 typed-array/immutable-element-descriptors.js	fail	error	TypeError: undefined is not an Object

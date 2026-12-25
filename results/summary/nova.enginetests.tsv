@@ -992,7 +992,6 @@ jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeEr
 jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Cannot access undeclared variable 'Intl'.
 jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Cannot access undeclared variable 'Intl'.
 jillclimb/fuel_pump/guest_work/filter_proxy_setup.js	fail	error	got 'undefined', expected '71'

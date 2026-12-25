@@ -17,10 +17,12 @@ arguments/optional-apply.js	fail	error	SyntaxError: test.js: unexpected token: (
 arguments/reads-after-a-forwarding-call-exposes-the-object.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
 arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	SyntaxError: test.js: unexpected token: '.' (expected identifier)undefined
 arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: test.js: unexpected character: '`'undefined
 arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: test.js: unexpected token in expression: '.'undefined
 array-hole-store/hole-store.js	fail	error	Error: true
 array-length/indices-around-int32-limit.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+array-length/sparse-single-step-decrement.js	fail	error	Values differ: actual=199999, expected=200000undefined
 array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected ':')undefined
 array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: test.js: unexpected token in expression: '*'undefined
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	SyntaxError: test.js: unexpected token in expression: ')'undefined
@@ -32,13 +34,17 @@ array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	er
 array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	SyntaxError: test.js: unexpected token in for-statement: (identifier)undefined
 array-methods/filter-over-changing-match-rates.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	SyntaxError: test.js: unexpected token in for-statement: (identifier)undefined
+array-methods/pop-and-method-call-add-fusion.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected ':')undefined
+array-methods/push-pop-storage-transitions.js	fail	error	TypeError: undefined is not callable
 array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	SyntaxError: test.js: unexpected token in for-statement: (identifier)undefined
 array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 array-methods/shift-on-sparse-private-arrays.js	fail	error	Values differ: actual=false, expected=trueundefined
 array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: undefined is not callable
+array-methods/splice-of-long-arrays.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 array-methods/spread-string-fast-path.js	fail	error	SyntaxError: test.js: unexpected token in expression: '.'undefined
 array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 array-methods/to-locale-string.js	fail	error	SyntaxError: test.js: number with letter suffixundefined
+array-methods/unshift-of-long-arrays.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
@@ -47,22 +53,27 @@ assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-ge
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/append-plain-object-index.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
 assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+assignment/compound-add-accessors.js	fail	error	SyntaxError: test.js: unexpected token: '*' (expected '(')undefined
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: test.js: number with letter suffixundefined
 assignment/compound-coercion-and-setter.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/computed-read-after-key-coercion.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/destructuring-resolves-global-before-getter.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/destructuring-rhs-retains-result.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/destructuring-source-assigned-to-target.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+assignment/direct-single-arg-call.js	fail	error	SyntaxError: test.js: unexpected token: '=' (expected ')')undefined
 assignment/failed-strict-store-converts-key-once.js	fail	error	SyntaxError: test.js: unexpected token in expression: ')'undefined
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/logical-assignment-paths.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/member-reference-before-getter.js	fail	error	SyntaxError: test.js: unexpected token: '[' (expected identifier or keyword)undefined
 assignment/member-reference-before-value.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+assignment/packed-int-compound-updates.js	fail	error	TypeError: undefined is not callable
 assignment/setter-observes-old-destination.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/strict-global-reference-before-coercion.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/throwing-setter-preserves-destination.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 assignment/unresolvable-name-before-global-lexical.js	unmeasurable		Error: Error: $262.evalScript is not supported by this engine
 assignment/updates-of-literal-indices.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
+assignment/warm-element-updates.js	fail	error	ReferenceError: 'Float64Array' is not defined
 bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: test.js: unexpected token in expression: '*'undefined
 bigint/a-sum-accumulated-in-a-loop-carries-past-512-bits.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
@@ -75,6 +86,7 @@ bigint/map-and-set-keys.js	fail	error	SyntaxError: test.js: unexpected token: (i
 bigint/multiplication-results.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: test.js: number with letter suffixundefined
 bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: test.js: illegal flag in regular expression: dundefined
 captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: test.js: unexpected token in for-statement: (identifier)undefined
 captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
@@ -109,6 +121,7 @@ class-fields/cached-definition-receivers.js	fail	error	SyntaxError: test.js: une
 class-fields/define-on-returned-objects.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 class-fields/literal-initializers.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 class-inline-new/inline-new.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 concatenation-deque/deque.js	fail	error	TypeError: undefined is not callable
 concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: test.js: unexpected character: '`'undefined
 concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: test.js: unexpected character: '`'undefined
@@ -198,6 +211,7 @@ general/array-length-after-a-cached-property-store.js	fail	error	SyntaxError: te
 general/array-literal-spread-of-each-kind-of-array.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 general/array-methods.js	fail	error	SyntaxError: test.js: unexpected token in expression: '>'undefined
 general/array-rest-observes-getters-and-throwing-steps.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
+general/array-skip-holes-proto-and-arraylike.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 general/array-with-a-few-holes.js	fail	error	Array[0]: actual=12, expected=4undefined
 general/arrow-function-own-keys.js	fail	error	SyntaxError: test.js: unexpected token in expression: ')'undefined
 general/assignment-result-survives-a-setter.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
@@ -262,6 +276,7 @@ general/destructuring-source-survives-nested-targets.js	fail	error	SyntaxError: 
 general/destructuring.js	fail	error	SyntaxError: test.js: unexpected token: '{' (expected identifier)undefined
 general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 general/dollar-substitutions-in-string-replacement.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+general/empty-counting-loops.js	fail	error	SyntaxError: test.js: number with letter suffixundefined
 general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	SyntaxError: test.js: unexpected token in expression: '>'undefined
 general/empty-string-search-inside-surrogate-pair.js	fail	error	Values differ: actual=-1, expected=1undefined
 general/exact-ties-finer-than-one-ulp.js	fail	error	SyntaxError: test.js: unexpected token in expression: '*'undefined
@@ -289,6 +304,7 @@ general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-protot
 general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: test.js: unexpected token: '*' (expected identifier)undefined
 general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=3, expected=6undefined
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5undefined
+general/fused-call-return-frame-reuse.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 general/generator-nested-return.js	fail	error	SyntaxError: test.js: unexpected token: '*' (expected identifier)undefined
 general/generator-return-runs-finally.js	fail	error	SyntaxError: test.js: unexpected token: '*' (expected identifier)undefined
@@ -494,6 +510,7 @@ global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Erro
 global-variables/enumeration-of-the-global-object.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+global-variables/single-arg-global-call-fusion.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
 global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected ':')undefined
 global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
 increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected identifier or keyword)undefined
@@ -683,11 +700,15 @@ regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: test.js: unexpect
 regexp-modified/species-constructor.js	fail	error	SyntaxError: test.js: unexpected token in expression: '.'undefined
 regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: test.js: unexpected token in expression: '.'undefined
 regexp-modified/subclass.js	fail	error	SyntaxError: test.js: unexpected token in expression: '.'undefined
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: test.js: illegal flag in regular expression: uundefined
 regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	SyntaxError: test.js: illegal flag in regular expression: yundefined
 regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	TypeError: cannot convert null to object
-regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	TypeError: setting property 'stack' that only has a getter
+regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Values differ: actual=, expected=undefinedundefined
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: test.js: illegal flag in regular expression: uundefined
 regexp-non-ascii/legacy-static-getters.js	fail	error	TypeError: undefined is not callable
-regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Values differ: actual=������, expected=😀undefined
+regexp-non-ascii/nested-alt-dispatch-limit.js	fail	error	TypeError: undefined is not callable
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	TypeError: setting property 'stack' that only has a getter
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 regexp-result-storage/captures-after-adding-an-element-and-a-property.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
@@ -706,6 +727,7 @@ string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: test
 string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: test.js: unexpected token: '(' (expected ':')undefined
 string-appends/generators-and-async-functions.js	fail	error	SyntaxError: test.js: unexpected token: '*' (expected identifier)undefined
 string-appends/hidden-readers-see-every-append.js	fail	error	TypeError: undefined is not callable
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 string-appends/reads-before-appends.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: test.js: unexpected character: '`'undefined
@@ -770,6 +792,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	SyntaxError:
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
+temporal-time-zones/iana-dot-segments.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	SyntaxError: test.js: unexpected token: (identifier) (expected ';')undefined

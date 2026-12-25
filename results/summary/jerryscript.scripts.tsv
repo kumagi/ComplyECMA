@@ -3,6 +3,7 @@ arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Ex
 arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Expected ';' token [test.js
 arguments/super-call-from-an-async-arrow.js	fail	error	TypeError: Super binding must be a constructor
 array-hole-store/hole-store.js	fail	error	Array length: actual=0, expected=1
+array-length/sparse-single-step-decrement.js	fail	error	Expected an exception
 array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=undefined, expected=functio
 array-methods/copies-of-each-kind-of-elements.js	fail	error	TypeError: Expected a function
 array-methods/copies-of-short-arrays-and-of-long-arrays-cut-short.js	fail	error	TypeError: Expected a function
@@ -15,6 +16,7 @@ array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, exp
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[1]: actual=expr target, expected=key sourc
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=11, expected=14
+assignment/compound-add-super-instructions.js	fail	error	Values differ: actual=2, expected=1
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=5, expected=3
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
@@ -22,6 +24,7 @@ assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: 
 bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: actual=false, expected=true
 bigint/int64-boundaries.js	fail	error	Values differ: actual=0, expected=-92233720368547
 bigint/literals-across-word-boundaries.js	fail	error	Values differ: actual=, expected=16
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Expected ';' token [test.js
 class-inline-new/inline-new.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
@@ -230,7 +233,10 @@ regexp-modified/exec-changed-during-replace.js	fail	error	Values differ: actual=
 regexp-modified/own-properties.js	fail	error	Values differ: actual=axax, expected=axab
 regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
 regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: Invalid group [test.js
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: Unknown regexp flag [test.js
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: Unknown regexp flag [test.js
 regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: Invalid escape [test.js
 regexp-result-storage/1-captures.js	fail	error	SyntaxError: Invalid RegExp flags
 regexp-result-storage/16-captures.js	fail	error	SyntaxError: Invalid RegExp flags
 regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
@@ -284,6 +290,7 @@ temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceErr
 temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Temporal is not defined
 temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Temporal is not defined

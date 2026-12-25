@@ -60,8 +60,8 @@
   homepage: https://github.com/hajimehoshi/ekuma
   version: "development version"
   source: https://github.com/hajimehoshi/ekuma
-  commit: a5c4b1e7f3106724ea3a85e911ac77ef82324ade
-  commit_date: "2026-12-22"
+  commit: e3ccdb9fc6492c06deec7bedde812e63bdbccd23
+  commit_date: "2026-12-24"
   about: >-
     Ekuma is a JavaScript engine in pure Go by Hajime Hoshi. It needs no cgo, so
     it builds and embeds anywhere Go does.
@@ -80,8 +80,8 @@
   homepage: https://github.com/dop251/goja
   version: "development version"
   source: https://github.com/dop251/goja
-  commit: 9cb56fad7b3796ad6fd8a766c8633df24557e1c0
-  commit_date: "2026-12-18"
+  commit: 61795315d33566de5909825609dec4aa2539e555
+  commit_date: "2026-12-24"
   about: >-
     Goja is an ECMAScript engine in pure Go for embedding in Go programs. It
     implements ES5.1 in full and much of ES2015 and later.
@@ -99,8 +99,8 @@
   homepage: https://github.com/go-quickjs/go-quickjs
   version: "development version"
   source: https://github.com/go-quickjs/go-quickjs
-  commit: 68e0be234b68d399a0a9e87ea8e32e63a4b80656
-  commit_date: "2026-12-21"
+  commit: 845ecc248f5c95db33055e25d06e07ba16653c82
+  commit_date: "2026-12-24"
   about: >-
     go-quickjs is a JavaScript engine for embedding in Go programs, written in
     pure Go without cgo. It began as a reimplementation of QuickJS-NG but runs
@@ -120,10 +120,10 @@
 - id: quickjs
   name: QuickJS-NG
   homepage: https://quickjs-ng.github.io/quickjs/
-  version: "0.18.0"
+  version: "0.19.0"
   source: https://github.com/quickjs-ng/quickjs
-  commit: 39a6f2e4de51be053328c2b54faf710b7f49ca79
-  commit_date: "2026-12-18"
+  commit: 1be9d97be830a174ac53ff64fa3d819d264c62df
+  commit_date: "2026-12-23"
   about: >-
     QuickJS-NG is a community-maintained fork of Fabrice Bellard's QuickJS. It
     keeps the small, embeddable C engine and adds newer ECMAScript features at a
@@ -140,29 +140,28 @@
 - id: spidermonkey
   name: SpiderMonkey
   homepage: https://spidermonkey.dev/
-  version: "45.0.2"
+  version: "162.0.2"
+  variant: Mozilla, C++ and Rust
+  variant_note: The js shell Mozilla publishes with Firefox 162.0.2, with the settings Firefox ships.
   about: >-
     SpiderMonkey is Mozilla's JavaScript and WebAssembly engine, used in Firefox
     and Servo. It is written in C++ and Rust.
-  variant: mozjs 45.0.2, 2016
-  variant_note: This is SpiderMonkey 45.0.2 from 2016, not current Firefox. Read its scores as a snapshot of that era.
   family: spidermonkey
   runner: harness
   host_type: spidermonkey
   binary: spidermonkey/bin/js
   install: spidermonkey
   status: ready
-  note: Mozilla mozjs-45.0.2 js shell (ES2017-era). Built with --disable-jemalloc
-    (bundled jemalloc needs removed sys/sysctl.h). Binary copied from
-    js/src/obj/js/src/shell/js to spidermonkey/bin/js.
+  note: Mozilla's own build of the js shell (jsshell) for Firefox 162.0.2, with default
+    settings. Agent - agents/jsshell.js.
 
 - id: hermes
   name: Hermes
   homepage: https://github.com/meta/hermes
   version: "1.0.0"
   source: https://github.com/facebook/hermes
-  commit: 52d6dce79baaf16e97acff951c3d040ea0c48c5d
-  commit_date: "2026-12-19"
+  commit: 859a8cef1d98c60f299fa9c95bcde744568dbde9
+  commit_date: "2026-12-24"
   about: >-
     Hermes is Meta's JavaScript engine optimized for React Native. It compiles
     JavaScript to bytecode ahead of time for fast startup and low memory use on
@@ -182,8 +181,8 @@
   homepage: https://boajs.dev/
   version: "0.22.0"
   source: https://github.com/boa-dev/boa
-  commit: a16783b107ffe5836a7900260995a01d53601271
-  commit_date: "2026-12-17"
+  commit: ddee16f3b89804868534d71e4fe734c065d2456f
+  commit_date: "2026-12-22"
   about: >-
     Boa is an ECMAScript engine written in Rust that brings Rust's memory-safety
     guarantees to a spec-compliant engine. It can be embedded in Rust programs
@@ -201,8 +200,8 @@
   homepage: https://kiesel.dev/
   version: "0.5.0"
   source: https://codeberg.org/kiesel-js/kiesel
-  commit: fe04b0e2f0517a64c2a63e33a547bd00971a38fd
-  commit_date: "2026-12-18"
+  commit: 89301efe10d24e48a9992fbbb79040aa9507e54b
+  commit_date: "2026-12-23"
   about: >-
     Kiesel is a JavaScript engine written from scratch in Zig by Linus Groh. It
     follows the structure of the ECMAScript specification closely.
@@ -248,7 +247,7 @@
 - id: rhino
   name: Rhino (Java)
   homepage: https://rhino.github.io/
-  version: "1.7.15.1"
+  version: "1.9.3"
   about: >-
     Rhino is an open-source JavaScript engine written entirely in Java,
     originally developed at Mozilla. It runs scripts inside Java applications
@@ -260,7 +259,8 @@
   install: rhino
   status: ready
   note: Mozilla's Java JS engine. Wrapper script execs
-    java -cp rhino.jar org.mozilla.javascript.tools.shell.Main.
+    java -cp rhino.jar org.mozilla.javascript.tools.shell.Main
+    (from rhino-tools.jar; the shell has a jar of its own since 1.8).
     Custom eshost agent (agents/rhino.js).
 
 - id: graaljs
@@ -310,9 +310,9 @@
 - id: lumen
   name: Lumen (Rust)
   homepage: https://lumenjs.org/
-  version: "0.1.12"
+  version: "0.1.13"
   source: https://github.com/lucid-softworks/lumen
-  commit: a8d93a99b4cd7fa45c7acd2ce67302ee9da0e3a0
+  commit: 7fa28ef315b38ed898c56a157643cc5b7dce6fff
   commit_date: "2026-12-23"
   about: >-
     Lumen is a JavaScript engine and runtime written from scratch in Rust using
@@ -360,8 +360,8 @@
   homepage: https://jillclimb.openai.chatgpt.site/
   version: "development version"
   source: https://github.com/openai/jillclimb
-  commit: 0ebfe1cd020ea3e119eb54b6032e7ad606cece77
-  commit_date: "2026-12-21"
+  commit: e5474ac9121e949be6c1de8c71cf2e58aa5415dc
+  commit_date: "2026-12-22"
   about: >-
     jillclimb is an experimental engine from OpenAI for running untrusted
     JavaScript inside a Rust program. It is written in safe Rust without external
@@ -383,7 +383,7 @@
 - id: beastjs
   name: beastjs (pure Go, QuickJS-derived)
   homepage: https://github.com/liustack/beastjs
-  version: "0.36.0"
+  version: "0.36.6"
   about: >-
     beastjs is a pure Go JavaScript engine translated from QuickJS, aimed at
     rendering React on the server. It runs without cgo.
@@ -394,7 +394,7 @@
   install: beastjs
   status: ready
   note: >-
-    github.com/liustack/beastjs v0.36.0. QuickJS-2026-06-04 translated to Go;
+    github.com/liustack/beastjs v0.36.6. QuickJS-2026-06-04 translated to Go;
     claims faster than C QuickJS. Prebuilt static binary (CGO_ENABLED=0).
     No modules/timers/REPL by design -> module tests fail honestly.
     Has print/console/Intl/Temporal. Custom agent (agents/beastjs.js).
@@ -421,11 +421,14 @@
 - id: llrt
   name: LLRT (AWS, QuickJS fork)
   homepage: https://github.com/awslabs/llrt
-  version: "0.9.0-beta"
+  version: "0.10.0-beta"
   about: >-
     LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript
     runtime from AWS for fast serverless functions. It is written in Rust and
     runs JavaScript on QuickJS.
+  variant_note: >-
+    The binary LLRT releases. Since 0.10.0 it comes without Intl and Temporal,
+    which have to be turned on when building it.
   family: quickjs
   runner: harness
   host_type: llrt
@@ -433,7 +436,7 @@
   install: llrt
   status: ready
   note: >-
-    awslabs/llrt v0.9.0-beta prebuilt binary. QuickJS-derived, Node-ish APIs.
+    awslabs/llrt v0.10.0-beta prebuilt binary. QuickJS-derived, Node-ish APIs.
     .js files run in script mode (sloppy default) - good for test262.
     Custom agent (agents/llrt.js).
 

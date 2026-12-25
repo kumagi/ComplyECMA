@@ -3,18 +3,12 @@ arguments/async-arrow-yield-parameter-in-async-generator.js	fail	error	Expected 
 arguments/async-arrow-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2
-captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	direct: let o; const f = () => { o = {y: 10}; }; o = {get y() { f(); return 1; }, set y(v) { this.z = v; }}; const orig = o; o.y++; orig.z: actual=undefined, expected=2
-captured-variables/operand-before-global-getter.js	fail	error	Values differ: actual=5, expected=4
 date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
 date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000
 date/month-carry-is-exact.js	fail	error	RangeError: Invalid time value
 direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: "h" has already been declared
 direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ok, expected=SyntaxError
-direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: "arguments" is already bound by the parameter list (line 1, column 1)
-direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=number, expected=function
-direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=function, expected=number
-direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=function, expected=number
-direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	Values differ: actual=function, expected=undefined
+direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception
 direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
 for-in/array-keys-and-two-prototypes.js	fail	error	Array[2]: actual=2, expected=a
 for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
@@ -28,12 +22,11 @@ general/accessor-import-meta.js	fail	error	SyntaxError: expected ';' but found p
 general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3
 general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=a
 general/array-iterator-reentrant-length.js	fail	error	Values differ: actual=b, expected=a
-general/assignment-result-survives-a-setter.js	fail	error	Values differ: actual=9, expected=1
 general/async-generator-return-realm.js	fail	error	expected return to reject
 general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed method.Object.prototype
 general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause requires an integral count
 general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
-general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a global binding that is gone: actual=no error, expected=ReferenceError
 general/decimal-numbers-with-more-than-800-digits.js	fail	error	numeric literal: actual=900719925.4740993, expected=9007199254740994
 general/flatmap-reentry-during-abrupt-close.js	fail	error	Array length: actual=1, expected=2
 general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=5, expected=6
@@ -43,11 +36,10 @@ general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual
 general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=4, expected=5
 general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
 general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: killed by SIGKILL
-general/nested-bound-function-calls.js	fail	error	Error: fatal error: runtime: out of memory
+general/nested-bound-function-calls.js	fail	error	Error: SIGSEGV: segmentation violation
 general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=abs, expected=E
-general/prefix-update-result-survives-a-setter.js	fail	error	Values differ: actual=9, expected=2
 general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
-general/promise-job-realm-after-revocation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
 general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=second, expected=first
@@ -58,9 +50,8 @@ general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=3
 general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028
 general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Values differ: actual=1, expected=0
 general/string-exotic-define-own-property.js	fail	error	Array length: actual=7, expected=4
-general/string-units-read-at-a-warm-site.js	fail	error	Array[6]: actual=undefined, expected=p
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	Error: killed by SIGKILL
 general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	TypeError: "super" is only valid in a derived constructor
-general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Expected an exception
 general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
 general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=object
 global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=4, expected=3
@@ -106,13 +97,12 @@ iteration-without-results/exhausted-built-in-iterators-stay-done-and-keep-their-
 iteration-without-results/generator-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
 iteration-without-results/the-next-method-of-another-kind-of-built-in-iterator-throws.js	fail	error	Values differ: actual=no error, expected=true
 promises/allsettled-custom-resolve.js	fail	error	Array length: actual=0, expected=4
-prototype-reads/indices-past-the-end-of-shared-strings-are-inherited.js	fail	error	Values differ: actual=undefined, expected=object
-prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	fail	error	[]: actual=undefined, expected=main
 proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=2, expected=3
 proxy/global-assignment-around-getter.js	fail	error	Array length: actual=2, expected=4
 proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=7, expected=10
 reentry/array-elements.js	fail	error	Values differ: actual=b, expected=a
 reentry/regexp.js	fail	error	Values differ: actual=2, expected=3
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: regular expression is too complex
 sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot assign to read-only property "0"
 string-mappings/locale-case.js	fail	error	Values differ: actual=Υ̓, expected=Υ
 tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]

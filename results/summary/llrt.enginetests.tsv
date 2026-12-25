@@ -13,7 +13,6 @@ duktape/bi-function/test-bi-function-proto-tostring.js	fail	error	output differs
 duktape/bi-json/test-bi-json-dec-reviver-array-rec.js	fail	error	output differs at line 1: expected 'RangeError', got '1,2,3'
 duktape/bi-json/test-bi-json-dec-reviver-object-rec.js	fail	error	output differs at line 1: expected 'RangeError', got '[object Object]'
 duktape/bi-json/test-bi-json-dec-reviver.js	fail	error	output differs at line 2: expected 'reviver called', got 'complex reviver test'
-duktape/bi-json/test-bi-json-enc-codepoints.js	fail	error	Error: Uncaught Error: result codepoint incorrect, codepoint: 55296
 duktape/bi-json/test-bi-json-enc-indents.js	fail	error	output differs at line 8: expected '<abcdefghi"foo": "bar"', got '<abcdefghijklmnopq>"foo": "bar"'
 duktape/bi-json/test-bi-json-enc-obj-ancestor.js	fail	error	output differs at line 2: expected '{"foo":1,"protoProp":1}', got 'undefined'
 duktape/bi-json/test-bi-json-enc-obj-order.js	fail	error	output differs at line 1: expected 'true', got 'false'
@@ -47,7 +46,6 @@ duktape/bi-proxy/test-bi-proxy-construct-newtarget.js	fail	error	output differs 
 duktape/bi-proxy/test-bi-proxy-construct.js	fail	error	output differs at line 12: expected 'TypeError', got 'MyConstructor called'
 duktape/bi-proxy/test-bi-proxy-instanceof.js	fail	error	output differs at line 3: expected 'true', got 'false'
 duktape/bi-proxy/test-bi-proxy-isarray.js	fail	error	output differs at line 1: expected '[1,2,3]', got '{"0":1,"1":2,"2":3}'
-duktape/bi-proxy/test-bi-proxy-ownkeys.js	fail	error	output differs at line 34: expected 'enum keys: "TypeError"', got 'enum keys: ""'
 duktape/bi-reflect/test-bi-reflect-apply-tail.js	fail	error	RangeError: Maximum call stack size exceeded
 duktape/bi-reflect/test-bi-reflect-arg-policy.js	fail	error	output differs at line 36: expected 'function () { [native code] }', got 'function () {'
 duktape/bi-regexp/test-bi-regexp-prototype.js	fail	error	output differs at line 15: expected 'undefined', got 'false'
@@ -139,7 +137,6 @@ goquickjs/builtinorder/TestHypotPrefersInfinityOverNaN.js	fail	error	case 8: got
 goquickjs/callbackargs/TestCallbackArgumentsAreNotShared.js	fail	error	case 18: got '31,24', expected '13,24'
 goquickjs/calltree/TestCallTree.js	fail	error	case 5: RangeError: Maximum call stack size exceeded
 goquickjs/class/TestClassMemberGrammarEdges.js	fail	error	SyntaxError: invalid property name
-goquickjs/class/TestPrivateMembersAreMembers.js	fail	error	case 0: got '42', expected '42,TypeError'
 goquickjs/class/TestPrivateNamesAreResolvedAtCompileTime.js	fail	error	case 10: expected a SyntaxError, got 0
 goquickjs/class/TestSuperProperties.js	fail	error	case 15: got 'RangeError', expected 'TypeError'
 goquickjs/dataview/TestFloat16.js	fail	error	case 9: got '5.9604644775390625e-8', expected '5.960464477539063e-8'
@@ -149,19 +146,13 @@ goquickjs/eval/TestDirectEvalInsideWith.js	fail	error	case 7: got 'own:1+1:false
 goquickjs/eval/TestDirectEvalVarShadowsAnOuterBinding.js	fail	error	case 0: got '12,3', expected '2,12'
 goquickjs/generator_state/TestAwaitReadsConstructor.js	fail	assert	Test262Error: got 'get,get,get,1,get,2,3,4', expected 'get,get,1,get,2,3,4'
 goquickjs/gorecursion/TestLongAsyncGeneratorQueue.js	fail	assert	Test262Error: got '1', expected '300000'
-goquickjs/intl/TestIntlFormats.js	fail	error	case 0: TypeError: not a function
-goquickjs/intl/TestIntlLocale.js	fail	error	case 0: TypeError: not a function
-goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 2: RangeError: Unknown key for Intl.supportedValuesOf
-goquickjs/intlcase/TestIntlOptionsCaseIsASCII.js	fail	error	case 3: got 'TypeError: not a function,TypeError: not a function', expected 'fri,mon'
-goquickjs/iterator/TestForAwaitExhaustedIsNotClosed-0.js	fail	assert	Test262Error: got '0 | 1 | return | end', expected '0 | 1 | end'
-goquickjs/iterator/TestForAwaitExhaustedIsNotClosed-1.js	fail	assert	Test262Error: got '0 | 1 | return | end', expected '0 | 1 | end'
-goquickjs/iterator/TestIteratorHelperLimits.js	fail	error	case 4: expected a RangeError, nothing was thrown
-goquickjs/iterclose/TestFlatMapInnerThrowClosesOnlyTheOuter.js	fail	error	got 'step,1,1', expected 'step,1,0'
-goquickjs/iterclose/TestIteratorClose.js	fail	error	got 'TypeError', expected '{"done":true}'
-goquickjs/iterclose/TestIteratorConcatFinishedAfterFailedClose.js	fail	error	got '[true,{"done":true},null]', expected '[true,{"done":true},{"done":true}]'
+goquickjs/intl/TestIntlFormats.js	fail	error	case 0: ReferenceError: Intl is not defined
+goquickjs/intl/TestIntlIsBuiltWhenAskedFor.js	fail	error	case 0: got 'undefined', expected 'object'
+goquickjs/intl/TestIntlLocale.js	fail	error	case 0: ReferenceError: Intl is not defined
+goquickjs/intl_supported_values/TestIntlSupportedValuesOf.js	fail	error	case 2: ReferenceError: Intl is not defined
+goquickjs/intlcase/TestIntlOptionsCaseIsASCII.js	fail	error	case 3: got 'ReferenceError: Intl is not defined,ReferenceError: Intl is not defined', expected 'fri,mon'
 goquickjs/jit/TestJITTailCalls.js	fail	error	case 1: RangeError: Maximum call stack size exceeded
 goquickjs/json/TestJSONBigInt.js	fail	error	case 1: got '{}', expected 'TypeError'
-goquickjs/json/TestJSONLoneSurrogateRoundTrip.js	fail	error	case 4: got '0', expected 'd800'
 goquickjs/json/TestJSONParseJoinsSurrogatePairs.js	fail	error	got ',,false,false', expected '1,2,true,true'
 goquickjs/json/TestJSONRawAndSource.js	fail	error	case 0: got '{"n":{"rawJSON":"12345678901234567890"},"s":{"rawJSON":"\\"x\\""}}', expected '{"n":12345678901234567890,"s":"x"}'
 goquickjs/json/TestJSONReplacerAndReviver.js	fail	error	case 0: got 'undefined', expected '{"a":1}'
@@ -173,16 +164,15 @@ goquickjs/json/TestJSONStringifyShapes.js	fail	error	case 10: got '[null,1,]', e
 goquickjs/json/TestJSONStringifySpace.js	fail	error	case 0: got 'false', expected 'true'
 goquickjs/json_layout/TestJSONCallbacksKeepTheirArguments.js	fail	error	case 0: got '0:object,a:number,b:number', expected ':object,a:number,b:number'
 goquickjs/json_layout/TestJSONCycles.js	fail	error	case 5: got '{"v":1}', expected '{"v":1,"g":"{\\"v\\":1}"}'
-goquickjs/json_layout/TestJSONEscapedStrings.js	fail	error	case 0: got '1:41:1:0:2|3:78 41 79:1:2:4|1:e9:1:0:2|4:78 e9 79 7a:1:3:5|3:4e2d 61 62:1:2:4|3:61 62 4e2d:1:2:4|2:d83d de00:1:1:3|4:78 d83d de00 79:1:3:5|1:0:1:0:2|2:de00 78:1:1:3|1:0:1:0:2', expected '1:41:1:0:2|3:78 41 79:1:2:4|1:e9:1:0:2|4:78 e9 79 7a:1:3:5|3:4e2d 61 62:1:2:4|3:61 62 4e2d:1:2:4|2:d83d de00:1:1:3|4:78 d83d de00 79:1:3:5|1:d83d:1:0:2|2:de00 78:1:1:3|1:0:1:0:2'
 goquickjs/json_layout/TestJSONLayoutOfAChangingObject.js	fail	error	case 11: got '{"a":1,"b":2}undefined', expected '{"a":1,"b":2}{"b":2,"a":1}'
 goquickjs/json_layout/TestJSONParseExpectedKeys.js	fail	error	case 5: got '1,undefined', expected '0,1'
 goquickjs/json_layout/TestJSONParseNumbers.js	fail	error	case 0: got 'false,true,true,true,false,true', expected 'true,true,true,true,true,true'
 goquickjs/json_layout/TestJSONReviverKeys.js	fail	error	case 0: got '', expected 'string:0:10,string:b:20,string:1:-,string:a:-,string:c:30,string::-'
 goquickjs/json_layout/TestJSONStringifyLengths.js	fail	error	case 4: got '21,34', expected '5,233'
 goquickjs/json_layout/TestJSONStringifyNumbers.js	fail	error	case 0: got '[0,-0,1,-1,9,10,99,100,101,999,1000,12345,1234567,99999999,100000000,4294967296]', expected '[0,0,1,-1,9,10,99,100,101,999,1000,12345,1234567,99999999,100000000,4294967296]'
-goquickjs/json_layout/TestJSONStringsAtEveryOffset.js	fail	error	got '216: parse 55357 0 0; parse key 55357 0 0; parse 55357 0 3; parse key 55357 0 3; parse 55357 0 6', expected '0'
 goquickjs/json_layout/TestJSONToJSONFoundAnew.js	fail	error	case 1: got '[1][1][1][1]', expected '[1][1]"up"[1]'
-goquickjs/lazyglobal/TestLazyGlobalsAreDataProperties.js	fail	error	got 'true object true true true undefined | true object true true true undefined | undefined | true object true true true undefined', expected 'true object true false true undefined | true object true false true undefined | undefined | true object true false true undefined'
+goquickjs/lazyglobal/TestLazyGlobalsAreDataProperties.js	fail	error	got 'none | none | undefined | none', expected 'true object true false true undefined | true object true false true undefined | undefined | true object true false true undefined'
+goquickjs/lazyglobal/TestLazyGlobalsBuildOnce.js	fail	error	TypeError: cannot read property 'value' of undefined
 goquickjs/lexical/TestBodyVarsShadowParameters.js	fail	error	case 12: got 'number,5,undefined', expected 'object,5,7'
 goquickjs/lexical/TestDeadZoneIsCatchable.js	fail	error	case 6: got 'TypeError', expected 'ReferenceError'
 goquickjs/lexical/TestEvalVarsBesideParameters.js	fail	error	got '1,6', expected '5,6'
@@ -195,12 +185,8 @@ goquickjs/lexical/TestStrictAssignmentToAnUnresolvableName.js	fail	error	case 0:
 goquickjs/nesting/TestLongChains.js	fail	error	case 5: RangeError: Maximum call stack size exceeded
 goquickjs/objcopy/TestObjectCopies.js	fail	error	case 1: got 'a=1,set 1 | {"c":30} | a,b,c', expected 'a=1,set 1 | {"c":30} | a,c'
 goquickjs/proxyinvariant/TestGlobalProxyTrapErrors.js	fail	error	got 'undefined () | undefined () | 5 (get qfound) | undefined (get qmissing) | number (get qfound) | undefined (get qmissing)', expected 'threw boom () | threw boom () | 5 (has qfound, get qfound) | threw ReferenceError (has qmissing) | number (has qfound, get qfound) | undefined (has qmissing)'
-goquickjs/quadratic/TestLinearBuilds.js	fail	error	case 4: TypeError: not a function
+goquickjs/quadratic/TestLinearBuilds.js	fail	error	case 4: ReferenceError: Intl is not defined
 goquickjs/quadratic/TestLocaleFinalSigma.js	fail	error	got '3bf 3b4 3bf 3c2/69 69 307 3c2 | 3bf 3b4 3bf 3c2/69 69 307 3c2 | 3bf 3b4 3bf 3c2/69 69 307 3c2 | 3bf 3b4 3bf 3c2/69 69 307 3c2', expected '3bf 3b4 3bf 3c2/131 69 3c2 | 3bf 3b4 3bf 3c2/131 69 3c2 | 3bf 3b4 3bf 3c2/69 69 307 3c2 | 3bf 3b4 3bf 3c2/69 69 307 3c2'
-goquickjs/quadratic/TestUnicodeLastIndexInAPair.js	fail	error	got '["\\udc00"] | ["\\udc00"] 2 | 1 1 2 | 1 1 2 | ["\\udc00"]', expected 'null | null 0 | 0 2 2 | 0 2 2 | ["\\udc00"]'
-goquickjs/quickjs/TestBigInt65.js	fail	error	got '1142 5591 -1712522632 0,true,true,1,true,true,2,true,true,3,true,true,4,true,true,5,true,true,14,false,false,7,true,true,8,true,true,9,true,tr', expected '1142 5588 1292418309 0,true,true,1,true,true,2,true,true,3,true,true,4,true,true,5,true,true,6,true,true,7,true,true,8,true,true,9,true,true,'
-goquickjs/quickjs/TestBigIntAsN.js	fail	error	case 0: got '372 5764 197002518', expected '372 6951 -1183738882'
-goquickjs/quickjs/TestBigIntWrapCall.js	fail	error	got 'add:90904:384255639|sub:85450:-1579539025|mul:83734:440129195|muls:77625:-425678477|and:48573:53151741|or:73961:-965443836|xor:93407:-814848672|shl:76932:-986976775|shls:74840:-466410159|shr:60501:-1268509086|shrs:58314:-1512613231|div:55271:-1634563667|64,12|64,12|64,NaN|TypeError|TypeError|SyntaxE...', expected 'add:103695:24271061|sub:85450:-1579539025|mul:96870:2099516221|muls:77625:-425678477|and:51849:1872110749|or:73961:-965443836|xor:112117:37501782|shl:90832:-2099144689|shls:74840:-466410159|shr:83129:-182323294|shrs:58314:-1512613231|div:68171:1904182134|64,12|64,12|64,NaN|TypeError|TypeError|Syntax...'
 goquickjs/quickjs/TestBuiltinsDoNotForward-5.js	fail	error	got '0 1 1901', expected '5 15 1901'
 goquickjs/quickjs/TestComputedKeyOrdering.js	fail	error	case 1: got 'Error', expected 'TypeError'
 goquickjs/quickjs/TestConvertingValuesThatReferToThemselves.js	fail	error	RangeError: Maximum call stack size exceeded
@@ -209,7 +195,6 @@ goquickjs/quickjs/TestDeepRecursionUnwindsCorrectly.js	fail	error	RangeError: Ma
 goquickjs/quickjs/TestDestructuringOrder.js	fail	error	case 0: got 'source,source-key,source-key-tostring,target,target-key,target-key-tostring,get,set', expected 'source,source-key,source-key-tostring,target,target-key,get,target-key-tostring,set'
 goquickjs/quickjs/TestForInPrototypeChains.js	fail	error	case 9: got 'string:q|keys,keys', expected 'string:q|keys'
 goquickjs/quickjs/TestGlobalDeclarationConflicts.js	fail	error	case 3: SyntaxError: 'undefined' already declared
-goquickjs/quickjs/TestJSONEscapesLoneSurrogates.js	fail	error	got '0', expected '55357'
 goquickjs/quickjs/TestLoopLabelSets.js	fail	error	SyntaxError: break/continue label not found
 goquickjs/quickjs/TestNoAmbientIO.js	fail	error	got 'object', expected 'undefined'
 goquickjs/quickjs/TestRegExpTestUsesExec.js	fail	error	case 5: got '2 undefined', expected '2 b'
@@ -219,35 +204,30 @@ goquickjs/regexpfast/TestRegExpLiteralReuse.js	fail	error	got '0/true,0/true,0/t
 goquickjs/regexpflags/TestGlobalReplaceLeavesWhatItsExecsWould.js	fail	error	got '["axbxcx",null,null,null,0,"XXb","baa","x",null]', expected '["axbxcx","3","3","a1b2c",0,"XXb","baa","x","a"]'
 goquickjs/regexpflags/TestReplaceWithTheBuiltInExec.js	fail	error	got '["a[11undefined16undefined]b[22undefined36undefined][22undefined46undefined]c","-a-b-c-",".😀.","aaaa","TypeError","aXb",2,"aa","a!a!","objectobject","exec","ac",0]', expected '["a[11undefined162]b[22undefined362][22undefined462]c","-a-b-c-",".😀.","aaaa","TypeError","aXb",2,"aa","a!a!","objectobject","exec","ac",0]'
 goquickjs/regexpflags/TestSplitWithTheBuiltInExec.js	fail	error	got '[["a","b","","c"],["a","1",null,"b","2",null,"","2",null,"c"],["a","b","c"],["a","b","c"],["a","b"],["a","1"],[""],[],["😀","x","😀"],["a","b","c"],["a","c"],null,null,["a","b"]]', expected '[["a","b","","c"],["a","1",null,"b","2",null,"","2",null,"c"],["a","b","c"],["a","b","c"],["a","b"],["a","1"],[""],[],["😀","x","😀"],["a","b","c"],["a","c"],"2","2",["a","b"]]'
-goquickjs/regexpmatch/TestRegExpNamedGroupsAgreeWithNode.js	fail	error	SyntaxError: duplicate group name
-goquickjs/regexpmatch/TestRegExpNamedReplaceAgreesWithNode.js	fail	error	SyntaxError: duplicate group name
 goquickjs/regexpmatch/TestRegExpSearchAgreesWithNode.js	fail	error	got '1|3|-1|2|0|2|-1|0|3|2|1|0|1|object|1|TypeError|1||||2|sub abc', expected '1|3|-1|2|0|2|-1|0|3|2|1|0|1|object|1|TypeError|1|1|1|x|2|sub abc'
-goquickjs/regexpmatch/TestRegExpUnicodeRunsAgreeWithNode.js	fail	error	TypeError: cannot read property '0' of null
-goquickjs/regexpmod/TestIgnoreCaseComparisons.js	fail	error	SyntaxError: invalid group
-goquickjs/regexpmod/TestRegExpClassSets.js	fail	error	SyntaxError: invalid class range
-goquickjs/regexpmod/TestRegExpModifiers.js	fail	error	SyntaxError: invalid group
 goquickjs/regexpproto/TestRegExpBuiltinShortcuts.js	fail	error	case 6: got '[["ab","a","ab"],0,null,null]', expected '[["ab","a","ab"],0,"ab","b"]'
-goquickjs/regexpproto/TestRegExpDuplicateNamedGroups.js	fail	error	SyntaxError: duplicate group name
+goquickjs/regexpproto/TestRegExpDuplicateNamedGroups.js	fail	error	case 10: got '/(?:(?<x>a)|b)(?<x>c)/', expected 'SyntaxError'
 goquickjs/regexpproto/TestRegExpLegacyStatics.js	fail	error	case 1: got '||||||||||', expected 'a||c||ac|ac|c|x|z|xacz|xacz'
-goquickjs/regexpproto/TestRegExpLookaroundCaptures.js	fail	error	case 5: got '["ab","a"]', expected '["ab",null]'
 goquickjs/regexpreplace/TestRegExpReplaceDirect.js	fail	error	case 1: got '0,,5,', expected '0,o,5,b'
 goquickjs/regexpreplace/TestRegExpSplitPieces.js	fail	error	got '["a","b","","c"]:1,1,0,1;["a","1",null,"b","2","2","c"]:1,1,u,1,1,1,1;["a","1",null]:1,1,u;["a","b","c"]:1,1,1;["é","ü","😀","x"]:1,1,2,1;["whole"]:5;["","a",""]:0,1,0;["a",",","b",","]:1,1,1,1;["p","q","r","s"]:1,1,1,1;;;', expected '["a","b","","c"]:1,1,0,1;["a","1",null,"b","2","2","c"]:1,1,u,1,1,1,1;["a","1",null]:1,1,u;["a","b","c"]:1,1,1;["é","ü","😀","x"]:1,1,2,1;["whole"]:5;["","a",""]:0,1,0;["a",",","b",","]:1,1,1,1;["p","q","r","s"]:1,1,1,1;-;p-q;r'
-goquickjs/resizable_arraybuffer/TestResizableArrayBuffer.js	fail	error	case 12: got 'TypeError,true,TypeError,true', expected 'TypeError,false,TypeError,false'
 goquickjs/setops/TestRecentBuiltins.js	fail	error	case 3: got 'false', expected 'true'
 goquickjs/sharedmem/TestSharedMemoryGrowth.js	fail	error	RangeError: invalid max array buffer length
-goquickjs/shortbigint/TestShortBigInt.js	fail	error	case 9: got '-9223372036854775808,7fffffffffffffff,-11111111,b33j9ynrb4,9223372036854776000,-9007199254740992,9007199254740992,true,-9223372036854775808,-1,-1,false,true,true,bigint,-1,-9223372036854775808', expected '-9223372036854775808,7fffffffffffffff,-11111111,b33j9ynrb4,9223372036854776000,-9007199254740992,9007199254740992,true,-9223372036854775808,18446744073709551615,-1,false,true,true,bigint,-1,-9,223,372,036,854,775,808'
-goquickjs/template/TestRegExpModifierGroups.js	fail	error	case 0: SyntaxError: invalid group
-goquickjs/temporal/TestTemporalDurationAddSubtract.js	fail	error	RangeError: using unit 'day' in a span or configuration requires that either a relative reference time be given or `jiff::SpanRelativeTo::days_are_24_hours()` is used to indicate invariant 24-hour days, but neither were provided
-goquickjs/temporal/TestTemporalDurationCompare.js	fail	error	TypeError: Error converting from js 'object' into type 'Duration'
-goquickjs/temporal/TestTemporalDurationIntlFormatting.js	fail	error	TypeError: not a function
-goquickjs/temporal/TestTemporalDurationRound.js	fail	error	RangeError: error with `largest` rounding option: using unit 'year' in a span or configuration requires that a relative reference time be given, but none was provided
-goquickjs/temporal/TestTemporalDurationTotal.js	fail	error	got '1.014367816091954', expected '1.0134408602150538'
-goquickjs/temporal/TestTemporalInstantDifferenceAndRounding.js	fail	error	got 'PT3723.5006007S', expected 'PT1H2M3.5006007S'
-goquickjs/temporal/TestTemporalPlainDateFoundation.js	fail	error	RangeError: parameter 'day' for `2021-02` is invalid, must be in range `1..=28`
-goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	TypeError: cannot read property 'from' of undefined
-goquickjs/temporal/TestTemporalPlainYearMonthAndMonthDayFoundation.js	fail	error	TypeError: not a function
-goquickjs/temporal/TestTemporalStringsAndRange.js	fail	error	got '6923773503929843712', expected '8640000000000000000000'
-goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	RangeError: failed to find time zone `+01:30` in time zone database
+goquickjs/shortbigint/TestShortBigInt.js	fail	error	case 9: got '-9223372036854775808,7fffffffffffffff,-11111111,b33j9ynrb4,9223372036854776000,-9007199254740992,9007199254740992,true,-9223372036854775808,18446744073709551615,-1,false,true,true,bigint,-1,-9223372036854775808', expected '-9223372036854775808,7fffffffffffffff,-11111111,b33j9ynrb4,9223372036854776000,-9007199254740992,9007199254740992,true,-9223372036854775808,18446744073709551615,-1,false,true,true,bigint,-1,-9,223,372,036,854,775,808'
+goquickjs/temporal/TestTemporalDurationAddSubtract.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationCompare.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationIntlFormatting.js	fail	error	ReferenceError: Intl is not defined
+goquickjs/temporal/TestTemporalDurationRound.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalDurationTotal.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalInstantDifferenceAndRounding.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalInstantErrors.js	fail	error	got 'ReferenceError', expected 'TypeError'
+goquickjs/temporal/TestTemporalIsLazy.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalNowFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainDateFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainMonthDayNonISOCalendars.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalPlainYearMonthAndMonthDayFoundation.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalStringsAndRange.js	fail	error	ReferenceError: Temporal is not defined
+goquickjs/temporal/TestTemporalZonedDateTimeFoundation.js	fail	error	ReferenceError: Temporal is not defined
 goquickjs/tostring/TestFunctionToString.js	fail	error	case 16: got 'function max() {
 goquickjs/tostring/TestTemplateJoining.js	fail	error	case 16: got 'b,a', expected 'a,b'
 goquickjs/typedarray/TestFloat16Rounding.js	fail	error	case 0: got '5.9604644775390625e-8', expected '5.960464477539063e-8'
@@ -255,7 +235,6 @@ goquickjs/typedarray/TestTypedArrayDefineRefusals.js	fail	error	case 6: got 'fal
 goquickjs/typedarray/TestTypedArrayDetachDuringUse.js	fail	error	case 9: TypeError: ArrayBuffer is detached or resized
 goquickjs/typedarray/TestTypedArrayIndexThroughReceiver.js	fail	error	case 1: got '[object Object]', expected 'undefined'
 goquickjs/typedarray/TestTypedArrayIndicesAreNotProperties.js	fail	error	case 11: got '7', expected 'undefined'
-goquickjs/typedarray/TestTypedArrayMethodDetails.js	fail	error	case 10: RangeError: invalid offset
 goquickjs/typedarray/TestTypedArraySetOrder.js	fail	error	case 3: got 'undefined', expected 'TypeError'
 goquickjs/typedarray/TestTypedArraySortOwnsItsValues.js	fail	error	case 1: got '3,4 | -1,0,0,9,10,NaN | -1,2,3', expected '1,2 | -1,0,0,9,10,NaN | -1,2,3'
 goquickjs/typedarray/TestTypedArrayValueConversion.js	fail	error	case 11: got '0,0,0,0,0,0,0,0', expected 'TypeError'
@@ -265,24 +244,23 @@ goquickjs/with/TestDestructuringResolvesTargetsFirst-0.js	fail	error	got 'bindin
 goquickjs/with/TestWithMissingName.js	fail	error	got '1,2,3,5,6,1', expected '1,2,3,5,6,2'
 goquickjs/with/TestWithRechecksTheBinding.js	fail	error	case 0: got 'has:Object|get:Symbol(Symbol.unscopables)|get:Object', expected 'has:Object|get:Symbol(Symbol.unscopables)|has:Object|get:Object'
 graaljs/GR-25572.js	fail	error	SyntaxError: "1e10000000000" not valid JSON at index 0 ('1')
-graaljs/GR-30873.js	fail	error	TypeError: not a function
-graaljs/GR-33277.js	fail	error	TypeError: cannot read property 'supportedLocalesOf' of undefined
-graaljs/GR-35146.js	fail	error	TypeError: not a function
-graaljs/GR-37366.js	fail	error	TypeError: not a function
-graaljs/GR-47574.js	fail	error	not the same: expected [null], got [<unprintable>] (Duration)
+graaljs/GR-30873.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-33277.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-35146.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-37366.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-42258.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-47574.js	fail	error	ReferenceError: Temporal is not defined
 graaljs/GR-52775.js	fail	error	error expected for: () => array.sort()
-graaljs/GR-53897.js	fail	error	error expected for: () => BigInt.asUintN(n, -1n)
+graaljs/GR-53897.js	fail	error	RangeError: BigInt is too large to allocate
 graaljs/GR-54110-typed-array-elements.js	fail	error	TypeError: ArrayBuffer is detached
-graaljs/GR-56527.js	fail	error	TypeError: not a function
+graaljs/GR-56527.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-56689.js	fail	timeout	Test timed out
 graaljs/GR-56690.js	fail	error	RangeError: BigInt is too large
 graaljs/GR-58180.js	unmeasurable		expected TypeError, got Error: $262.agent.broadcast is not supported by this engine
-graaljs/GR-63512.js	fail	error	TypeError: not a function
-graaljs/GR-70776.js	fail	error	not the same: expected [2], got [3]
-graaljs/GR-73064.js	fail	error	TypeError: not a function
+graaljs/GR-63512.js	fail	error	ReferenceError: Intl is not defined
+graaljs/GR-73064.js	fail	error	ReferenceError: Intl is not defined
 graaljs/GR-74487.js	fail	error	error expected for: () => 10..toString({ valueOf() { return 4294967298; } })
 graaljs/GR-74733.js	fail	error	TypeError: not a function
-graaljs/GR-74784.js	fail	error	not the same: expected [1], got [2]
 graaljs/GR-76503.js	fail	error	error expected for: () => JSON.stringify("x", undefined, space)
 graaljs/array_define_property_length.js	fail	error	not the same: expected [0], got [3]
 graaljs/array_sort.js	fail	error	not the same: expected [5], got [4]
@@ -297,13 +275,13 @@ graaljs/const_assignment_dynamic_scope_tdz.js	fail	error	expected ReferenceError
 graaljs/eval_with_receiver.js	fail	error	not the same: expected [[object Object]], got [[object global]]
 graaljs/github_graaljs_328.js	fail	error	not the same: expected [0], got [1]
 graaljs/github_graaljs_583.js	fail	error	not the same: expected [2], got [1]
-graaljs/github_graaljs_963.js	fail	error	RangeError: Error converting from js 'i32' into type 'i16': Underflow
+graaljs/github_graaljs_963.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/github_graaljs_964.js	fail	error	ReferenceError: Temporal is not defined
 graaljs/hoistable_block_scope_declarations.js	fail	error	not the same: expected [2], got [1]
-graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	TypeError: Invalid date
-graaljs/intl/GR-65931.js	fail	error	TypeError: not a function
-graaljs/intl/plural_rules_select_range_notation.js	fail	error	TypeError: not a function
-graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	TypeError: not a function
-graaljs/iterator-helpers/iterator_concat.js	fail	error	TypeError: invalid 'in' operand
+graaljs/intl-date-time-format-temporal-negative-ns.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/GR-65931.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/plural_rules_select_range_notation.js	fail	error	ReferenceError: Intl is not defined
+graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	ReferenceError: Intl is not defined
 graaljs/json-parse-with-source.js	fail	error	TypeError: cannot read property 'source' of undefined
 graaljs/math_hypot.js	fail	error	not the same: expected [2.6742622187558113e-307], got [2.674262218755811e-307]
 graaljs/module/GR-46575.js	fail	error	Error: exit status 1
@@ -318,6 +296,9 @@ graaljs/regexp_legacy_features.js	fail	error	error expected for: () => new MyReg
 graaljs/setmutablebinding_global.js	fail	error	ReferenceError:
 graaljs/setmutablebinding_with.js	fail	error	Error: Uncaught String: Expected:
 graaljs/species_constructor_not_an_object.js	fail	error	TypeError: not an object
+graaljs/temporal-plain-date-add-subtract-date-duration-without-time.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/temporal/temporal_constructors_no_species.js	fail	error	ReferenceError: Temporal is not defined
+graaljs/temporal/zonedDateTime_era.js	fail	error	ReferenceError: Temporal is not defined
 graaljs/typedarray-set.js	fail	error	not the same: expected [12], got [0]
 graaljs/typedarray-species.js	fail	error	error expected for: () => source.slice(0)
 graaljs/without-utc-offset1.js	fail	error	not the same: expected [0], got [28800000]
@@ -338,7 +319,6 @@ jerryscript/date-prototype-toprimitive.js	fail	assert	assertion failed: false
 jerryscript/date-setters.js	fail	assert	assertion failed: false
 jerryscript/date-tostring.js	fail	assert	assertion failed: false
 jerryscript/delete.js	fail	assert	assertion failed: false
-jerryscript/es.next/regression-test-issue-4888.js	fail	assert	assertion failed: false
 jerryscript/eval.js	fail	assert	assertion failed: false
 jerryscript/for-await-of-iterator-close.js	fail	assert	Test262Error: assertion failed: false
 jerryscript/function-async-gen2.js	fail	assert	Test262Error: assertion failed: false
@@ -352,7 +332,7 @@ jerryscript/function-prototype-bind.js	fail	assert	assertion failed: false
 jerryscript/function-prototype-tostring.js	fail	assert	assertion failed: false
 jerryscript/function-rest-parameter.js	fail	assert	assertion failed: false
 jerryscript/function-scope.js	fail	assert	assertion failed: false
-jerryscript/json-parse.js	fail	error	SyntaxError: ""𐐀
+jerryscript/json-parse.js	fail	assert	assertion failed: false
 jerryscript/json-stringify.js	fail	assert	assertion failed: false
 jerryscript/let11.js	fail	error	SyntaxError: redeclaration of 'b'
 jerryscript/let14.js	fail	assert	assertion failed: false
@@ -388,15 +368,12 @@ jerryscript/promise-all-iterator.js	fail	assert	assertion failed: false
 jerryscript/promise-all-settled.js	fail	assert	assertion failed: false
 jerryscript/promise-any.js	fail	assert	assertion failed: false
 jerryscript/promise-race-iterator.js	fail	assert	assertion failed: false
-jerryscript/proxy-for-in.js	fail	assert	assertion failed: false
 jerryscript/proxy_get_own_property_descriptor.js	fail	error	TypeError: proxy: inconsistent getOwnPropertyDescriptor
 jerryscript/proxy_set_apply_receiver.js	fail	assert	assertion failed: false
 jerryscript/realms1.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 jerryscript/realms2.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 jerryscript/realms3.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 jerryscript/realms4.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-jerryscript/regexp-backtrack.js	fail	assert	assertion failed: false
-jerryscript/regexp-capture-groups.js	fail	assert	assertion failed: false
 jerryscript/regexp-prototype-match.js	fail	assert	assertion failed: false
 jerryscript/regexp-prototype-source.js	fail	assert	assertion failed: false
 jerryscript/regexp-routines.js	fail	assert	assertion failed: false
@@ -434,7 +411,6 @@ jerryscript/try-catch.js	fail	assert	assertion failed: false
 jerryscript/try-eval.js	fail	error	ReferenceError: e is not defined
 jerryscript/try-pattern.js	fail	assert	assertion failed: false
 jerryscript/typedArray-stringify.js	fail	assert	assertion failed: false
-jerryscript/typedarray-from.js	fail	assert	assertion failed: false
 jillclimb/activation_snapshot/awaiting_writes_share_a_mutable_key.js	fail	error	got 'false', expected 'true'
 jillclimb/activation_snapshot/deep_delegation_unwinds_after_restore_setup.js	fail	error	Error: Uncaught String: out of order
 jillclimb/activation_snapshot/destructuring_keys_across_yield_setup.js	fail	error	got 'false', expected 'true'
@@ -470,47 +446,48 @@ jillclimb/buffer_builtin/script/slice_extent_2.js	fail	error	TypeError: ArrayBuf
 jillclimb/buffer_builtin/script/slice_extent_3.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 jillclimb/buffer_builtin/script/species_effects.js	fail	error	TypeError: ArrayBuffer is detached
 jillclimb/buffer_builtin/script/species_removes_source_range.js	fail	error	got 'false', expected 'true'
-jillclimb/builtin/script/constructor_getters.js	fail	error	TypeError: not a function
-jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	TypeError: not a function
-jillclimb/builtin/script/nested_indices.js	fail	error	TypeError: not a function
-jillclimb/builtin/script/nested_names.js	fail	error	TypeError: not a function
-jillclimb/builtin/script/segmenter_callbacks.js	fail	error	TypeError: cannot read property 'prototype' of undefined
+jillclimb/builtin/script/constructor_getters.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/mixed_intl_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/nested_indices.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/nested_names.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/builtin/script/segmenter_callbacks.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/builtin_work/nested_comparators.js	fail	error	RangeError: Maximum call stack size exceeded
-jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	TypeError: not a function
-jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	TypeError: not a function
+jillclimb/collator_builtin/embedding/cached_comparison_fuel.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/comparator_callbacks.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/collator_builtin/embedding/guest_effect_order.js	fail	error	got 'false', expected 'true'
-jillclimb/collator_builtin/embedding/guest_errors_3.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/guest_errors_5.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/guest_errors_6.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/guest_errors_8.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/guest_errors_9.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	TypeError: not a function
-jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	TypeError: not a function
-jillclimb/collator_builtin/embedding/native_stack.js	fail	error	TypeError: not a function
-jillclimb/collator_builtin/embedding/options_receiver.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	TypeError: Error converting from js 'object' into type 'string'
-jillclimb/collator_builtin/embedding/unihan.js	fail	error	TypeError: not a function
+jillclimb/collator_builtin/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_10.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_7.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_8.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/guest_errors_9.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/japanese_collators.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/korean_leading_consonants.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/native_stack.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/revoked_new_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/supported_collations.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/collator_builtin/embedding/unihan.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/collection_builtin/embedding/computed_insertion_order.js	fail	error	got 'false', expected 'true'
 jillclimb/collection_builtin/embedding/nested_set_operations.js	fail	error	got 'false', expected 'true'
 jillclimb/collection_builtin/embedding/set_copy_order.js	fail	error	got 'false', expected 'true'
 jillclimb/collection_builtin/embedding/set_fractional_size.js	fail	error	RangeError: .size is not a legal size
 jillclimb/collection_builtin/embedding/set_membership_mutation.js	fail	error	got 'false', expected 'true'
 jillclimb/collection_builtin/embedding/storage/nested_json_views.js	fail	error	got 'false', expected 'true'
-jillclimb/compatibility/corpus/capture_cost.js	fail	error	SyntaxError: duplicate group name
 jillclimb/compatibility/corpus/continuations.js	fail	error	TypeError: not an object
-jillclimb/compatibility/corpus/duration_styles.js	fail	error	TypeError: not a function
-jillclimb/compatibility/corpus/formats.js	fail	error	TypeError: not a function
-jillclimb/compatibility/corpus/intl.js	fail	error	TypeError: not a function
+jillclimb/compatibility/corpus/duration_styles.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/formats.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/intl.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/compatibility/corpus/jobs.js	fail	error	TypeError: not an object
 jillclimb/compatibility/corpus/language.js	fail	error	SyntaxError: invalid assignment left-hand side
 jillclimb/compatibility/corpus/legacy.js	fail	error	got 'false', expected 'true'
-jillclimb/compatibility/corpus/numbers.js	fail	error	TypeError: Error converting from js 'undefined' into type 'DateTimeFormat'
-jillclimb/compatibility/corpus/patterns.js	fail	error	SyntaxError: duplicate group name
-jillclimb/compatibility/corpus/strict.js	fail	error	SyntaxError: duplicate group name
-jillclimb/compatibility/corpus/styles.js	fail	error	TypeError: not a function
-jillclimb/compatibility/setup.js	fail	error	TypeError: not a function
+jillclimb/compatibility/corpus/numbers.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/corpus/styles.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/compatibility/setup.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/copy_properties/execute/getter_order_and_fresh_targets_3.js	fail	error	got 'false', expected 'true'
 jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	got '-1', expected '520'
 jillclimb/data_builtin/abrupt_access.js	fail	error	TypeError: ArrayBuffer is detached or resized
@@ -519,89 +496,82 @@ jillclimb/data_builtin/shrunk_view.js	fail	error	TypeError: ArrayBuffer is detac
 jillclimb/date_builtin/embedding/inherited_options.js	fail	error	TypeError: cannot read property 'valueOf' of undefined
 jillclimb/date_builtin/embedding/option_failures.js	fail	error	got 'false', expected 'true'
 jillclimb/date_builtin/embedding/year_first_clock.js	fail	error	got 'false', expected 'true'
-jillclimb/date_format_call/constructor_getters.js	fail	error	got 'false', expected 'true'
+jillclimb/date_format_call/constructor_getters.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/date_format_call/option_order.js	fail	error	got 'false', expected 'true'
-jillclimb/date_format_call/regional_fields.js	fail	error	TypeError: not a function
-jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	TypeError: not a function
-jillclimb/date_format_call/temporal/nested_getters.js	fail	error	RangeError: failed to find time zone `-03:00` in time zone database
-jillclimb/date_format_call/temporal/snapshot.js	fail	error	TypeError: not a function
-jillclimb/date_format_call/temporal/zoned_options.js	fail	error	got 'false', expected 'true'
-jillclimb/date_parts/localized_fraction.js	fail	error	got 'false', expected 'true'
-jillclimb/date_parts/stable_offset.js	fail	error	got 'false', expected 'true'
-jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	TypeError: not a function
+jillclimb/date_format_call/regional_fields.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/restored_locale_reference.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/temporal/components_and_styles.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_format_call/temporal/nested_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_format_call/temporal/snapshot.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_format_call/temporal/zoned_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/date_parts/localized_fraction.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/date_parts/stable_offset.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/display_builtin/embedding/advertised_calendars.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/disposable_builtin/script/reentrant_move.js	fail	error	got 'false', expected 'true'
-jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/duration_format_builtin/brands_and_options.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/nested_reads.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/duration_format_builtin/proxy_reads.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/proxy_target.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/read_order.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/regional_parts.js	fail	error	TypeError: not a function
+jillclimb/duration_format_builtin/abrupt_completion.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_11.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_5.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/abrupt_completion_6.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/brands_and_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/nested_reads.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/prototype_and_defaults.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/proxy_reads.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/proxy_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/read_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/regional_parts.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/duration_format_builtin/reject_before_later_reads.js	fail	error	got 'false', expected 'true'
-jillclimb/duration_format_builtin/snapshot.js	fail	error	TypeError: not a function
-jillclimb/duration_format_builtin/text_and_parts.js	fail	error	TypeError: not a function
+jillclimb/duration_format_builtin/snapshot.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/duration_format_builtin/text_and_parts.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/enumerate/embedding/mutation.js	fail	error	got 'false', expected 'true'
 jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
 jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/error_builtin/script/error_proxy_receiver.js	fail	error	got 'false', expected 'true'
 jillclimb/error_builtin/script/suppressed_values.js	fail	error	Error: Uncaught Number: 1
-jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, nothing was thrown
-jillclimb/format_object/embedding/guest_errors_3.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/format_object/embedding/guest_errors_5.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, nothing was thrown
-jillclimb/format_object/embedding/isolated_formatters.js	fail	error	TypeError: not a function
-jillclimb/format_object/embedding/native_stack.js	fail	error	TypeError: not a function
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	got '', expected '12/22/2026'
-jillclimb/format_object/embedding/range_conversion_order.js	fail	error	TypeError: not a function
-jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	TypeError: not a function
+jillclimb/format_object/embedding/guest_errors.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_10.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_11.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_2.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_3.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_6.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_7.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/function_source/native_source.js	fail	error	got 'function Object() {
-jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	TypeError: not a function
-jillclimb/heap/restore/nested_segment_cursor.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	RangeError: Unknown key for Intl.supportedValuesOf
-jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	TypeError: not a function
+jillclimb/heap/restore/localized_sentence_cursor.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/heap/restore/nested_segment_cursor.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/calendar_inventory.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/greek_sentence_lookahead.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/hebrew_word_lookahead.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/intl_builtin/embedding/iterate_past_a_resumed_match.js	fail	error	got 'false', expected 'true'
-jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/option_errors_5.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	TypeError: not a function
-jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/intl_builtin/embedding/supported_units.js	fail	error	RangeError: Unknown key for Intl.supportedValuesOf
-jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	TypeError: not a function
-jillclimb/intl_legacy/reentry.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/intl_legacy/refused.js	fail	error	got 'false', expected 'true'
-jillclimb/intl_legacy/strict_brands.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_buffered/abrupt_steps.js	fail	error	TypeError: cannot read property 'call' of undefined
-jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: cannot read property 'call' of undefined
-jillclimb/iterator_buffered/join_closes_restored_inner_and_window_in_order.js	fail	error	TypeError: cannot read property 'call' of undefined
-jillclimb/iterator_buffered/protected_reads.js	fail	error	TypeError: cannot read property 'call' of undefined
+jillclimb/intl_builtin/embedding/nested_intl_arguments.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/nested_segment_iteration.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors_2.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors_3.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors_4.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors_5.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/option_errors_6.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/rejected_intl_arguments.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/segmenter_brands_before_coercion.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/segmenter_prototype.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/supported_units.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_builtin/embedding/unicode_in_isolated_realms.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_legacy/reentry.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_legacy/refused.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/intl_legacy/strict_brands.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/iterator_buffered/capture_and_close.js	fail	error	TypeError: cannot invoke a running iterator
 jillclimb/iterator_builtin/disposal.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_builtin/includes.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	TypeError: not an object
-jillclimb/iterator_builtin/prototype_accessors.js	fail	error	TypeError: not an object
-jillclimb/iterator_join/conversion_failures.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_join/nested_joins.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_join/observable_order.js	fail	error	TypeError: cannot read property 'call' of undefined
-jillclimb/iterator_join/primitive_spellings.js	fail	error	TypeError: not a function
-jillclimb/iterator_join/step_failures.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_joint/concat_errors.js	fail	error	TypeError: not a function
-jillclimb/iterator_joint/concatenation.js	fail	error	got 'undefined', expected 'true'
-jillclimb/iterator_lazy/abrupt.js	fail	error	Error: Uncaught Number: 11
-jillclimb/iterator_lazy/chaining.js	fail	error	TypeError: not a function
-jillclimb/iterator_lazy/flattening.js	fail	error	got 'false', expected 'true'
-jillclimb/iterator_lazy/guest_frames.js	fail	error	got 'false', expected 'true'
 jillclimb/iterator_lazy/inner_capture.js	fail	error	Error: Uncaught Number: 2
-jillclimb/iterator_lazy/invalid.js	fail	error	got 'false', expected 'true'
 jillclimb/iterator_lazy/limits.js	fail	error	Error: Uncaught Number: 4
 jillclimb/iterator_lazy/states.js	fail	error	got 'false', expected 'true'
 jillclimb/iterator_wrap/forwarding.js	fail	error	Error: Uncaught Number: 1
-jillclimb/iterator_wrap/intercepted_reads.js	fail	error	Error: Uncaught Number: 4
-jillclimb/iterator_wrap/reuse_and_order.js	fail	error	got 'false', expected 'true'
 jillclimb/json_builtin/embedding/bigint_hook.js	fail	error	TypeError: Do not know how to serialize a BigInt
 jillclimb/json_builtin/embedding/duplicate_after_rounding.js	fail	error	got 'false', expected 'true'
 jillclimb/json_builtin/embedding/integer_inputs.js	fail	error	Error: Uncaught Number: 2
@@ -622,23 +592,23 @@ jillclimb/json_builtin/embedding/typed_array_key_order_and_resize.js	fail	error	
 jillclimb/json_builtin/embedding/work_windows.js	fail	error	Error: Uncaught Number: 98
 jillclimb/json_builtin/embedding/wrapper_integer_spellings.js	fail	error	Error: Uncaught Number: 1
 jillclimb/limited_host/duktape_json_depth.js	fail	error	got '1', expected '42'
-jillclimb/list_format_call/close_and_throw.js	fail	error	TypeError: not a function
-jillclimb/list_format_call/construction_order.js	fail	error	TypeError: not a function
-jillclimb/list_format_call/error_precedence.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/list_format_call/nested_lists.js	fail	error	TypeError: not a function
-jillclimb/list_format_call/revoked_constructor_target.js	fail	error	TypeError: not a function
-jillclimb/locale_array/constructor_and_static_selection.js	fail	error	TypeError: not a function
-jillclimb/locale_array/converted_elements.js	fail	error	TypeError: not a function
-jillclimb/locale_array/list_errors_first.js	fail	error	TypeError: cannot read property 'supportedLocalesOf' of undefined
+jillclimb/list_format_call/close_and_throw.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/construction_order.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/error_precedence.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/nested_lists.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/list_format_call/revoked_constructor_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/constructor_and_static_selection.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/converted_elements.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/list_errors_first.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/locale_array/nested_matchers.js	fail	error	got 'false', expected 'true'
-jillclimb/locale_array/observed_properties.js	fail	error	TypeError: cannot read property 'supportedLocalesOf' of undefined
-jillclimb/locale_array/option_wrapping.js	fail	error	TypeError: cannot read property 'supportedLocalesOf' of undefined
-jillclimb/locale_array/ordered_entries.js	fail	error	TypeError: not a function
-jillclimb/locale_array/supported_services.js	fail	error	TypeError: cannot read property 'supportedLocalesOf' of undefined
-jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	TypeError: not a function
-jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	TypeError: not a function
-jillclimb/locale_builtin/embedding/failed_options.js	fail	error	TypeError: not a function
-jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	TypeError: not a function
+jillclimb/locale_array/observed_properties.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/option_wrapping.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/ordered_entries.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_array/supported_services.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/collation_orders.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/explicit_preferences.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/failed_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/locale_builtin/embedding/options_receiver.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/lower_binding/inherited_global_traps.js	fail	error	Error: Uncaught number: 0
 jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: not a function
 jillclimb/lower_binding/legacy_functions_3.js	fail	error	TypeError: not a function
@@ -653,34 +623,35 @@ jillclimb/lower_function/execute/inferred_names_and_inner_bindings.js	fail	error
 jillclimb/lower_iteration/iteration/call_target.js	fail	error	SyntaxError: invalid for in/of left hand-side
 jillclimb/lower_iteration/iteration/call_target_4.js	fail	error	SyntaxError: invalid for in/of left hand-side
 jillclimb/lower_iteration/iteration/call_target_denial.js	fail	error	SyntaxError: invalid for in/of left hand-side
-jillclimb/lower_iteration/iteration/segment_iterator.js	fail	error	TypeError: not a function
+jillclimb/lower_iteration/iteration/segment_iterator.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/lower_pattern/pattern/catch_bindings_3.js	fail	error	got '2', expected '3'
 jillclimb/lower_ref/call_assignment_8.js	fail	error	SyntaxError: invalid assignment left-hand side
 jillclimb/lower_ref/grouped_private_call.js	fail	error	got '0', expected '3'
-jillclimb/lower_resource/resource/acquisition_6.js	fail	error	TypeError: not a function
+jillclimb/lower_resource/resource/acquisition_6.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/lower_resource/resource/suspend_during_initialization.js	fail	error	InternalError: inconsistent stack size: 4 3 (pc=129)
 jillclimb/lower_stmt/statement/labeled_iteration_2.js	fail	error	SyntaxError: break/continue label not found
 jillclimb/lower_try/completion/required_try_completions_6.js	fail	error	got '11', expected '12'
 jillclimb/method/super/computed_order_2.js	fail	error	got 'false', expected 'true'
 jillclimb/module_import/attribute_collection.js	fail	error	got 'false', expected 'true'
-jillclimb/module_import/bounded_stack.js	fail	error	got '23', expected '0'
+jillclimb/module_import/bounded_stack.js	fail	error	got '38', expected '0'
 jillclimb/number_builtin/hooks/number_errors_6.js	fail	error	expected a RangeError, nothing was thrown
-jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got TypeError: not a function
-jillclimb/number_format_call/constructor_prototypes.js	fail	error	TypeError: cannot read property 'prototype' of undefined
-jillclimb/number_format_call/reflection.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/arabic_affixes.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/combined_precision.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/compact_signed_carry.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/currency_fallback.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/delayed_values.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/infinite_ranges.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/inherited_options.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/inherited_patterns.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/integer_locale_string.js	fail	error	got 'false', expected 'true'
+jillclimb/number_format_call/abrupt_completions_4.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/number_format_call/abrupt_completions_5.js	fail	error	expected a RangeError, got ReferenceError: Intl is not defined
+jillclimb/number_format_call/abrupt_completions_7.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined
+jillclimb/number_format_call/constructor_prototypes.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_format_call/reflection.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/arabic_affixes.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/combined_precision.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/compact_signed_carry.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/currency_fallback.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/delayed_values.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/infinite_ranges.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/inherited_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/inherited_patterns.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/integer_locale_string.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/number_options/guest/intercepted_errors.js	fail	error	got 'false', expected 'true'
-jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	TypeError: not a function
-jillclimb/number_options/guest/option_order.js	fail	error	TypeError: not a function
+jillclimb/number_options/guest/localized_signs_after_rounding.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/number_options/guest/option_order.js	fail	error	ReferenceError: Intl is not defined
 jillclimb/object_builtin/embedding/definitions_2.js	fail	error	got 'false', expected 'true'
 jillclimb/object_builtin/embedding/definitions_4.js	fail	error	got 'false', expected 'true'
 jillclimb/object_builtin/embedding/from_entries_close_boundary.js	fail	error	got 'false', expected 'true'
@@ -695,8 +666,6 @@ jillclimb/object_builtin/embedding/numeric_names.js	fail	error	got 'false', expe
 jillclimb/object_environment/layered_setters.js	fail	error	RangeError: Maximum call stack size exceeded
 jillclimb/object_environment/protected_methods.js	fail	error	got 'false', expected 'true'
 jillclimb/object_environment/recheck_after_effects_3.js	fail	error	got 'false', expected 'true'
-jillclimb/observations/bound_is_distinct_from_host_failure.js	fail	error	expected a RangeError, nothing was thrown
-jillclimb/operand/hooks/inherited_typed_references.js	fail	error	Error: Uncaught Number: 21
 jillclimb/oracles/differential/computed_reference_effects_5.js	fail	error	got 'false', expected 'true'
 jillclimb/parser/class_names_and_initializers_14.js	fail	error	expected a SyntaxError, got ReferenceError: a is not defined
 jillclimb/parser/hoisted_function_bindings_10.js	fail	error	expected a SyntaxError, nothing was thrown
@@ -719,7 +688,6 @@ jillclimb/proxy_call/bind_metadata_order.js	fail	error	Error: Uncaught Number: 6
 jillclimb/proxy_call/eligibility.js	fail	error	got 'false', expected 'true'
 jillclimb/proxy_call/revoke_during_lookup.js	fail	error	TypeError: revoked proxy
 jillclimb/proxy_invariants/genuine_restrictions.js	fail	error	TypeError: proxy: inconsistent defineProperty
-jillclimb/reflect_builtin/proxy/inherited_write_outcomes.js	fail	error	Error: Uncaught Number: 1
 jillclimb/reflect_builtin/proxy/inherited_write_outcomes_2.js	fail	error	got 'false', expected 'true'
 jillclimb/reflect_builtin/proxy/inherited_write_outcomes_3.js	fail	error	got 'false', expected 'true'
 jillclimb/reflect_builtin/proxy/key_list_effects.js	fail	error	TypeError: revoked proxy
@@ -729,20 +697,14 @@ jillclimb/regexp/regexp_legacy/input_assignment_keeps_nested_match.js	fail	error
 jillclimb/regexp/regexp_legacy/nested_input_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/regexp_legacy/original_constructor_required.js	fail	error	Error: Uncaught Number: 1
 jillclimb/regexp/regexp_legacy/recursive_input_conversion.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/regexp_protocol_script/intercepted_iteration.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/regexp_protocol_script/last_split_attempt.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/regexp_protocol_script/live_global_matches.js	fail	error	Error: Uncaught Number: 2
-jillclimb/regexp/regexp_protocol_script/reentrant_iterator.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/regexp_protocol_script/rejected_index_write_keeps_history.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/replace_script/history_during_callable_replacement.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/replace_script/source_escapes.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/replace_script/unicode_sets_advance.js	fail	error	got 'false', expected 'true'
+jillclimb/regexp/replace_script/source_escapes.js	fail	error	SyntaxError: invalid character in class in regular expression
 jillclimb/regexp/script/guest_exec_split.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/script/guest_match_all.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/script/native_match_history.js	fail	error	Error: Uncaught Number: 1
 jillclimb/regexp/script/nested_raw_captures.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/script/nested_split.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp/script/replace_with_guest_exec.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/proxy/construction.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/proxy/executable_hook.js	fail	error	Error: Uncaught Number: 3
 jillclimb/regexp_builtin/proxy/nested_test.js	fail	error	got 'false', expected 'true'
@@ -750,14 +712,13 @@ jillclimb/regexp_builtin/proxy/primitive_input_precedes_exec_lookup.js	fail	erro
 jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/derived_order.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/guest_exec.js	fail	error	TypeError: RegExp exec method must return an object or null
-jillclimb/regexp_builtin/script/unicode_assertions_and_folded_properties.js	fail	error	SyntaxError: invalid class range
-jillclimb/regexp_builtin/script/unicode_data_version.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	got 'false', expected 'true'
-jillclimb/relative_call/inherited_options.js	fail	error	TypeError: not a function
-jillclimb/relative_call/intercepted_inputs.js	fail	error	TypeError: not a function
-jillclimb/relative_call/nested_callbacks.js	fail	error	TypeError: not a function
-jillclimb/relative_call/prototype_before_locales.js	fail	error	TypeError: cannot read property 'bind' of undefined
-jillclimb/relative_call/revocable_target.js	fail	error	TypeError: cannot read property 'bind' of undefined
+jillclimb/relative_call/inherited_options.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/intercepted_inputs.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/nested_callbacks.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/prototype_before_locales.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/relative_call/revocable_target.js	fail	error	ReferenceError: Intl is not defined
+jillclimb/snapshot/states/locale_methods_survive_restore.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/html_attribute_coercion.js	fail	error	TypeError: null or undefined are forbidden
 jillclimb/string_builtin/public/intercepted_locale_order.js	fail	error	got 'false', expected 'true'
@@ -767,94 +728,134 @@ jillclimb/string_builtin/public/match_all_checks_match_first.js	fail	error	got '
 jillclimb/string_builtin/public/pattern_creation_reads_only_the_selected_hook.js	fail	error	Error: Uncaught Number: 1
 jillclimb/string_builtin/public/text_across_realms.js	fail	error	got '😀�iö', expected '😀�ıö'
 jillclimb/string_builtin/public/unchanged_case_mapping.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/calendar_fields.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/calendar_fields_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/coercions_and_errors.js	fail	error	RangeError: Error converting from js 'object' into type 'i32'
-jillclimb/temporal_builtin/coercions_and_errors_4.js	fail	error	ReferenceError: thrown is not defined
-jillclimb/temporal_builtin/coercions_and_errors_6.js	fail	error	ReferenceError: thrown is not defined
-jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	RangeError: Error converting from js 'object' into type 'i32'
-jillclimb/temporal_builtin/constructors_and_getters.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/constructors_and_getters_10.js	fail	error	RangeError: failed to find time zone `US/eastern` in time zone database
+jillclimb/temporal_builtin/calendar_fields.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/calendar_fields_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/coercions_and_errors.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/coercions_and_errors_4.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/coercions_and_errors_6.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/constructor_prototype_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_10.js	fail	error	ReferenceError: Temporal is not defined
 jillclimb/temporal_builtin/constructors_and_getters_11.js	fail	error	TypeError: not a function
-jillclimb/temporal_builtin/constructors_and_getters_3.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/constructors_and_getters_4.js	fail	error	TypeError: not a function
-jillclimb/temporal_builtin/constructors_and_getters_5.js	fail	error	TypeError: not a function
-jillclimb/temporal_builtin/constructors_and_getters_7.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/constructors_and_getters_8.js	fail	error	Error: Uncaught Error: Expected number or BigInt
-jillclimb/temporal_builtin/conversions.js	fail	error	RangeError: failed to find time zone `-02:30` in time zone database
-jillclimb/temporal_builtin/duration_across_getters.js	fail	error	got 'undefined', expected 'true'
-jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	RangeError: number too small to fit in target type
-jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_builtin/offset_during_gap.js	fail	error	RangeError: datetime could not resolve to timestamp since `reject` conflict resolution was chosen, and because datetime has offset `-05`, but the time zone `America/New_York` for the given datetime falls in a gap (between offsets `-05` and `-04`), and all offsets for
-jillclimb/temporal_builtin/zone_options.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_compare/abrupt.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_compare/comparison_bounds.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_compare/identical.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_builtin/constructors_and_getters_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/constructors_and_getters_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/conversions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/conversions_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/duration_across_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/epoch_boundaries.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/nested_constructor_coercions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/offset_during_gap.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_builtin/zone_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/abrupt.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/comparison_bounds.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/identical.js	fail	error	ReferenceError: Temporal is not defined
 jillclimb/temporal_compare/nested_comparisons.js	fail	error	got '99', expected '0'
-jillclimb/temporal_compare/nested_relative_getter.js	fail	error	TypeError: Error converting from js 'object' into type 'Duration'
-jillclimb/temporal_compare/reentry.js	fail	error	TypeError: Error converting from js 'object' into type 'Duration'
-jillclimb/temporal_compare/units.js	fail	error	TypeError: Error converting from js 'string' into type 'Duration'
-jillclimb/temporal_display/duration_precision.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/duration_precision_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/nested_option_getters.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/nested_receiver.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/option_order.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/option_order_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/original_precision.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding_3.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding_4.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding_5.js	fail	error	RangeError: failed to find time zone `-03:30` in time zone database
-jillclimb/temporal_display/rounding_6.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/rounding_7.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/validation_order.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_display/validation_order_5.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_input/brands_and_ordering_4.js	fail	error	TypeError: Error converting from js 'object' into type 'PlainTime'
-jillclimb/temporal_input/brands_and_ordering_6.js	fail	error	TypeError: cannot read property 'compare' of undefined
-jillclimb/temporal_input/brands_and_ordering_7.js	fail	error	RangeError: failed to find time zone `US/Eastern` in time zone database
-jillclimb/temporal_input/error_order_10.js	fail	error	expected a RangeError, nothing was thrown
-jillclimb/temporal_input/error_order_11.js	fail	error	expected a TypeError, nothing was thrown
-jillclimb/temporal_input/error_order_13.js	fail	error	expected a RangeError, nothing was thrown
-jillclimb/temporal_input/error_order_14.js	fail	error	expected a TypeError, got RangeError: Exception generated by QuickJS
-jillclimb/temporal_input/error_order_17.js	fail	error	expected a TypeError, nothing was thrown
-jillclimb/temporal_input/error_order_4.js	fail	error	expected a TypeError, got RangeError: Exception generated by QuickJS
-jillclimb/temporal_input/field_order.js	fail	error	RangeError: Error converting from js 'object' into type 'i32'
-jillclimb/temporal_input/legacy_city_links.js	fail	error	RangeError: failed to find time zone `CST6CDT` in time zone database
-jillclimb/temporal_input/offset_date_limit.js	fail	error	RangeError: failed to parse six digit integer as year: parameter 'year' is not in the required range of -9999..=9999
-jillclimb/temporal_input/property_bags.js	fail	error	RangeError: Error converting from js 'undefined' into type 'i32'
-jillclimb/temporal_input/property_bags_2.js	fail	error	RangeError: parameter 'minute' is not in the required range of 0..=59
-jillclimb/temporal_input/property_bags_6.js	fail	error	RangeError: Error converting from js 'undefined' into type 'i32'
-jillclimb/temporal_input/property_bags_9.js	fail	error	RangeError: failed to find time zone `US/Eastern` in time zone database
-jillclimb/temporal_input/strings_2.js	fail	error	TypeError: Cannot convert value to string
-jillclimb/temporal_input/strings_8.js	fail	error	TypeError: cannot read property 'from' of undefined
-jillclimb/temporal_input/strings_9.js	fail	error	TypeError: cannot read property 'from' of undefined
-jillclimb/temporal_ops/addition.js	fail	error	TypeError: Error converting from js 'string' into type 'PlainDate'
-jillclimb/temporal_ops/addition_4.js	fail	error	RangeError: operation can only be performed with units of hours or smaller, but found non-zero 'year' units (operations on `jiff::Timestamp`, `jiff::tz::Offset` and `jiff::civil::Time` don't support calendar units in a `jiff::Span`)
-jillclimb/temporal_ops/addition_7.js	fail	error	RangeError: using unit 'day' in a span or configuration requires that either a relative reference time be given or `jiff::SpanRelativeTo::days_are_24_hours()` is used to indicate invariant 24-hour days, but neither were provided
-jillclimb/temporal_ops/addition_8.js	fail	error	TypeError: Error converting from js 'string' into type 'PlainDate'
-jillclimb/temporal_ops/options_and_errors.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_compare/nested_relative_getter.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/reentry.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_compare/units.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/duration_precision.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/duration_precision_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/nested_option_getters.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/nested_receiver.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/option_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/option_order_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/original_precision.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/rounding_8.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_display/validation_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_display/validation_order_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/brands_and_ordering_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_10.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_11.js	fail	error	expected a TypeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_12.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_13.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_14.js	fail	error	expected a TypeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_15.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_16.js	fail	error	expected a TypeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_17.js	fail	error	expected a TypeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_18.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_3.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_4.js	fail	error	expected a TypeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/error_order_9.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_input/field_order.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/legacy_city_links.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/nested_fields.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_input/offset_date_limit.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/property_bags_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_11.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_12.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_input/strings_9.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/addition_8.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors_10.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/options_and_errors_5.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/options_and_errors_6.js	fail	error	got 'false', expected 'true'
 jillclimb/temporal_ops/options_and_errors_7.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_ops/transitions_3.js	fail	error	RangeError: failed to find time zone `US/Eastern` in time zone database
-jillclimb/temporal_options/clocks_and_instants.js	fail	error	RangeError: Exception generated by QuickJS
-jillclimb/temporal_options/clocks_and_instants_4.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_options/clocks_and_instants_5.js	fail	error	RangeError: Exception generated by QuickJS
-jillclimb/temporal_options/differences.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_options/differences_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_options/differences_4.js	fail	error	TypeError: not a function
-jillclimb/temporal_options/duration_options.js	fail	error	TypeError: Cannot convert to unit
-jillclimb/temporal_options/duration_options_4.js	fail	error	TypeError: Cannot convert to unit
-jillclimb/temporal_options/malformed_options.js	fail	error	TypeError: not a function
-jillclimb/temporal_options/observable_reads.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_options/observable_reads_6.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_options/observable_reads_7.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_ops/transitions.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_ops/transitions_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/clocks_and_instants_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/differences_5.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/duration_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/duration_options_4.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/malformed_options.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/malformed_options_22.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
+jillclimb/temporal_options/observable_reads.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/observable_reads_6.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/observable_reads_7.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_options/spring_transition.js	fail	error	ReferenceError: Temporal is not defined
 jillclimb/temporal_read/abrupt_reads.js	fail	error	got 'false', expected 'true'
 jillclimb/temporal_read/abrupt_reads_2.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_read/abrupt_reads_3.js	fail	error	got 'false', expected 'true'
-jillclimb/temporal_read/inherited_reads.js	fail	error	RangeError: Error converting from js 'object' into type 'i32'
-jillclimb/temporal_read/proxied_conversion.js	fail	error	RangeError: Error converting from js 'undefined' into type 'i32'
-jillclimb/temporal_record/setup.js	fail	error	RangeError: failed to find time zone `US/Eastern` in time zone database
-jillclimb/typed_arguments/nested_search.js	fail	error	Error: Uncaught Number: 1
+jillclimb/temporal_read/abrupt_reads_3.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/constructor_prototypes.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/inherited_reads.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/inherited_reads_2.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_read/nested_traps.js	fail	error	got 'false', expected 'true'
+jillclimb/temporal_read/proxied_conversion.js	fail	error	ReferenceError: Temporal is not defined
+jillclimb/temporal_record/setup.js	fail	error	ReferenceError: Temporal is not defined
 jillclimb/typed_arguments/receiver_checks_precede_guest_effects.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_arguments/replacement_10.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_arguments/replacement_6.js	fail	error	got 'false', expected 'true'
@@ -862,17 +863,11 @@ jillclimb/typed_arguments/replacement_7.js	fail	error	got 'false', expected 'tru
 jillclimb/typed_arguments/replacement_8.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_factory/aligned_offsets_preserve_conversion_order.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_factory/buffer_coercion_order.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_factory/content_type_at_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_factory/factory_validation.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/empty_ranges_differ.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/set_live_extent.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/set_overlapping_views.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_slice/nested_view_after_resize.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_slice/overlap_and_nan_bits.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_slice/subarray_arguments.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_slice/subarray_arguments_2.js	fail	error	RangeError: invalid offset
-jillclimb/typed_slice/subarray_arguments_3.js	fail	error	RangeError: invalid offset
 jillclimb/typed_sort/script/bounds_after_comparison.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
@@ -880,19 +875,13 @@ jillclimb/typed_visit/small_stack.js	fail	error	RangeError: Maximum call stack s
 jillclimb/uint8_builtin/script/hex_code_unit_length.js	fail	error	SyntaxError: invalid hex string
 jillclimb/uri_builtin/globals/hexadecimal_code_units.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reference/indices_and_names_3.js	fail	error	got 'false', expected 'true'
-jillclimb/view_reflect/distinct_receiver.js	fail	error	Error: Uncaught Number: 1
 jillclimb/view_reflect/distinct_receiver_2.js	fail	error	TypeError: cannot set property '0' of undefined
 jillclimb/view_reflect/distinct_receiver_5.js	fail	error	TypeError: cannot set property '0' of undefined
 jillclimb/view_reflect/immutable_indices_3.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/integrity_levels.js	fail	error	TypeError: cannot freeze resizable typed array
-jillclimb/view_reflect/integrity_levels_2.js	fail	error	got 'false', expected 'true'
-jillclimb/view_reflect/intercepted_receiver_2.js	fail	error	Error: Uncaught Number: 7
-jillclimb/view_reflect/invalid_element_descriptor.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/nested_descriptors.js	fail	error	RangeError: Maximum call stack size exceeded
-jillclimb/view_reflect/prevent_extensions_2.js	fail	error	got 'false', expected 'true'
 jillclimb/view_reflect/prevent_extensions_3.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
-jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_12.js	fail	error	expected a RangeError, got Error: Expected number or BigInt
-jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_2.js	fail	error	got 'false', expected 'true'
+jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_12.js	fail	error	expected a RangeError, got ReferenceError: Temporal is not defined
 jillclimb/vm/bigint/builtin_calls_and_conversion_hooks_5.js	fail	error	got 'false', expected 'true'
 jillclimb/vm/bigint/integer_operators_5.js	fail	error	got 'false', expected 'true'
 jillclimb/vm/bigint/integer_operators_6.js	fail	error	got 'false', expected 'true'
@@ -937,7 +926,6 @@ lumen/discarded_regexp_loops_keep_the_last_success_and_reset_global_replace.js	f
 lumen/discarded_regexp_loops_order_stateful_and_independent_matches.js	fail	error	got '2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0|||2|||0|||1|||0|||0||', expected '2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x|2|ax|x|0|ab|b|1|x|x|0|xb|b|0|x|x'
 lumen/discarded_search_sequence_keeps_source_order_and_rechecks_lookups.js	fail	error	got '5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|5,0,,,|2|5,0,,,|15', expected '5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,x,x,xe|5,0,4,4,34|5,0,4,4,34|2|5,0,a,a,a|15'
 lumen/discarded_split_rechecks_species.js	fail	error	got '|||||||||||2', expected '-|-|-|-|-|-|-|-|-|-|-|2'
-lumen/fixed_buffer_publication_keeps_brand_aliases_and_transfer.js	fail	error	Error: Uncaught Error: buffer
 lumen/global_captures_are_fresh_and_keep_legacy_state.js	fail	assert	Error: Uncaught Error: assertion failed
 lumen/guard_misses_preserve_lexical_new_target_and_foreign_realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 lumen/indexed_descriptors_remain_correct_across_holes_sparse_keys_and_slot_shifts.js	fail	error	Error: Uncaught Error: descriptor mismatch
@@ -955,16 +943,14 @@ lumen/repeated_discard_calls_keep_last_index_and_guard_each_callee.js	fail	error
 lumen/repeated_searches_keep_program_and_position_separate.js	fail	error	got '3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,6,,6,,6,,0,,0,,0,,0,,0,,0,,0,,0,,9,,3,,3,,3,,0,,...', expected '3,aaa,3,aaa,3,a,0,a,6,bbb,6,bbb,6,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,9,ccc,3,aaa,3,aaa,3,a,0,a,6,bbb,6,bbb,6,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,9,ccc,3,aaa,3,aaa,3,a,0,a,6,bbb,6,bbb,6,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,0,bbb,9,ccc,3,aaa,3,aaa,3,a,0,a,6,bb...'
 lumen/scatter_stores_recheck_field_views_on_each_entry.js	fail	error	Error: Uncaught String: invalid keys
 lumen/search_respects_view_bounds_and_exact_element_values.js	fail	error	Error: Uncaught Error: -1 !== 1
-lumen/search_revalidates_after_from_index_coercion.js	fail	error	Error: Uncaught Error: -1 !== 0
+lumen/search_revalidates_after_from_index_coercion.js	fail	error	Error: Uncaught Error: true !== false
 lumen/string_range_validation_expires_when_an_element_changes.js	fail	error	got '1,0,/1,0,/2,0,', expected '1,0,oooo/1,0,two/2,0,two'
 lumen/temporal_feature_installs_the_temporal_surface.js	fail	error	got 'undefined', expected 'function'
 lumen/tests/annexb_web_compat_batch.js	fail	error	SyntaxError: invalid assignment left-hand side
-lumen/tests/cldr_unit_patterns_correct_ids.js	fail	error	TypeError: not a function
-lumen/tests/collator_three_level_compare.js	fail	error	TypeError: not a function
+lumen/tests/cldr_unit_patterns_correct_ids.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/collator_three_level_compare.js	fail	error	ReferenceError: Intl is not defined
 lumen/tests/cross_realm_construct_semantics.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 lumen/tests/date_to_temporal_instant.js	fail	error	TypeError: not a function
-lumen/tests/iterator_concat_return_closes_inner.js	fail	error	TypeError: not a function
-lumen/tests/iterator_helpers.js	fail	error	TypeError: not a function
 lumen/tests/jit_linked_scan_preserves_loose_htmldda_null_semantics.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
 lumen/tests/jit_literal_test_concat_append_and_remainder_guards.js	fail	error	Error: Uncaught Error: guard failed
 lumen/tests/jit_local_equality_branch_preserves_coercion_and_htmldda.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
@@ -978,65 +964,45 @@ lumen/tests/json_stringify_compact_fallback_observes_reads_once.js	fail	error	go
 lumen/tests/json_stringify_proxy_and_wrappers.js	fail	error	got '{"0":1,"1":2}', expected '[1,2]'
 lumen/tests/json_stringify_replacer.js	fail	error	got 'undefined', expected '{}'
 lumen/tests/json_stringify_space_and_replacer_tostring.js	fail	error	got 'undefined', expected '{"k":1}'
-lumen/tests/listformat_to_parts_and_temporal_removed_methods.js	fail	error	TypeError: not a function
-lumen/tests/locale_canonicalization_and_likely_subtags.js	fail	error	TypeError: not a function
-lumen/tests/numberformat_exact_decimal_inputs.js	fail	error	TypeError: not a function
-lumen/tests/private_elements_on_non_extensible_receivers.js	fail	error	got 'no,no,no', expected 'TypeError,TypeError,TypeError'
-lumen/tests/regex_inline_modifiers.js	fail	error	SyntaxError: invalid group
-lumen/tests/regex_smuggle_range_and_vflag.js	fail	error	SyntaxError: invalid class range
+lumen/tests/listformat_to_parts_and_temporal_removed_methods.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/locale_canonicalization_and_likely_subtags.js	fail	error	ReferenceError: Intl is not defined
+lumen/tests/numberformat_exact_decimal_inputs.js	fail	error	ReferenceError: Intl is not defined
 lumen/tests/regexp_continuation_cache_keeps_program_and_start_position.js	fail	error	got '! ! !||true||8|a? b? c?||! ! !||true||8|a? b? c?||! ! !||true||8|a? b? c?|', expected '! ! !|c|true|c|8|a? b? c?|3|! ! !|c|true|c|8|a? b? c?|3|! ! !|c|true|c|8|a? b? c?|3'
-lumen/tests/regexp_duplicate_named_groups_matching.js	fail	error	SyntaxError: duplicate group name
-lumen/tests/regexp_literal_prefix_keeps_boundaries_captures_and_branches.js	fail	error	SyntaxError: invalid group
 lumen/tests/regexp_literal_replacements_keep_indices_captures_and_empty_matches.js	fail	error	got '!/!/|0||||aBc|2|abc|0|_😀_|5|😀', expected '!/!/|0|b||/|aBc|2|abc|0|_😀_|5|😀'
-lumen/tests/regexp_optional_literal_branches_preserve_backtracking.js	fail	error	got 'α:😀;z,α,z|β;z,β,z|aaabc,aa|aaa,aa|true|true|abc,a|true|true|true', expected 'α:😀;z,α,z|β;z,β,z|aaabc,aa|aaa,aa|true|true|abc,|true|true|true'
 lumen/tests/regexp_repeated_initial_captures_keep_arrays_fresh_and_offsets_distinct.js	fail	error	Error: Uncaught Error: unicode
 lumen/tests/regexp_repeated_literal_substitutions_observe_program_and_statics.js	fail	error	got 'éx🚀||0|éx🚀||0|é🚀||0|é🚀||0|é中🚀||0|é中🚀||0|é中中🚀||é中中🚀', expected 'éx🚀|12|0|éx🚀|12|0|é🚀|12|0|é🚀|12|0|é中🚀|12|0|é中🚀|12|0|é中中🚀|2|é中中🚀'
 lumen/tests/regexp_split_unlimited_handles_empty_matches_captures_and_overrides.js	fail	error	got '["a",",",null,"b",null,";",""]|true|7||a-😀-b|2|a-bc|0|1|-|a-,--b|1', expected '["a",",",null,"b",null,";",""]|true|7|;|a-😀-b|2|a-bc|0|1|-|a-,--b|1'
 lumen/tests/regexp_test_rechecks_exec_and_preserves_last_index_and_captures.js	fail	error	got 'true|2|false|0||true|index|true|2|TypeError', expected 'true|2|false|0|b|false|index|true|2|TypeError'
-lumen/tests/regexp_v_case_folding_precedes_set_operations_and_tracks_modifiers.js	fail	error	SyntaxError: invalid class range
-lumen/tests/regexp_v_classes_include_lone_surrogates.js	fail	error	SyntaxError: invalid class range
-lumen/tests/regexp_v_flag_class_sets.js	fail	error	got 'true', expected 'false'
 lumen/tests/repeated_regexp_splits_keep_fresh_arrays_and_live_statics.js	fail	error	got '||', expected '🙂|z|q'
 lumen/tests/shared_array_buffer_aliasing.js	fail	error	TypeError: cannot block in this thread
 lumen/tests/shared_array_buffer_getters.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 lumen/tests/simple_assignment_reference_before_rhs.js	fail	error	got 'TypeError:true', expected 'TypeError:false'
 lumen/tests/sort_singleton_observes_length_only.js	fail	error	Error: Uncaught String: unexpected has
 lumen/tests/split_limit_and_radix.js	fail	error	got '11', expected '11.1'
-lumen/tests/temporal_basics.js	fail	error	got 'undefined', expected '1'
-lumen/tests/temporal_duration_arithmetic_and_parsing.js	fail	error	RangeError: using unit 'day' in a span or configuration requires that either a relative reference time be given or `jiff::SpanRelativeTo::days_are_24_hours()` is used to indicate invariant 24-hour days, but neither were provided
-lumen/tests/temporal_duration_round_relative.js	fail	error	TypeError: Cannot convert to unit
-lumen/tests/temporal_named_timezones.js	fail	error	RangeError: failed to find time zone `Asia/Katmandu` in time zone database
-lumen/tests/temporal_round_string.js	fail	error	TypeError: Cannot convert to unit
-lumen/tests/temporal_tostring_options.js	fail	error	got '01:02:03', expected '01:02:03.00'
-lumen/tests/temporal_until_since.js	fail	error	TypeError: Error converting from js 'string' into type 'PlainDate'
-lumen/tests/temporal_zoned.js	fail	error	RangeError: failed to find time zone `+05:00` in time zone database
-lumen/typedarray_constructor_copies_internal_elements.js	fail	error	Error: Uncaught Error: typedarray constructor
+lumen/tests/temporal_basics.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_duration_arithmetic_and_parsing.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_duration_round_relative.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_named_timezones.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_round_string.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_tostring_options.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_until_since.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/temporal_zoned.js	fail	error	ReferenceError: Temporal is not defined
+lumen/tests/to_string_tag.js	fail	error	ReferenceError: Temporal is not defined
 lumen/typedarray_set_preserves_bytes_overlap_and_validation.js	fail	error	Error: Uncaught Error: typedarray set mismatch
 lumen/whitespace_and_comments_preserve_asi_and_function_source.js	fail	error	Error: Uncaught Error: return ASI
-quickjs/array-fromasync-enumerable.js	fail	error	Error: exit status 1
-quickjs/array-sort-identical-values.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/async-generator-queue.js	fail	error	Error: exit status 1
 quickjs/async-generator-reentry.js	fail	error	Error: exit status 1
 quickjs/atom-string-concat.js	fail	assert	assertion failed: got |undefined|, expected |1|
 quickjs/atom-string-slice.js	fail	assert	assertion failed: got |17|, expected |1|
 quickjs/bug1354.js	fail	error	SyntaxError: unexpected end
-quickjs/bug1552.js	fail	assert	assertion failed: got |false|, expected |true|
-quickjs/bug1557.js	fail	error	TypeError: not a function
-quickjs/bug1571.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
-quickjs/bug1591.js	fail	error	SyntaxError: duplicate group name
-quickjs/bug1598.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
-quickjs/bug1625.js	fail	assert	assertion failed: got |false|, expected |true| (wrong error class)
-quickjs/bug1626.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
-quickjs/bug1627.js	fail	assert	assertion failed: got |false|, expected |true| (wrong error class)
 quickjs/bug1628.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
-quickjs/bug1661.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 quickjs/bug1672/Array.prototype.every.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.filter.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.find.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.findIndex.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.findLast.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.findLastIndex.js	fail	timeout	Test timed out
-quickjs/bug1672/Array.prototype.forEach.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.forEach.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.includes.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.indexOf.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	timeout	Test timed out
@@ -1044,9 +1010,6 @@ quickjs/bug1672/Array.prototype.map.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.reduce.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.reduceRight.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.some.js	fail	timeout	Test timed out
-quickjs/bug1690.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
-quickjs/bug1691.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
-quickjs/bug1693.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
 quickjs/bug1730.js	fail	error	TypeError: cannot set property 'x' of null
 quickjs/bug1732.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1735.js	fail	error	RangeError: invalid repeat count
@@ -1066,21 +1029,13 @@ quickjs/bug832.js	fail	error	Error: exit status 1
 quickjs/destructured-export.js	fail	error	Error: exit status 1
 quickjs/eval-closure-var-limit.js	fail	error	RangeError: Maximum call stack size exceeded
 quickjs/finalization-registry-unregister.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
-quickjs/for-await-normal-close.js	fail	error	Error: exit status 1
 quickjs/for-await-using-sync.js	fail	error	Error: exit status 1
 quickjs/import-attributes-identity.js	fail	error	TypeError: 'tests-fixture_import_attributes_FIXTURE.json' needs an import attribute of 'type: json'
-quickjs/iterator-tostringtag-setter.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected)
 quickjs/json-parse-source-many-keys.js	fail	assert	assertion failed: got |0|, expected |600|
 quickjs/map-key-hash.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/new-super.js	fail	assert	assertion failed: got |false|, expected |true| (new super();)
-quickjs/reexport-error-module.js	fail	error	Error: exit status 1
-quickjs/resize_array_buffer_index_valueOf.js	fail	assert	assertion failed: got |0|, expected |undefined|
-quickjs/test_bigint.js	fail	assert	assertion failed: got |-1|, expected |18446744073709551615|
+quickjs/regexp-delete-lastindex-recompile.js	fail	assert	assertion failed: got ||, expected |ccc|
 quickjs/test_language.js	fail	assert	assertion failed: got |1.968610959516923e19|, expected |19686109595169230000|
-quickjs/typedarray-lastindexof-shrink.js	fail	assert	assertion failed: got |-1|, expected |2|
-quickjs/typedarray-set-invalid-index.js	fail	assert	assertion failed: got |1|, expected |0|
-quickjs/typedarray-slice-overlap.js	fail	assert	assertion failed: got |30|, expected |20|
-quickjs/typedarray-subarray-species.js	fail	error	RangeError: invalid offset
 quickjs/var-limit-ignored-failure.js	fail	assert	assertion failed: got |false|, expected |true| (return arguments; }))
 rhino/backwardcompat/backward-proto-property.js	fail	error	Failure: expected <false> found <true>
 rhino/braceless-if-else-with-comments.js	fail	error	ReferenceError: a is not defined
@@ -1210,7 +1165,6 @@ spidermonkey-jit/basic/bug839420.js	fail	assert	assertEq: got false, expected tr
 spidermonkey-jit/basic/bug842482.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/basic/bug854124.js	fail	assert	assertEq: got undefined, expected p
 spidermonkey-jit/basic/bug877378.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-spidermonkey-jit/basic/bug920484.js	fail	error	TypeError: cannot read property 'prototype' of undefined
 spidermonkey-jit/basic/bug934997.js	fail	assert	assertEq: got TypeError: not a function, expected TypeError: "foo".b is not a function
 spidermonkey-jit/basic/bug937089.js	fail	error	TypeError: Cannot convert undefined or null to object
 spidermonkey-jit/basic/cross-global-for-in.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
@@ -1231,6 +1185,7 @@ spidermonkey-jit/basic/iterable-error-messages.js	fail	assert	assertEq: got valu
 spidermonkey-jit/basic/letTDZDelete.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/regexp-removed-dot-star.js	fail	assert	assertEq: got undefined, expected abcd
 spidermonkey-jit/basic/regexp-reset-input.js	fail	assert	assertEq: got undefined, expected pattern
+spidermonkey-jit/basic/save-frame-chain.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/spread-call-invalid-syntax.js	fail	error	ReferenceError: f is not defined
 spidermonkey-jit/basic/spread-call-setcall.js	fail	error	SyntaxError: invalid assignment left-hand side
 spidermonkey-jit/basic/string-endswith.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
@@ -1258,7 +1213,6 @@ spidermonkey-jit/basic/testBug784639.js	unmeasurable		Error: Uncaught Error: $26
 spidermonkey-jit/basic/testBug840012.js	fail	error	ReferenceError: gcparam is not defined
 spidermonkey-jit/basic/testCrossCompartmentTransparency2.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/basic/testDefinePropertyAcrossCompartment.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-spidermonkey-jit/basic/testDenseToSlowArray.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 spidermonkey-jit/basic/testDontClobberScannerError.js	fail	assert	assertEq: got true, expected false
 spidermonkey-jit/basic/testFunctionStatementAliasLocals.js	fail	assert	assertEq: got number, expected function
 spidermonkey-jit/basic/testFunctionStatementNamedArguments.js	fail	assert	assertEq: got object, expected function
@@ -1299,7 +1253,6 @@ spidermonkey-jit/for-of/semantics-08.js	unmeasurable		Error: Uncaught Error: $26
 spidermonkey-jit/for-of/wrapper-1.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/gc/bug-1016016.js	fail	error	Expected test to throw error of type ReferenceError, got SyntaxError: Unexpected identifier 'value'
 spidermonkey-jit/gc/bug-1108836.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-spidermonkey-jit/gc/bug-1109922.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/gc/bug-1143706.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/gc/bug-1157577.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey-jit/gc/bug-1218900-2.js	fail	error	Expected test to throw error of type Error, got ReferenceError: startTimingMutator is not defined
@@ -1379,14 +1332,11 @@ spidermonkey/ecma_2/Exceptions/number-001.js	fail	error	FAILED! object = new Obj
 spidermonkey/ecma_3/Array/regress-322135-02.js	fail	timeout	Test timed out
 spidermonkey/ecma_3/Array/regress-387501.js	fail	error	TypeError: cannot read property 'call' of undefined
 spidermonkey/ecma_3/Date/15.9.3.2-1.js	fail	error	FAILED! Section 8 of test -  70/70/70 is invalid. : Expected value 'true', Actual value 'false'
-spidermonkey/ecma_3/Date/15.9.5.5-02.js	fail	error	RangeError: Invalid timestamp
-spidermonkey/ecma_3/Date/15.9.5.5.js	fail	error	FAILED! Date.parse(Sun Dec 31 1899 16:00:00 GMT-0800).toLocaleString("en-US")) = 946684800000 expected: -2208988800000
 spidermonkey/ecma_3/Function/15.3.4.4-1.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey/ecma_3/Function/regress-131964.js	fail	error	FAILED! [reported from test()] Section 1 of test -  : Expected value 'f lives!', Actual value 'f was deleted'
 spidermonkey/ecma_3/Number/15.7.4.2-01.js	fail	error	FAILED! 3.3.toString.length should be 1 : Expected value '1', Actual value '0'
 spidermonkey/ecma_3/NumberFormatting/tostring-001.js	fail	error	FAILED! 1e23 toString() : Expected value '1e+23', Actual value '1e23'
 spidermonkey/ecma_3/RegExp/15.10.6.2-2.js	fail	error	FAILED! [reported from test()] Section 5 of test -
-spidermonkey/ecma_3/RegExp/perlstress-001.js	fail	error	FAILED! [reported from test()] Section 218 of test -
 spidermonkey/ecma_3/RegExp/regress-119909.js	fail	error	SyntaxError: too many captures
 spidermonkey/ecma_3/Statements/regress-642975.js	fail	assert	assertEq: got undefined, expected y
 spidermonkey/ecma_3/extensions/regress-220367-002.js	fail	error	FAILED! [reported from test()] Section 1 of test -  : Type mismatch, expected type string, actual type undefined Expected value 'a', Actual value 'undefined'
@@ -1431,9 +1381,6 @@ spidermonkey/ecma_5/Object/propertyIsEnumerable.js	fail	assert	assertEq: got fal
 spidermonkey/ecma_5/RegExp/exec.js	fail	assert	assertEq: got -17, expected 0
 spidermonkey/ecma_5/RegExp/instance-property-storage-introspection.js	fail	error	TypeError: cannot read property 'value' of undefined
 spidermonkey/ecma_5/RegExp/regexp-space-character-class.js	fail	error	FAILED! [reported from test()] Correct space character class in regexes : Expected value 'true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false', Actual value 'true,true,true,true,true,true,false,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false'
-spidermonkey/ecma_5/RegExp/regress-613820-1.js	fail	assert	assertEq: got aaa, expected aa
-spidermonkey/ecma_5/RegExp/regress-613820-2.js	fail	assert	assertEq: got f, expected undefined
-spidermonkey/ecma_5/RegExp/regress-613820-3.js	fail	assert	assertEq: got aab, expected aa
 spidermonkey/ecma_5/String/match-defines-match-elements.js	fail	assert	assertEq: got true, expected false
 spidermonkey/ecma_5/String/string-space-trim.js	fail	assert	assertEq: got ᠎, expected
 spidermonkey/ecma_5/String/string-upper-lower-mapping.js	fail	assert	assertEq: got 83, expected 223
@@ -1556,7 +1503,6 @@ spidermonkey/js1_3/Script/new-001.js	fail	error	TypeError: not a function
 spidermonkey/js1_3/regress/new-001.js	fail	error	TypeError: not a function
 spidermonkey/js1_5/Array/regress-313153.js	fail	error	TypeError: cannot read property 'apply' of undefined
 spidermonkey/js1_5/Array/regress-350256-01.js	fail	error	RangeError: too many arguments in function call (only 65535 allowed)
-spidermonkey/js1_5/Date/regress-188211.js	fail	error	FAILED! Date.prototype.toLocaleString() error on future dates: new Date(208e10) : Expected value 'true', Actual value 'false'
 spidermonkey/js1_5/Date/regress-301738-01.js	fail	error	FAILED! January 0 0 is invalid : Expected value 'true', Actual value 'false'
 spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected value 'Thu Nov 30 1899', Actual value 'Sat Jan 01 2000'
 spidermonkey/js1_5/Date/regress-309925-02.js	fail	error	FAILED! Correctly parse Date strings with HH:MM(comment) : Expected value 'Thu Sep 24 0105 11:58:00 GMT-0752', Actual value 'Invalid Date'
@@ -1598,13 +1544,14 @@ spidermonkey/js1_8_1/extensions/regress-477187.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	timeout	Test timed out
-spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/strict/generator-eval-arguments.js	fail	assert	assertEq: got false, expected true
 spidermonkey/js1_8_5/extensions/decompile-for-of.js	fail	assert	assertEq: got value is not iterable, expected x is not iterable
 spidermonkey/js1_8_5/extensions/proxy-proto-setter.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 spidermonkey/js1_8_5/extensions/regress-636818.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+spidermonkey/js1_8_5/extensions/regress-645160.js	fail	assert	assertEq: got false, expected true
 spidermonkey/js1_8_5/regress/regress-469758.js	fail	assert	assertEq: got cannot read property '2' of undefined, expected [][j] is undefined
 spidermonkey/js1_8_5/regress/regress-541255-0.js	fail	error	SyntaxError: Unexpected token 'for'
 spidermonkey/js1_8_5/regress/regress-541255-2.js	fail	error	SyntaxError: Unexpected token 'for'
@@ -1630,8 +1577,8 @@ v8/array-feedback.js	unmeasurable		Error: Uncaught Error: $262.createRealm is no
 v8/array-isarray.js	fail	error	Did not throw exception, expected RangeError
 v8/array-join.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/array-tolocalestring.js	fail	error	Failure: expected <"1,"> found <"1,[object Object]">
-v8/array-tostring.js	fail	error	Failure: expected <["Number",[null,null],"String",[null,null],"Object",[null,null]]> found <["Number",[],"String",[],"Object",[]]>
 v8/async-stack-traces-prepare-stacktrace-2.js	fail	assert	Test262Error: Failure: expected <undefined> found <undefined>
+v8/big-object-literal.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError>
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined>
 v8/bugs/bug-617.js	fail	error	TypeError: not a function
 v8/bugs/bug-proto.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
@@ -1642,6 +1589,7 @@ v8/contextual-calls.js	unmeasurable		Error: Uncaught Error: $262.createRealm is 
 v8/cyclic-array-to-string.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/delete-global-properties.js	fail	error	Failure: expected <false> found <true>
 v8/delete.js	fail	error	Failure (don't delete): expected <false> found <true>
+v8/error-constructors.js	fail	error	TypeError: cannot read property 'enumerable' of undefined
 v8/error-tostring-omit.js	fail	error	Failure: expected <true> found <false>
 v8/es6/array-species.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/es6/block-conflicts-sloppy.js	fail	error	Failure: expected <true> found <false>
@@ -1662,7 +1610,7 @@ v8/es6/generator-destructuring.js	fail	error	Failure: expected <1> found <undefi
 v8/es6/generators-iteration.js	fail	error	TypeError: not a function
 v8/es6/generators-states.js	fail	error	TypeError: cannot read property 'next' of undefined
 v8/es6/iteration-semantics.js	fail	error	Failure: expected <"Iterator result null is not an object"> found <"iterator must return an object">
-v8/es6/iterator-prototype.js	fail	error	Failure: expected <14> found <12>
+v8/es6/iterator-prototype.js	fail	error	Failure: expected <14> found <16>
 v8/es6/math-expm1.js	fail	error	Failure: expected <2.7182818284590455> found <2.718281828459045>
 v8/es6/math-hypot.js	fail	error	Failure: expected <"271828182845904520000 +- 1e-15"> found <2.718281828459046e20>
 v8/es6/pattern-brand-check.js	fail	error	Failure: expected <["@@match","@@toPrimitive"]> found <["@@match","@@match","@@toPrimitive"]>
@@ -1675,7 +1623,7 @@ v8/es6/proxies-define-property.js	fail	error	TypeError: proxy: inconsistent defi
 v8/es6/proxies-for.js	fail	error	Failure: expected <[]> found <["p3","p4"]>
 v8/es6/proxies-integrity.js	fail	error	Failure: expected <1> found <2>
 v8/es6/proxies-json.js	fail	error	Failure: expected <"[1,null]"> found <"[1,]">
-v8/es6/proxies-ownkeys.js	fail	error	Did not throw exception, expected TypeError
+v8/es6/proxies-ownkeys.js	fail	error	Did not throw exception, expected RangeError
 v8/es6/proxies-prototype-target-stackoverflow.js	fail	timeout	Test timed out
 v8/es6/proxies-set.js	fail	error	TypeError: cannot set property 'bla' of null
 v8/es6/proxy-function-tostring.js	fail	error	Failure: expected <"function () {\\n    [native code]\\n}"> found <"function () { [native code] }">
@@ -1694,19 +1642,15 @@ v8/es6/string-iterator.js	fail	error	TypeError: not a function
 v8/es6/string-repeat.js	fail	error	RangeError: invalid repeat count
 v8/es6/super.js	fail	error	Failure: expected <"Cannot assign to read only property 'ownReadOnly' of object '#<Base>'"> found <"'ownReadOnly' is read-only">
 v8/es6/unicode-regexp-ignore-case-noi18n.js	fail	error	Failure: expected <false> found <true>
-v8/es6/unicode-regexp-ignore-case.js	fail	error	Failure: expected <true> found <false>
-v8/es6/unicode-regexp-last-index.js	fail	error	Failure: expected <["𐀀"]> found <["\\udc00"]>
-v8/es6/unicode-regexp-zero-length.js	fail	error	Failure: expected <0> found <1>
 v8/es7/array-includes.js	fail	error	Failure: expected <false> found <true>
 v8/es7/exponentiation-operator.js	fail	error	SyntaxError: invalid assignment left-hand side
-v8/es7/regexp-ui-word.js	fail	error	Failure: expected <false> found <true>
 v8/es8/async-await-interleaved.js	fail	assert	Test262Error: Failure: expected <7> found <9>
 v8/es9/object-spread-basic.js	fail	error	Failure: expected <{"0":"f","1":"o","2":"o"}> found <{}>
 v8/eval-enclosing-function-name.js	fail	error	Failure: expected <"number"> found <"undefined">
 v8/extinction/array.js	fail	error	Failure: expected <undefined> found <undefined>
 v8/function-call.js	fail	error	Failure: expected <true> found <false>
 v8/function-name-eval-shadowed.js	fail	error	Failure: expected <200> found <undefined>
-v8/function-names.js	fail	error	Failure: expected <"toLocaleString"> found <"">
+v8/function-names.js	fail	error	Failure: expected <"toString"> found <"">
 v8/function.js	fail	error	Failure: expected <"undefined"> found <"function">
 v8/global-prototypes.js	fail	error	Failure: expected <null> found <{}>
 v8/harmony/array-from-async-iterator-close.js	fail	assert	Test262Error: Failure (return() throws (sync: false, mapper: throwingMapper)): expected <"mapfn throws"> found <"return throws">
@@ -1716,10 +1660,8 @@ v8/harmony/atomics-waitasync.js	fail	error	Object <{}> is not an instance of <Ra
 v8/harmony/await-using-with-sync-async-null-undefined-tick-count.js	fail	assert	Test262Error: Failure: expected <"0,44,43,1,42,2"> found <"0,44,1,43,2,3,42,4,5">
 v8/harmony/await-using-with-sync-null-undefined-tick-count.js	fail	assert	Test262Error: Failure: expected <"0,44,1,42,2"> found <"0,44,1,2,42,3,4">
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	Failure: expected <5> found <4>
-v8/harmony/bigint/as-int-n.js	fail	error	Failure: expected <4294967254> found <-42>
 v8/harmony/bigint/json.js	fail	error	Did not throw exception, expected TypeError
 v8/harmony/bigint/misc.js	fail	error	RangeError: BigInt is too large
-v8/harmony/bigint/mul-special-cases.js	fail	error	Failure: expected <-91171950785279002509723338967578745479915846704161093266316858586590561893971899669618585741969928523387207745761469132800197981751886314439367551781375622355182494132784122242065904571923125296267977156632231162513245430703559705302252156124689854668085802436595458689714311919061163821263834276348005068718825821539072017198844144188664879121575976272538936621655744682432287003146859158274839058210769233155307829795617096559227269323094215379537490643464429470932033797728358190898332940657131789926469772281206101938089923628772175396203549523069277892866886240474882457078218830750518210778400703003844510044466069981269617781194788757656025565590839684527043545238966575573 …
 v8/harmony/bigint/regress-fftmul-2.js	fail	error	RangeError: BigInt is too large
 v8/harmony/bigint/regressions.js	fail	error	RangeError: BigInt is too large
 v8/harmony/bigint/tonumber.js	fail	error	Failure: expected <"1ffff0000ffff0000"> found <"7fffffffffffffff">
@@ -1728,10 +1670,8 @@ v8/harmony/class-static-blocks.js	fail	error	Did not throw exception while parsi
 v8/harmony/eval-param-scoping.js	fail	error	SyntaxError: redeclaration of 'b'
 v8/harmony/function-tostring.js	fail	error	Failure: expected <"function () { [native code] }"> found <"function () {\\n    [native code]\\n}">
 v8/harmony/global.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/harmony/iterator-concat.js	fail	error	Failure: expected <"Iterator Helper"> found <"Iterator Concat">
+v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0>
 v8/harmony/iterator-from.js	fail	error	Failure: expected <{"value":42,"done":false}> found <{"value":42,"done":false}>
-v8/harmony/iterator-helpers.js	fail	error	TypeError: not a function
-v8/harmony/iterator-take-drop-limit-range.js	fail	error	Did not throw exception, expected RangeError
 v8/harmony/json-parse-with-source-snapshot.js	fail	error	Failure: expected <0> found <3>
 v8/harmony/modules-import-attributes-text.js	fail	error	SyntaxError: Unexpected identifier 'text'
 v8/harmony/modules-import-meta.js	fail	error	Error: exit status 1
@@ -1740,21 +1680,18 @@ v8/harmony/modules-top-level-await-cycle-mixed.js	fail	error	Error: exit status 
 v8/harmony/numeric-separator.js	fail	error	SyntaxError: invalid number literal
 v8/harmony/optional-chaining-this-private.js	fail	error	Failure: expected <undefined> found <undefined>
 v8/harmony/optional-chaining.js	fail	error	Error: Uncaught Error: Expected SyntaxError!
+v8/harmony/private-fields-nonextensible-global-proxy-no-lazy-feedback.js	fail	error	TypeError: object is not extensible
 v8/harmony/promise-any-overflow-1.js	fail	assert	Test262Error: promise was expected to reject
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
 v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: unknown unicode property name
-v8/harmony/regexp-property-general-category.js	fail	error	Failure: expected <true> found <false>
-v8/harmony/regexp-unicode-sets-class-string-disjunction.js	fail	error	SyntaxError: invalid class range
 v8/harmony/regress/regress-352690887.js	fail	error	Failure: expected <[1,2,3]> found <[4]>
 v8/harmony/regress/regress-380677637.js	fail	error	Error: Uncaught Error: Should not be called
-v8/harmony/regress/regress-463528051.js	fail	error	Failure: expected <1> found <2>
+v8/harmony/regress/regress-463528051.js	fail	error	TypeError: cannot invoke a running iterator
 v8/harmony/regress/regress-499254996.js	fail	error	SyntaxError: exported variable 'x' does not exist
 v8/harmony/set-difference.js	fail	error	Failure: expected <[]> found <[42]>
 v8/harmony/set-intersection.js	fail	error	Failure: expected <[]> found <[42]>
 v8/harmony/set-symmetric-difference.js	fail	error	Failure: expected <[42,46,47]> found <[43,46,47]>
 v8/harmony/set-union.js	fail	error	Failure: expected <[45,46,47]> found <[42,43,44,45,46,47]>
-v8/intl-numberformat-formattoparts.js	fail	error	TypeError: not a function
-v8/intl-pluralrules-select.js	fail	error	TypeError: not a function
 v8/invalid-lhs.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <SyntaxError>
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"\\"{\\"a\\\\\\\\b \\" not valid JSON at index 0">
 v8/json-fast-array-objects.js	fail	error	Failure: expected <20> found <10>
@@ -1765,7 +1702,7 @@ v8/json-stringify-holder.js	fail	error	Failure: expected <"{\\"a\\":true,\\"repl
 v8/json-stringify-recursive.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
 v8/json.js	fail	error	Failure: expected <-0> found <0>
 v8/lookup-behind-property.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.1284735487498414>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.7580450648493056>
 v8/mjsunit-test-async.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/modules-circular-valid.js	fail	error	Error: exit status 1
 v8/modules-cycle.js	fail	error	Error: exit status 1
@@ -1801,24 +1738,14 @@ v8/promise-combinator-closure-return-value.js	fail	error	Failure: expected <{"se
 v8/queue-microtask-cross-realm-callback-report-exception.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/random-bit-correlations.js	fail	error	Failure: expected <true> found <false>
 v8/realm-property-access.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regexp-boyer-moore-backtrack.js	fail	error	SyntaxError: invalid group
 v8/regexp-cache-replace.js	fail	error	Failure: expected <"o"> found <undefined>
 v8/regexp-capture-3.js	fail	error	Failure: expected <"abcd"> found <undefined>
-v8/regexp-capture-4.js	fail	error	Failure: expected <["xyzxz","xz",null]> found <null>
-v8/regexp-capture.js	fail	error	Failure: expected <["bbaa","a","","a"]> found <["abba","bba","b","a"]>
-v8/regexp-duplicate-named-groups.js	fail	error	SyntaxError: duplicate group name
+v8/regexp-duplicate-named-groups.js	fail	error	Did not throw exception while parsing
 v8/regexp-global.js	fail	error	SyntaxError: too many captures
 v8/regexp-indexof.js	fail	error	Failure (lastMatch): expected <"abc"> found <undefined>
-v8/regexp-jetstream.js	fail	error	Failure: expected <["foo\\\\@bar","r",null]> found <["foo\\\\@bar","r","\\\\@"]>
-v8/regexp-loop-capture.js	fail	error	Failure: expected <["abc",null,null,"c"]> found <["abc","a","b","c"]>
-v8/regexp-modifiers.js	fail	error	SyntaxError: invalid group
-v8/regexp-not-jetstream.js	fail	error	SyntaxError: invalid class range
-v8/regexp-split-v-flag.js	fail	error	Failure: expected <["𠮷"]> found <["\\ud842","\\udfb7"]>
 v8/regexp-static.js	fail	error	Failure: expected <"abc123.456def"> found <undefined>
-v8/regexp-unicode-sets.js	fail	error	SyntaxError: invalid class range
-v8/regexp/drain.js	fail	error	SyntaxError: invalid group
-v8/regexp/quick-check-table.js	fail	error	SyntaxError: invalid group
-v8/regexp/unicode-negated-class-max-code-point.js	fail	error	SyntaxError: invalid class range
+v8/regexp-unicode-sets.js	fail	error	Did not throw exception while parsing
+v8/regexp/drain.js	fail	timeout	Test timed out
 v8/regress-353561476.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress-367066330.js	fail	error	
 v8/regress-379441907.js	fail	error	ReferenceError: v0 is not defined
@@ -1828,14 +1755,14 @@ v8/regress/async-generator-is-awaiting.js	fail	timeout	Test timed out
 v8/regress/redeclaration-error-types.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-1006670.js	fail	error	Did not throw exception, expected RangeError
+v8/regress/regress-1006670.js	fail	timeout	Test timed out
 v8/regress/regress-1015.js	fail	error	unreachable - aset
 v8/regress/regress-1018871.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-1033966.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-1075514.js	fail	error	Failure: expected <""> found <undefined>
 v8/regress/regress-10931.js	fail	timeout	Test timed out
 v8/regress/regress-1122.js	fail	error	RangeError: Maximum call stack size exceeded
-v8/regress/regress-1132.js	fail	timeout	Test timed out
+v8/regress/regress-1132.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-115452.js	fail	assert	Object <{"message":"unreachable"}> is not an instance of <TypeError> but of <Test262Error>
 v8/regress/regress-1158124.js	fail	error	TypeError: not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
@@ -1864,13 +1791,11 @@ v8/regress/regress-3135.js	fail	error	Failure: expected <"{\\"x\\":1}"> found <u
 v8/regress/regress-3159.js	fail	error	Failure: expected <"start offset of Uint32Array should be a multiple of 4"> found <"invalid offset">
 v8/regress/regress-331074427.js	fail	error	Object <undefined> is not an instance of <RangeError>
 v8/regress/regress-338457101.js	fail	error	Did not throw exception
+v8/regress/regress-3404.js	fail	error	TypeError: cannot read property 'get' of undefined
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-353551.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/regress/regress-358090.js	fail	error	RangeError: too many arguments in function call (only 65535 allowed)
-v8/regress/regress-377820802.js	fail	error	SyntaxError: invalid group
 v8/regress/regress-380416869.js	fail	error	SyntaxError: too many captures
-v8/regress/regress-388068045.js	fail	error	SyntaxError: invalid group
-v8/regress/regress-394874187.js	fail	error	Failure (array element at index 0): expected <[0,2]> found <[3,5]>
 v8/regress/regress-398067539.js	fail	error	Failure: expected <"{\\"-∞\\":-9007199254740992}"> found <"{\\"-Infinity\\":-9007199254740992}">
 v8/regress/regress-406830031.js	fail	error	Failure: expected <"{\\"😊\\":[]}"> found <"{\\"😊\\":{}}">
 v8/regress/regress-414962716.js	fail	error	TypeError: Error converting from js 'int' into type 'function'
@@ -1880,35 +1805,28 @@ v8/regress/regress-438523582.js	fail	error	Did not throw exception
 v8/regress/regress-444805.js	fail	error	Error: Uncaught Error: just error
 v8/regress/regress-447561.js	fail	error	Did not throw exception
 v8/regress/regress-4509-Class-constructor-typeerror-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-463124098.js	fail	error	TypeError: not a function
 v8/regress/regress-4693.js	fail	error	Failure: expected <2> found <1>
 v8/regress/regress-478681249.js	fail	error	SyntaxError: invalid assignment left-hand side
 v8/regress/regress-484904778.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-485267831.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-485900020.js	fail	error	Failure: expected <["object","number"]> found <["object","number","undefined"]>
 v8/regress/regress-489941769.js	fail	error	TypeError: not a function
-v8/regress/regress-494306044.js	fail	error	TypeError: not a function
-v8/regress/regress-4962.js	fail	error	TypeError: cannot read property 'call' of undefined
+v8/regress/regress-494306044.js	fail	error	ReferenceError: Temporal is not defined
 v8/regress/regress-503097371.js	fail	error	Did not throw exception
 v8/regress/regress-504697280.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-505116710.js	fail	error	Did not throw exception
 v8/regress/regress-509312809.js	fail	error	RangeError: invalid array buffer length
-v8/regress/regress-510487690.js	fail	error	SyntaxError: invalid group
 v8/regress/regress-514732056.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-515252150.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-5178.js	fail	error	Did not throw exception, expected ReferenceError
 v8/regress/regress-522126182.js	fail	timeout	Test timed out
 v8/regress/regress-533049459.js	fail	error	Failure: expected <"5"> found <"{}">
 v8/regress/regress-533926191.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-549231120.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
+v8/regress/regress-549231120.js	fail	error	Object <{}> is not an instance of <RangeError> but of <ReferenceError>
 v8/regress/regress-5566.js	fail	error	TypeError: cannot read property 'configurable' of undefined
-v8/regress/regress-557076207.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
-v8/regress/regress-566974791.js	fail	error	Did not throw exception, expected RangeError
+v8/regress/regress-566974791.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-567222737.js	fail	error	SyntaxError: invalid for in/of left hand-side
-v8/regress/regress-567827593.js	fail	error	TypeError: not a function
 v8/regress/regress-568794851.js	fail	error	SyntaxError: invalid assignment left-hand side
 v8/regress/regress-571853016.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-571871980.js	fail	error	Failure (/x[\\u{1F600}]$/v): expected <true> found <false>
 v8/regress/regress-572400584.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-573037572.js	fail	error	TypeError: not a function
 v8/regress/regress-573048572.js	fail	error	TypeError: not a function
@@ -1917,6 +1835,7 @@ v8/regress/regress-574222006.js	unmeasurable		Error: Uncaught Error: $262.create
 v8/regress/regress-575418457.js	fail	error	Failure: expected <[42,42]> found <[42,]>
 v8/regress/regress-575419542.js	fail	error	SyntaxError: redeclaration of 'arguments'
 v8/regress/regress-576897250.js	fail	error	Did not throw exception, expected RangeError
+v8/regress/regress-577318603.js	fail	error	TypeError: object is not extensible
 v8/regress/regress-578481635.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-578775.js	fail	timeout	Test timed out
 v8/regress/regress-581.js	fail	timeout	Test timed out
@@ -1926,13 +1845,10 @@ v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: killed by 
 v8/regress/regress-605470.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"break/continue label not found">
 v8/regress/regress-616386.js	fail	error	Failure: expected <0> found <1>
-v8/regress/regress-6223.js	fail	error	Failure (array element at index 2): expected <0> found <1>
-v8/regress/regress-6288.js	fail	error	TypeError: not a function
 v8/regress/regress-655573.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/regress/regress-6677.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-6681.js	fail	error	Error: exit status 1
 v8/regress/regress-6733.js	fail	error	Failure: expected <false> found <true>
-v8/regress/regress-677055.js	fail	error	TypeError: not a function
 v8/regress/regress-678917.js	fail	timeout	Test timed out
 v8/regress/regress-681984.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-70066.js	fail	error	Failure (test10): expected <false> found <true>
@@ -1951,13 +1867,13 @@ v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <Range
 v8/regress/regress-91.js	fail	error	Failure: expected <0> found <11>
 v8/regress/regress-944.js	fail	error	Failure: expected <1290722550999> found <null>
 v8/regress/regress-980891.js	fail	error	SyntaxError: too many captures
-v8/regress/regress-builtinbust-7.js	fail	error	threw an exception: cannot read property 'supportedLocalesOf' of undefined
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1052647.js	fail	error	TypeError: cannot set property '__proto__' of undefined
+v8/regress/regress-crbug-1052647.js	fail	error	ReferenceError: Intl is not defined
 v8/regress/regress-crbug-1055138-2.js	fail	error	Failure: expected <1> found <2>
 v8/regress/regress-crbug-1055138-3.js	fail	error	Failure: expected <[42,153,42]> found <[42,42,42]>
 v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-crbug-1216261.js	fail	error	Did not throw exception, expected SyntaxError
+v8/regress/regress-crbug-1302527-no-lazy-feedback.js	fail	error	TypeError: object is not extensible
 v8/regress/regress-crbug-1306929.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 v8/regress/regress-crbug-1307310.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 v8/regress/regress-crbug-1321899-2.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
@@ -1967,38 +1883,32 @@ v8/regress/regress-crbug-1339722-2.js	unmeasurable		Error: Uncaught Error: $262.
 v8/regress/regress-crbug-1339722-4.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-1339722-6.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-1339722-8.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-1360736.js	fail	error	Did not throw exception, expected TypeError
+v8/regress/regress-crbug-1414292.js	fail	error	ReferenceError: Intl is not defined
 v8/regress/regress-crbug-1415249.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-1416395.js	fail	error	Failure: expected <["f","💩","b"]> found <["f","\\ud83d","\\udca9"]>
-v8/regress/regress-crbug-1437346.js	fail	error	Failure: expected <false> found <true>
-v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"    at <eval> (<input>:585:41)\\n    at eval (native)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:15:15)\\n    at <anonymous> (__cjs:tools/test262-harness/node_modules/eshost/lib/host-eval.cjs:26:1)\\n">
+v8/regress/regress-crbug-1440685.js	fail	error	Failure: expected <undefined> found <"">
 v8/regress/regress-crbug-1454650.js	fail	error	TypeError: growable SharedArrayBuffer requires SAB allocator hooks
 v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-178790.js	fail	error	SyntaxError: too many captures
 v8/regress/regress-crbug-335580637.js	fail	error	RangeError: Maximum call stack size exceeded
+v8/regress/regress-crbug-335592010.js	fail	error	ReferenceError: Intl is not defined
 v8/regress/regress-crbug-351262.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
-v8/regress/regress-crbug-364374.js	fail	error	RangeError: Invalid time zone: America/Buenos_Aires
 v8/regress/regress-crbug-364422411.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
 v8/regress/regress-crbug-387031.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <null> found <0>
 v8/regress/regress-crbug-442161248.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
-v8/regress/regress-crbug-487322.js	fail	error	RangeError: Invalid time zone: Asia/Katmandu
-v8/regress/regress-crbug-493284.js	fail	error	TypeError: not a function
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-562108903.js	fail	error	Failure: expected <true> found <false>
 v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
-v8/regress/regress-crbug-604299.js	fail	error	RangeError: Invalid time zone: Asia/Katmandu
+v8/regress/regress-crbug-613905.js	fail	error	TypeError: cannot read property 'constructor' of undefined
 v8/regress/regress-crbug-614727.js	fail	error	RangeError: too many arguments in function call (only 65535 allowed)
+v8/regress/regress-crbug-615774.js	fail	error	TypeError: cannot read property 'constructor' of undefined
 v8/regress/regress-crbug-620119.js	fail	error	TypeError: not a function
 v8/regress/regress-crbug-621611.js	fail	error	Failure: expected <2.718281828459045> found <2.7182818284590455>
-v8/regress/regress-crbug-627935.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-crbug-663410.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-669540.js	fail	error	Did not throw exception, expected ReferenceError
-v8/regress/regress-crbug-679841.js	fail	error	Error: thread 'main' (1690214) panicked at libs/llrt_numbers/src/lib.rs:160:9:
+v8/regress/regress-crbug-679841.js	fail	error	Error: Error: Received unexpected signal: SIGILL
 v8/regress/regress-crbug-682194.js	fail	error	TypeError: proxy: inconsistent defineProperty
 v8/regress/regress-crbug-702798.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
-v8/regress/regress-crbug-714696.js	fail	error	TypeError: not a function
 v8/regress/regress-crbug-768875.js	fail	error	Failure: expected <42> found <0>
 v8/regress/regress-crbug-808192.js	fail	error	RangeError: Maximum call stack size exceeded
 v8/regress/regress-crbug-849024.js	fail	error	Did not throw exception, expected ReferenceError
@@ -2006,13 +1916,13 @@ v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	error	Object <{}> is not an instance of <SyntaxError> but of <RangeError>
 v8/regress/regress-crbug-902672.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: globalThis is not initialized
-v8/regress/regress-crbug-913222.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError>
 v8/regress/regress-crbug-917076.js	fail	assert	Test262Error: Failure: expected <2> found <4>
 v8/regress/regress-crbug-918301.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-create-exception.js	fail	error	Failure (e: TypeError: object is not extensible): expected <true> found <false>
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object">
 v8/regress/regress-module-namespace-lookup-accessor-tdz.js	fail	error	Error: exit status 1
 v8/regress/regress-regexp-construct-result.js	fail	error	SyntaxError: too many captures
+v8/regress/regress-temporal-zoneinfo.js	fail	error	ReferenceError: Temporal is not defined
 v8/regress/regress-v8-10602.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12472.js	fail	error	Did not throw exception
 v8/regress/regress-v8-12595.js	fail	error	unreachable
@@ -2024,11 +1934,8 @@ v8/serialize-embedded-error.js	fail	error	SyntaxError: invalid assignment left-h
 v8/string-match.js	fail	error	Failure (Nonglobal-$&): expected <"A"> found <undefined>
 v8/string-replace.js	fail	error	Failure: expected <"d"> found <undefined>
 v8/string-slices-regexp.js	fail	error	Failure (RegExp.$1): expected <"regexp"> found <undefined>
-v8/typedarray-constructor-mixed-bigint.js	fail	error	Did not throw exception, expected TypeError
 v8/tzoffset-seoul-noi18n.js	fail	error	Failure: expected <"1986-06-22T03:00:00.000Z"> found <"1986-06-22T19:00:00.000Z">
 v8/tzoffset-transition-new-york-noi18n.js	fail	error	Failure: expected <"2017-03-12T06:59:00.000Z"> found <"2017-03-12T09:59:00.000Z">
-v8/unicodelctest-no-optimization.js	fail	error	Failure: expected <true> found <false>
-v8/unicodelctest.js	fail	error	Failure: expected <true> found <false>
 v8/verify-assert-false.js	fail	assert	ReferenceError: triggerAssertFalse is not defined
 v8/verify-check-false.js	fail	error	ReferenceError: triggerCheckFalse is not defined
 v8/verify-no-fail.js	fail	error	Failure: expected <true> found <false>

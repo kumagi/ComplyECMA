@@ -3891,6 +3891,10 @@
 "detail": "",
 "reason": "Host shell or browser behaviour"
 },
+"jillclimb/format_object/embedding/no_ambient_clock.js": {
+"detail": "expects the date it was recorded on",
+"reason": "Disabled or host-bound upstream"
+},
 "jillclimb/heap/restore/japanese_word_cursor.js": {
 "detail": "",
 "reason": "No engine outside its own project passes it"

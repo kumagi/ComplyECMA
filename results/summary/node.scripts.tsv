@@ -1,6 +1,7 @@
 array-methods/to-locale-string-cross-realm.js	fail	error	Values differ: actual=,x,x, expected=,x
 assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
 assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=13, expected=14
+assignment/compound-add-super-instructions.js	fail	error	Values differ: actual=2, expected=1
 assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
 assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=5, expected=3
 assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true

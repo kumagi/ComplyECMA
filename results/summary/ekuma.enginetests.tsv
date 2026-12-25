@@ -37,7 +37,7 @@ duktape/dev/test-dev-es6-builtin-func-props.js	fail	error	output differs at line
 duktape/dev/test-dev-escaped-char-in-keyword.js	fail	parse	output differs at line 2: expected '1', got 'SyntaxError'
 duktape/dev/test-dev-func-apply.js	fail	error	RangeError: too many arguments
 duktape/dev/test-dev-func-call-apply-missing-args.js	fail	error	TypeError: Reflect.apply requires an array-like object as the argument list
-duktape/dev/test-dev-func-call-apply-no-native-stack.js	fail	error	output differs at line 6: expected 'true', got 'false'
+duktape/dev/test-dev-func-call-apply-no-native-stack.js	fail	error	output differs at line 7: expected 'RangeError', got 'TypeError'
 duktape/dev/test-dev-func-cons-args.js	fail	parse	output differs at line 6: expected '6', got 'SyntaxError'
 duktape/dev/test-dev-function-props.js	fail	error	output differs at line 1: expected 'name: true, fileName: true, length: true, caller: false, arguments: false, callee: false, prototype: true', got 'name: true, fileName: false, length: true, caller:
 duktape/dev/test-dev-getpropc-misc.js	fail	error	output differs at line 3: expected 'TypeError: undefined not callable (property 'noSuch' of [object Array])', got 'TypeError: noSuch is not a function'
@@ -143,6 +143,7 @@ jillclimb/copy_properties/execute/nested_spread_is_bounded.js	fail	error	got '-1
 jillclimb/json_builtin/embedding/frame_budget.js	fail	error	got 'false', expected 'true'
 jillclimb/operand/hooks/recursive_membership_trap.js	fail	error	got 'false', expected 'true'
 jillclimb/proxy_call/omitted_key_order.js	fail	error	got 'false', expected 'true'
+jillclimb/proxy_call/repeated_parent_queries.js	fail	error	RangeError: maximum call stack size exceeded
 jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
 jillclimb/string_builtin/public/guest_conversion_depth.js	fail	error	got 'false', expected 'true'
 jillclimb/temporal_input/legacy_city_links.js	fail	error	got 'false', expected 'true'
@@ -151,7 +152,6 @@ jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	parse	SyntaxError: identifier
 jillclimb/vm_dynamic/eval_catch_bindings_3.js	fail	parse	SyntaxError: identifier 'x' has already been declared (<eval>:1:10)
 jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_dynamic/nested_evaluation.js	fail	error	RangeError: maximum call stack size exceeded
-jillclimb/vm_forward/deep_apply.js	fail	error	RangeError: maximum call stack size exceeded
 jillclimb/vm_reference/property_frames.js	fail	error	got 'false', expected 'true'
 lumen/bytecode/for_in/deleted_key_rechecks_inherited_proxy_before_yielding.js	fail	error	got 'adb/', expected 'abd/bc'
 lumen/tests/ordinary_function_properties_survive_collection_and_redefinition.js	fail	error	got 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,arguments,caller,prototype', expected 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,prototype'
@@ -160,20 +160,12 @@ quickjs/atomics-store-leak.js	fail	error	assertion failed: got |false|, expected
 quickjs/bug1354.js	fail	parse	SyntaxError: invalid regular expression: unterminated character class
 quickjs/bug1591.js	fail	error	assertion failed: got |undefined|, expected |too many named groups|
 quickjs/bug1661.js	fail	error	assertion failed: got |false|, expected |true| (saved is undefined)
-quickjs/bug1672/Array.prototype.every.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.filter.js	fail	timeout	context deadline exceeded
 quickjs/bug1672/Array.prototype.find.js	fail	timeout	context deadline exceeded
 quickjs/bug1672/Array.prototype.findIndex.js	fail	timeout	context deadline exceeded
 quickjs/bug1672/Array.prototype.findLast.js	fail	timeout	context deadline exceeded
 quickjs/bug1672/Array.prototype.findLastIndex.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.forEach.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.includes.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.indexOf.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.map.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.reduce.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.reduceRight.js	fail	timeout	context deadline exceeded
-quickjs/bug1672/Array.prototype.some.js	fail	timeout	context deadline exceeded
+quickjs/bug1672/Array.prototype.reduce.js	fail	error	TypeError: reduce of empty array with no initial value
+quickjs/bug1672/Array.prototype.reduceRight.js	fail	error	TypeError: reduce of empty array with no initial value
 quickjs/bug1735.js	fail	error	assertion failed: got |invalid string length|, expected |string too long|
 quickjs/bug1865.js	fail	error	assertion failed: got |object|, expected |function|
 quickjs/bug1908.js	fail	parse	assertion failed: got |SyntaxError: too many registers in function (<eval>:1:345259)|, expected |function|
@@ -467,16 +459,14 @@ spidermonkey/js1_8_5/regress/regress-609617.js	fail	error	assertEq: got invalid 
 spidermonkey/js1_8_5/regress/regress-610026.js	fail	error	assertEq: got fail: expected InternalError: program too large, expected pass
 spidermonkey/js1_8_5/regress/regress-642247.js	fail	error	assertEq: got undefined, expected number
 spidermonkey/js1_8_5/regress/regress-665355.js	fail	error	assertEq: got false, expected true
-v8/array-concat.js	fail	timeout	context deadline exceeded
 v8/array-isarray.js	fail	error	Did not throw exception, expected RangeError
-v8/array-tolocalestring.js	fail	error	Failure: expected <"1,"> found <"1,[object Object]">
 v8/big-array-literal.js	fail	parse	Object <{}> is not an instance of <RangeError> but of <SyntaxError>
 v8/big-object-literal.js	fail	parse	Object <{}> is not an instance of <RangeError> but of <SyntaxError>
 v8/bugs/bug-1344252.js	fail	error	Failure: expected <87> found <undefined>
 v8/bugs/bug-617.js	fail	error	TypeError: re is not a function
 v8/bugs/bug-proto.js	fail	error	Failure: expected <undefined> found <3>
 v8/console.js	fail	error	Did not throw exception, expected Error
-v8/date-parse.js	fail	error	Failure (parse: Sat, 01-Jan-2000 08:00:00 UT): expected <946713600000> found <null>
+v8/date-parse.js	fail	error	Failure (parse: [Saturday] Jan 01 08:00:00 UT 2000): expected <946713600000> found <null>
 v8/date.js	fail	error	Failure: expected <0> found <null>
 v8/duplicate-parameters.js	fail	error	Failure: expected <true> found <false>
 v8/error-constructors.js	fail	error	TypeError: cannot read properties of undefined (reading 'enumerable')
@@ -489,9 +479,7 @@ v8/es6/object-tostring.js	fail	error	Failure: expected <"[object global]"> found
 v8/es6/promise-all-overflow-1.js	fail	error	async: Test262Error: Test262Error: promise was expected to reject
 v8/es6/proxies-accesschecks.js	fail	error	Object <{"message":"unreachable"}> is not an instance of <TypeError> but of <Test262Error>
 v8/es6/proxies-for.js	fail	error	Failure: expected <[]> found <["p3","p4"]>
-v8/es6/proxies-json.js	fail	timeout	context deadline exceeded
 v8/es6/proxies-ownkeys.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
-v8/es6/proxies-prototype-target-stackoverflow.js	fail	timeout	context deadline exceeded
 v8/es6/proxies-with-unscopables.js	fail	error	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"Reflect.construct requires a constructor as the target">
 v8/es6/regexp-tostring.js	fail	error	Failure: expected <true> found <false>
@@ -517,9 +505,8 @@ v8/harmony/promise-any-overflow-1.js	fail	error	async: Test262Error: Test262Erro
 v8/harmony/promise-prototype-finally.js	fail	error	async: Test262Error: Test262Error: Failure: expected <6> found <12>
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"unexpected end of JSON input">
 v8/json-parser-recursive.js	fail	error	RangeError: maximum call stack size exceeded
-v8/json.js	fail	error	Failure: expected <"1979-01-11T08:00:00.000Z"> found <null>
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.11301931695523137>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.5155703046950895>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not a function
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
@@ -530,7 +517,6 @@ v8/object-get-own-property-names.js	fail	error	Failure: expected <true> found <f
 v8/print.js	fail	error	Failure (printErr should be defined): expected <"function"> found <"undefined">
 v8/queue-microtask-cross-realm-callback-report-exception.js	fail	error	TypeError: queueMicrotask is not a function
 v8/realm-property-access.js	fail	error	Did not throw exception, expected TypeError
-v8/regexp-capture-3.js	fail	timeout	context deadline exceeded
 v8/regexp/drain.js	fail	timeout	context deadline exceeded
 v8/regress/redeclaration-error-types.js	fail	parse	Object <{}> is not an instance of <SyntaxError> but of <TypeError>
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
@@ -571,10 +557,9 @@ v8/regress/regress-566974791.js	fail	error	Did not throw exception, expected Ran
 v8/regress/regress-567827593.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-573263262.js	fail	parse	Did not throw exception, expected SyntaxError
 v8/regress/regress-574222006.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-576897250.js	fail	timeout	context deadline exceeded
+v8/regress/regress-576897250.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-577318603.js	fail	error	TypeError: cannot define private member #p on an object that is not extensible
 v8/regress/regress-578481635.js	fail	parse	Did not throw exception, expected SyntaxError
-v8/regress/regress-578775.js	fail	timeout	context deadline exceeded
 v8/regress/regress-586878505.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-599414-array-concat-fast-path.js	fail	timeout	context deadline exceeded
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"continue target 'a' is not an iteration statement (<eval>:1:15)">
@@ -601,8 +586,6 @@ v8/regress/regress-crbug-1459172.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-351262.js	fail	error	TypeError: converting circular structure to JSON
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
 v8/regress/regress-crbug-387031.js	fail	error	RangeError: invalid array length
-v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <23> found <null>
-v8/regress/regress-crbug-482998.js	fail	timeout	context deadline exceeded
 v8/regress/regress-crbug-487322.js	fail	error	Failure: expected <"Asia/Katmandu"> found <"Asia/Kathmandu">
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: defineProperty is not a function
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: v8BreakIterator is not a constructor

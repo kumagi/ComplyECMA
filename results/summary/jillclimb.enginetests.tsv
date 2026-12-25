@@ -73,7 +73,7 @@ duktape/prop/test-prop-sealfreeze-plainbuffer.js	fail	error	output differs at li
 duktape/regexp/test-regexp-backref-unmatched-capture.js	fail	error	output differs at line 3: expected 'SyntaxError', got 'null'
 duktape/regexp/test-regexp-charclass-canon-blockedge.js	fail	timeout	Test timed out
 duktape/regexp/test-regexp-charclass-canon-cornercases.js	fail	timeout	Test timed out
-duktape/regexp/test-regexp-charclass-canon-random.js	fail	error	output differs at line 1: expected '[\\u325e-\\uceff] F604 T1 F4 T1 F3 T2 F3 T1 F1 T1 F21 T1 F4 T1 F21 T2 F4353 T80 F2200 T1 F240 T1 F20 T1 F5327 T40098 F12544', got '[\\u325e-\\uceff] F411 T1 F192 T1 F4 T1 F2 T3 F3 T1 F1 T1 F21 T1 F4 T1 F21 T2 F4353 T80 F2200 T1 F240 T1 F20 T1 F5327 T40098 F12544'
+duktape/regexp/test-regexp-charclass-canon-random.js	fail	timeout	Test timed out
 duktape/regexp/test-regexp-empty-quantified.js	fail	error	output differs at line 3: expected ' string', got 'undefined undefined'
 duktape/regexp/test-regexp-exec-lastindex.js	fail	error	output differs at line 38: expected '0 number', got '1 string'
 duktape/regexp/test-regexp-invalid-backref.js	fail	error	output differs at line 1: expected 'SyntaxError', got 'no exception'
@@ -637,7 +637,7 @@ v8/regress/regress-1006670.js	fail	error	Did not throw exception, expected Range
 v8/regress/regress-1018871.js	fail	error	InternalError: host failure
 v8/regress/regress-10931.js	fail	error	InternalError: host failure
 v8/regress/regress-1110.js	fail	error	Failure: expected <true> found <false>
-v8/regress/regress-1122.js	fail	error	Did not throw exception
+v8/regress/regress-1122.js	fail	timeout	Test timed out
 v8/regress/regress-1132.js	fail	error	InternalError: host failure
 v8/regress/regress-1139782.js	fail	timeout	Test timed out
 v8/regress/regress-1158124.js	fail	error	TypeError: expected a function
@@ -671,11 +671,11 @@ v8/regress/regress-396.js	fail	error	Failure: expected <"1995"> found <"NaN">
 v8/regress/regress-411210.js	fail	error	InternalError: host failure
 v8/regress/regress-438523582.js	fail	error	Did not throw exception
 v8/regress/regress-444805.js	fail	error	Error: Uncaught Error: just error
-v8/regress/regress-447613219.js	fail	error	InternalError: host failure
+v8/regress/regress-447613219.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-450328966.js	fail	error	TypeError:
 v8/regress/regress-4640.js	fail	error	Failure: expected <true> found <false>
-v8/regress/regress-472504.js	fail	error	InternalError: host failure
-v8/regress/regress-481519344.js	fail	error	InternalError: host failure
+v8/regress/regress-472504.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-481519344.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-485267831.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-500980.js	fail	error	InternalError: host failure
 v8/regress/regress-503097371.js	fail	error	Did not throw exception
@@ -714,7 +714,7 @@ v8/regress/regress-707066.js	fail	error	InternalError: host failure
 v8/regress/regress-729671.js	fail	error	InternalError: host failure
 v8/regress/regress-744292.js	fail	error	InternalError: host failure
 v8/regress/regress-7558019.js	fail	error	InternalError: host failure
-v8/regress/regress-7716.js	fail	error	InternalError: host failure
+v8/regress/regress-7716.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-779407.js	fail	error	InternalError: host failure
 v8/regress/regress-786573.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-791334.js	fail	error	Failure: expected <undefined> found <[object Object]>
@@ -722,17 +722,17 @@ v8/regress/regress-796427.js	fail	error	InternalError: host failure
 v8/regress/regress-797481.js	fail	error	InternalError: host failure
 v8/regress/regress-852258.js	fail	error	InternalError: host failure
 v8/regress/regress-857.js	fail	error	Failure: expected <1283326536000> found <null>
-v8/regress/regress-8708.js	fail	error	InternalError: host failure
+v8/regress/regress-8708.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-896326.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-904275.js	fail	error	InternalError: host failure
+v8/regress/regress-904275.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
-v8/regress/regress-923723.js	fail	error	InternalError: host failure
+v8/regress/regress-923723.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-944.js	fail	error	Failure: expected <null> found <1290722550100>
-v8/regress/regress-class-reindex-stack-overflow.js	fail	error	InternalError: host failure
-v8/regress/regress-crbug-100859.js	fail	error	InternalError: host failure
-v8/regress/regress-crbug-1031479.js	fail	error	InternalError: host failure
+v8/regress/regress-class-reindex-stack-overflow.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-100859.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-crbug-1031479.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
-v8/regress/regress-crbug-1072947.js	fail	error	InternalError: host failure
+v8/regress/regress-crbug-1072947.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-1105383.js	fail	error	Failure: expected <156> found <-1>
 v8/regress/regress-crbug-1235182.js	fail	error	InternalError: host failure
 v8/regress/regress-crbug-1321899-2.js	fail	error	TypeError: expected a function
@@ -755,7 +755,7 @@ v8/regress/regress-crbug-357137.js	fail	error	InternalError: host failure
 v8/regress/regress-crbug-364374.js	fail	error	Failure: expected <"America/Argentina/Buenos_Aires"> found <"America/Buenos_Aires">
 v8/regress/regress-crbug-387031.js	fail	error	RangeError: array length must be an integer from 0 to 4,294,967,295
 v8/regress/regress-crbug-422858.js	fail	error	Failure: expected <0> found <null>
-v8/regress/regress-crbug-450960.js	fail	error	InternalError: host failure
+v8/regress/regress-crbug-450960.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-451013.js	fail	error	InternalError: host failure
 v8/regress/regress-crbug-471659.js	fail	error	InternalError: host failure
 v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out

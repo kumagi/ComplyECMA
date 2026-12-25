@@ -38,13 +38,10 @@ duktape/bug/test-bug-compiler-gh2031.js	fail	error	output differs at line 3: exp
 duktape/bug/test-bug-date-timeval-edges.js	fail	error	output differs at line 2: expected '8639999996399999', got '8639999992799999'
 duktape/bug/test-bug-func-args-trailing-comma.js	fail	error	output differs at line 1: expected 'SyntaxError', got '1 2'
 duktape/bug/test-bug-getset-func-name.js	fail	error	output differs at line 3: expected 'get.name: foo', got 'get.name: get foo'
-duktape/bug/test-bug-nested-prop-mutate.js	fail	error	output differs at line 2: expected 'name,foo,redirect,bar', got 'name,foo,redirect'
 duktape/bug/test-bug-object-binding-proxy.js	fail	error	TypeError: cannot convert a symbol to a string
-duktape/bug/test-bug-proxy-bound-assert-gh2049.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 duktape/bug/test-bug-string-endswith-memcmp-overflow.js	fail	error	RangeError: Invalid string length
 duktape/bug/test-bug-string-replace-assert-gh492.js	fail	error	output differs at line 1: expected '', got 'TypeError'
 duktape/dev/test-dev-assign-eval-order-5.js	fail	error	output differs at line 15: expected 'lhs1', got 'ReferenceError'
-duktape/dev/test-dev-bound-func-prototype.js	fail	error	output differs at line 2: expected 'bar', got 'undefined'
 duktape/dev/test-dev-compiler-reclimit1.js	fail	error	output differs at line 2: expected 'RangeError', got 'SyntaxError'
 duktape/dev/test-dev-es6-builtin-func-props.js	fail	error	output differs at line 11: expected '.name none', got '.name string get source false false true'
 duktape/dev/test-dev-escaped-char-in-keyword.js	fail	error	output differs at line 2: expected '1', got 'SyntaxError'
@@ -84,7 +81,6 @@ duktape/regexp/test-regexp-quantifier-copies.js	fail	error	output differs at lin
 duktape/spec/test-spec-redeclare-global-nonconfig-plain.js	fail	error	TypeError: cannot redeclare "NaN" as a function
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceError', got '7 SyntaxError'
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><56320>bar<55723><57325>quux<55296>baz<56320>quuux<56320><55296>quuuux"', got '"foo<55296><56320>bar<55723><57325>quux\\ud800baz\\udc00quuux\\udc00\\ud800quuuux"'
-graaljs/GR-33634.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 graaljs/GR-35146.js	fail	error	not the same: expected [2], got [0]
 graaljs/GR-54098.js	fail	error	expected TypeError, got Error: @@toPrimitive should not be called
 graaljs/GR-56689.js	fail	timeout	Test timed out
@@ -95,15 +91,11 @@ graaljs/array_splice_large_length.js	fail	timeout	Test timed out
 graaljs/array_splice_remove_range_offset.js	fail	timeout	Test timed out
 graaljs/arrow_function_in_for_statement_head.js	fail	error	error expected for: () => Function(code)
 graaljs/atomics-pause.js	fail	error	TypeError: Atomics.pause requires an integral count
-graaljs/catch_parameter_tdz.js	fail	assert	expected ReferenceError, got Test262Error: not the same: expected [1], got [<unprintable>]
-graaljs/class_name_tdz.js	fail	error	error expected for: () => { class x { [x]() {} }; }
-graaljs/class_strict_evaluation.js	fail	error	error expected for: () => {
 graaljs/hoistable_block_scope_declarations.js	fail	error	not the same: expected [function], got [object]
 graaljs/intl/plural_rules_to_intl_mathematical_value.js	fail	error	TypeError: cannot convert a BigInt to a number
 graaljs/parser_class_hash_constructor_name.js	fail	error	SyntaxError: expected ';' but found string "#constructor" (line 3, column 24)
 graaljs/parser_large_integer_literals.js	fail	error	not the same: expected [9223372036854778000], got [9223372036854776000]
 graaljs/parser_legacy_non_octal_float.js	fail	error	error expected for: () => Function('"use strict"; return ({' + literal + ': 42});')
-graaljs/proxy_constructor.js	fail	error	Error: Uncaught 42
 graaljs/realm/generator_resume_realm.js	fail	error	not the same: expected [[object Object]], got [[object Object]]
 graaljs/setmutablebinding_global.js	fail	error	Error: Uncaught Expected:
 graaljs/species_constructor_not_an_object.js	fail	error	TypeError: the constructor property must be an object
@@ -119,8 +111,6 @@ jerryscript/array-prototype-values.js	fail	assert	assertion failed: false
 jerryscript/arrow-eval.js	fail	error	SyntaxError: "a" has already been declared
 jerryscript/atomics.js	fail	error	Error: fatal error: all goroutines are asleep - deadlock!
 jerryscript/class-fields2.js	fail	assert	assertion failed: false
-jerryscript/class-fields3.js	fail	assert	assertion failed: false
-jerryscript/class-fields4.js	fail	assert	assertion failed: false
 jerryscript/class-inheritance-core-10.js	fail	assert	assertion failed: false
 jerryscript/date-getters.js	fail	assert	assertion failed: false
 jerryscript/date-parse.js	fail	assert	assertion failed: false
@@ -130,11 +120,7 @@ jerryscript/date-tostring.js	fail	assert	assertion failed: false
 jerryscript/function-async-gen2.js	fail	assert	Test262Error: assertion failed: false
 jerryscript/function-async-gen3.js	fail	assert	Test262Error: assertion failed: false
 jerryscript/function-await1.js	fail	assert	assertion failed: false
-jerryscript/function-expr-named.js	fail	assert	assertion failed: false
-jerryscript/function-param-init4.js	fail	assert	assertion failed: false
-jerryscript/function-pattern1.js	fail	error	SyntaxError: "a" is already declared as a lexical binding (line 1, column 1)
 jerryscript/function-properties.js	fail	assert	assertion failed: false
-jerryscript/function-prototype-bind.js	fail	assert	assertion failed: false
 jerryscript/function-prototype-tostring.js	fail	assert	assertion failed: false
 jerryscript/identifier-escape.js	fail	assert	assertion failed: false
 jerryscript/keyword.js	fail	assert	assertion failed: false
@@ -168,7 +154,6 @@ jerryscript/regression-test-issue-2105.js	fail	error	TypeError: cannot declare "
 jerryscript/regression-test-issue-2182.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2190.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false
-jerryscript/regression-test-issue-2699.js	fail	error	TypeError: 6 is not a function
 jerryscript/regression-test-issue-3267.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3536.js	fail	assert	assertion failed: false
 jerryscript/regression-test-issue-3606.js	fail	assert	assertion failed: false
@@ -183,20 +168,12 @@ jerryscript/strict2.js	fail	assert	assertion failed: false
 jerryscript/symbol-replace.js	fail	assert	assertion failed: false
 jerryscript/symbol-unscopables.js	fail	assert	assertion failed: false
 jerryscript/try-catch.js	fail	assert	assertion failed: false
-jillclimb/activation_snapshot/suspended_class_keys_setup.js	fail	error	got 'false', expected 'true'
-jillclimb/activation_snapshot/suspended_private_eval_keys_setup.js	fail	error	got 'false', expected 'true'
-jillclimb/aggregate_builtin/ordered_construction.js	fail	error	got 'false', expected 'true'
 jillclimb/argument_evaluation/argument_order/apply_checks_target_before_length.js	fail	error	got 'false', expected 'true'
-jillclimb/arguments/guest/parameter_environments_12.js	fail	error	got '0', expected '1'
-jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-jillclimb/array_builtin/public/constructor_prototype_2.js	fail	error	got 'false', expected 'true'
 jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	timeout	Test timed out
 jillclimb/array_iterator/public/elements_advance_before_access.js	fail	error	got 'false', expected 'true'
 jillclimb/array_iterator/public/intercepted_reads.js	fail	error	got 'false', expected 'true'
 jillclimb/async_dispose/script/resolution_throw.js	fail	error	got 'false', expected 'true'
 jillclimb/buffer_builtin/script/slice_extent.js	fail	error	got 'false', expected 'true'
-jillclimb/compatibility/corpus/callbacks.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-jillclimb/compatibility/corpus/validation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 jillclimb/data_builtin/constructor_effects.js	fail	error	got 'false', expected 'true'
 jillclimb/enumerate/embedding/integer_indices_2.js	fail	error	got 'false', expected 'true'
 jillclimb/enumerate/embedding/mutation_2.js	fail	error	got 'false', expected 'true'
@@ -204,7 +181,6 @@ jillclimb/enumerate/embedding/nested_iteration.js	fail	error	got 'false', expect
 jillclimb/enumerate/embedding/shadowed_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/error_builtin/script/error_proxy_receiver.js	fail	error	got 'false', expected 'true'
 jillclimb/error_builtin/script/getter_order.js	fail	error	got 'false', expected 'true'
-jillclimb/error_builtin/script/revoked_new_target.js	fail	error	got 'false', expected 'true'
 jillclimb/fuel_pump/guest_work/bulk_shadowed_moves.js	fail	error	got 'false', expected 'true'
 jillclimb/intl_legacy/refused.js	fail	error	got 'false', expected 'true'
 jillclimb/iterator_builtin/intercepted_prototype_setters.js	fail	error	Error: Uncaught define failed
@@ -214,11 +190,9 @@ jillclimb/iterator_lazy/limits.js	fail	error	Error: Uncaught 4
 jillclimb/iterator_wrap/brands_and_errors.js	fail	error	got 'false', expected 'true'
 jillclimb/json_builtin/embedding/numeric_names_and_values.js	fail	error	Error: Uncaught 4
 jillclimb/json_builtin/embedding/wrapper_integer_spellings.js	fail	error	Error: Uncaught 2
-jillclimb/list_format_call/revoked_constructor_target.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 jillclimb/lower_binding/legacy_functions_13.js	fail	error	TypeError: value is not a function
 jillclimb/lower_function/execute/computed_class_name.js	fail	error	got 'false', expected 'true'
 jillclimb/lower_literal/computed_definition_names.js	fail	error	got 'false', expected 'true'
-jillclimb/method/script/class_keys.js	fail	error	got 'false', expected 'true'
 jillclimb/method/script/inferred_field_names.js	fail	error	got 'false', expected 'true'
 jillclimb/module_import/attribute_collection.js	fail	error	got 'false', expected 'true'
 jillclimb/number_options/guest/delayed_values.js	fail	error	TypeError: cannot convert a symbol to a number
@@ -240,8 +214,6 @@ jillclimb/promise_builtin/guest/combinator_close_and_reject_precedence.js	fail	e
 jillclimb/promise_builtin/guest/escaped_element_forwards_result_once.js	fail	error	got 'false', expected 'true'
 jillclimb/promise_builtin/guest/escaped_settlement_returns_the_capability_result.js	fail	error	got 'false', expected 'true'
 jillclimb/promise_builtin/guest/proxy_species_and_aggregate_constructor.js	fail	error	TypeError: the species is not a constructor
-jillclimb/proxy_call/bind_metadata_order.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-jillclimb/proxy_call/constructor_realm_after_revocation.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 jillclimb/proxy_call/eligibility.js	fail	error	got 'false', expected 'true'
 jillclimb/proxy_invariants/revoked_definition.js	fail	error	Error: Uncaught 1
 jillclimb/reflect_builtin/proxy/changed_during_definition_2.js	fail	error	got 'false', expected 'true'
@@ -252,14 +224,9 @@ jillclimb/reflect_builtin/proxy/descriptor_observation_order_8.js	fail	error	got
 jillclimb/reflect_builtin/proxy/rejected_traps_12.js	fail	error	expected a TypeError, nothing was thrown
 jillclimb/reflect_builtin/proxy/symbol_key_mismatches.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp/regexp_protocol_script/proxy_constructor_selection.js	fail	error	TypeError: the species is not a constructor
-jillclimb/regexp_builtin/proxy/construction.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/proxy/executable_hook.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp_builtin/proxy/revoke_during_prototype_lookup.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp_builtin/script/derived_order.js	fail	error	got 'false', expected 'true'
-jillclimb/regexp_builtin/script/guest_constructor_and_compile.js	fail	error	got 'false', expected 'true'
 jillclimb/regexp_builtin/script/unrepresentable_replacement.js	fail	error	Error: fatal error: runtime: out of memory
 jillclimb/typed_factory/aligned_offsets_preserve_conversion_order.js	fail	error	got 'false', expected 'true'
-jillclimb/typed_factory/constructor_prototype_order.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_iterator/public/borrowed_methods.js	fail	error	Error: Uncaught 17
 jillclimb/typed_iterator/public/resize_and_detach.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_mutation/set_validation_order.js	fail	error	got 'false', expected 'true'
@@ -267,15 +234,8 @@ jillclimb/typed_slice/factory_and_species_content.js	fail	error	got 'false', exp
 jillclimb/typed_transform/aliased_map_rechecks_bounds_after_conversion.js	fail	error	got 'false', expected 'true'
 jillclimb/typed_transform/failed_callbacks_or_construction_2.js	fail	error	got 'false', expected 'true'
 jillclimb/uint8_builtin/script/base64_capacity.js	fail	error	SyntaxError: invalid character in base64 input
-jillclimb/vm_dynamic/eval_catch_bindings_2.js	fail	error	got 'false', expected 'true'
-jillclimb/vm_dynamic/eval_catch_bindings_4.js	fail	error	TypeError: 1 is not a function
-jillclimb/vm_dynamic/eval_catch_bindings_6.js	fail	error	Error: Uncaught Error: internal error: <main> has no register code
-jillclimb/vm_dynamic/eval_catch_conflicts.js	fail	error	got 'undefined', expected 'true'
-jillclimb/vm_dynamic/eval_catch_conflicts_2.js	fail	error	got 'undefined', expected 'true'
 jillclimb/vm_dynamic/function_constructor_4.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_dynamic/function_constructor_9.js	fail	error	got 'false', expected 'true'
-jillclimb/vm_dynamic/revoked_dynamic_target.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-jillclimb/vm_forward/bind_during_structure_query.js	fail	error	TypeError: cannot read property "name" of undefined
 jillclimb/vm_function/capture_super_before_spread.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_function/derived_construction_defers_prototype_lookup.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
@@ -289,7 +249,6 @@ lumen/jit/kernels/arguments/materialize_once_on_escape.js	fail	error	got 'false,
 lumen/tests/ordinary_function_properties_survive_collection_and_redefinition.js	fail	error	got 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,prototype,caller', expected 'true/true/true/true/true/42/true/false/false/2/F/true/length,name,prototype'
 lumen/tests/proxy_gopd_trap.js	fail	error	got 'undefined', expected 'false'
 lumen/tests/sort_singleton_observes_length_only.js	fail	error	Error: Uncaught unexpected has
-nova/destructuringDefault.test.js	fail	error	Error: Uncaught Error: parameter pattern default: expected ReferenceError, got no error
 quickjs/array-sort-identical-values.js	fail	assert	assertion failed: got |0,1,2,3|, expected |3,2,1,0|
 quickjs/atomics-store-leak.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1354.js	fail	error	SyntaxError: invalid regular expression: /[/: unterminated character class
@@ -300,8 +259,8 @@ quickjs/bug1628.js	fail	assert	assertion failed: got |false|, expected |true| (e
 quickjs/bug1661.js	fail	assert	assertion failed: got |false|, expected |true| (saved is undefined)
 quickjs/bug1672/Array.prototype.every.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.filter.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.find.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.findIndex.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.find.js	fail	timeout	Test timed out
+quickjs/bug1672/Array.prototype.findIndex.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.findLast.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.findLastIndex.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.forEach.js	fail	error	Error: killed by SIGKILL
@@ -309,10 +268,9 @@ quickjs/bug1672/Array.prototype.includes.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.indexOf.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.lastIndexOf.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.map.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.reduce.js	fail	error	Error: killed by SIGKILL
+quickjs/bug1672/Array.prototype.reduce.js	fail	timeout	Test timed out
 quickjs/bug1672/Array.prototype.reduceRight.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1672/Array.prototype.some.js	fail	error	Error: killed by SIGKILL
-quickjs/bug1732.js	fail	assert	assertion failed: got |false|, expected |true|
+quickjs/bug1672/Array.prototype.some.js	fail	timeout	Test timed out
 quickjs/bug1735.js	fail	assert	assertion failed: got |Invalid string length|, expected |string too long|
 quickjs/bug1865.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1908.js	fail	assert	assertion failed: got |false|, expected |true|
@@ -365,7 +323,7 @@ spidermonkey-jit/arguments/defaults-evaluation-order.js	fail	error	ReferenceErro
 spidermonkey-jit/arguments/defaults-scoping.js	fail	assert	assertEq: got global, expected undefined
 spidermonkey-jit/arguments/defaults-with-rest.js	fail	error	ReferenceError: cannot access "rest" before initialization
 spidermonkey-jit/arguments/destructuring-after-defaults.js	fail	error	ReferenceError: cannot access "a" before initialization
-spidermonkey-jit/arrays/too-long-array-splice.js	fail	error	Error: killed by SIGKILL
+spidermonkey-jit/arrays/too-long-array-splice.js	fail	timeout	Test timed out
 spidermonkey-jit/arrow-functions/syntax-errors.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception SyntaxError, no exception thrown
 spidermonkey-jit/asm.js	none		
 spidermonkey-jit/auto-regress/bug1147907.js	fail	error	TypeError: undefined is not a constructor
@@ -390,7 +348,7 @@ spidermonkey-jit/auto-regress/bug790921.js	fail	error	SyntaxError: expected "{" 
 spidermonkey-jit/auto-regress/bug811616.js	fail	error	Expected test to throw error of type TypeError, but did not throw error
 spidermonkey-jit/basic/array-tosource.js	fail	error	TypeError: cannot read property "call" of undefined
 spidermonkey-jit/basic/bug1106982.js	fail	assert	assertEq: got 3, expected 2
-spidermonkey-jit/basic/bug1170355.js	fail	error	Error: killed by SIGKILL
+spidermonkey-jit/basic/bug1170355.js	fail	timeout	Test timed out
 spidermonkey-jit/basic/bug1206265.js	fail	assert	assertEq: got true, expected false
 spidermonkey-jit/basic/bug510655.js	fail	error	SyntaxError: expected "," but found keyword "for" (line 1, column 34)
 spidermonkey-jit/basic/bug528644.js	fail	error	SyntaxError: expected ';' but found identifier "print" (line 1, column 24)
@@ -411,7 +369,6 @@ spidermonkey-jit/basic/bug832203.js	fail	assert	SyntaxError: expected "{" but fo
 spidermonkey-jit/basic/bug839420.js	fail	assert	assertEq: got false, expected true
 spidermonkey-jit/basic/bug920484.js	fail	error	TypeError: Method get Intl.Collator.prototype.compare called on incompatible receiver #<Object>
 spidermonkey-jit/basic/bug934997.js	fail	assert	assertEq: got TypeError: undefined is not a function, expected TypeError: "foo".b is not a function
-spidermonkey-jit/basic/bug937089.js	fail	error	TypeError: cannot use undefined as a with scope
 spidermonkey-jit/basic/bug980013.js	fail	assert	assertEq: got 0, expected undefined
 spidermonkey-jit/basic/destructuring-default.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception SyntaxError, no exception thrown
 spidermonkey-jit/basic/destructuring-iterator.js	fail	assert	assertEq: got 2, expected 3: calls to iterator.next()
@@ -434,7 +391,6 @@ spidermonkey-jit/basic/testBug668479.js	fail	error	TypeError: this property may 
 spidermonkey-jit/basic/testBug705879.js	fail	error	ReferenceError: yield is not defined
 spidermonkey-jit/basic/testBug720695.js	fail	assert	assertEq: got -2147483650,-2147483651, expected -2147483651,-2147483650
 spidermonkey-jit/basic/testBug756918.js	fail	error	Expected test to throw error of type Error, got SyntaxError: expected ';' but found punctuator "{" (test.js)
-spidermonkey-jit/basic/testBug772328.js	fail	assert	assertEq: got function x() {}, expected 42
 spidermonkey-jit/basic/testBug840012.js	fail	error	ReferenceError: gcparam is not defined
 spidermonkey-jit/basic/testDontClobberScannerError.js	fail	assert	assertEq: got true, expected false
 spidermonkey-jit/basic/testFunctionStatementAliasLocals.js	fail	assert	assertEq: got number, expected function
@@ -506,7 +462,7 @@ spidermonkey/ecma/Statements/12.6.3-2.js	fail	error	FAILED! Boolean.prototype.fo
 spidermonkey/ecma/String/15.5.4.12-3.js	fail	error	FAILED! var s = new String( String.fromCharCode(4304) ); s.toUpperCase().charCodeAt(0) = 7312 expected: 4304
 spidermonkey/ecma/String/15.5.4.12-5.js	fail	error	FAILED! var s = new String( String.fromCharCode(1415) ); s.toUpperCase().charCodeAt(0) = 1333 expected: 1415
 spidermonkey/ecma/TypeConversion/9.3.1-3.js	fail	error	FAILED! 0x1000000000000081 = 1152921504606847000 expected: 1152921504606847200
-spidermonkey/ecma_3/Array/regress-322135-02.js	fail	error	Error: killed by SIGKILL
+spidermonkey/ecma_3/Array/regress-322135-02.js	fail	timeout	Test timed out
 spidermonkey/ecma_3/Array/regress-387501.js	fail	error	TypeError: cannot read property "call" of undefined
 spidermonkey/ecma_3/Date/15.9.3.2-1.js	fail	error	FAILED! Section 0 of test -  11/69/2004 : Expected value '0', Actual value 'NaN'
 spidermonkey/ecma_3/RegExp/15.10.6.2-2.js	fail	error	FAILED! [reported from test()] Section 5 of test -
@@ -533,23 +489,19 @@ spidermonkey/ecma_5/misc/future-reserved-words.js	fail	error	FAILED! Implement F
 spidermonkey/ecma_5/strict/13.1.js	fail	assert	assertEq: got false, expected true
 spidermonkey/ecma_6/Array/iterator_edge_cases.js	fail	assert	assertEq: got Array Iterator.prototype.next called on an incompatible receiver, expected CallArrayIteratorMethodIfWrapped method called on incompatible Array Iterator
 spidermonkey/ecma_6/Array/toLocaleString.js	fail	assert	assertEq: got string, expected object
-spidermonkey/ecma_6/Class/boundFunctionSubclassing.js	fail	assert	assertEq: got false, expected true
 spidermonkey/ecma_6/Class/className.js	fail	assert	assertEq: got Anon, expected
 spidermonkey/ecma_6/Class/derivedConstructorInlining.js	fail	error	ReferenceError: a derived constructor must call super() before returning
 spidermonkey/ecma_6/Class/derivedConstructorTDZExplicitThis.js	fail	error	ReferenceError: "this" is not bound until super() has been called
 spidermonkey/ecma_6/Class/derivedConstructorTDZOffEdge.js	fail	error	ReferenceError: a derived constructor must call super() before returning
 spidermonkey/ecma_6/Class/derivedConstructorTDZReturnUndefined.js	fail	error	ReferenceError: a derived constructor must call super() before returning
-spidermonkey/ecma_6/Class/innerBinding.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception ReferenceError, no exception thrown
 spidermonkey/ecma_6/Class/newTargetDVG.js	fail	error	TypeError: undefined is not a function
-spidermonkey/ecma_6/Class/strictExecution.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception TypeError, no exception thrown
 spidermonkey/ecma_6/Class/superCallOrder.js	fail	error	TypeError: "super" is only valid in a derived constructor
 spidermonkey/ecma_6/Class/superPropDVG.js	fail	error	TypeError: undefined is not a function
 spidermonkey/ecma_6/Class/superPropDelete.js	fail	error	ReferenceError: a super reference cannot be deleted
 spidermonkey/ecma_6/Class/superPropHomeObject.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception TypeError, no exception thrown
 spidermonkey/ecma_6/Class/superPropOrdering.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception TypeError, no exception thrown
 spidermonkey/ecma_6/Date/toString-generic.js	fail	error	TypeError: Date.prototype.toString called on an incompatible receiver
-spidermonkey/ecma_6/Function/bound-length-and-name.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
-spidermonkey/ecma_6/Function/bound-non-constructable.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
+spidermonkey/ecma_6/Function/bound-length-and-name.js	fail	assert	assertEq: got bound hello world, expected hello world
 spidermonkey/ecma_6/Generators/delegating-yield-1.js	fail	error	TypeError: an iterator result must be an object
 spidermonkey/ecma_6/Generators/delegating-yield-2.js	fail	error	TypeError: an iterator result must be an object
 spidermonkey/ecma_6/Generators/delegating-yield-3.js	fail	assert	assertEq: got 0, expected [object Object]
@@ -572,7 +524,6 @@ spidermonkey/ecma_6/Reflect/setPrototypeOf.js	fail	error	Error: Uncaught Error: 
 spidermonkey/ecma_6/Reflect/surfaces.js	fail	assert	assertEq: got [object Reflect], expected [object Object]
 spidermonkey/ecma_6/Reflect/target.js	fail	assert	assertEq: got false, expected true
 spidermonkey/ecma_6/RegExp/constructor-constructor.js	fail	assert	assertEq: got true, expected false
-spidermonkey/ecma_6/RegExp/constructor-ordering-2.js	fail	assert	assertEq: got false, expected true
 spidermonkey/ecma_6/RegExp/descriptor.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception SyntaxError, no exception thrown
 spidermonkey/ecma_6/RegExp/escape.js	fail	assert	assertEq: got \\
 spidermonkey/ecma_6/RegExp/flag-accessors.js	fail	assert	Error: Uncaught Error: Assertion failed: expected exception SyntaxError, no exception thrown
@@ -592,7 +543,6 @@ spidermonkey/js1_2/regexp/RegExp_multiline_as_array.js	fail	error	FAILED! RegExp
 spidermonkey/js1_5/Array/regress-313153.js	fail	error	TypeError: cannot read property "apply" of undefined
 spidermonkey/js1_5/Date/regress-301738-02.js	fail	error	FAILED! 0/0/0 : Expected value 'Thu Nov 30 1899', Actual value 'Invalid Date'
 spidermonkey/js1_5/Date/regress-309925-02.js	fail	error	FAILED! Correctly parse Date strings with HH:MM(comment) : Expected value 'Thu Sep 24 0105 11:58:00 GMT-0752 (Pacific Daylight Time)', Actual value 'Invalid Date'
-spidermonkey/js1_5/Error/constructor-ordering.js	fail	assert	assertEq: got 0, expected 1
 spidermonkey/js1_5/Expressions/regress-394673.js	fail	error	SyntaxError: the expression nests too deeply (line 3, column 49986)
 spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [reported from test()] Section 5 of test -  : Expected value '[3, ,]', Actual value '[3, , ]'
 spidermonkey/js1_5/GC/regress-319980-01.js	fail	error	TypeError: "testFuncWatcher()" is not a function
@@ -620,11 +570,11 @@ spidermonkey/js1_8/genexps/regress-683738.js	fail	error	FAILED! [reported from t
 spidermonkey/js1_8/regress/regress-467495-05.js	fail	error	FAILED! [reported from test()] TCF_FUN_CLOSURE_VS_VAR is necessary : Expected value 'function x() {}', Actual value '1'
 spidermonkey/js1_8/regress/regress-467495-06.js	fail	error	FAILED! [reported from test()] TCF_FUN_CLOSURE_VS_VAR is necessary : Expected value '', Actual value 'Bad r[0]'
 spidermonkey/js1_8/regress/regress-469625-03.js	fail	assert	FAILED! [reported from test()] Do not assert: script->objectsOffset != 0 : Expected value 'TypeError: (intermediate value)[Symbol.iterator](...).next(...).value is null', Actual value 'TypeError: cannot read property "Symbol(Symbol.iterator)" of null'
-spidermonkey/js1_8_1/extensions/regress-477187.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/extensions/regress-477187.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	timeout	Test timed out
-spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	error	Error: killed by SIGKILL
+spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_8_1/regress/regress-479430-05.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_8_1/strict/generator-eval-arguments.js	fail	assert	assertEq: got false, expected true
@@ -660,17 +610,11 @@ v8/es6/array-concat-spreadable-arraylike-proxy.js	fail	error	Failure: expected <
 v8/es6/array-concat-spreadable-nonarraylike-proxy.js	fail	error	Failure: expected <2> found <3>
 v8/es6/array-concat-unspreadable-arraylike-proxy.js	fail	error	Failure: expected <2> found <3>
 v8/es6/array-concat-unspreadable-nonarraylike-proxy.js	fail	error	Failure: expected <1> found <2>
-v8/es6/block-const-assign-sloppy.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <TypeError>
-v8/es6/block-const-assign.js	fail	error	Object <{}> is not an instance of <ReferenceError> but of <TypeError>
-v8/es6/block-eval-var-over-let.js	fail	error	Failure: expected <true> found <false>
-v8/es6/block-let-semantics-sloppy.js	fail	error	unreachable
-v8/es6/block-let-semantics.js	fail	error	unreachable
-v8/es6/block-scope-class.js	fail	error	Did not throw exception, expected ReferenceError
 v8/es6/block-sloppy-function.js	fail	error	Failure: expected <"function"> found <"object">
 v8/es6/completion.js	fail	error	Failure: expected <"undefined"> found <2>
 v8/es6/computed-property-names-classes.js	fail	error	TypeError: undefined is not a function
 v8/es6/computed-property-names-object-literals-methods.js	fail	error	TypeError: undefined is not a function
-v8/es6/destructuring.js	fail	error	SyntaxError: identifier "f" has already been declared (test.js)
+v8/es6/destructuring.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es6/generators-iteration.js	fail	error	TypeError: undefined is not a function
 v8/es6/generators-states.js	fail	error	TypeError: cannot read property "next" of undefined
 v8/es6/iteration-semantics.js	fail	error	Failure: expected <"Iterator result null is not an object"> found <"an iterator result must be an object">
@@ -680,10 +624,9 @@ v8/es6/object-tostring.js	fail	error	Failure: expected <"[object global]"> found
 v8/es6/promise-all-overflow-1.js	fail	assert	Test262Error: promise was expected to reject
 v8/es6/proxies-accesschecks.js	fail	assert	Object <{"message":"unreachable"}> is not an instance of <TypeError> but of <Test262Error>
 v8/es6/proxies-apply.js	fail	assert	Object <{"message":"unreachable"}> is not an instance of <TypeError> but of <Test262Error>
-v8/es6/proxies-bind.js	fail	error	Error: Uncaught Error: quickjs: internal error: runtime error: invalid memory address or nil pointer dereference
 v8/es6/proxies-for.js	fail	error	Failure: expected <["t1","t2","p1","p2"]> found <["t1","t2"]>
 v8/es6/proxies-get-own-property-descriptor.js	fail	error	Failure: expected <{"value":345,"configurable":true,"enumerable":false,"writable":false}> found <{"value":345,"configurable":true}>
-v8/es6/proxies-json.js	fail	error	Error: killed by SIGKILL
+v8/es6/proxies-json.js	fail	error	Error: fatal error: runtime: out of memory
 v8/es6/proxies-ownkeys.js	fail	error	Did not throw exception, expected TypeError
 v8/es6/proxies-with-unscopables.js	fail	assert	Failure: expected <["has assertEquals","has x","get Symbol(Symbol.unscopables)","get x"]> found <["has assertEquals","has x","get Symbol(Symbol.unscopables)","has x","get x"]>
 v8/es6/reflect-construct.js	fail	error	Failure: expected <"() => {} is not a constructor"> found <"Reflect.construct requires a constructor">
@@ -699,19 +642,16 @@ v8/es6/unicode-regexp-ignore-case-noi18n.js	fail	error	Failure: expected <false>
 v8/es6/unicode-regexp-ignore-case.js	fail	error	Failure: expected <["𑢪𑣊","𑢪"]> found <null>
 v8/es7/exponentiation-operator.js	fail	error	Did not throw exception, expected SyntaxError
 v8/es8/async-await-interleaved.js	fail	assert	Test262Error: Failure: expected <7> found <9>
-v8/eval-enclosing-function-name.js	fail	error	Failure: expected <"number"> found <"function">
 v8/extinction/array.js	fail	error	Failure: expected <undefined> found <undefined>
 v8/function-call.js	fail	error	Failure: expected <true> found <false>
-v8/function-name-eval-shadowed.js	fail	error	Failure: expected <200> found <undefined>
 v8/function.js	fail	error	Failure: expected <"undefined"> found <"function">
 v8/fuzz-accessors.js	fail	error	TypeError: RegExp.$1 is only readable through RegExp itself
 v8/global-prototypes.js	fail	error	Failure: expected <null> found <{}>
-v8/harmony/aggregate-error.js	fail	error	Failure: expected <1> found <3>
 v8/harmony/async-for-of-non-iterable.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/base64-streaming-chunk-boundaries.js	fail	error	Failure: expected <5> found <4>
+v8/harmony/bigint/regressions.js	fail	error	Error: fatal error: runtime: out of memory
 v8/harmony/bigint/tostring-toolong.js	fail	error	Failure: expected <true> found <false>
 v8/harmony/class-static-blocks.js	fail	error	Did not throw exception while parsing
-v8/harmony/eval-param-scoping.js	fail	error	SyntaxError: "b" is already bound by the parameter list (line 1, column 1)
 v8/harmony/function-tostring.js	fail	error	Failure: expected <"function f() { [native code] }"> found <"function …
 v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0>
 v8/harmony/modules-import-attributes-4.js	fail	assert	SyntaxError: unsupported import attribute "notARealAssertion" (modules-import-attributes-4.js:610:79)
@@ -721,16 +661,15 @@ v8/harmony/optional-chaining.js	fail	error	Error: Uncaught Error: Expected Synta
 v8/harmony/private-fields-nonextensible-global-proxy-no-lazy-feedback.js	fail	error	TypeError: cannot add Symbol(#privateField) to a non-extensible object
 v8/harmony/promise-any-overflow-1.js	fail	assert	Test262Error: promise was expected to reject
 v8/harmony/promise-prototype-finally.js	fail	assert	Test262Error: Failure: expected <6> found <12>
-v8/harmony/public-instance-class-fields.js	fail	error	Failure: expected <[1,2,3,4,5,6,7,8,9]> found <[1,2,4,3,5,6,7,8,9]>
-v8/harmony/public-static-class-fields.js	fail	error	Failure: expected <[1,2,3,4,5,6,7,8,9]> found <[1,2,4,3,5,6,7,8,9]>
+v8/harmony/public-instance-class-fields.js	fail	error	TypeError: undefined is not a function
+v8/harmony/public-static-class-fields.js	fail	error	Failure: expected <""> found <"z">
 v8/harmony/regexp-property-binary.js	fail	error	SyntaxError: invalid regular expression: /\\p{WSpace}/: unknown Unicode property "WSpace" (test.js)
 v8/harmony/regress/regress-463528051.js	fail	error	Failure: expected <true> found <false>
 v8/hex-parsing.js	fail	error	Failure: expected <1152921504606847200> found <1152921504606847000>
-v8/indexed-value-properties.js	fail	error	Failure: expected <0> found <undefined>
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"unterminated string in JSON">
 v8/json-stringify-recursive.js	fail	error	Did not throw exception, expected RangeError
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.3535824227661827>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.6857365479498793>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-init1.js	fail	error	TypeError: 5 is not a function
 v8/modules-init3.js	fail	error	Object <{}> is not an instance of <TypeError> but of <ReferenceError>
@@ -746,7 +685,6 @@ v8/realm-property-access.js	fail	error	Did not throw exception, expected TypeErr
 v8/regexp-capture-3.js	fail	error	SyntaxError: regular expression is too complex
 v8/regexp-unicode-sets.js	fail	error	Failure: expected <["a"]> found <[""]>
 v8/regexp/drain.js	fail	error	SyntaxError: regular expression is too complex
-v8/regress-crbug-370694832.js	fail	error	Did not throw exception
 v8/regress/redeclaration-error-types.js	fail	error	Object <{}> is not an instance of <SyntaxError> but of <TypeError>
 v8/regress/regress-1002827.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-1006640.js	fail	error	Did not throw exception, expected TypeError
@@ -754,7 +692,7 @@ v8/regress/regress-1006670.js	fail	error	Did not throw exception, expected Range
 v8/regress/regress-1018871.js	fail	error	RangeError: maximum call stack size exceeded
 v8/regress/regress-10931.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-1122.js	fail	error	Error: Uncaught Error: internal error: f has no register code
-v8/regress/regress-1132.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-1132.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
 v8/regress/regress-1158124.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-1166138.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-1170.js	fail	error	unreachable
@@ -770,7 +708,7 @@ v8/regress/regress-1980.js	fail	error	Failure: expected <"Method Error.prototype
 v8/regress/regress-2470.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-2686.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-3159.js	fail	error	Failure: expected <"start offset of Uint32Array should be a multiple of 4"> found <"the byte offset must be a multiple of 4">
-v8/regress/regress-331074427.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-331074427.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-3404.js	fail	error	TypeError: cannot read property "get" of undefined
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError
 v8/regress/regress-380416869.js	fail	error	Did not throw exception
@@ -785,17 +723,13 @@ v8/regress/regress-505116710.js	fail	error	Did not throw exception
 v8/regress/regress-509312809.js	fail	error	RangeError: the typed array length is too large
 v8/regress/regress-514732056.js	fail	error	Did not throw exception, expected Error
 v8/regress/regress-522126182.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-540.js	fail	error	Failure: expected <5> found <4>
-v8/regress/regress-5454.js	fail	error	Did not throw exception, expected ReferenceError
 v8/regress/regress-5566.js	fail	error	Failure (lastMatch): expected <true> found <false>
 v8/regress/regress-557076207.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-566974791.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-566974791.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-567827593.js	fail	error	Did not throw exception, expected TypeError
 v8/regress/regress-573037572.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-573263262.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-574222006.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-575418457.js	fail	error	Failure: expected <[42,42]> found <[42,null]>
-v8/regress/regress-575419542.js	fail	error	SyntaxError: "arguments" is already bound by the parameter list (line 1, column 1)
 v8/regress/regress-576897250.js	fail	timeout	Test timed out
 v8/regress/regress-577171066.js	fail	error	TypeError: "super" is only valid in a derived constructor
 v8/regress/regress-577318603.js	fail	error	TypeError: cannot add Symbol(#p) to a non-extensible object
@@ -803,8 +737,7 @@ v8/regress/regress-578481635.js	fail	error	Did not throw exception, expected Syn
 v8/regress/regress-578775.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-581.js	fail	timeout	Test timed out
 v8/regress/regress-586878505.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-5927.js	fail	error	Did not throw exception, expected TypeError
-v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-599414-array-concat-fast-path.js	fail	error	Error: SIGSEGV: segmentation violation
 v8/regress/regress-610633.js	fail	error	Failure: expected <42> found <3>
 v8/regress/regress-6142.js	fail	error	Failure: expected <"Illegal continue statement: 'a' does not denote an iteration statement"> found <"\\"a\\" does not label an iteration statement (line 1, column 15)">
 v8/regress/regress-6288.js	fail	error	Failure: expected <"pt-BR"> found <"en-US">
@@ -815,7 +748,6 @@ v8/regress/regress-791334.js	fail	error	Failure: expected <undefined> found <[ob
 v8/regress/regress-8630.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-8659.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-896326.js	fail	error	Did not throw exception, expected RangeError
-v8/regress/regress-900966.js	fail	error	Failure: expected <undefined> found <"x">
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError>
 v8/regress/regress-crbug-1018611-2.js	fail	error	Did not throw exception, expected SyntaxError
 v8/regress/regress-crbug-1041232.js	fail	error	Failure: expected <42> found <0>
@@ -841,12 +773,9 @@ v8/regress/regress-crbug-516592.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-592340.js	fail	timeout	Test timed out
 v8/regress/regress-crbug-621611.js	fail	error	Failure: expected <0.43429448190325176> found <0.4342944819032518>
 v8/regress/regress-crbug-663410.js	fail	error	Did not throw exception
-v8/regress/regress-crbug-669540.js	fail	error	Did not throw exception, expected ReferenceError
 v8/regress/regress-crbug-702798.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-crbug-714696.js	fail	error	TypeError: undefined is not a constructor
 v8/regress/regress-crbug-789764.js	fail	error	SyntaxError: expected ";" but found punctuator ")" (test.js)
-v8/regress/regress-crbug-807096.js	fail	error	Did not throw exception, expected ReferenceError
-v8/regress/regress-crbug-808192.js	fail	error	TypeError: undefined is not a function
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception
 v8/regress/regress-crbug-902610.js	fail	error	Error: Uncaught Error: internal error:  has no register code
 v8/regress/regress-crbug-902672.js	fail	error	Object <{}> is not an instance of <TypeError> but of <RangeError>

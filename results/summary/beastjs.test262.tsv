@@ -35,7 +35,7 @@ test/annexB/built-ins/String/prototype/replaceAll/custom-replacer-emulates-undef
 test/annexB/built-ins/String/prototype/search/custom-searcher-emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 test/annexB/built-ins/String/prototype/split/custom-splitter-emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 test/annexB/built-ins/TypedArrayConstructors/from/iterator-method-emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
-test/annexB/language/eval-code/direct/script-decl-lex-no-collision.js	fail	error	ReferenceError: 'test262Fn' is not defined
+test/annexB/language/eval-code/direct/script-decl-lex-no-collision.js	fail	error	Expected SameValue(«function test262Fn() {}», «1») to be true
 test/annexB/language/expressions/assignment/dstr/array-pattern-emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 test/annexB/language/expressions/assignment/dstr/object-pattern-emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
 test/annexB/language/expressions/coalesce/emulates-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine

@@ -1,4 +1,3 @@
-duktape/bi-array/test-bi-array-proto-concat-isconcatspreadable.js	fail	error	output differs at line 9: expected 'has 0', got 'get 0' at test.js(31)
 duktape/bi-date/test-bi-date-parse-iso8601.js	fail	error	output differs at line 1: expected '0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0', got '0 28800000 0 28800000 0 28800000 0 0 0 0 0 0 0 28800000 0 28800000 0 28800000 0 28800000 0 28800000 0 28800000' at test.js(31)
 duktape/bi-date/test-bi-date-prototype.js	fail	error	TypeError: Method Date.prototype.toString is called on incompatible receiver at toString (native)
 duktape/bi-date/test-bi-date-tzoffset.js	fail	error	output differs at line 1: expected '', got 'timevalue -7951405219200000: offset not a whole number (typeof t=number, t=472.96666666666664)' at test.js(31)
@@ -49,7 +48,7 @@ duktape/bug/test-bug-regexp-noncapturing-parse.js	fail	error	output differs at l
 duktape/bug/test-bug-scope-segv-gh2448.js	fail	error	Error: killed by SIGKILL
 duktape/bug/test-bug-string-replace-assert-gh492.js	fail	error	output differs at line 1: expected '', got 'TypeError' at test.js(31)
 duktape/bug/test-bug-unwind-gh2021.js	fail	error	Error: killed by SIGKILL
-duktape/bug/test-bug-valstack-assert-gh2024.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+duktape/bug/test-bug-valstack-assert-gh2024.js	fail	error	Error: SIGSEGV: segmentation violation
 duktape/dev/test-dev-assign-eval-order-5.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
 duktape/dev/test-dev-assign-lhs.js	fail	error	output differs at line 1: expected 'ReferenceError', got 'SyntaxError' at test.js(31)
 duktape/dev/test-dev-compiler-reclimit1.js	fail	error	output differs at line 2: expected 'RangeError', got 'SyntaxError' at test.js(31)
@@ -82,8 +81,8 @@ duktape/lex/test-lex-comments-shebang.js	fail	error	output differs at line 1: ex
 duktape/lex/test-lex-legacy-octal-string.js	fail	error	output differs at line 19: expected '8 "foo\\8bar" foo8bar', got '8 "foo\\8bar" SyntaxError' at test.js(31)
 duktape/lex/test-lex-regexp-stmts.js	fail	error	output differs at line 57: expected 'true             - try { throw 123 } catch (e) { /foo/.test("bar") } finally { /foo/.test("foo") }', got 'false            - try { throw 123 } catch (e) { /foo/.test("bar") } finally { /foo/.test("foo") }' at test.js(31)
 duktape/lex/test-lex-unterminated-hex-uni-escape.js	fail	error	output differs at line 2: expected '1 u', got 'SyntaxError: SyntaxError: Unexpected token ILLEGAL at <eval>:1:1' at test.js(31)
-duktape/misc/test-misc-e51-corrections.js	fail	error	SyntaxError: SyntaxError: Unexpected token else at <eval>:2:2 at test.js(101)
-duktape/misc/test-misc-strings-overflows.js	fail	error	Error: fatal error: runtime: out of memory
+duktape/misc/test-misc-e51-corrections.js	fail	error	SyntaxError: SyntaxError: Unexpected token else at <eval>:2:2 at test.js(96)
+duktape/misc/test-misc-strings-overflows.js	fail	error	Error: SIGSEGV: segmentation violation
 duktape/numconv/test-numconv-parse-limits.js	fail	error	output differs at line 11: expected '1e+100', got 'Infinity' at test.js(31)
 duktape/prop/test-prop-defown-strobj-redef-value.js	fail	error	output differs at line 2: expected 'allowed', got 'TypeError' at test.js(31)
 duktape/prop/test-prop-defown-typedarray-1.js	fail	error	Error: panic: runtime error: invalid memory address or nil pointer dereference [recovered, repanicked]
@@ -102,7 +101,7 @@ duktape/regexp/test-regexp-quantifier-copies.js	fail	error	output differs at lin
 duktape/spec/test-spec-redeclare-global-nonconfig-plain.js	fail	error	TypeError: Cannot redefine global function 'NaN' at test.js(3)
 duktape/spec/test-spec-setprototypeof-proxy-proto-loop.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceError', got '7 SyntaxError' at test.js(31)
-duktape/stmt/test-stmt-func-stmt-nonstrict.js	fail	error	ReferenceError: a is not defined at test.js(43)
+duktape/stmt/test-stmt-func-stmt-nonstrict.js	fail	error	ReferenceError: a is not defined at test.js(38)
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><56320>bar<55723><57325>quux<55296>baz<56320>quuux<56320><55296>quuuux"', got '"foo<55296><56320>bar<55723><57325>quux\\ud800baz\\udc00quuux\\udc00\\ud800quuuux"' at test.js(31)
 goquickjs/annexb/TestAnnexB.js	fail	error	case 17: got 'undefined', expected 'function'
 goquickjs/annexb/TestAnnexBAliasAtTheDeclaration.js	fail	error	case 0: got 'undefined', expected 'number'
@@ -122,7 +121,6 @@ goquickjs/arraylike/TestArrayFromAsync-6.js	fail	error	TypeError: Object has no 
 goquickjs/arraylike/TestArrayFromAsync-7.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(31)
 goquickjs/arraylike/TestArrayFromAsync-8.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(24)
 goquickjs/arraylike/TestArrayFromAsync-9.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(27)
-goquickjs/arraylike/TestArrayHolesThroughTheChain.js	fail	error	got '[1,null,3,null,5]:5:0,2,4 | [null,3,null]:3:1 | -1 | true | [1,null,3,null,5,6]:6:0,2,4,5 | [2,null,6,null,10]:5:0,2,4 | 3 | [1,"AP",3,null,5]:5:0,1,2,4 | 1 | [1,"AP",3,5]:4:0,1,2,3 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"G",5]:5:0,2,3,4 | get3 | [1,"PX",3]:3:0,1,2 |...', expected '[1,null,3,null,5]:5:0,2,4 | [null,3,null]:3:1 | -1 | true | [1,null,3,null,5,6]:6:0,2,4,5 | [2,null,6,null,10]:5:0,2,4 | 3 | [1,"AP",3,null,5]:5:0,1,2,4 | 1 | [1,"AP",3,5]:4:0,1,2,3 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"OP",5]:5:0,2,3,4 | [1,null,3,"G",5]:5:0,2,3,4 | get3 | [1,"PX",3]:3:0,1,2 |...' at test.js(14)
 goquickjs/arrayspecies/TestArraySort.js	fail	error	Error: panic: runtime error: index out of range [2] with length 1 [recovered, repanicked]
 goquickjs/async_loader/TestAsyncModuleLoaderCancels.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderCancels.js:275:11
 goquickjs/async_loader/TestAsyncModuleLoaderClose.js	fail	error	SyntaxError: Unexpected reserved word at TestAsyncModuleLoaderClose.js:275:11
@@ -292,7 +290,7 @@ graaljs/GR-53897.js	fail	error	error expected for: () => BigInt.asUintN(n, -1n) 
 graaljs/GR-54098.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'yudgs' at test.js
 graaljs/GR-54110-typed-array-elements.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(10))
 graaljs/GR-56527.js	fail	error	ReferenceError: Intl is not defined at test.js(21)
-graaljs/GR-56529.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+graaljs/GR-56529.js	fail	error	Error: killed by SIGKILL
 graaljs/GR-56677.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'digymsv' at test.js
 graaljs/GR-56689.js	fail	error	Error: killed by SIGKILL
 graaljs/GR-56690.js	fail	error	RangeError: Maximum BigInt size exceeded at test.js(132)
@@ -309,8 +307,8 @@ graaljs/GR-75118.js	fail	error	not the same: expected [8], got [undefined] at te
 graaljs/GR-75167.js	fail	error	not the same: expected [value,proto], got [proto,value] at test.js(14)
 graaljs/GR-75168.js	fail	error	not the same: expected [true], got [false] at test.js(14)
 graaljs/GR-78894.js	fail	error	error expected for: () => new Function('let {...rest,} = {};') at test.js(14)
-graaljs/array_integrity_level.js	fail	error	Error: fatal error: runtime: out of memory
-graaljs/array_materialized_integrity.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+graaljs/array_integrity_level.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+graaljs/array_materialized_integrity.js	fail	error	Error: fatal error: runtime: out of memory
 graaljs/array_splice_integrity.js	fail	error	not the same: expected [function TypeError() { [native code] }], got [undefined] at test.js(14)
 graaljs/array_splice_large_length.js	fail	error	Error: killed by SIGKILL
 graaljs/array_splice_remove_range_offset.js	fail	error	Error: killed by SIGKILL
@@ -442,7 +440,7 @@ jerryscript/regression-test-issue-1616.js	fail	error	Error: fatal error: runtime
 jerryscript/regression-test-issue-2105.js	fail	error	TypeError: Cannot redefine global function 'b' at <eval>:1:1(1)
 jerryscript/regression-test-issue-2182.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-2190.js	fail	assert	assertion failed: false at test.js(14)
-jerryscript/regression-test-issue-2258-2963.js	fail	error	Error: killed by SIGKILL
+jerryscript/regression-test-issue-2258-2963.js	fail	timeout	Test timed out
 jerryscript/regression-test-issue-2448.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-2905.js	fail	assert	assertion failed: false at test.js(14)
 jerryscript/regression-test-issue-3063.js	fail	error	Error: fatal error: runtime: out of memory
@@ -485,10 +483,9 @@ jillclimb/array_builtin/public/bound_prototype_realm.js	fail	error	got 'false', 
 jillclimb/array_builtin/public/freeze_during_length_conversion.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_builtin/public/rejected_slice_length.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_builtin/public/sparse_concat_into_aliased_input.js	fail	error	Error: killed by SIGKILL
+jillclimb/array_builtin/public/sparse_splice_observes_new_proxy.js	fail	error	Error: killed by SIGKILL
 jillclimb/array_builtin/public/species.js	fail	error	got 'false', expected 'true' at test.js(14)
-jillclimb/array_callback/public/intercepted_after_gap.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_callback/public/live_inherited_presence.js	fail	error	Error: 1 at get (test.js(10))
-jillclimb/array_callback/public/sparse_reverse_reduction.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_concat/rejected_species_writes.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_concat/species_target.js	fail	error	Error: 98 at length (test.js(19))
 jillclimb/array_from/public/definition_and_length.js	fail	error	got 'false', expected 'true' at test.js(14)
@@ -520,8 +517,7 @@ jillclimb/array_join/public/locale_method_errors.js	fail	error	ReferenceError: o
 jillclimb/array_join/public/locales.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_join/public/typed_locale_effects.js	fail	error	Error: 42 at test.js(15)
 jillclimb/array_join/public/typed_separator_effects.js	fail	error	TypeError: Object has no member 'resize' at toString (<eval>:6:13(4))
-jillclimb/array_search/live_lookup_3.js	fail	error	got 'false', expected 'true' at test.js(14)
-jillclimb/array_search/observable_absence_2.js	fail	error	Error: 4 at has (<eval>:3:7(2))
+jillclimb/array_search/live_lookup.js	fail	error	Error: 9 at get (test.js(2))
 jillclimb/array_sort/public/resized_receiver.js	fail	error	got 'false', expected 'true' at test.js(14)
 jillclimb/array_splice/aliased_result.js	fail	error	Error: panic: runtime error: slice bounds out of range [3:2] [recovered, repanicked]
 jillclimb/array_splice/insertion_order.js	fail	error	got 'false', expected 'true' at test.js(14)
@@ -662,7 +658,6 @@ jillclimb/format_object/embedding/guest_errors_8.js	fail	error	expected a TypeEr
 jillclimb/format_object/embedding/guest_errors_9.js	fail	error	expected a TypeError, got ReferenceError: Intl is not defined at test.js(14)
 jillclimb/format_object/embedding/isolated_formatters.js	fail	error	ReferenceError: Intl is not defined at test.js(19)
 jillclimb/format_object/embedding/native_stack.js	fail	error	ReferenceError: Intl is not defined at test.js(20)
-jillclimb/format_object/embedding/no_ambient_clock.js	fail	error	ReferenceError: Intl is not defined at test.js(20)
 jillclimb/format_object/embedding/range_conversion_order.js	fail	error	ReferenceError: Intl is not defined at test.js(20)
 jillclimb/format_object/embedding/resolved_options_are_own_data.js	fail	error	ReferenceError: Intl is not defined at test.js(20)
 jillclimb/function_source/retained_marker_boundary.js	fail	error	got 'false', expected 'true' at test.js(14)
@@ -1170,7 +1165,6 @@ lumen/scatter_stores_recheck_field_views_on_each_entry.js	fail	error	TypeError: 
 lumen/search_respects_view_bounds_and_exact_element_values.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(413)
 lumen/search_revalidates_after_from_index_coercion.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(4))
 lumen/splice_rechecks_descriptors_after_user_code.js	fail	error	Error: Error: splice at Error (native)
-lumen/stack_receiver_store_rechecks_coercion_and_clamping.js	fail	error	got 'true,0,0,true,0,0,true,0,0,true,0,0,true,0,0,true,1,1,true,2,2,true,254,254,true,255,255,true,-1,-1,true,0,0,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,254,254,true,255,255,true,0,0,true,255,255,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,254,...', expected 'true,0,0,true,0,0,true,0,0,true,0,0,true,0,0,true,1,1,true,2,2,true,254,254,true,255,255,true,-1,-1,true,4096,4096,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,true,254,254,true,255,255,true,0,0,true,255,255,true,0,0,true,0,0,true,255,255,true,0,0,true,0,0,true,2,2,true,2,2,tru...' at test.js(14)
 lumen/string_range_validation_expires_when_an_element_changes.js	fail	error	got '1,0,/1,0,/2,0,', expected '1,0,oooo/1,0,two/2,0,two' at test.js(14)
 lumen/temporal_feature_installs_the_temporal_surface.js	fail	error	got 'undefined', expected 'function' at test.js(14)
 lumen/tests/annexb_block_func_conflict.js	fail	error	ReferenceError: h is not defined at test.js(43)
@@ -1182,8 +1176,6 @@ lumen/tests/array_from_async-1.js	fail	error	TypeError: Object has no member 'fr
 lumen/tests/array_from_async-2.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(31)
 lumen/tests/array_from_async-3.js	fail	error	TypeError: Object has no member 'fromAsync' at test.js(31)
 lumen/tests/array_from_async-4.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-lumen/tests/array_iteration_proxy_receiver.js	fail	error	got '3', expected '2' at test.js(14)
-lumen/tests/array_search_rechecks_holes_callbacks_and_proxies.js	fail	error	got '174g0g1g2g0g1', expected '174h0g0h1h2g2g0g1' at test.js(14)
 lumen/tests/arraybuffer_accessor_getters.js	fail	error	got ',', expected 'true,16' at test.js(14)
 lumen/tests/async_disposable_stack-0.js	fail	error	got 'undefined', expected 'symbol' at test.js(14)
 lumen/tests/async_disposable_stack-1.js	fail	error	ReferenceError: AsyncDisposableStack is not defined at test.js(25)
@@ -1255,22 +1247,22 @@ lumen/tests/typedarray_iteration_semantics.js	fail	error	TypeError: Object has n
 lumen/tests/typedarray_subarray_semantics.js	fail	error	case 0: TypeError: Object has no member 'resize' at test.js(31)
 lumen/typedarray_constructor_copies_internal_elements.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(186)
 lumen/typedarray_set_preserves_bytes_overlap_and_validation.js	fail	error	TypeError: Object has no member 'resize' at test.js(220)
-quickjs/array-fromasync-enumerable.js	fail	error	SyntaxError: Unexpected identifier at array-fromasync-enumerable.js:298:23
+quickjs/array-fromasync-enumerable.js	fail	error	SyntaxError: Unexpected identifier at array-fromasync-enumerable.js:300:23
 quickjs/array-sort-identical-values.js	fail	error	Error: panic: runtime error: index out of range [3] with length 3 [recovered, repanicked]
-quickjs/async-generator-queue.js	fail	error	SyntaxError: Unexpected identifier at async-generator-queue.js:323:14
-quickjs/async-generator-reentry.js	fail	error	SyntaxError: Unexpected identifier at async-generator-reentry.js:328:11
+quickjs/async-generator-queue.js	fail	error	SyntaxError: Unexpected identifier at async-generator-queue.js:325:14
+quickjs/async-generator-reentry.js	fail	error	SyntaxError: Unexpected identifier at async-generator-reentry.js:330:11
 quickjs/atomics-store-leak.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
 quickjs/bug1296.js	fail	error	TypeError: Object has no member 'resize' at get (test.js(7))
 quickjs/bug1301.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
 quickjs/bug1302.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
 quickjs/bug1305.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
-quickjs/bug1352.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(31)
-quickjs/bug1354.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js(27)
+quickjs/bug1352.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(26)
+quickjs/bug1354.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js(22)
 quickjs/bug1355.js	fail	error	SyntaxError: Async generators are not supported yet at test.js
-quickjs/bug1564.js	fail	error	ReferenceError: DisposableStack is not defined at test.js(24)
+quickjs/bug1564.js	fail	error	ReferenceError: DisposableStack is not defined at test.js(19)
 quickjs/bug1591.js	fail	assert	assertion failed: got |undefined|, expected |too many named groups| at test.js(14)
-quickjs/bug1598.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js(28)
-quickjs/bug1661.js	fail	error	ReferenceError: AsyncDisposableStack is not defined at test.js(32)
+quickjs/bug1598.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js(23)
+quickjs/bug1661.js	fail	error	ReferenceError: AsyncDisposableStack is not defined at test.js(27)
 quickjs/bug1672/Array.prototype.every.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.filter.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1672/Array.prototype.find.js	fail	error	Error: killed by SIGKILL
@@ -1287,34 +1279,34 @@ quickjs/bug1672/Array.prototype.reduceRight.js	fail	error	Error: killed by SIGKI
 quickjs/bug1672/Array.prototype.some.js	fail	error	Error: killed by SIGKILL
 quickjs/bug1691.js	fail	assert	assertion failed: got |false|, expected |true| (exception expected) at test.js(14)
 quickjs/bug1735.js	fail	error	Error: fatal error: runtime: out of memory
-quickjs/bug1795.js	fail	error	SyntaxError: Unexpected identifier at bug1795.js:297:23
+quickjs/bug1795.js	fail	error	SyntaxError: Unexpected identifier at bug1795.js:299:23
 quickjs/bug1865.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
 quickjs/bug1908.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
 quickjs/bug1916.js	fail	error	Error: fail at value (test.js(2))
-quickjs/bug39/2.js	fail	error	SyntaxError: Unexpected identifier at 2.js:296:21
-quickjs/bug39/3.js	fail	error	SyntaxError: Unexpected identifier at 3.js:297:21
+quickjs/bug39/2.js	fail	error	SyntaxError: Unexpected identifier at 2.js:298:21
+quickjs/bug39/3.js	fail	error	SyntaxError: Unexpected identifier at 3.js:299:21
 quickjs/bug492.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(4))
 quickjs/bug567.js	fail	error	SyntaxError: Unexpected reserved word at bug567.js:294:1
 quickjs/bug633/0.js	fail	error	SyntaxError: Identifier 'undefined' has already been declared at test.js(1)
 quickjs/bug633/1.js	fail	error	SyntaxError: Identifier 'undefined' has already been declared at test.js(1)
-quickjs/bug645/2.js	fail	error	TypeError: Object has no member 'resize' at test.js(39)
-quickjs/bug648.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(24)
-quickjs/bug652.js	fail	error	ReferenceError: WeakRef is not defined at test.js(24)
+quickjs/bug645/2.js	fail	error	TypeError: Object has no member 'resize' at test.js(34)
+quickjs/bug648.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(19)
+quickjs/bug652.js	fail	error	ReferenceError: WeakRef is not defined at test.js(19)
 quickjs/bug775.js	fail	error	Error: killed by SIGKILL
 quickjs/bug776.js	fail	error	Error: killed by SIGKILL
 quickjs/bug832.js	fail	error	SyntaxError: Unexpected reserved word at bug832.js:294:1
-quickjs/bug988.js	fail	error	TypeError: Object has no member 'resize' at test.js(46)
+quickjs/bug988.js	fail	error	TypeError: Object has no member 'resize' at test.js(41)
 quickjs/destructured-export.js	fail	error	SyntaxError: Unexpected reserved word at destructured-export.js:294:1
-quickjs/detect_module/0.js	fail	error	SyntaxError: Unexpected identifier at 0.js:292:7
-quickjs/detect_module/1.js	fail	error	SyntaxError: Unexpected identifier at 1.js:293:7
+quickjs/detect_module/0.js	fail	error	SyntaxError: Unexpected identifier at 0.js:294:7
+quickjs/detect_module/1.js	fail	error	SyntaxError: Unexpected identifier at 1.js:295:7
 quickjs/dynamic_import_rejection_handled.js	fail	error	SyntaxError: Unexpected reserved word at dynamic_import_rejection_handled.js:294:1
 quickjs/eval-closure-var-limit.js	fail	assert	assertion failed: got |false|, expected |true| at test.js(14)
-quickjs/finalization-registry-unregister.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(25)
-quickjs/for-await-normal-close.js	fail	error	SyntaxError: Unexpected token await at for-await-normal-close.js:306:9
+quickjs/finalization-registry-unregister.js	fail	error	ReferenceError: FinalizationRegistry is not defined at test.js(20)
+quickjs/for-await-normal-close.js	fail	error	SyntaxError: Unexpected token await at for-await-normal-close.js:308:9
 quickjs/for-await-using-sync.js	fail	error	SyntaxError: Unexpected reserved word at for-await-using-sync.js:294:1
 quickjs/import-attributes-identity.js	fail	error	SyntaxError: Unexpected reserved word at import-attributes-identity.js:294:1
 quickjs/json-parse-source-many-keys.js	fail	error	TypeError: Cannot read property 'source' of undefined at test.js(9)
-quickjs/module-failed-resolution.js	fail	error	SyntaxError: Unexpected reserved word at module-failed-resolution.js:299:15
+quickjs/module-failed-resolution.js	fail	error	SyntaxError: Unexpected reserved word at module-failed-resolution.js:301:15
 quickjs/new-super.js	fail	assert	assertion failed: got |false|, expected |true| (new super();) at test.js(14)
 quickjs/null_or_undefined.js	fail	assert	assertion failed: got |Cannot read property 'x' of undefined|, expected |cannot read property 'x' of null| at test.js(14)
 quickjs/reexport-error-module.js	fail	error	SyntaxError: Unexpected reserved word at reexport-error-module.js:294:1
@@ -1322,7 +1314,7 @@ quickjs/regexp-delete-lastindex-recompile.js	fail	assert	assertion failed: got |
 quickjs/resize_array_buffer_index_valueOf.js	fail	error	TypeError: Object has no member 'resize' at valueOf (test.js(4))
 quickjs/test_language.js	fail	error	SyntaxError: Unexpected identifier at test.js
 quickjs/test_string_exports.js	fail	error	SyntaxError: Unexpected reserved word at test_string_exports.js:294:1
-quickjs/typedarray-lastindexof-shrink.js	fail	error	TypeError: Object has no member 'resize' at test.js(85)
+quickjs/typedarray-lastindexof-shrink.js	fail	error	TypeError: Object has no member 'resize' at test.js(80)
 quickjs/typedarray-subarray-species.js	fail	assert	assertion failed: got |3|, expected |2| at test.js(14)
 quickjs/var-limit-ignored-failure.js	fail	assert	assertion failed: got |false|, expected |true| (return arguments; })) at test.js(14)
 quickjs/wasi-stack-limit.js	fail	error	Error: killed by SIGKILL
@@ -1337,7 +1329,7 @@ rhino/es6/array-iterator-generic.js	fail	error	iteratorNext failed: {"value":[0,
 rhino/es6/collection-iterator.js	fail	error	Failure: expected <{}> found <{}> at test.js(14)
 rhino/es6/number.js	fail	error	Failure: expected <"RangeError: Precision -2 out of range."> found <"RangeError: toFixed() precision must be between 0 and 100"> at test.js(14)
 rhino/es6/same-value-zero.js	fail	error	Failure: expected <true> found <false> at test.js(14)
-rhino/es6/string.js	fail	error	Error: SIGSEGV: segmentation violation
+rhino/es6/string.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 rhino/es6/symbols.js	fail	error	TypeError: Cannot read property 'value' of undefined at TestWellKnown (test.js(47))
 rhino/extensions/external-array-test.js	fail	error	ReferenceError: testArray is not defined at test.js(21)
 rhino/harmony/generators-iteration.js	fail	error	TypeError: Object has no member 'next' at test.js(3)
@@ -1369,14 +1361,13 @@ spidermonkey-jit/arguments/defaults-scoping.js	fail	assert	assertEq: got global,
 spidermonkey-jit/arguments/defaults-with-rest.js	fail	error	ReferenceError: Cannot access a variable before initialization at f2 (test.js(3))
 spidermonkey-jit/arguments/destructuring-after-defaults.js	fail	error	ReferenceError: Cannot access a variable before initialization at f2 (test.js(4))
 spidermonkey-jit/arguments/rest-basic.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/arrays/slice.js	fail	assert	assertEq: got false, expected true at test.js(14)
 spidermonkey-jit/arrays/too-long-array-splice.js	fail	error	Error: killed by SIGKILL
 spidermonkey-jit/asm.js	none		
-spidermonkey-jit/atomics/inline-add.js	fail	error	ReferenceError: quit is not defined at test.js(64)
-spidermonkey-jit/atomics/inline-add2.js	fail	error	ReferenceError: quit is not defined at test.js(64)
-spidermonkey-jit/atomics/inline-cmpxchg.js	fail	error	ReferenceError: quit is not defined at test.js(64)
+spidermonkey-jit/atomics/inline-add.js	fail	error	ReferenceError: quit is not defined at test.js(59)
+spidermonkey-jit/atomics/inline-add2.js	fail	error	ReferenceError: quit is not defined at test.js(59)
+spidermonkey-jit/atomics/inline-cmpxchg.js	fail	error	ReferenceError: quit is not defined at test.js(59)
 spidermonkey-jit/auto-regress/bug1147907.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/auto-regress/bug488015.js	fail	error	TypeError: Object has no member '1' at test.js(74)
+spidermonkey-jit/auto-regress/bug488015.js	fail	error	TypeError: Object has no member '1' at test.js(69)
 spidermonkey-jit/auto-regress/bug488034.js	fail	error	SyntaxError: SyntaxError: Unexpected identifier at <eval>:1:21 at test.js(7)
 spidermonkey-jit/auto-regress/bug488421.js	fail	error	SyntaxError: SyntaxError: Unexpected identifier at <eval>:1:34 at f (test.js(7))
 spidermonkey-jit/auto-regress/bug490191.js	fail	error	SyntaxError: SyntaxError: Unexpected token ( at <eval>:1:55 at f (test.js(7))
@@ -1397,7 +1388,7 @@ spidermonkey-jit/auto-regress/bug650658.js	fail	error	Expected test to throw err
 spidermonkey-jit/auto-regress/bug661840.js	unmeasurable		Expected test to throw error of type ReferenceError, got Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/auto-regress/bug666599.js	fail	error	Expected test to throw error of type TypeError, but did not throw error
 spidermonkey-jit/auto-regress/bug673792.js	unmeasurable		Expected test to throw error of type ReferenceError, got Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/auto-regress/bug690933.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+spidermonkey-jit/auto-regress/bug690933.js	fail	error	Error: fatal error: runtime: out of memory
 spidermonkey-jit/auto-regress/bug691593.js	fail	error	ReferenceError: f is not defined at needParens (test.js(20))
 spidermonkey-jit/auto-regress/bug692300.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/auto-regress/bug697255.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1414,7 +1405,7 @@ spidermonkey-jit/auto-regress/bug795937.js	unmeasurable		Error: Error: $262.crea
 spidermonkey-jit/auto-regress/bug811616.js	fail	error	Expected test to throw error of type TypeError, but did not throw error
 spidermonkey-jit/auto-regress/bug912379.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/__proto__-not-prototype-mutation-ion.js	fail	error	SyntaxError: Duplicate __proto__ fields are not allowed in object literals at test.js
-spidermonkey-jit/basic/array-tosource.js	fail	error	TypeError: Cannot read property 'call' of undefined or null at test.js(144)
+spidermonkey-jit/basic/array-tosource.js	fail	error	TypeError: Cannot read property 'call' of undefined or null at test.js(139)
 spidermonkey-jit/basic/bug-826124.js	fail	assert	assertEq: got 1, expected 2 at test.js(14)
 spidermonkey-jit/basic/bug1001090-5.js	unmeasurable		Expected test to throw error of type ReferenceError, got Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug1013922.js	fail	error	Error: fatal error: runtime: out of memory
@@ -1437,7 +1428,7 @@ spidermonkey-jit/basic/bug596351-2.js	unmeasurable		Expected test to throw error
 spidermonkey-jit/basic/bug619004.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug632964-regexp.js	fail	error	RangeError: regexp2: maximum backtracking stack size exceeded at match (native)
 spidermonkey-jit/basic/bug633409-2.js	fail	error	Error: panic: runtime error: index out of range [1] with length 1 [recovered, repanicked]
-spidermonkey-jit/basic/bug640078.js	fail	error	SyntaxError: SyntaxError: Unexpected token if at <eval>:1:18 at test.js(55)
+spidermonkey-jit/basic/bug640078.js	fail	error	SyntaxError: SyntaxError: Unexpected token if at <eval>:1:18 at test.js(50)
 spidermonkey-jit/basic/bug641229.js	fail	error	TypeError: Cannot convert undefined or null to object at __defineSetter__ (native)
 spidermonkey-jit/basic/bug646968-4.js	fail	error	ReferenceError: Cannot access a variable before initialization at <eval>:1:1(0)
 spidermonkey-jit/basic/bug653262.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1465,11 +1456,11 @@ spidermonkey-jit/basic/bug798678.js	unmeasurable		Error: Error: $262.createRealm
 spidermonkey-jit/basic/bug806522.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug808483.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug817002.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/basic/bug820124-2.js	fail	error	TypeError: Cannot read property 'toString' of undefined or null at test.js(61)
+spidermonkey-jit/basic/bug820124-2.js	fail	error	TypeError: Cannot read property 'toString' of undefined or null at test.js(56)
 spidermonkey-jit/basic/bug827104.js	fail	assert	assertEq: got TypeError: Cannot convert undefined or null to object, expected TypeError: a[i] is undefined at test.js(14)
 spidermonkey-jit/basic/bug831658.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug832197-1.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/basic/bug832203.js	fail	error	SyntaxError: SyntaxError: Unexpected identifier at <eval>:1:172 at test.js(62)
+spidermonkey-jit/basic/bug832203.js	fail	error	SyntaxError: SyntaxError: Unexpected identifier at <eval>:1:172 at test.js(57)
 spidermonkey-jit/basic/bug839420.js	fail	assert	assertEq: got false, expected true at test.js(14)
 spidermonkey-jit/basic/bug842482.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/bug854124.js	fail	assert	assertEq: got undefined, expected p at test.js(14)
@@ -1478,7 +1469,7 @@ spidermonkey-jit/basic/bug877378.js	unmeasurable		Error: Error: $262.createRealm
 spidermonkey-jit/basic/bug882416.js	fail	error	Expected test to throw error of type SyntaxError, got Error: fatal error: panic while printing panic value: type *goja.Object
 spidermonkey-jit/basic/bug934997.js	fail	assert	assertEq: got TypeError: Object has no member 'b', expected TypeError: "foo".b is not a function at test.js(14)
 spidermonkey-jit/basic/bug976446.js	fail	error	SyntaxError: Invalid regular expression (regexp2): (?:(?=g)).{2147483648,} (Invalid regular expression (regexp2): (?:(?=g)).{2147483648,} (error parsing regexp: capture group number out of range in `(?:(?=g)).{2147483648,}`)) at test.js
-spidermonkey-jit/basic/bug984766.js	fail	error	ReferenceError: quit is not defined at test.js(90)
+spidermonkey-jit/basic/bug984766.js	fail	error	ReferenceError: quit is not defined at test.js(85)
 spidermonkey-jit/basic/cross-global-for-in.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/destructuring-default.js	fail	assert	Error: Error: Assertion failed: expected exception SyntaxError, no exception thrown at assertThrowsInstanceOf (test.js(55))
 spidermonkey-jit/basic/destructuring-iterator.js	fail	assert	assertEq: got 2, expected 3: calls to iterator.next() at test.js(14)
@@ -1515,7 +1506,7 @@ spidermonkey-jit/basic/testBug634590d.js	unmeasurable		Error: Error: $262.create
 spidermonkey-jit/basic/testBug634590ma.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/testBug637014.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/testBug666003.js	fail	error	Error: killed by SIGKILL
-spidermonkey-jit/basic/testBug668479.js	fail	error	ReferenceError: arguments is not defined at <eval>:1:1(0)
+spidermonkey-jit/basic/testBug668479.js	fail	error	TypeError: Cannot read property '0' of undefined at <eval>:1:10(2)
 spidermonkey-jit/basic/testBug692274-2.js	fail	error	Error: killed by SIGKILL
 spidermonkey-jit/basic/testBug705423.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/basic/testBug705879.js	fail	error	ReferenceError: yield is not defined at <eval>:1:36(3)
@@ -1550,10 +1541,10 @@ spidermonkey-jit/collections/Map-surfaces-1.js	fail	assert	assertEq: got true, e
 spidermonkey-jit/collections/Set-iterator-proxies-1.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/collections/Set-iterator-proxies-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/collections/Set-surfaces-1.js	fail	assert	assertEq: got true, expected false: if this fails, congratulations!  implement Set.prototype[Symbol.toStringTag] = 'Set' in SpiderMonkey and make the next test check for '[object Set]' again at test.js(14)
-spidermonkey-jit/collections/WeakMap-clear.js	fail	error	TypeError: Object has no member 'clear' at test.js(70)
+spidermonkey-jit/collections/WeakMap-clear.js	fail	error	TypeError: Object has no member 'clear' at test.js(65)
 spidermonkey-jit/collections/WeakMap-surfaces.js	fail	assert	assertEq: got [object WeakMap], expected [object Object] at test.js(14)
-spidermonkey-jit/collections/WeakSet-clear.js	fail	error	TypeError: Object has no member 'clear' at test.js(71)
-spidermonkey-jit/collections/WeakSet-delete.js	fail	error	TypeError: Object has no member 'clear' at test.js(112)
+spidermonkey-jit/collections/WeakSet-clear.js	fail	error	TypeError: Object has no member 'clear' at test.js(66)
+spidermonkey-jit/collections/WeakSet-delete.js	fail	error	TypeError: Object has no member 'clear' at test.js(107)
 spidermonkey-jit/collections/WeakSet-surface.js	fail	assert	assertEq: got [object WeakSet], expected [object Object] at test.js(14)
 spidermonkey-jit/collections/bug-743101.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/collections/constructor-errors.js	fail	assert	Error: Error: Assertion failed: expected exception TypeError, no exception thrown at assertThrowsInstanceOf (test.js(55))
@@ -1562,7 +1553,7 @@ spidermonkey-jit/collections/iterator-proto-surfaces.js	fail	error	TypeError: Ca
 spidermonkey-jit/for-of/array-iterator-generic.js	fail	assert	Error: Error: assertEq: got false, expected true at Error (native)
 spidermonkey-jit/for-of/next-3.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/for-of/next-shenanigans.js	fail	assert	assertEq: got 2, expected 42 at test.js(14)
-spidermonkey-jit/for-of/next-surfaces.js	fail	error	TypeError: Cannot read property 'length' of undefined at test.js(57)
+spidermonkey-jit/for-of/next-surfaces.js	fail	error	TypeError: Cannot read property 'length' of undefined at test.js(52)
 spidermonkey-jit/for-of/non-iterable.js	fail	assert	Error: Error: Assertion failed: expected exception TypeError, got FAIL at assertThrowsInstanceOf (test.js(55))
 spidermonkey-jit/for-of/semantics-07.js	fail	assert	Error: Error: Assertion failed: expected exception TypeError, no exception thrown at assertThrowsInstanceOf (test.js(55))
 spidermonkey-jit/for-of/semantics-08.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1571,13 +1562,13 @@ spidermonkey-jit/gc/bug-1016016.js	fail	error	Expected test to throw error of ty
 spidermonkey-jit/gc/bug-1108836.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/gc/bug-1143706.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/gc/bug-1157577.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/gc/bug-1218900-2.js	fail	error	Expected test to throw error of type Error, got ReferenceError: startTimingMutator is not defined at test.js(54)
+spidermonkey-jit/gc/bug-1218900-2.js	fail	error	Expected test to throw error of type Error, got ReferenceError: startTimingMutator is not defined at test.js(49)
 spidermonkey-jit/gc/bug-820186.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/gc/bug-821551.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/gc/bug-912813.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/gc/bug-913715.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 spidermonkey-jit/gc/bug-924690.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
-spidermonkey-jit/gc/bug-945275.js	fail	error	SyntaxError: SyntaxError: Unexpected token new at <eval>:1:26 at test.js(61)
+spidermonkey-jit/gc/bug-945275.js	fail	error	SyntaxError: SyntaxError: Unexpected token new at <eval>:1:26 at test.js(56)
 spidermonkey-jit/gc/bug-950927.js	fail	error	ReferenceError: options is not defined at evalScript:1:26(3)
 spidermonkey-jit/gc/bug-961877.js	fail	error	GoError: SyntaxError: Unexpected identifier at evalScript:1:82 at call (native)
 spidermonkey-jit/gc/multi-01.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1599,13 +1590,13 @@ spidermonkey-jit/proxy/testDirectProxyGetOwnPropertyNames4.js	fail	error	TypeErr
 spidermonkey-jit/proxy/testDirectProxyKeys4.js	fail	error	TypeError: 'ownKeys' on proxy: trap returned duplicate entries at keys (native)
 spidermonkey-jit/proxy/testWrapperGetInherited.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/saved-stacks/bug-1031168-trace-sources.js	fail	error	ReferenceError: saveStack is not defined at evalScript:1:10(1)
-spidermonkey-jit/saved-stacks/bug-1225474.js	fail	error	ReferenceError: setSavedStacksRNGState is not defined at test.js(55)
+spidermonkey-jit/saved-stacks/bug-1225474.js	fail	error	ReferenceError: setSavedStacksRNGState is not defined at test.js(50)
 spidermonkey-jit/saved-stacks/display-url.js	fail	error	ReferenceError: saveStack is not defined at c (<eval>:3:21(2))
 spidermonkey-jit/saved-stacks/principals-03.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey-jit/saved-stacks/principals-04.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey-jit/sharedbuf/inline-access.js	fail	error	ReferenceError: quit is not defined at test.js(59)
-spidermonkey-jit/sharedbuf/sab-construct-noargs-1068458.js	fail	error	ReferenceError: quit is not defined at test.js(58)
-spidermonkey-jit/sharedbuf/typedarray-from-sharedtypedarray-with-overridden-length.js	fail	error	ReferenceError: quit is not defined at test.js(59)
+spidermonkey-jit/sharedbuf/inline-access.js	fail	error	ReferenceError: quit is not defined at test.js(54)
+spidermonkey-jit/sharedbuf/sab-construct-noargs-1068458.js	fail	error	ReferenceError: quit is not defined at test.js(53)
+spidermonkey-jit/sharedbuf/typedarray-from-sharedtypedarray-with-overridden-length.js	fail	error	ReferenceError: quit is not defined at test.js(54)
 spidermonkey-jit/sunspider/check-3d-cube.js	fail	assert	assertEq: got -116.6182291863966,212.51135212951087,62.50941919679587,1;127.83701023614468,417.11611179082263,90.41153816299962,1;293.9570894432927,196.5809304657075,252.17789153139557,1;49.501850020751355,-8.023829195603632,224.27577256519183,1;6.042910556709929,103.4190695342924,-212.17789153139609,1;250.49814997925105,308.02382919560364,-184.27577256519248,1;416.61822918639916,87.48864787048913,-22.50941919679641,1;172.1629897638578,-117.11611179082199,-50.41153816300014,1;150.00000000000082,150.00000000000028,20,1;, expected -116.618229186398,212.51135212951073,62.5094191967962,1;127.83701023614447,417.11611179082263,90.41153816299942,1;293.9570894432935,196.58093046570656,252.1778915313 …
 spidermonkey-jit/truthiness/equal-null.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine at get (test.js(3))
 spidermonkey-jit/truthiness/equal-undefined.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine at get (test.js(3))
@@ -1670,12 +1661,12 @@ spidermonkey/ecma_5/Object/15.2.3.6-redefinition-2-of-4.js	fail	error	Error: Err
 spidermonkey/ecma_5/Object/15.2.3.6-redefinition-3-of-4.js	fail	error	Error: Error thrown during testing: 3 errors detected, FAIL at line undefined
 spidermonkey/ecma_5/Object/15.2.3.6-redefinition-4-of-4.js	fail	error	Error: Error thrown during testing: 399 errors detected, FAIL at line undefined
 spidermonkey/ecma_5/Object/freeze-global-eval-const.js	unmeasurable		assertEq: got $262.createRealm is not supported by this engine, expected ({lazy:false}) is not extensible at test.js(14)
-spidermonkey/ecma_5/Object/object-toString-01.js	fail	assert	TypeError: Could not convert &{{0x1b4b856a0d80 0x1b4b856a0d20 map[$262:0x1b4b8569f440 AddTestCase:0x1b4b8590b500 Array:0x1b4b8592a840 BUGNUMBER:0x1b4b8591a1e0 BigO:0x1b4b8590b800 DEBUG:0x1b4b8591a3f0 DESCRIPTION:0x1b4b8591a420 EXPECTED:0x1b4b8591a450 FAILED:0x1b4b8591a3c0 Function:0x1b4b8591aed0 GLOBAL:0x1b4b8591a360 GetContext:0x1b4b8590bbc0 Object:0x1b4b8591a6f0 OptLevel:0x1b4b8590bbf0 PASSED:0x1b4b8591a390 Promise:0x1b4b8591ae10 SECTION:0x1b4b8591a300 SECT_PREFIX:0x1b4b8591a0c0 SECT_SUFFIX:0x1b4b8591a0f0 STATUS:0x1b4b8591a060 String:0x1b4b8591a9f0 Test262Error:0x1b4b8590bdd0 TestCase:0x1b4b8590b560 VERBOSE:0x1b4b8591a090 VERSION:0x1b4b8591a330 __ce:0x1b4b8590be30 __ce_g:0x1b4b8590be00 abo …
+spidermonkey/ecma_5/Object/object-toString-01.js	fail	assert	TypeError: Could not convert &{{0x1b37ab8cdc0 0x1b37ab8cd60 map[$262:0x1b37ac13440 AddTestCase:0x1b37ae676b0 Array:0x1b37ae8e990 BUGNUMBER:0x1b37ae7c360 BigO:0x1b37ae679b0 DEBUG:0x1b37ae7c570 DESCRIPTION:0x1b37ae7c5a0 EXPECTED:0x1b37ae7c5d0 FAILED:0x1b37ae7c540 Function:0x1b37ae7d020 GLOBAL:0x1b37ae7c4e0 GetContext:0x1b37ae67d70 Object:0x1b37ae7c840 OptLevel:0x1b37ae67da0 PASSED:0x1b37ae7c510 Promise:0x1b37ae7cf60 SECTION:0x1b37ae7c480 SECT_PREFIX:0x1b37ae7c240 SECT_SUFFIX:0x1b37ae7c270 STATUS:0x1b37ae7c1e0 String:0x1b37ae7cb40 Test262Error:0x1b37ae7c090 TestCase:0x1b37ae67710 VERBOSE:0x1b37ae7c210 VERSION:0x1b37ae7c4b0 __ce:0x1b37ae7c0c0 abortgc:0x1b37ae7d560 actual:0x1b37ae7c420 assertEq:0 …
 spidermonkey/ecma_5/RegExp/7.8.5-01.js	fail	assert	assertEq: got 0, expected 1 at test.js(14)
 spidermonkey/ecma_5/RegExp/exec.js	fail	assert	assertEq: got -17, expected 0 at test.js(14)
 spidermonkey/ecma_5/RegExp/instance-property-storage-introspection.js	fail	error	TypeError: Cannot read property 'value' of undefined at checkDataProperty (test.js(9))
 spidermonkey/ecma_5/RegExp/regexp-space-character-class.js	fail	error	FAILED! [reported from test()] Correct space character class in regexes : Expected value 'true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false', Actual value 'true,true,true,true,true,true,false,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false'  at test.js(31)
-spidermonkey/ecma_5/String/replace-math.js	fail	error	Error: fatal error: runtime: out of memory
+spidermonkey/ecma_5/String/replace-math.js	fail	error	Error: SIGSEGV: segmentation violation
 spidermonkey/ecma_5/String/string-space-trim.js	fail	assert	assertEq: got ᠎, expected  at test.js(14)
 spidermonkey/ecma_5/String/string-upper-lower-mapping.js	fail	assert	assertEq: got 83, expected 223 at test.js(14)
 spidermonkey/ecma_5/eval/line-terminator-paragraph-terminator.js	fail	assert	assertEq: got false, expected true: U+2028 is not a valid string character at test.js(14)
@@ -1725,7 +1716,7 @@ spidermonkey/ecma_6/Generators/delegating-yield-7.js	fail	error	TypeError: Value
 spidermonkey/ecma_6/Generators/return-finally.js	fail	assert	assertEq: got 43, expected 42 at test.js(14)
 spidermonkey/ecma_6/Generators/runtime.js	fail	assert	assertEq: got 1, expected 0 at test.js(14)
 spidermonkey/ecma_6/Generators/syntax.js	fail	assert	Error: Error: Assertion failed: expected SyntaxError, but no exception thrown - function* g() { yield (function yield() {}); } at assertSyntaxError (test.js(38))
-spidermonkey/ecma_6/LexicalEnvironment/const-declaration-in-for-loop.js	fail	error	Error: killed by SIGKILL
+spidermonkey/ecma_6/LexicalEnvironment/const-declaration-in-for-loop.js	fail	timeout	Test timed out
 spidermonkey/ecma_6/LexicalEnvironment/eval-has-lexical-environment.js	fail	error	ReferenceError: foo is not defined at f (<eval>:6:10(1))
 spidermonkey/ecma_6/LexicalEnvironment/for-loop.js	fail	assert	assertEq: got false, expected true: unexpected error for `for (let [z, z] = [0, 1]; ; ) ;`: got SyntaxError: SyntaxError: Identifier 'z' has already been declared at <eval>:3:14 at test.js(14)
 spidermonkey/ecma_6/Object/assign.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine at get (test.js(3))
@@ -1739,11 +1730,11 @@ spidermonkey/ecma_6/Reflect/apply.js	unmeasurable		Error: Error: $262.createReal
 spidermonkey/ecma_6/Reflect/construct.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey/ecma_6/Reflect/defineProperty.js	fail	assert	assertEq: got false, expected true at test.js(14)
 spidermonkey/ecma_6/Reflect/get.js	fail	assert	assertEq: got false, expected true at test.js(14)
-spidermonkey/ecma_6/Reflect/getPrototypeOf.js	fail	error	Error: Error: Congratulations on fixing bug 888969! Please update this test to cover scripted proxies. at test.js(367)
+spidermonkey/ecma_6/Reflect/getPrototypeOf.js	fail	error	Error: Error: Congratulations on fixing bug 888969! Please update this test to cover scripted proxies. at test.js(362)
 spidermonkey/ecma_6/Reflect/ownKeys.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey/ecma_6/Reflect/propertyKeys.js	fail	assert	assertEq: got undefined, expected 113 at test.js(14)
 spidermonkey/ecma_6/Reflect/set.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-spidermonkey/ecma_6/Reflect/setPrototypeOf.js	fail	error	Error: Error: Congratulations on implementing ES6 [[SetPrototype]]! Update this test for 1 karma point! at test.js(521)
+spidermonkey/ecma_6/Reflect/setPrototypeOf.js	fail	error	Error: Error: Congratulations on implementing ES6 [[SetPrototype]]! Update this test for 1 karma point! at test.js(516)
 spidermonkey/ecma_6/Reflect/surfaces.js	fail	assert	assertEq: got [object Reflect], expected [object Object] at test.js(14)
 spidermonkey/ecma_6/Reflect/target.js	fail	assert	assertEq: got false, expected true at test.js(14)
 spidermonkey/ecma_6/RegExp/constructor-constructor.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1786,9 +1777,9 @@ spidermonkey/js1_5/Expressions/regress-96526-delelem.js	fail	error	FAILED! [repo
 spidermonkey/js1_5/GC/regress-319980-01.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/GC/regress-341877-01.js	fail	error	Error: panic: runtime error: index out of range [1] with length 1 [recovered, repanicked]
 spidermonkey/js1_5/GC/regress-341877-02.js	fail	error	Error: panic: runtime error: index out of range [1] with length 1 [recovered, repanicked]
-spidermonkey/js1_5/Regress/regress-116228.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
+spidermonkey/js1_5/Regress/regress-116228.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_5/Regress/regress-179524.js	fail	error	FAILED! [reported from test()] Section 14 of test -  : Expected value 'A', Actual value 'a'  at test.js(31)
-spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 42.620'  at test.js(31)
+spidermonkey/js1_5/Regress/regress-211590.js	fail	error	FAILED! Math.random should be random : Expected value 'between 47.5% and 52.5%', Actual value ' is 42.370'  at test.js(31)
 spidermonkey/js1_5/Regress/regress-261886.js	fail	error	FAILED! Always evaluate delete operand expression : Expected value '2', Actual value '1'  at test.js(31)
 spidermonkey/js1_5/Regress/regress-290575.js	fail	error	FAILED! Syntax Error Function to string when more than 65536 arguments : Expected value 'Error', Actual value 'No Error'  at test.js(31)
 spidermonkey/js1_5/Regress/regress-317476.js	fail	error	FAILED! The error thrown by JS_ReportError should be catchable : Expected value 'error', Actual value 'no error'  at test.js(31)
@@ -1798,7 +1789,7 @@ spidermonkey/js1_5/Regress/regress-350253.js	fail	error	SyntaxError: Invalid lef
 spidermonkey/js1_5/Regress/regress-352208.js	fail	error	FAILED! [reported from test()] new Function("setter/* at test.js(31)
 spidermonkey/js1_5/Regress/regress-462292.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
 spidermonkey/js1_5/Regress/regress-58116.js	fail	error	FAILED! Compute Daylight savings time correctly regardless of year Section 3 of test -  0000-07-1  : Expected value '420', Actual value '480'  at test.js(31)
-spidermonkey/js1_5/Scope/regress-184107.js	fail	error	ReferenceError: f is not defined at test.js(282)
+spidermonkey/js1_5/Scope/regress-184107.js	fail	error	ReferenceError: f is not defined at test.js(277)
 spidermonkey/js1_5/Scope/regress-185485.js	fail	error	FAILED! [reported from test()] Section 4 of test -  : Expected value 'function', Actual value 'undefined'  at test.js(31)
 spidermonkey/js1_5/extensions/regress-346494-01.js	fail	error	SyntaxError: SyntaxError: Unexpected token if at <eval>:1:39 at test (test.js(298))
 spidermonkey/js1_5/extensions/regress-350312-03.js	fail	error	SyntaxError: SyntaxError: Unexpected token if at <eval>:1:51 at test (test.js(487))
@@ -1820,7 +1811,7 @@ spidermonkey/js1_8/regress/regress-469625-03.js	fail	assert	FAILED! [reported fr
 spidermonkey/js1_8_1/extensions/regress-466905-04.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey/js1_8_1/extensions/regress-477187.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-452498-052-a.js	fail	error	Error: killed by SIGKILL
-spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	timeout	Test timed out
+spidermonkey/js1_8_1/regress/regress-479430-01.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_8_1/regress/regress-479430-02.js	fail	error	Error: killed by SIGKILL
 spidermonkey/js1_8_1/regress/regress-479430-03.js	fail	timeout	Test timed out
 spidermonkey/js1_8_1/regress/regress-479430-04.js	fail	error	Error: killed by SIGKILL
@@ -1838,7 +1829,7 @@ spidermonkey/js1_8_5/regress/regress-555246-0.js	unmeasurable		Error: Error: $26
 spidermonkey/js1_8_5/regress/regress-555246-1.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey/js1_8_5/regress/regress-576847.js	fail	assert	assertEq: got false, expected true at test.js(14)
 spidermonkey/js1_8_5/regress/regress-584355.js	fail	error	FAILED!  : Expected value 'function f() { ff (); }', Actual value 'undefined'  at test.js(31)
-spidermonkey/js1_8_5/regress/regress-591846.js	fail	error	TypeError: Cannot read property 'set' of undefined at test.js(249)
+spidermonkey/js1_8_5/regress/regress-591846.js	fail	error	TypeError: Cannot read property 'set' of undefined at test.js(244)
 spidermonkey/js1_8_5/regress/regress-595230-2.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 spidermonkey/js1_8_5/regress/regress-602621.js	fail	error	FAILED! function sub-statement must override arguments : Expected value 'function', Actual value 'object'  at test.js(31)
 spidermonkey/js1_8_5/regress/regress-607799.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -1868,8 +1859,6 @@ v8/console.js	fail	error	Did not throw exception, expected Error at test.js(14)
 v8/contextual-calls.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/duplicate-parameters.js	fail	error	Failure: expected <true> found <false> at test.js(14)
 v8/error-tostring-omit.js	fail	error	Failure: expected <true> found <false> at test.js(14)
-v8/es6/array-concat-spreadable-arraylike-proxy.js	fail	error	Failure: expected <6> found <4> at test.js(14)
-v8/es6/array-concat-spreadable-nonarraylike-proxy.js	fail	error	Failure: expected <["a","b",null]> found <["a","b",null]> at test.js(14)
 v8/es6/array-species.js	fail	error	Failure: expected <0> found <undefined> at test.js(14)
 v8/es6/block-conflicts-sloppy.js	fail	error	Failure (global:'let x;function x() {}'): expected <"Conflict"> found <undefined> at test.js(14)
 v8/es6/block-conflicts.js	fail	error	Failure (global:'var x;function x() {}'NoConflict''): expected <"NoConflict"> found <"Conflict"> at test.js(14)
@@ -1990,7 +1979,7 @@ v8/harmony/modules-import-meta.js	fail	error	SyntaxError: Unexpected reserved wo
 v8/harmony/modules-import-rqstd-order-async-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-cycle.js:604:1
 v8/harmony/modules-import-rqstd-order-async-subgraph.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-async-subgraph.js:604:1
 v8/harmony/modules-import-rqstd-order-top-level-await-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-1.js:604:1
-v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-2.js:604:1
+v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-2.js:605:1
 v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-3.js:604:1
 v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-4.js:604:1
 v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-rqstd-order-top-level-await-5.js:604:1
@@ -2000,13 +1989,13 @@ v8/harmony/modules-import-rqstd-order-top-level-await-8.js	fail	error	SyntaxErro
 v8/harmony/modules-import-top-level-await-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-2.js:604:1
 v8/harmony/modules-import-top-level-await-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-3.js:604:1
 v8/harmony/modules-import-top-level-await-4.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-4.js:604:1
-v8/harmony/modules-import-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-5.js:605:1
+v8/harmony/modules-import-top-level-await-5.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-5.js:604:1
 v8/harmony/modules-import-top-level-await-6.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-6.js:604:1
 v8/harmony/modules-import-top-level-await-7.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-7.js:604:1
 v8/harmony/modules-import-top-level-await-8.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-8.js:604:1
 v8/harmony/modules-import-top-level-await-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-cycle.js:604:1
 v8/harmony/modules-import-top-level-await-exception-1.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-1.js:604:1
-v8/harmony/modules-import-top-level-await-exception-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-2.js:604:1
+v8/harmony/modules-import-top-level-await-exception-2.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-2.js:605:1
 v8/harmony/modules-import-top-level-await-exception-3.js	fail	error	SyntaxError: Unexpected reserved word at modules-import-top-level-await-exception-3.js:604:1
 v8/harmony/modules-top-level-await-cycle-error.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-error.js:604:1
 v8/harmony/modules-top-level-await-cycle-mixed.js	fail	error	SyntaxError: Unexpected reserved word at modules-top-level-await-cycle-mixed.js:604:1
@@ -2048,7 +2037,7 @@ v8/json-stringify-recursive.js	fail	error	Error: killed by SIGKILL
 v8/keyed-has-ic-module-export.js	fail	error	SyntaxError: Unexpected reserved word at keyed-has-ic-module-export.js:585:1
 v8/lookup-behind-property.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/math-exp-precision.js	fail	error	Failure (relative difference of 1 for input 709.4866052996612): expected <true> found <false> at test.js(14)
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.38626055095322576> at test.js(14)
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.16401904414729399> at test.js(14)
 v8/mjsunit-test-async.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/modules-circular-valid.js	fail	error	SyntaxError: Unexpected reserved word at modules-circular-valid.js:604:1
 v8/modules-cycle.js	fail	error	SyntaxError: Unexpected reserved word at modules-cycle.js:604:1
@@ -2107,7 +2096,7 @@ v8/print.js	fail	error	Failure (printErr should be defined): expected <"function
 v8/promise-combinator-closure-return-value.js	fail	error	Failure: expected <{"sentinel":true}> found <undefined> at test.js(14)
 v8/property-load-across-eval.js	fail	error	Failure: expected <4> found <2> at test.js(14)
 v8/queue-microtask-cross-realm-callback-report-exception.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
-v8/random-bit-correlations.js	fail	error	RangeError: Cannot convert 1091534101751845.8 to a BigInt at BigInt (native)
+v8/random-bit-correlations.js	fail	error	RangeError: Cannot convert 2843972081197960.5 to a BigInt at BigInt (native)
 v8/realm-property-access.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regexp-cache-replace.js	fail	error	Failure: expected <"o"> found <undefined> at test.js(14)
 v8/regexp-capture-3.js	fail	error	Failure: expected <"abcd"> found <undefined> at test.js(14)
@@ -2120,7 +2109,7 @@ v8/regexp-split-v-flag.js	fail	error	SyntaxError: Invalid flags supplied to RegE
 v8/regexp-stack-overflow.js	fail	error	Error: killed by SIGKILL
 v8/regexp-static.js	fail	error	Failure: expected <"abc123.456def"> found <undefined> at test.js(14)
 v8/regexp-unicode-sets.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
-v8/regexp/drain.js	fail	error	Error: killed by SIGKILL
+v8/regexp/drain.js	fail	timeout	Test timed out
 v8/regexp/unicode-negated-class-max-code-point.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'v' at test.js
 v8/regress-353561476.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress-367066330.js	fail	error	SyntaxError: Unexpected reserved word at regress-367066330.js:606:1
@@ -2170,8 +2159,8 @@ v8/regress/regress-280531.js	unmeasurable		Error: Error: $262.createRealm is not
 v8/regress/regress-3116.js	fail	error	Failure: expected <"Sun Mar 09 2014 03:00:00 GMT-0700 (PDT)"> found <"Sun Mar 09 2014 01:00:00 GMT-0800 (PST)"> at test.js(14)
 v8/regress/regress-3159.js	fail	error	Failure: expected <"start offset of Uint32Array should be a multiple of 4"> found <"Start offset of Uint32Array should be a multiple of 4"> at test.js(14)
 v8/regress/regress-3229.js	fail	error	Failure: expected <"\\\\/"> found <"\\\\u002f"> at test.js(14)
-v8/regress/regress-331074427.js	fail	error	Object <undefined> is not an instance of <RangeError> at test.js(14)
-v8/regress/regress-336820.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-331074427.js	fail	error	Error: killed by SIGKILL
+v8/regress/regress-336820.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
 v8/regress/regress-3404.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-344664770.js	fail	error	Did not throw exception, expected RangeError at test.js(14)
 v8/regress/regress-350865.js	fail	error	Error: killed by SIGKILL
@@ -2215,7 +2204,7 @@ v8/regress/regress-515252150.js	unmeasurable		Error: Error: $262.createRealm is 
 v8/regress/regress-515494863.js	fail	error	SyntaxError: Unexpected reserved word at test.js
 v8/regress/regress-516455365.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'gv' at test.js
 v8/regress/regress-518853249.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'd' at test.js
-v8/regress/regress-522126182.js	fail	error	Error: SIGSEGV: segmentation violation
+v8/regress/regress-522126182.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-525472602.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-525787258.js	fail	error	SyntaxError: Invalid flags supplied to RegExp constructor 'mgvsdi' at test.js
 v8/regress/regress-533926191.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -2223,7 +2212,7 @@ v8/regress/regress-5434.js	fail	error	Failure: expected <5> found <0> at test.js
 v8/regress/regress-543994.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-549231120.js	fail	error	Object <{}> is not an instance of <RangeError> but of <ReferenceError> at test.js(14)
 v8/regress/regress-5566.js	fail	error	TypeError: Cannot read property 'configurable' of undefined at test.js(81)
-v8/regress/regress-566974791.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+v8/regress/regress-566974791.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-567222737.js	fail	error	SyntaxError: Invalid left-hand side in for-in or for-of at test.js
 v8/regress/regress-568794851.js	fail	error	SyntaxError: Invalid left-hand side in assignment at test.js
 v8/regress/regress-571853016.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -2282,7 +2271,7 @@ v8/regress/regress-904275.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-905907.js	fail	error	Object <{}> is not an instance of <RangeError> but of <TypeError> at test.js(14)
 v8/regress/regress-91120.js	fail	error	ReferenceError: g is not defined at f (test.js(5))
 v8/regress/regress-918.js	fail	error	Did not throw exception at test.js(14)
-v8/regress/regress-923723.js	fail	error	Error: fatal error: out of memory allocating heap arena metadata
+v8/regress/regress-923723.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 v8/regress/regress-944.js	fail	error	Failure: expected <1290722550999> found <null> at test.js(14)
 v8/regress/regress-980891.js	fail	error	RangeError: regexp2: maximum backtracking stack size exceeded at match (native)
 v8/regress/regress-class-reindex-stack-overflow.js	fail	error	Error: killed by SIGKILL
@@ -2340,7 +2329,7 @@ v8/regress/regress-crbug-442161248.js	fail	error	SyntaxError: Unexpected reserve
 v8/regress/regress-crbug-450960.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-451013.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-471659.js	fail	error	Error: killed by SIGKILL
-v8/regress/regress-crbug-482998.js	fail	timeout	Test timed out
+v8/regress/regress-crbug-482998.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-501808.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
 v8/regress/regress-crbug-501809.js	fail	error	ReferenceError: SharedArrayBuffer is not defined at test.js(20)
 v8/regress/regress-crbug-510659432.js	fail	error	TypeError: Object has no member 'resize' at test.js(29)
@@ -2353,7 +2342,7 @@ v8/regress/regress-crbug-592340.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-595657.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-600257.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-613570.js	fail	error	Failure: expected <"[\\n☃1,\\n☃2\\n]"> found <"[\\nâ1,\\nâ2\\n]"> at test.js(14)
-v8/regress/regress-crbug-627934.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-crbug-627934.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 v8/regress/regress-crbug-663410.js	fail	error	Did not throw exception at test.js(14)
 v8/regress/regress-crbug-688567.js	fail	error	Failure: expected <"a,b,c,d,e,f,g,h"> found <""> at test.js(14)
 v8/regress/regress-crbug-702798.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine at createRealm (test.js(16))
@@ -2361,17 +2350,17 @@ v8/regress/regress-crbug-779344.js	fail	error	Error: runtime: goroutine stack ex
 v8/regress/regress-crbug-783132.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-831943.js	fail	error	Failure (array element at index 0): expected <0> found <"0"> at test.js(14)
 v8/regress/regress-crbug-843022.js	fail	error	Failure: expected <["undefined"]> found <[null]> at test.js(14)
-v8/regress/regress-crbug-854299.js	fail	error	Error: panic: runtime error: index out of range [4] with length 1 [recovered, repanicked]
+v8/regress/regress-crbug-854299.js	fail	error	Error: panic: runtime error: index out of range [17] with length 1 [recovered, repanicked]
 v8/regress/regress-crbug-859809.js	fail	error	Error: panic: runtime error: index out of range [182] with length 182 [recovered, repanicked]
 v8/regress/regress-crbug-887891.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-crbug-892472-1.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 v8/regress/regress-crbug-892472-2.js	fail	error	Error: runtime: goroutine stack exceeds 1000000000-byte limit
 v8/regress/regress-crbug-902610-2.js	fail	error	Did not throw exception at test.js(14)
 v8/regress/regress-crbug-902610.js	fail	error	Did not throw exception, expected SyntaxError at test.js(14)
-v8/regress/regress-crbug-902672.js	fail	error	Error: fatal error: runtime: out of memory
+v8/regress/regress-crbug-902672.js	fail	error	Error: fatal error: runtime: cannot allocate memory
 v8/regress/regress-crbug-913212.js	fail	error	ReferenceError: Cannot access a variable before initialization at test.js(1)
 v8/regress/regress-crbug-913222.js	fail	error	Object <{}> is not an instance of <RangeError> but of <SyntaxError> at test.js(14)
-v8/regress/regress-crbug-918301.js	fail	error	Error: fatal error: runtime: cannot allocate memory
+v8/regress/regress-crbug-918301.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-crbug-967065.js	fail	error	Error: fatal error: runtime: out of memory
 v8/regress/regress-crbug-990582.js	fail	error	Error: killed by SIGKILL
 v8/regress/regress-declare-arguments-maybe-assigned.js	fail	error	Failure: expected <"function"> found <"object"> at test.js(14)
