@@ -799,7 +799,7 @@ whose build recipes we use. Of the engines listed there, those with a change to 
                 cells += (f'<td><span class="mc {st}" data-tip="{esc(self.name[i] + ": " + tip)}">{esc(label)}'
                           f'{"" if label else f"<span class=vh>{esc(tip)}</span>"}</span></td>')
             out += (f'<tr class="t" id="{x["id"]}"><th scope="row"><button type="button" aria-expanded="false">{esc(x["title"])}</button></th>{cells}</tr>'
-                    f'<tr class="det" hidden><td colspan="{len(ids) + 1}">{self.mem_detail(x, ids, state, kind)}</td></tr>')
+                    f'<tr class="det" hidden><td colspan="{len(ids) + 1}"><div class="fold">{self.mem_detail(x, ids, state, kind)}</div></td></tr>')
         return (f'<div class="scroll"><table class="heat mem" style="--n:{head.count("</th>")}"><thead><tr><th></th>{head}</tr></thead>'
                 f'<tbody>{foot}{out}</tbody></table></div>')
 

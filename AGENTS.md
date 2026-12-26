@@ -220,6 +220,8 @@ README.md explains the pipeline and how to measure; this file is what the code d
   Heat cells flip their ink at 45% (`heat` in report_site.py). `og_cards.py` repeats the colours.
 - `assets/font.woff2` is a Latin subset of Adwaita Sans; `font-OFL.txt` must stay beside it.
   A character outside the subset falls back to the system font.
+- A row opens through `slide()` in browse.js, on `.fold` inside the detail row; its height must be able to reach 0, so padding
+  belongs to the element inside. Measure animations in headless Chrome: the hidden browser pane draws too few frames.
 - `MOVED` in report_site.py keeps old addresses alive as redirects; add to it when a page moves.
 - Engine pages show `homepage` (official site link) and `about` (a short description,
   written from the project's own site) from engines.yaml; give a new engine both.

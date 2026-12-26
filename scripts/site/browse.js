@@ -87,6 +87,20 @@
       (got[0] ? '<pre class="src" tabindex="0"><code>' + highlight(got[0]) + "</code></pre>" : '<p class="muted">The source is not available here.</p>') + "</div></div>";
   }
 
+  /* ---- a row's detail slides open and shut, so the eye can follow what belongs to what ----
+     Starts from the height it has now: also right when a click or the loaded test comes in the middle of a slide. */
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  function slide(f, open, { from = f.offsetHeight, change, done } = {}) {
+    if (f._a) { f._a.cancel(); f._a = null; }
+    if (change) change();
+    const to = open ? f.offsetHeight : 0, end = () => { f._a = null; f.style.overflow = ""; if (done) done(); };
+    if (still.matches || from === to) { end(); return; }
+    f.style.overflow = "clip";             // not "hidden": that would undo position:sticky inside
+    f._a = f.animate([{ height: from + "px" }, { height: to + "px" }],
+      { duration: open ? 300 : 200, easing: "cubic-bezier(.4,0,.2,1)" });   // a gentle start: that is when the eye looks
+    f._a.onfinish = end;
+  }
+
   /* ---- list ---- */
   function List(box, ROWS, opt) {
     const q0 = opt.filters ? new URLSearchParams(location.search) : new URLSearchParams();
@@ -196,14 +210,22 @@
       }
     }
     function toggle(tr) {
-      const b = tr.querySelector("button"), n = tr.nextElementSibling;
-      if (n && n.classList.contains("det")) { n.remove(); b.setAttribute("aria-expanded", "false"); return; }
+      const b = tr.querySelector("button"), n = tr.nextElementSibling, on = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", on);
+      if (n && n.classList.contains("det")) {     // open, or still closing
+        slide(n.querySelector(".fold"), on, { done: on ? null : () => n.remove() });
+        return;
+      }
       const d = document.createElement("tr"); d.className = "det";
-      d.innerHTML = '<td colspan="' + (N + 1 + (st.e >= 0 ? 1 : 0)) + '"><p class="muted">Loading the test…</p></td>';
-      const r = cur[+tr.dataset.i], td = d.firstChild, focus = st.e;
-      info(r).then(x => { td.innerHTML = detail(r, focus, x); },
-        () => { td.innerHTML = '<p class="muted">The source and messages did not load. Close the test and open it again.</p>'; });
-      tr.after(d); b.setAttribute("aria-expanded", "true");
+      d.innerHTML = '<td colspan="' + (N + 1 + (st.e >= 0 ? 1 : 0)) + '"><div class="fold"><div class="pad"><p class="wait"><i></i>Loading the test…</p></div></div></td>';
+      const r = cur[+tr.dataset.i], f = d.querySelector(".fold"), focus = st.e;
+      const fill = h => {
+        const change = () => { f.firstChild.innerHTML = h; f.firstChild.classList.add("in"); };
+        if (b.getAttribute("aria-expanded") === "true") slide(f, true, { change }); else change();
+      };
+      tr.after(d); slide(f, true, { from: 0 });
+      info(r).then(x => fill(detail(r, focus, x)),
+        () => fill('<p class="muted">The source and messages did not load. Close the test and open it again.</p>'));
     }
     tbody.addEventListener("click", e => { const tr = e.target.closest("tr.t"); if (tr) toggle(tr); });
     more.onclick = next;
@@ -232,18 +254,21 @@
   /* ---- mount ---- */
   document.querySelectorAll("pre[data-hl]").forEach(p => { p.innerHTML = highlight(p.textContent); });
   document.querySelectorAll(".mem").forEach(t => {      // memory page: a row opens in place, like a test
+    const button = tr => tr.querySelector("button"), isOpen = tr => button(tr).getAttribute("aria-expanded") === "true";
     const toggle = (tr, on) => {
-      tr.nextElementSibling.hidden = !on;
-      tr.querySelector("button").setAttribute("aria-expanded", on);
+      const d = tr.nextElementSibling, f = d.querySelector(".fold"), from = d.hidden ? 0 : f.offsetHeight;
+      button(tr).setAttribute("aria-expanded", on);
+      d.hidden = false;
+      slide(f, on, { from, done: on ? null : () => { d.hidden = true; } });
     };
     t.addEventListener("click", e => {
       const tr = e.target.closest("tr.t");
       if (!tr) return;
-      const on = tr.nextElementSibling.hidden;
+      const on = !isOpen(tr);
       toggle(tr, on);
       try { history.replaceState(null, "", on ? "#" + tr.id : location.pathname); } catch (e) {}   // a link to share
     });
-    const linked = () => { const tr = document.getElementById(location.hash.slice(1)); if (tr && t.contains(tr)) { toggle(tr, true); tr.scrollIntoView(); } };
+    const linked = () => { const tr = document.getElementById(location.hash.slice(1)); if (tr && t.contains(tr)) { button(tr).setAttribute("aria-expanded", true); tr.nextElementSibling.hidden = false; tr.scrollIntoView(); } };
     addEventListener("hashchange", linked); linked();
   });
   if (P.lists) {           // index: a few short curated lists, switched by tabs

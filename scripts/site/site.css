@@ -198,7 +198,7 @@ a.h:hover,a.few:hover{box-shadow:0 0 0 2px var(--cyan)}
 .mem tr.t{cursor:pointer}.mem tr.t:hover th{background:var(--panel)}
 .mem tr.t button{all:unset;cursor:pointer;display:block}.mem tr.t button:hover{text-decoration:underline}.mem tr.t button:focus-visible{outline:2px solid var(--cyan)}
 .scroll:has(>.mem){container-type:inline-size}
-.heat.mem .det>td{padding:0;text-align:left;background:var(--panel)}
+.heat.mem .det>td{padding:0;text-align:left;background:var(--panel)}.heat.mem .det .fold{padding:0}
 .mem .det .dg{position:sticky;left:0;box-sizing:border-box;width:100cqw;padding:20px 22px 24px}
 .mem .det h4:not(:first-child){margin-top:20px}.mem .det .errs li{margin-bottom:10px}
 .kept{border-spacing:0;font-size:14px}.heat .kept th,.heat .kept td{position:static;background:none;text-align:right;padding:3px 0 3px 22px;font-size:14px;width:auto;white-space:nowrap;min-width:0}
@@ -234,7 +234,7 @@ details summary{cursor:pointer}details summary:hover{color:var(--js)}
 .tl .nmc button .dir{color:var(--ink3)}
 .tl .nmc button:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
 .tl .nmc p{font-size:14px;line-height:1.4;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:none}
-.tl .c{padding:0!important;text-align:center}.tl .c .vd{width:calc(var(--cw) - 2px)}.tl thead .rot{font-size:12px}
+.tl .c{padding:0!important;text-align:center;contain:layout paint}.tl .c .vd{width:calc(var(--cw) - 2px)}.tl thead .rot{font-size:12px}
 .vd{display:inline-grid;place-items:center;width:19px;height:19px;font:700 11px/1 var(--sans);vertical-align:middle}
 .vd.P{background:var(--js)}
 /* drawn, not a "✓" glyph: some fonts render that as an emoji */
@@ -246,7 +246,13 @@ details summary{cursor:pointer}details summary:hover{color:var(--js)}
 .vd.lg{width:25px;height:25px;font-size:14px}.vd.lg.P::after{width:7px;height:13px;margin-top:-4px}
 .tl td.foc{background:var(--raise)}
 .lg-key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--ink2);margin-top:14px}.lg-key .vd{margin-right:7px}
-.tl tr.det td{background:var(--panel);padding:20px 22px 24px;border-bottom:1px solid var(--line2)}
+.tl tr.det td{background:var(--panel);padding:0;border-bottom:1px solid var(--line2)}.tl .pad{padding:20px 22px 24px}
+.tl tr.t:has([aria-expanded=true]) td,.mem tr.t:has([aria-expanded=true]) th{background:var(--panel)}
+.pad.in>*{animation:in .2s ease-out}@keyframes in{from{opacity:0}}
+.wait{display:flex;align-items:center;gap:12px;margin:0;color:var(--ink2)}
+.wait i{width:22px;height:22px;box-sizing:border-box;border:3px solid var(--off);border-top-color:var(--js);border-radius:50%;animation:turn .7s linear infinite}
+@keyframes turn{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.pad.in>*{animation:none}.wait i{animation-duration:3s}}
 .det .dg{display:grid;grid-template-columns:minmax(280px,5fr) minmax(0,8fr);gap:22px 34px;font-size:15px}
 .det .dg>div{min-width:0}
 .det h4{font-size:15px;font-weight:650;margin:0 0 8px}
@@ -273,7 +279,7 @@ details summary{cursor:pointer}details summary:hover{color:var(--js)}
   .tl tr.t .big{display:none}
   .tl .c{line-height:0}.tl .c .vd{width:100%;height:16px;font-size:9px}.tl .c .vd.P::after{width:4px;height:8px;margin-top:-2px}
   .tl td.foc{box-shadow:0 0 0 2px var(--cyan)}
-  .tl tr.det,.tl tr.det td{display:block}.tl tr.det td{padding:14px}
+  .tl tr.det,.tl tr.det td{display:block}.tl tr.det td{padding:0}.tl .pad{padding:14px}
   .det .dg,.two,.spec{grid-template-columns:minmax(0,1fr)}
   .meters{grid-template-columns:repeat(auto-fill,minmax(20px,1fr));gap:18px 4px}
 }
