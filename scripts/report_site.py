@@ -803,6 +803,35 @@ whose build recipes we use. Of the engines listed there, those with a change to 
         return (f'<div class="scroll"><table class="heat mem" style="--n:{head.count("</th>")}"><thead><tr><th></th>{head}</tr></thead>'
                 f'<tbody>{foot}{out}</tbody></table></div>')
 
+    def mem_engine(self, i, base):
+        """The memory cases on an engine's own page, in the order of the Memory page: a cell leads to its program there."""
+        page, name = f"{base}memory/", esc(self.name[i])
+        intro = f'<section class="mine"><h2>Memory</h2><p class="sub">Outside the scores. '
+        slow = [x for x in self.mem["slow"] if i in x["e"]]
+        if not slow and i not in self.mem_ids:
+            return intro + f'{name} is not in the <a href="{page}">memory measurements</a>.</p></section>'
+
+        def row(title, cases, state):
+            cells = ""
+            for x in cases:
+                st, label, tip = state(x["e"].get(i))
+                tip = esc(f'{x["title"]}: {tip}')
+                cells += f'<a class="mc {st}" href="{page}#{x["id"]}" data-tip="{tip}" aria-label="{tip}">{esc(label)}</a>'
+            return f'<div class="mrow"><h3>{title}</h3><div>{cells}</div></div>'
+
+        if i in self.mem_ids:
+            ok, ran = self.mem_score[i]
+            text = f'{name} gives memory back in <b>{ok} of the {ran}</b> programs it can run. '
+            rows = "".join(row(title, [x for x in self.mem["memory"] if x["group"] == g], mem_state) for g, title, _t in MEM_GROUPS)
+            key = ('<span><i class="ok"></i>given back, or within 5 seconds</span><span><i class="kept"></i>MiB kept per 100 steps, or seconds taken</span>'
+                   .replace("5 seconds", f"{SLOW} seconds"))
+        else:
+            text = f'What {name} gives back cannot be told: it kept even ordinary garbage in the way it is run here. '
+            rows, key = "", f'<span><i class="ok"></i>within {SLOW} seconds</span><span><i class="kept"></i>seconds taken</span>'
+        return (f'{intro}{text}Select a cell to see its program and <a href="{page}">all engines</a>.</p>{rows}'
+                f'{row("Programs that take too long", slow, slow_state) if slow else ""}'
+                f'<div class="key">{key}<span><b>full</b> ran out of memory</span><span><b>died</b> the process crashed</span><span><b>·</b> no result</span></div></section>')
+
     def mem_detail(self, x, ids, state, kind):
         """What opens under a row: laid out like detail() in browse.js, results left, source right."""
         link = lambda i: f'<a href="../engine/{i}/">{esc(self.name[i])}</a>'
@@ -985,17 +1014,14 @@ so the peak memory of the process would not be that of the program.</p>
                 facts.append(f'<div><a href="tests/{s}/">{self.dots(pct(p, t))}</a><small>of {SUITE_NAME[s]}, #{rank[s].index(i) + 1} of {len(rank[s])}</small>'
                              f'<small>{p:,} of {t:,}{f", {u:,} not measurable" if u else ""}</small></div>')
             note = f'<p class="note">{esc(e["variant_note"])}</p>' if e.get("variant_note") else ""
-            back = ""
-            if i in self.mem_score:
-                back = (f'<p class="muted" style="margin-top:22px">Outside the scores: {esc(self.name[i])} gives memory back in '
-                        f'{self.mem_score[i][0]} of the {self.mem_score[i][1]} <a href="{base}memory/">memory cases</a> it can run.</p>')
             body = f"""
 <header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="../">Engines</a>/</div>
 {self.dots(self.name[i], "js", "h1")}{self.ident(e)}{note}</header>
 <div class="read">{''.join(facts)}{self.compare(i)}</div>
-{self.field_box(base, i)}{back}
+{self.field_box(base, i)}
 <section><div class="two"><div><h2>Stress tests by category</h2><div class="bars">{self.cat_bars(i, base)}</div></div>
 <div><h2>Where test262 failures concentrate</h2><div class="bars">{self.gaps(i, 'test262', base, 16)}</div></div></div>{self.KEY % 'share passing'}</section>
+{self.mem_engine(i, base)}
 <section><h2>Every test</h2>{self.LIST}</section>"""
             self.shell(f"engine/{i}/index.html", f"{self.name[i]} | ComplyECMA", body, "engine",
                        scripts=self.field_js(base) + lst(base, i, data=["corpus", "div"]),

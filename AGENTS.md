@@ -185,6 +185,7 @@ README.md explains the pipeline and how to measure; this file is what the code d
 - Ekuma runs through `tools/ekuma-run`, built by `install_engine.sh ekuma`; copy it to every host.
 - A row opens in place: `mem_detail()` writes it into the page, hidden, in the layout of `detail()` in
   browse.js; change both together. `memory/#<case>` opens that row, so keep the case ids.
+- `mem_engine()` draws the same cells on every engine page, each linked to its row of the Memory page.
 - After changing an engine's version, measure its memory again too (`--engines id`, then `--merge`
   with the old file first).
 
