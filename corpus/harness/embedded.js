@@ -10,7 +10,7 @@
   var S = String, late = [], bad = [], inCase = false;
   var def = __ce.def, add = __ce.add;
   // muJS has eval only as a direct call and refuses the name anywhere else
-  var geval = Function("return this")()["eval"] || Function("__c", "return eval(__c);");
+  var geval = __ce.g["eval"] || Function("__c", "return eval(__c);");
   function str(v) { return typeof v === "string" ? v : S(v); }
   function short(s) { return s.length > 300 ? s.substring(0, 300) + "..." : s; }
   function fail(m) { if (inCase) throw new __ce.Error(m); __ce.fail(m); }

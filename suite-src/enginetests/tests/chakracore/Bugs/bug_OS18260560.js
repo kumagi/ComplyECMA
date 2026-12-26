@@ -1,0 +1,21 @@
+/*---
+description: chakracore Bugs/bug_OS18260560.js
+info: source=chakracore license=MIT rev=
+includes: [host.js, chakra.js]
+flags: [noStrict]
+---*/
+__ce.wantPass = true;
+//-------------------------------------------------------------------------------------------------------
+// Copyright (C) Microsoft. All rights reserved.
+// Licensed under the MIT license. See LICENSE.txt file in the project root for full license information.
+//-------------------------------------------------------------------------------------------------------
+
+(function foo(a = function bar() {
+  with ({}) {
+      foo;
+  }
+}()) {})();
+
+console.log("pass");
+
+;__ce.end(undefined);

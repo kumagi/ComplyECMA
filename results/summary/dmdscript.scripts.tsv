@@ -1,0 +1,875 @@
+arguments/a-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+arguments/alias-reads-before-the-declaration.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+arguments/alias-reads-of-the-length-and-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+arguments/alias-shadowed-in-a-block.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+arguments/alias-uses-other-than-reads-see-the-object.js	fail	error	Values differ: actual=[object Object], expected=[object Arguments]
+arguments/annex-b-block-function-arguments.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+arguments/apply-with-spread-this.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+arguments/forwarded-object-identity.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+arguments/forwarded-object-writes.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+arguments/mapped-unmap-and-delete.js	fail	error	SyntaxError: test.js) : Error: found 'getterVal' when expecting ';'
+arguments/optional-apply.js	fail	error	SyntaxError: test.js) : Error: found 'calls' when expecting ';'
+arguments/reads-after-a-forwarding-call-exposes-the-object.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+array-hole-store/hole-store.js	fail	error	Error: Object function Function() { [native code] }.preventExtensions is undefined and has no Call method
+array-length/indices-around-int32-limit.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-length/sparse-single-step-decrement.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+array-methods/copies-of-each-kind-of-elements.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+array-methods/copies-of-short-arrays-and-of-long-arrays-cut-short.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+array-methods/copies-read-holes-through-the-prototype-and-keep-the-length-read-first.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+array-methods/filter-over-changing-match-rates.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+array-methods/pop-and-method-call-add-fusion.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+array-methods/push-pop-storage-transitions.js	fail	error	Error: Object function Function() { [native code] }.is is undefined and has no Call method
+array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/shift-on-sparse-private-arrays.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	Error: Object function Array() { [native code] }.from is undefined and has no Call method
+array-methods/splice-of-long-arrays.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/spread-string-fast-path.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+array-methods/to-locale-string.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+array-methods/unshift-of-long-arrays.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: test.js) : Error: found 'events' when expecting ';'
+assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	SyntaxError: test.js) : Error: found 'events' when expecting ';'
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/append-plain-object-index.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/compound-add-accessors.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting '}'
+assignment/compound-coercion-and-setter.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/computed-read-after-key-coercion.js	fail	error	SyntaxError: test.js) : Error: found 'receiver' when expecting ';'
+assignment/destructuring-resolves-global-before-getter.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/destructuring-rhs-retains-result.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/destructuring-source-assigned-to-target.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/direct-single-arg-call.js	fail	error	SyntaxError: test.js) : Error: found '=' when expecting ''
+assignment/failed-strict-store-converts-key-once.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+assignment/logical-assignment-paths.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/member-reference-before-getter.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+assignment/member-reference-before-value.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+assignment/packed-int-compound-updates.js	fail	error	Error: Object function Function() { [native code] }.is is undefined and has no Call method
+assignment/same-property-compound-updates.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+assignment/setter-observes-old-destination.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/strict-global-reference-before-coercion.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+assignment/throwing-setter-preserves-destination.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	SyntaxError: test.js) : Error: found 'value' when expecting ';'
+assignment/unresolvable-name-before-global-lexical.js	fail	error	Error: Variable '$262' is not defined
+assignment/updates-of-literal-indices.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+assignment/warm-element-updates.js	fail	error	Error: Variable 'Float64Array' is not defined
+assignment/warm-property-updates.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+bigint/a-sum-accumulated-in-a-loop-carries-past-512-bits.js	fail	error	SyntaxError: test.js) : Error: found 'sum' when expecting ';'
+bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	SyntaxError: test.js) : Error: found 'order' when expecting ';'
+bigint/arithmetic-aliases.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ''
+bigint/comparisons-with-numbers.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+bigint/int64-boundaries.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+bigint/map-and-set-keys.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+bigint/multiplication-results.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: test.js) : Error: found 'sum' when expecting ';'
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'k'
+captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: test.js) : Error: found 'v' when expecting ';'
+captured-variables/catch-parameter-declared-again-by-var.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+captured-variables/default-values-that-refer-to-later-bindings.js	fail	error	SyntaxError: test.js) : Error: found '=' when expecting ''
+captured-variables/discarded-updates.js	fail	error	SyntaxError: test.js) : Error: found 'tdzError' when expecting ';'
+captured-variables/generator-loop-and-outer-cells.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+captured-variables/generator-suspended-across-an-assignment.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+captured-variables/let-read-before-its-initialization.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/let-whose-initialization-a-switch-skips.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: locals-of-a-module-assigned-by-a-closure.js(55) : Error: found 'origp' when expecting ';'
+captured-variables/locals-of-a-script-assigned-by-a-closure.js	fail	error	SyntaxError: test.js) : Error: found 'b' when expecting ';'
+captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of '['
+captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+captured-variables/loop-variable-of-a-generator-that-returns.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+captured-variables/operand-before-global-getter.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+captured-variables/operand-before-unary-coercion.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+captured-variables/parameter-assigned-after-the-closure-is-created.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-assigned-by-a-nested-function.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-assigned-by-eval-in-a-nested-function.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-assigned-by-eval.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-assigned-in-a-with-statement.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-assigned-through-arguments.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/parameter-declared-again-by-var.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+captured-variables/per-iteration-bindings.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+captured-variables/shared-cells-captured-out-of-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+captured-variables/this-before-and-after-super.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+class-fields/cached-definition-receivers.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+class-fields/define-on-returned-objects.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+class-fields/literal-initializers.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+class-inline-new/inline-new.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+concatenation-deque/deque.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+constant-array-literals/array-methods.js	fail	error	SyntaxError: test.js) : Error: found 'long' when expecting '('
+constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-literal-unchanged.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+constant-array-literals/stores-into-elements.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
+date/make-day-month-rounding-order.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+date/month-carry-is-exact.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+date/parse-compact-utc-offset.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+destructuring/duplicate-proto.js	fail	error	SyntaxError: test.js) : Error: found 'err' when expecting ';'
+destructuring/plain-array-close.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+destructuring/plain-array-step-throws.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: test.js) : Error: found 'h' when expecting ';'
+direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 56832)
+direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: test.js) : Error: found 'blocked' when expecting ';'
+direct-eval/closures-made-by-eval-code-outlive-the-caller.js	fail	error	SyntaxError: test.js) : Error: found 'step' when expecting ';'
+direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: test.js) : Error: found 'inner' when expecting ';'
+direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	SyntaxError: test.js) : Error: found '=' when expecting ''
+direct-eval/generator-arguments.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+direct-eval/one-source-at-one-site-sees-the-current-values.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+direct-eval/spread-calls-of-eval.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+direct-eval/var-in-a-function-created-by-eval.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ','
+for-await-close/non-object-result.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+for-await-close/return-value.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+for-await-close/throw.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+for-in/array-keys-and-two-prototypes.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+for-in/holes.js	fail	error	Error: Object function Function() { [native code] }.setPrototypeOf is undefined and has no Call method
+for-in/keys-added-during-the-loop-come-up-only-from-prototypes.js	fail	error	Error: Object function Function() { [native code] }.setPrototypeOf is undefined and has no Call method
+for-in/keys-are-strings.js	fail	error	Values differ: actual=2200, expected=0
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Error: Object function Function() { [native code] }.setPrototypeOf is undefined and has no Call method
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+for-in/own-keys-hide-the-keys-of-prototypes.js	fail	error	Error: Object function Function() { [native code] }.create is undefined and has no Call method
+for-in/prototype-that-changes-between-loops.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+for-in/proxy-as-a-prototype.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	SyntaxError: test.js) : Error: found 'calls' when expecting ';'
+general/10-to-an-integer-power.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	Error: Object function Function() { [native code] }.preventExtensions is undefined and has no Call method
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: test.js) : Error: found 'f' when expecting ';'
+general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	SyntaxError: test.js) : Error: found 'c' when expecting ';'
+general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/a-key-that-for-in-gives-for-an-array-index-has-the-length-of-its-string.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/a-long-chain-of-bound-functions.js	fail	error	Error: Object function g()
+general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'of'
+general/a-map-or-set-made-from-another-calls-replaced-iteration-methods.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/a-map-or-set-made-from-another-has-its-entries-in-order.js	fail	error	SyntaxError: test.js) : Error: identifier expected following '.', not 'delete'
+general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+general/a-product-added-to-a-sum-in-a-loop-is-rounded-first.js	fail	error	SyntaxError: test.js) : Error: found 'sum' when expecting ';'
+general/a-read-of-object-prototype-after-stores-before-its-first-use.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/a-set-made-from-an-array-keeps-its-keys-as-it-grows.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/a-store-to-object-prototype-before-its-first-use.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/a-subclass-of-map-or-set-made-from-a-map-or-set-calls-its-adder.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+general/a-weakmap-entry-through-replacements-and-deletions.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/accessor-import-meta.js	fail	error	SyntaxError: accessor-import-meta.js(55) : Error: found 'import' instead of statement
+general/adding-the-empty-string-to-a-number.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/adding-the-empty-string-to-numbers-of-up-to-nine-characters-in-a-callback.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/an-object-with-more-than-65535-properties.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/appended-string-as-a-property-key-and-in-comparisons.js	fail	error	Error: Variable 'Map' is not defined
+general/appending-non-ascii-strings-while-reading-the-length-and-the-end.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+general/appending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/apply-snapshots-dense-array-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	Values differ: actual=1, expected=a
+general/arguments-passed-on-after-a-parameter-is-assigned.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/arguments-passed-on-after-a-parameter-is-declared-again.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/arguments-passed-on-past-a-parameter-default.js	fail	error	SyntaxError: test.js) : Error: found '=' when expecting ''
+general/arguments-passed-on-through-super.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/array-filled-from-the-end-becomes-sparse-and-dense-again.js	fail	error	Error: Object function Function() { [native code] }.keys is undefined and has no Call method
+general/array-filled-from-the-end-keeps-the-attributes-of-its-elements.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+general/array-filled-from-the-end.js	fail	error	Error: Object function Function() { [native code] }.keys is undefined and has no Call method
+general/array-from-array-like-too-long.js	fail	error	Expected test to throw error of type RangeError, got SyntaxError: test.js) : Error: expression expected, not '*'
+general/array-from-gets-the-iterator-method-once.js	fail	error	SyntaxError: test.js) : Error: found '[' when expecting ':'
+general/array-iteration-modified-after-an-iteration.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+general/array-iterator-cache-observes-data-slot-writes.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of '['
+general/array-iterator-reentrant-length.js	fail	error	SyntaxError: test.js) : Error: found 'first' when expecting ';'
+general/array-length-after-a-cached-property-store.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/array-literal-spread-of-each-kind-of-array.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/array-methods.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/array-skip-holes-proto-and-arraylike.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/array-with-a-few-holes.js	fail	error	Error: Object 0,1,2,3,4,,6,7,8,9,10,11,12,13,14,,16,17,18,19,20,21,22,23,24,,26,27,28,29,30,31,32,33,34,,36,37,38,39,40.forEach is undefined and has no Call method
+general/arrow-function-own-keys.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/assignment-result-survives-a-setter.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/async-function-return-resolution-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+general/async-generator-return-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/async-generator-throw-during-return-unwrap.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/async-generator-yield-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/atomics-pause-arguments.js	fail	error	Error: Variable 'Symbol' is not defined
+general/await-captures-then-before-running-its-job.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+general/backward-walk-over-sparse-indices-among-elements.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/bigint-addition-retains-operands-and-carry-results.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+general/bigint.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/binary-first-use-after-global-mutations.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/bitand-shl-add-fusion.js	fail	error	SyntaxError: test.js) : Error: found 'acc' when expecting ';'
+general/bitwise-and-shift-operators-with-a-literal-outside-the-int32-range.js	fail	error	Values differ: actual=5, expected=-559939579
+general/bitwise-operations-on-elements-of-integer-fractional-and-int32-arrays-agree.js	fail	error	Error: Variable 'Int32Array' is not defined
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	SyntaxError: test.js) : Error: found '=' when expecting ''
+general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	Error: Variable 'Reflect' is not defined
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/builtin-namespace-first-use-in-another-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/calls-of-one-line-functions-return-their-values-and-update-captured-variables.js	fail	error	SyntaxError: test.js) : Error: found 'result' when expecting ';'
+general/calls-without-a-receiver-from-a-function-pass-undefined-or-the-global-object-as-this.js	fail	error	the second call: actual=false, expected=true
+general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'class'
+general/class-with-fields-accessors-and-inheritance.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	Values differ: actual=a, expected=b
+general/compound-assignment-to-elements-of-a-long-integer-array.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/compound-assignment-with-number-keys.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/compound-subtraction-from-elements-subtraction-of-products-and-sums-at-an-offset-index.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/computed-property-store-value-survives-key-conversion.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/computed-super-property-evaluation-order.js	fail	error	SyntaxError: test.js) : Error: found 'p' when expecting ':'
+general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/concat-of-packed-integer-and-fractional-arrays.js	fail	error	SyntaxError: test.js) : Error: found 'dst1' when expecting ';'
+general/conditions-compare-isHTMLDDA-with-null-loosely.js	fail	error	Error: Variable '$262' is not defined
+general/const-assignment.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/constructor-storage-follows-conditional-property-order-and-prototype-changes.js	fail	error	SyntaxError: test.js) : Error: found 'first' when expecting ';'
+general/constructor-storage-grows-beyond-its-hint-and-survives-a-thrown-construction.js	fail	error	SyntaxError: test.js) : Error: found 'escaped' when expecting ';'
+general/constructor-storage-remains-independent-through-reentrancy-and-alternate-returns.js	fail	error	SyntaxError: test.js) : Error: found 'saved' when expecting ';'
+general/constructors-of-one-function-that-forward-to-init-methods-of-many-classes-nest-and-see-later-changes.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+general/constructors-that-forward-their-arguments-to-an-init-method.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/constructors-that-store-their-parameters-with-falsy-defaults-or-construct-nested-instances.js	fail	error	SyntaxError: test.js) : Error: found 'v0' when expecting ';'
+general/copying-a-map-or-set-observes-the-adder-getter.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/cross-realm-join-cycle.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/current-realm-array-species-getter.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/current-realm-array-species-inherited-getter.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/current-realm-array-species-is-not-a-constructor.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+general/current-realm-array-species-value.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/dataview-detached-during-length-conversion.js	fail	error	Expected test to throw error of type TypeError, got SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	Error: String 0.repeat is undefined and has no Call method
+general/delete-of-a-super-property-before-super.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/delete-of-an-optional-chain-whose-last-link-short-circuits.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/deleted-properties-and-the-sites-that-read-them.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'round'
+general/deleting-many-properties-keeps-the-order-and-values-of-the-others.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/destructuring-assignment-source-survives-assignments.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/destructuring-declaration-source-survives-its-bindings.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of '{'
+general/destructuring-source-survives-nested-targets.js	fail	error	SyntaxError: test.js) : Error: found 'o' when expecting ';'
+general/destructuring.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of '{'
+general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/dollar-substitutions-in-string-replacement.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/empty-counting-loops.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/exact-ties-finer-than-one-ulp.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/exception-through-native-callback.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/fill-of-holes-and-past-the-elements.js	fail	error	Error: Object 1,,3,,,.fill is undefined and has no Call method
+general/fill-through-a-setter-on-the-prototype.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/fill-with-a-start-that-shrinks-the-array.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/flat-with-a-depth-that-grows-the-array.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/flatmap-reentry-during-abrupt-close.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/for-in-and-for-of.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/for-of-calls-a-throwing-return-method-once-when-left-normally.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/for-of-close-outside-catch.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/for-of-reports-a-throwing-return-method-when-a-generator-returns.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/for-of-with-two-bindings-over-entries.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/foreign-lazy-has-instance.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/foreign-promise-await.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/forward-ctor-cache-respects-overridden-apply.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/forward-ctor-polymorphic-shared-prototype.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/freeze-of-an-object-with-its-own-shape-after-a-cached-store.js	fail	error	Error: Object function Function() { [native code] }.freeze is undefined and has no Call method
+general/function-length-after-deleting-initial-properties.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/function-own-keys-after-a-definition.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Error: Object function Function() { [native code] }.setPrototypeOf is undefined and has no Call method
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/function-own-keys-after-an-assignment.js	fail	error	Error: Object function Function() { [native code] }.getOwnPropertyNames is undefined and has no Call method
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: Object function Function() { [native code] }.getOwnPropertyNames is undefined and has no Call method
+general/fused-call-return-frame-reuse.js	fail	error	SyntaxError: test.js) : Error: found 'acc' when expecting ';'
+general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/generator-nested-return.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/generator-return-runs-finally.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/generator.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/getter-of-caller.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/getters-setters-and-defineproperty.js	fail	error	SyntaxError: test.js) : Error: found 'v' when expecting ':'
+general/global-declaration-error-order.js	fail	error	SyntaxError: test.js) : Error: found 'taken' when expecting ';'
+general/global-let-and-var.js	fail	error	SyntaxError: test.js) : Error: found 'gl' when expecting ';'
+general/global-lexical-bindings-throw-before-initialization-on-every-access.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/init-methods-with-falsy-defaults-called-by-constructors-of-one-function.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/instanceof-sees-changes-after-a-cached-check.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+general/iterator-includes-non-number-skip.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/join-with-a-separator-that-shrinks-the-array.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/joining-an-appended-string-and-a-prepended-string.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+general/joining-two-prepended-strings.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+general/joins-of-arrays-of-strings.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'short'
+general/joins-of-long-arrays-of-short-strings.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'short'
+general/left-nested-addition-chains-with-assignments-strings-and-objects.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+general/lengths-of-objects-read-at-a-warm-site.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/let-per-iteration-and-closures.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: Variable 'Intl' is not defined
+general/logical-not-of-each-kind-of-value.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+general/lone-surrogates-join-into-a-pair.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/lone-surrogates-joined-by-concatenation.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/lone-surrogates-joined-by-prepending.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/long-runs-of-holes.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/loop-conditions-convert-their-operands-in-order.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/loop-conditions-of-each-kind.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/loose-equality-of-each-kind-of-value.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+general/many-top-level-declarations-and-private-names.js	fail	error	SyntaxError: test.js) : Error: found 'lexA' when expecting ';'
+general/map-and-object-fromentries-read-each-entry-in-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/map-and-set-from-arrays-that-repeat-a-hundred-keys.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+general/mapped-arguments-for-a-method-called-apply.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/mapped-arguments-outlive-the-call.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	Values differ: actual=2, expected=4
+general/masked-stores-through-a-post-incremented-index.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/math-functions-near-the-ends-of-the-double-range.js	fail	error	Error: Object [object Math].cosh is undefined and has no Call method
+general/math-functions-of-numbers-match-their-general-calls.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/math-log10-of-powers-of-ten.js	fail	error	Error: Object [object Math].log10 is undefined and has no Call method
+general/math-log2-just-above-1.js	fail	error	Error: Object [object Math].log2 is undefined and has no Call method
+general/math-subnormal-and-endpoint.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/method-call-arguments-are-evaluated-after-the-method-is-read.js	fail	error	SyntaxError: test.js) : Error: found 'm' when expecting ':'
+general/method-call-on-a-local-keeps-the-object-the-method-was-read-from.js	fail	error	SyntaxError: test.js) : Error: found 'm' when expecting ':'
+general/method-call-runs-once-with-or-without-arguments.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/method-called-apply-gets-the-this-value.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/method-calls-and-property-reads-on-numbers-and-an-object-in-a-loop.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/moving-array-elements-across-runs-of-holes.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/named-properties-of-arrays-array-literals-and-match-results.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/named-properties-on-sliced-packed-arrays.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/nested-bound-function-calls.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/normalize-of-long-runs-of-combining-marks-also-across-the-chunks-of-a-long-string.js	fail	error	Error: String x.repeat is undefined and has no Call method
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55296)
+general/number-formatting.js	fail	error	Values differ: actual=0.3, expected=0.30000000000000004
+general/number-parsefloat-and-number-parseint-are-the-globals.js	fail	error	Values differ: actual=false, expected=true
+general/numbers-pushed-at-a-warm-site-keep-their-values.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/numeric-loads-and-loop-steps.js	fail	error	SyntaxError: test.js) : Error: found 'sum' when expecting ';'
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ':'
+general/object-prototype-is-immutable-across-realms.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/object-prototype-tostring-of-primitives.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/object-spread-copies-enumerable-data-properties-into-an-independent-object.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/object-with-index-keys-filled-from-the-end.js	fail	error	Error: Object function Function() { [native code] }.keys is undefined and has no Call method
+general/one-line-functions-and-methods-see-inherited-properties-getters-holes-and-changed-globals.js	fail	error	SyntaxError: test.js) : Error: found 'v' when expecting ':'
+general/one-line-methods-that-store-to-this-leave-a-frozen-object-and-a-read-only-property-unchanged.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/one-line-methods-that-test-properties-of-this-against-globals-see-nan-and-a-changed-global.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/optional-chaining-and-nullish.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/order-of-the-constants-of-math.js	fail	error	Error: Object function Function() { [native code] }.getOwnPropertyNames is undefined and has no Call method
+general/ordinary-call-reuses-a-constructor-frame.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/own-accessors-of-objects-that-share-a-shape.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+general/own-keys-of-many-scattered-indices-in-ascending-order.js	fail	error	Error: Variable 'Reflect' is not defined
+general/packed-array-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/packed-array-iteration-override.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/padstart-and-padend-of-short-strings.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 56832)
+general/pending-revoked-promise-handler-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/plain-calls-pass-undefined-as-this-after-a-method-call.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/pop-with-holes.js	fail	error	Values differ: actual=true, expected=false
+general/postfix-updates-of-local-variables-convert-once.js	fail	error	SyntaxError: test.js) : Error: found 'calls' when expecting ';'
+general/prefix-update-member-base-survives-right-operand.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/prefix-update-operands-convert-once.js	fail	error	SyntaxError: test.js) : Error: found 'calls' when expecting ';'
+general/prefix-update-result-survives-a-setter.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/prefix-update-result-survives-destructuring.js	fail	error	SyntaxError: test.js) : Error: found 'i' when expecting ';'
+general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+general/prepending-a-lead-surrogate-twice-in-a-template-literal.js	fail	error	SyntaxError: test.js) : Error: found 'tail' when expecting ';'
+general/prepending-a-short-string-twice-in-a-template-literal.js	fail	error	SyntaxError: test.js) : Error: found 'tail' when expecting ';'
+general/prepending-in-template-literals.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+general/prepending-non-ascii-strings-while-reading-the-length.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+general/prepending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/prepending-to-a-string-that-another-variable-holds.js	fail	error	Error: String ab.repeat is undefined and has no Call method
+general/products-and-sums-of-products-stored-into-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/promise-combinator-element-settlement-return-value.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/promise-job-realm-after-revocation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/promise-reaction-self-resolution-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/promise-try-callback-order-and-promise-identity.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/properties-added-to-built-in-objects.js	fail	error	Error: Object function Function() { [native code] }.getOwnPropertyNames is undefined and has no Call method
+general/properties-of-shapes-of-every-size.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/property-read-chains-behave-as-separate-reads.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ':'
+general/property-store-cache-does-not-add-to-string-primitives.js	fail	error	Error: Object function Function() { [native code] }.create is undefined and has no Call method
+general/prototype-filled-from-the-end.js	fail	error	Error: Object function Function() { [native code] }.create is undefined and has no Call method
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/random-access-to-a-long-non-ascii-string-with-pairs-across-every-64th-code-unit.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+general/read-property-before-returning-argument.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/reading-units-and-comparing-a-string-while-prepending-to-it.js	fail	error	Values differ: actual=200, expected=0
+general/regexp-calls-whose-results-are-unused-update-lastindex-and-the-legacy-properties.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/regexp-captures-of-a-short-string.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/regexp-input-after-subclass-match.js	fail	error	SyntaxError: test.js) : Error: found 'caught' when expecting ';'
+general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/regexp-legacy-static-property-order-and-identity.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/regexp-literal-offsets-and-result-storage.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/regexp-matches-of-ascii-and-other-subjects-in-turn.js	fail	error	Error: String ab.repeat is undefined and has no Call method
+general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/regexp-replace-with-a-string-leaves-lastindex-and-legacy-properties.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/regexp-search-restores-lastindex-before-reading-the-index.js	fail	error	SyntaxError: test.js) : Error: found 'lastIndex' when expecting ':'
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/regexp-unicode-property-wspace.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): unrecognized attribute
+general/relational-comparisons-of-strings-follow-utf-16-code-units.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/remainders-of-2-to-the-63-by-a-constant-and-by-a-parameter.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/repeated-deletes-from-one-object.js	fail	error	Error: Object function Function() { [native code] }.keys is undefined and has no Call method
+general/repeated-reads-with-string-keys-that-are-array-indices.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/repeated-stores-with-string-keys-that-are-array-indices.js	fail	error	SyntaxError: test.js) : Error: found 'log' when expecting ';'
+general/replace-and-replaceall-with-and-without-dollar-patterns.js	fail	error	Values differ: actual=a1b2cX, expected=aXbXcX
+general/return-before-super-inside-try.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/return-property-after-spread.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/return-property-from-changed-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/return-value-survives-iterator-close.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+general/returning-an-array-filled-in-a-loop.js	fail	error	Error: Object ,,,,,,,,,,,,,,,,,,,,,,,.fill is undefined and has no Call method
+general/revoked-promise-handler-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/shift-moves-holes.js	fail	error	Values differ: actual=true, expected=false
+general/shift-of-holes-reads-the-prototype.js	fail	error	Values differ: actual=undefined, expected=p
+general/shortest-nondecimal-number-strings.js	fail	error	Error: String 0.repeat is undefined and has no Call method
+general/slice-reads-an-inherited-element-in-the-requested-range.js	fail	error	Values differ: actual=undefined, expected=42
+general/slice-with-an-argument-that-shrinks-the-array.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/sloppy-deletes-of-non-configurable-properties-of-arrays-and-string-objects-return-false.js	fail	error	SyntaxError: test.js) : Error: found 's' when expecting ';'
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/sparse-array-walk-sees-changes-made-by-the-callback.js	fail	error	Error: Object ,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+general/sparse-array.js	fail	error	Error: Object function Function() { [native code] }.keys is undefined and has no Call method
+general/spread-and-rest.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/stores-at-the-length-of-an-array-with-room.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/stores-to-literal-indices.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/strict-deletes-of-non-configurable-properties-of-arrays-and-string-objects-throw-a-typeerror.js	fail	error	SyntaxError: test.js) : Error: found 's' when expecting ';'
+general/strict-equality-of-each-kind-of-value.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+general/string-as-utf-16.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+general/string-concatenation-conversion-order.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/string-concatenation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/string-exotic-define-own-property.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/string-lengths-read-at-a-warm-site.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+general/string-of-a-symbol-with-a-lone-surrogate.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55296)
+general/string-prefix-and-suffix-at-surrogate-boundaries.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/string-range-error-argument-conversion.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+general/string-raw-joins-a-surrogate-pair-split-across-many-parts.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/string-replacement-at-surrogate-boundaries.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/string-replacement-callback-code-unit-positions.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+general/string-search-at-surrogate-boundaries.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/string-split-at-surrogate-boundaries.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+general/string-units-read-at-a-warm-site.js	fail	error	Array[0]: actual=undefined, expected=t
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/sums-of-the-results-of-a-function-that-returns-a-product.js	fail	error	SyntaxError: test.js) : Error: found 'y' when expecting ';'
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/super-property-in-a-method-that-uses-this-only-through-super.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+general/switch-compares-the-discriminant-strictly.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ','
+general/symbols-as-keys.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/template-literal-and-tagged-template.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/template-literal-of-short-strings-and-lone-surrogates.js	fail	error	SyntaxError: test.js) : Error: unsupported char '`'
+general/template-literals.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/temporal-dead-zone.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ';'
+general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+general/thenable-resolver-self-resolution-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/this-in-sloppy-and-strict-functions.js	fail	error	Values differ: actual=false, expected=true
+general/toexponential-rounding-and-exponents.js	fail	error	Values differ: actual=1.�e-3, expected=1.2e-4
+general/tofixed-and-toprecision-truncate-their-digit-counts.js	fail	error	SyntaxError: test.js) : Error: found 'rejected' when expecting ';'
+general/tofixed-rounding-and-long-fractions.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/tolowercase-of-a-long-string-keeps-its-characters-whole.js	fail	error	Error: String a.repeat is undefined and has no Call method
+general/toprecision-fixed-maximum-precision.js	fail	error	Error: Number.prototype.toPrecision() precision out of range
+general/toprecision-fixed-rounding-and-exponent-carry.js	fail	error	Values differ: actual=-1.00, expected=-10.0
+general/toprecision-rounding-of-integer-and-fraction-digits.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 57343)
+general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/typed-array-lookup-stops-before-a-proxy.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/typed-array-set-from-an-overlapping-long-view-of-the-same-type.js	fail	error	Error: Variable 'Uint8Array' is not defined
+general/typed-array-set-overlapping-shared-subarrays.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+general/union-and-symmetricdifference-copy-the-set-after-getting-the-keys-iterator.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+general/unshift-and-splice-move-holes.js	fail	error	Values differ: actual=true, expected=false
+general/unshift-and-splice-of-holes-read-the-prototype.js	fail	error	Values differ: actual=undefined, expected=p
+general/variables-start-undefined-where-a-previous-call-ran.js	fail	error	SyntaxError: test.js) : Error: found 'y' when expecting ';'
+general/walk-of-a-sparse-array-with-many-indices-sees-indices-added-by-the-callback.js	fail	error	Error: Object ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+general/with-scope-outside-a-block-binding.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	SyntaxError: test.js) : Error: found 'p' when expecting ':'
+general/yield-delegation.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+general/zero-and-negative-zero-constants-among-many-constants.js	fail	error	SyntaxError: test.js) : Error: found 's' when expecting ';'
+global-variables/a-cached-global-assignment-does-not-write-a-read-only-property.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/cached-global-reads-see-a-redefined-or-deleted-property.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+global-variables/cached-globals-after-adding-and-deleting-properties.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	Error: Variable 'globalThis' is not defined
+global-variables/cached-globals-see-the-global-object-get-dense-elements.js	fail	error	Error: can't Put(100, 0) to a primitive Undefined
+global-variables/cached-globals-see-the-global-object-grow.js	fail	error	Error: can't Put('before0', 0) to a primitive Undefined
+global-variables/class-fields-and-cached-sites-on-the-global-object.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/declaration-property-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/delete-of-built-in-globals-before-and-after-their-first-read.js	fail	error	SyntaxError: test.js) : Error: found 'nanErr' when expecting ';'
+global-variables/delete-resolves-global-binding.js	fail	error	SyntaxError: test.js) : Error: found 'calls' when expecting ';'
+global-variables/each-realm-reads-its-own-global-variables.js	fail	error	Error: Variable '$262' is not defined
+global-variables/enumeration-of-the-global-object.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	SyntaxError: test.js) : Error: found 'observed' when expecting ';'
+global-variables/single-arg-global-call-fusion.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+increment-index-reads/reads-of-int32-elements.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+increment-index-reads/reads-other-than-elements.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+increment-index-reads/sums-of-reads-through-three-counters-or-one.js	fail	error	SyntaxError: test.js) : Error: found 'sum' when expecting ';'
+increment-index-reads/the-counter-keeps-its-new-value-when-the-read-throws.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+increment-index-reads/the-read-sees-the-updated-counter.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+intl-collator-cache/cache-observables.js	fail	error	SyntaxError: test.js) : Error: found 'usage' when expecting ':'
+intl-collator/comparisons-are-a-consistent-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/lone-surrogates.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/long-runs.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got Error: Variable 'Intl' is not defined
+intl-collator/numeric-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/search-collation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-collator/uppercase-collation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/partial-date-ranges.js	fail	error	SyntaxError: test.js) : Error: found 'offset' when expecting ';'
+intl-datetimeformat/range-field-letters.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/regional-day-numbering.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/style-hour-cycle.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/week-year-pattern.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-datetimeformat/zone-name-through-alias.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-displaynames/localized-codes.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-displaynames/non-ascii-codes.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+intl-durationformat/format-matches-formattoparts.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-durationformat/localized-units.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Error: Variable 'Intl' is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-listformat/format-matches-formattoparts.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-listformat/long-list.js	fail	error	Error: Variable 'Intl' is not defined
+intl-listformat/surrogate-pair.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Error: Variable 'Intl' is not defined
+intl-locale/calendar-preferences-are-canonical.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/region-overrides-without-region-data.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Error: Variable 'Intl' is not defined
+intl-locale/supported-time-zones.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/und-hour-cycles.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-locale/variant-length.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+intl-numberformat/accounting-approximately-sign.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/ascii-inputs.js	fail	error	SyntaxError: test.js) : Error: found 'caught' when expecting ';'
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+intl-numberformat/compact-magnitudes.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/compact-pattern-without-digits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/exponent-directional-rounding.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/format-matches-formattoparts.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/plural-forms.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/trailing-zero-display.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-numberformat/unit-pattern-without-digits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/exact-integer-inputs.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/exponent-directional-rounding.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/range-end-category.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-pluralrules/values-rounded-to-zero.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-relativetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	Error: Variable 'Intl' is not defined
+intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-segmenter/word-and-grapheme-indices.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-segmenter/word-like-rule-status.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+intl-tolocalestring-cache/cache-observables.js	fail	error	SyntaxError: test.js) : Error: found '0' when expecting ':'
+iteration-without-results/async-generator-await-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/borrowed-collection-entries.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/borrowed-helper-next.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/borrowed-helper-return.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/builtin-result-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/exhausted-built-in-iterators-stay-done-and-keep-their-kind.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+iteration-without-results/generator-reentry-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/generator-result-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/map-entry-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/plain-array-for-of-close.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/plain-array-from-close.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/skipped-step-error-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+iteration-without-results/the-next-method-of-another-kind-of-built-in-iterator-throws.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'of'
+iteration-without-results/the-result-that-yield-passes-through-is-read-by-the-loop.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+iteration-without-results/yield-star-result-getter-resumption.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+json/a-gap-whose-copies-form-a-pair.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 56320)
+json/index-keys-and-repeated-index-keys.js	fail	error	Error: Variable 'JSON' is not defined
+json/parse-after-a-syntax-error.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+json/parse-escaped-multibyte-chunk-boundary.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+json/parse-escaped-non-ascii-strings.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+json/stringify-called-from-tojson.js	fail	error	Error: Variable 'JSON' is not defined
+json/stringify-of-a-deep-chain-of-shared-objects-and-then-of-a-cycle.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+json/stringify-sees-changes-that-its-calls-make-to-later-objects.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+native-calls/a-native-function-called-during-a-native-construction-sees-no-new-target.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+native-calls/map-and-set-methods-on-other-receivers.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+native-calls/math-min-and-max-of-two-arguments.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+native-calls/number-to-string.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+native-calls/push-and-pop-on-other-receivers.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+native-calls/state-of-a-resolve-function-that-is-a-weak-key.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+native-calls/synchronous-context.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign-merge/assign-observables.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+object-assign/elements-of-the-source.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/getter-mutating-the-source.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/inherited-read-only-property.js	fail	error	SyntaxError: test.js) : Error: found 'caught' when expecting ';'
+object-assign/inherited-setter.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/key-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/later-source-after-the-target-took-the-shape-of-the-first.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/proto-key.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-assign/target-and-source-without-prototypes.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+object-freeze-private/freeze-private.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+promises/allsettled-custom-resolve.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+promises/any-unrelated-resolve.js	fail	error	SyntaxError: test.js) : Error: found 'foreignResolve' when expecting ';'
+promises/combinator-then.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+promises/saved-capability-executor.js	fail	error	SyntaxError: test.js) : Error: found 'saved' when expecting ';'
+promises/split-capability.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/a-function-reads-its-own-length-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/cached-prototype-reads-see-the-prototype-get-dense-elements.js	fail	error	Error: Object function Function() { [native code] }.create is undefined and has no Call method
+prototype-reads/cached-prototype-reads-see-the-prototype-grow.js	fail	error	Error: Variable 'JSON' is not defined
+prototype-reads/cached-prototype-reads-see-the-prototype-lose-properties.js	fail	error	Error: Object function Function() { [native code] }.create is undefined and has no Call method
+prototype-reads/forwarded-method-calls-see-changes.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+prototype-reads/indexed-property-of-this.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+prototype-reads/indices-past-the-end-of-shared-strings-are-inherited.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/megamorphic-read-mutations.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js	fail	error	Values differ: actual=1, expected=1
+prototype-reads/own-property-added-after-a-cached-read.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+prototype-reads/own-property-after-delete-shadows-a-cached-read.js	fail	error	SyntaxError: test.js) : Error: found 'x' when expecting ':'
+prototype-reads/primitive-prototype-mutations.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+prototype-reads/sites-shared-by-numbers-and-objects-read-number-prototype.js	fail	error	Values differ: actual=object, expected=number
+prototype-reads/string-prototype-mutations.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/a-proxy-installed-as-a-prototype-after-a-store-site-cached-an-addition.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/class-fields-on-a-proxy-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+proxy/for-in-over-a-proxy.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/forwarded-named-read-preserves-the-getter-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/get-trap-defining-a-property-with-a-concatenated-key.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/get-trap-defining-a-property-with-a-new-key-and-returning-another-value.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/getownpropertydescriptor-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/global-assignment-around-getter.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/has-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+proxy/instanceof-with-proxies.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/private-fields-are-no-own-keys.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+proxy/super-property-accesses-with-a-proxy-as-the-prototype-of-the-home-object.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: test.js) : Error: found 'resource' when expecting ';'
+reentry/array-arguments.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+reentry/array-elements.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+reentry/collections.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+reentry/objects.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+reentry/operators-continue-after-their-operands-call-functions.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+reentry/regexp.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+reentry/resizable-buffers.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+regexp-cache/pattern-and-flags.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-literal-lending/a-literal-in-a-loop-after-a-test-getter-is-defined.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-literal-lending/assigned-exec.js	fail	error	Error: Variable 'Set' is not defined
+regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): unrecognized attribute
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	Error: Variable 'Symbol' is not defined
+regexp-literal-lending/assigned-test.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): unrecognized attribute
+regexp-literal-lending/callee-that-is-not-the-string-method.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+regexp-literal-lending/method-found-through-a-proxy.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+regexp-literal-lending/method-getter.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+regexp-literal-lending/receiver-of-a-call-that-evaluates-the-literal-again.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): unrecognized attribute
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+regexp-literal-lending/replacer.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): unrecognized attribute
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Error: Variable 'Set' is not defined
+regexp-literal-lending/symbol-methods.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+regexp-modified/assigned-exec.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/assigned-symbol-match.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=abax, expected=axax
+regexp-modified/exec-changed-during-replace.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/length-of-the-result-of-exec.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+regexp-modified/own-properties.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/prototype-modified-during-split.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-modified/redefined-flag-getter.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: test.js) : Error: found 'iter' when expecting ';'
+regexp-modified/species-constructor.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-modified/subclass.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): *+? not allowed in atom
+regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	Error: undead.regexp.RegExpException@/root/.dub/packages/undead/1.2.0/undead/src/undead/regexp.d(170): *+? not allowed in atom
+regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Values differ: actual=19, expected=17
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+regexp-non-ascii/legacy-static-getters.js	fail	error	SyntaxError: test.js) : Error: found '/(é)/' instead of statement
+regexp-non-ascii/nested-alt-dispatch-limit.js	fail	error	Error: String (?:xy|zw).repeat is undefined and has no Call method
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Error: std.utf.UTFException@engine/source/dmdscript/utf.d(32): encoding a surrogate code point in UTF-8 (at index 55357)
+regexp-result-storage/1-captures.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-result-storage/16-captures.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-result-storage/captures-after-adding-an-element-and-a-property.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+regexp-result-storage/legacy-statics-groups.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+sort/default-comparison-coercion.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+sort/short-length-returns-without-element-access.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+sort/stable-in-the-default-order.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'of'
+sort/stable-with-a-comparison-function.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+sort/untouched-by-a-throwing-comparison-function.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '>'
+spread-arguments/lone-spread.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+string-appends/ascii-buffer-boundaries.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+string-appends/ascii-growth-with-short-and-empty-operands.js	fail	error	SyntaxError: test.js) : Error: found 'a' when expecting ';'
+string-appends/assignments-between-appends.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/generators-and-async-functions.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/hidden-readers-see-every-append.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: test.js) : Error: found 'total' when expecting ';'
+string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+string-appends/reads-before-appends.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+string-appends/text-of-appends.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-appends/text-of-prepends.js	fail	error	SyntaxError: test.js) : Error: identifier expected instead of 'long'
+string-mappings/html-attribute-quotes.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+string-mappings/locale-case.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+string-mappings/lowercase-final-sigma.js	fail	error	Error: String ΑΣ.repeat is undefined and has no Call method
+string-mappings/normalize-combining-marks.js	fail	error	Error: String é.repeat is undefined and has no Call method
+string-mappings/pad-paths.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+string-mappings/unicode-17-casing.js	fail	error	SyntaxError: test.js) : Error: \\u sequence must be followed by 4 hex characters
+string-mappings/uppercase-ascii.js	fail	error	Error: String x.repeat is undefined and has no Call method
+string-mappings/uppercase-expansion.js	fail	error	Error: String ß.repeat is undefined and has no Call method
+super-inline/super-observables.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+tagged-template/member-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'object' when expecting ';'
+tagged-template/optional-member-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+tagged-template/with-receiver.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+tail-calls/apply-with-a-typed-array.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+tail-calls/apply-with-an-array-like.js	fail	error	SyntaxError: test.js) : Error: found 'length' when expecting ':'
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/bound-function.js	fail	error	Error: Object function f(k,n)
+tail-calls/call-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/call-through-a-bound-function.js	fail	error	Error: No [[DefaultValue]]
+tail-calls/closure-of-a-per-iteration-binding.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'i'
+tail-calls/constructor-and-generator.js	fail	error	SyntaxError: test.js) : Error: found '*' when expecting '('
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/native-function.js	fail	error	Error: Variable 'Reflect' is not defined
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+tail-calls/spread-arguments-a-million-deep.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '.'
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+temporal-calendars/date-add-large-deltas.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-calendars/era-replaces-year.js	fail	error	SyntaxError: test.js) : Error: identifier expected following '.', not 'with'
+temporal-calendars/field-access-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-calendars/gregory-bce-year.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-calendars/hebrew-date-fields.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-calendars/hebrew-month-day.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-calendars/islamic-calendar-resolution.js	fail	error	Error: Variable 'Intl' is not defined
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+temporal-calendars/unknown-era-order.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	Error: Object function Function() { [native code] }.hasOwn is undefined and has no Call method
+temporal-namespace/computed-read-on-first-use.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-namespace/date-to-instant.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-namespace/delete-now.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-namespace/enumerable-property.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-namespace/foreign-new-target.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-namespace/freeze.js	fail	error	Error: Object function Function() { [native code] }.freeze is undefined and has no Call method
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+temporal-namespace/locale-string.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-namespace/own-property-order.js	fail	error	Error: Object function Function() { [native code] }.defineProperty is undefined and has no Call method
+temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-namespace/read-after-a-cached-miss.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	Error: Variable 'Temporal' is not defined
+temporal-time-zones/boundary-date-time-limits.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	SyntaxError: test.js) : Error: found 'error' when expecting ';'
+temporal-time-zones/iana-dot-segments.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: test.js) : Error: found 'threw' when expecting ';'
+temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+typed-array/base64-and-hex-round-trip.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+typed-array/base64-options.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typed-array/constant-index-fast-path.js	fail	error	Error: Variable 'Int8Array' is not defined
+typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typed-array/element-access.js	fail	error	SyntaxError: test.js) : Error: expression expected, not '*'
+typed-array/immutable-element-descriptors.js	fail	error	SyntaxError: test.js) : Error: expression expected, not ''
+typed-array/immutable-element-store.js	fail	error	SyntaxError: test.js) : Error: found '(' when expecting ':'
+typed-array/iteration-over-shared-buffers.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+typed-array/large-index.js	fail	error	SyntaxError: test.js) : Error: ';' or 'in' expected, not 'of'
+typed-array/length.js	fail	error	SyntaxError: test.js) : Error: found 'class' instead of statement
+typed-array/little-endian.js	fail	error	SyntaxError: test.js) : Error: found 'n' when expecting ']'
+typed-array/long-sort.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typed-array/out-of-bounds-store-after-an-in-bounds-store.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typed-array/search-and-int-join.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	Error: Variable 'Int8Array' is not defined
+typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	Error: Variable 'Uint8Array' is not defined
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Error: Variable 'Uint8Array' is not defined
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Error: Variable 'Uint8Array' is not defined
+typed-array/sort-of-each-integer-element-type.js	fail	error	Error: Variable 'Int8Array' is not defined
+typed-array/sort-shared-and-ordinary.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+typedarray-apply/apply-observables.js	fail	error	Error: Variable 'Uint8Array' is not defined
+typedarray-subarray/subarray-observables.js	fail	error	Error: Variable 'Uint8Array' is not defined
+uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+uri/decoding-across-chunks.js	fail	error	SyntaxError: test.js) : Error: expression expected, not 'const'
+uri/encodeuri-safe-prefix.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+uri/encodeuricomponent-safe-prefix.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+using/async-generator-return.js	fail	error	SyntaxError: test.js) : Error: found 'function' when expecting ';'
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	SyntaxError: test.js) : Error: identifier expected
+weak-collections/delete-all-primitives-then-lookup.js	fail	error	SyntaxError: test.js) : Error: found 'const' instead of statement
+weak-collections/getorinsertcomputed-checks-the-key-and-the-callback-first.js	fail	error	SyntaxError: test.js) : Error: found 'called' when expecting ';'
+weak-collections/shared-keys.js	fail	error	SyntaxError: test.js) : Error: found '[' instead of statement
+weak-collections/three-collections.js	fail	error	SyntaxError: test.js) : Error: identifier expected following '.', not 'delete'
+weak-collections/two-collections-first-deleted-first.js	fail	error	SyntaxError: test.js) : Error: identifier expected following '.', not 'delete'
+weak-collections/two-collections-second-deleted-first.js	fail	error	SyntaxError: test.js) : Error: identifier expected following '.', not 'delete'

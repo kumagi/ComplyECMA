@@ -29,8 +29,7 @@ var DST_PERIOD = DaylightSavingPeriod();  // time period when DST is used
 var DST_1970 = DaylightSavingObserved(1970);  // Was DST observed in 1970?
 var DST_1971 = DaylightSavingObserved(1971);  // Was DST observed in 1971?
 
-var TIME_0000  = (function ()
-  { // calculate time for year 0
+var TIME_0000  = (function () { // calculate time for year 0
     for ( var time = 0, year = 1969; year >= 0; year-- ) {
       time -= TimeInYear(year);
     }

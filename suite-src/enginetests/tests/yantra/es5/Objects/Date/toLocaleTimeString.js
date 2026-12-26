@@ -1,0 +1,17 @@
+/*---
+description: yantra es5/Objects/Date/toLocaleTimeString.js
+info: source=yantra license=Apache-2.0 rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+// Depending on timezone, your results will vary
+let event = new Date('August 19, 1975 23:15:30 GMT+00:00');
+
+assert.strictEqual("4:45:30 AM", event.toLocaleTimeString('en-US'));
+// expected output: 1:15:30 AM
+
+assert.strictEqual("04:45:30", event.toLocaleTimeString('it-IT'));
+// expected output: 01:15:30
+
+
+;__ce.end(undefined);

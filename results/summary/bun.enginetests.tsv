@@ -1,3 +1,274 @@
+ant/blob.js	fail	assert	Test262Error: File toStringTag: expected "[object File]", got "[object Blob]"
+ant/classes.js	fail	error	explicit class constructor requires new: expected "TypeError: Class constructor cannot be invoked without 'new'", got "TypeError: Cannot call a class constructor ExplicitClassCall without |new|"
+ant/completion.js	fail	error	non-empty finally overrides try completion: expected "b", got "a"
+ant/crypto.js	fail	error	TypeError: crypto.random is not a function. (In 'crypto.random()', 'crypto.random' is undefined)
+ant/getters.js	fail	error	getter-only write throws in strict code: expected an error, got none
+ant/reflect.js	fail	error	Reflect.construct rejects native non-constructor: expected true, got false
+ant/request.js	fail	assert	Test262Error: Request keepalive default: expected false, got undefined
+ant/response.js	fail	assert	Test262Error: Response observes prototype mutation during HeadersInit: expected 206, got 200
+ant/sessionstorage.js	fail	error	ReferenceError: sessionStorage is not defined
+ant/streams-readable.js	fail	error	Test did not run to completion
+ant/streams-transform.js	fail	error	Test did not run to completion
+ant/tco.js	fail	error	RangeError: Maximum call stack size exceeded.
+ant/tco_brackets.js	fail	error	RangeError: Maximum call stack size exceeded.
+ant/tco_shift.js	fail	error	RangeError: Maximum call stack size exceeded.
+ant/tla.js	fail	error	Test did not run to completion
+brimstone/annexB/built-ins/RegExp/large_braced_quantifier_range.js	fail	error	SyntaxError: Invalid regular expression: number too large in {} quantifier
+brimstone/built-ins/RegExp/quantifier_bound_too_large.js	fail	error	SyntaxError: Invalid regular expression: pattern exceeds string length limits
+brimstone/built-ins/RegExp/stack_overflow.js	fail	error	Expected a RangeError to be thrown but no exception was thrown at all
+brimstone/built-ins/RegExp/unicodeSets/case_insensitive_strings_set_operations.js	fail	error	Expected true but got false
+brimstone/built-ins/Temporal/PlainMonthDay/from/year_outside_i32_range.js	fail	error	Expected SameValue(«28», «29») to be true
+brimstone/built-ins/Temporal/PlainMonthDay/prototype/with/year_outside_i32_range.js	fail	error	Expected SameValue(«28», «29») to be true
+brimstone/built-ins/TypedArray/filter_source_detached.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+brimstone/built-ins/console/properties.js	fail	error	debug descriptor should not be enumerable
+brimstone/language/comment/html_comment_disallowed.js	fail	error	Expected a SyntaxError to be thrown but no exception was thrown at all
+brimstone/language/expression/update/super_member.js	fail	error	Expected a TypeError to be thrown but no exception was thrown at all
+brimstone/language/function/mapped_arguments_function_declaration.js	fail	error	Expected SameValue(«1», «function a() {}») to be true
+brimstone/language/global/declaration_order_interleaved.js	fail	error	Actual [g_one, g_three, g_two, g_four, g_five] and expected [g_one, g_two, g_three, g_four, g_five] should have the same contents.
+brimstone/regression/000017.js	fail	error	Expected a RangeError but got a TypeError
+brimstone/regression/000040.js	fail	error	Expected SameValue(«[object Object]», «1») to be true
+chakracore/Array/Array_TypeConfusion_bugs.js	fail	error	type confusion in Function.prototype.apply: TypeError: Attempted to assign to readonly property.
+chakracore/Array/FilterWithTypedArray.js	fail	error	printed 'TypeError expected. TypedArray indicies should be non-configurable.' instead of pass
+chakracore/Array/array_ctr.js	fail	error	output differs at line 9: expected 'Array length must be assigned a finite positive integer', got 'Invalid array length'
+chakracore/Array/array_findlast.js	fail	error	predicate call this non strict: expected predicate call this non strict, got undefined
+chakracore/Array/array_findlastindex.js	fail	error	predicate call this non strict: expected predicate call this non strict, got undefined
+chakracore/Array/array_length.js	fail	error	output differs at line 4: expected 'Array length must be assigned a finite positive integer', got 'Invalid array length'
+chakracore/Array/array_slice2.js	fail	timeout	Test timed out
+chakracore/Array/array_splice2.js	fail	error	output differs at line 56: expected 'RangeError : Array length must be assigned a finite positive integer', got 'RangeError : Length exceeded the maximum array length'
+chakracore/Array/bug1065362.js	fail	timeout	Test timed out
+chakracore/Array/bug945376SegLeftPlusSizeGreaterThanMaxArrayLen.js	fail	timeout	Test timed out
+chakracore/Array/bug945376SizeBoundStartSeg.js	fail	timeout	Test timed out
+chakracore/Array/join2.js	fail	error	output differs at line 4: expected '11,2,5,10,17,26,37,50,65,8221,2,5,10,17,26,37,50,65,8251,2,5,10,17,26,37,50,65,82101,2,5,10,17,26,37,50,65,82171,2,5,10,17,26,37,50,65,82261,2,5,10,17,26,37,50,65,82371,2,5,10,17,26,37,50,65,82501,2,5,10,17,26,37,50,65,82651,2,5,10,17,26,37,50,65,8282', got '12510172637506582'
+chakracore/Array/protoLookupWithGetters.js	fail	error	TypeError: Attempted to assign to readonly property.
+chakracore/Array/push2.js	fail	error	output differs at line 11: expected 'RangeError: Array length must be assigned a finite positive integer', got 'RangeError: Length exceeded the maximum array length'
+chakracore/Array/toLocaleString.js	fail	error	output differs at line 5: expected 'TypeError : Array.prototype.toLocaleString: 'this' is null or undefined', got 'TypeError : null is not an object (evaluating 'Array.prototype.toLocaleString.apply(o)')'
+chakracore/Basics/ScriptFunctionToStrings.js	fail	error	class method test: expected getter(){}, got get getter(){} (the name should be getter)
+chakracore/Basics/With-defer-block-scope.js	fail	error	ReferenceError: Cannot access 'a0' before initialization.
+chakracore/Basics/With.js	fail	error	output differs at line 20: expected 'ReferenceError: 'f' is not defined', got 'ReferenceError: f is not defined'
+chakracore/Basics/flags.js	fail	error	output differs at line 24: expected 'Math.LOG2E : 1.4426950408889633', got 'Math.LOG2E : 1.4426950408889634'
+chakracore/Basics/scan.js	fail	error	output differs at line 2: expected 'The use of a keyword for an identifier is invalid', got 'Cannot use the keyword 'var' as a variable name.'
+chakracore/Basics/scopedaccessors.js	fail	error	output differs at line 10: expected '[object global]', got '[object Object]'
+chakracore/BigInt/global_object.js	fail	error	Test BigInt global object properties: TypeError: 'this' value must be a BigInt or BigIntObject
+chakracore/Bugs/blue_1086262.js	fail	error	output differs at line 3: expected 'Unable to get property 'method0' of undefined or null reference', got 'undefined is not an object (evaluating 'uniqobj15[__counter].method0')'
+chakracore/Bugs/blue_245702.js	fail	error	output differs at line 2: expected 'ReferenceError: Variable undefined in strict mode', got 'ReferenceError: c is not defined'
+chakracore/Bugs/bug56026.js	fail	error	did not print pass
+chakracore/Bugs/bug56026_minimal.js	fail	error	did not print pass
+chakracore/Bugs/bug56026_minimalWithProperties.js	fail	error	did not print pass
+chakracore/Bugs/bug56026_nested.js	fail	error	did not print pass
+chakracore/Bugs/bug56026_trycatch.js	fail	error	did not print pass
+chakracore/Bugs/bug764.js	fail	error	output differs at line 1: expected 'Function expected', got 'x is not a function. (In 'x()', 'x' is 10)'
+chakracore/Bugs/bug_6179.js	fail	assert	#6179 - Assert in JavascriptArray::EntryReverse when length > Uint32Max for an object with length property: TypeError: Right hand side of instanceof is not an object
+chakracore/Bugs/bug_OS21193960.js	fail	error	Proxy target is a base class: expected 2, got 1 (2 === getCount)
+chakracore/Bugs/invertloop_bug.js	fail	error	printed 'fail' instead of pass
+chakracore/Closures/bug_OS_2299723.js	fail	error	output differs at line 1: expected 'eval('var x = 5') threw 'Let/Const redeclaration'', got 'eval('var x = 5') threw 'Can't create duplicate variable in eval: 'x'''
+chakracore/Closures/initcachedscope.js	fail	error	output differs at line 7: expected 'Function expected', got 'eval is not a function. (In 'eval("z")', 'eval' is an instance of RegExp)'
+chakracore/ControlFlow/forInPrimitive.js	fail	error	output differs at line 2: expected 'TypeError: Unable to get property 'object_value' of undefined or null reference', got 'TypeError: null is not an object (evaluating 'a.object_value')'
+chakracore/Conversions/ImplicitConversions.js	fail	error	output differs at line 4: expected '    message:  Object doesn't support this property or method', got '    message:  No default value'
+chakracore/Date/DateGetSet.js	fail	error	printed 'toDateString : Wed Dec 31 1969' instead of pass
+chakracore/Date/DateParse.js	fail	error	output differs at line 1: expected '808234200000', got 'NaN'
+chakracore/Date/DateParse2.js	fail	error	output differs at line 3: expected 'Date string:\t\tTue Feb 02 -2012 01:02:03 GMT-0800 (Pacific Standard Time)', got 'Date string:\t\tTue Feb 02 -2012 01:02:03 GMT-0752 (Pacific Standard Time)'
+chakracore/Date/DateParse3.js	fail	error	printed 'Wrong date parsing result: Date.parse("2011-11-08 19:48:43:1") should return NaN' instead of pass
+chakracore/Date/MilitaryTimeZone.js	fail	error	printed 'Wrong date parsing result: Date.parse("2011-11-08 19:48:43a") should equal Date.parse("2011-11-08T19:48:43.000+01:00")' instead of pass
+chakracore/Date/TwoDigitYears.js	fail	error	printed 'Wrong date parsing result: Date.parse("12/31/99 11:59:59 p.m.") should equal Date.parse("1999-12-31T23:59:59")' instead of pass
+chakracore/Date/formatting.js	fail	error	output differs at line 121: expected 'Sun Mar 11 2012 01:00:00 GMT-0800 (Pacific Standard Time)', got 'Sun Mar 11 2012 03:00:00 GMT-0700 (Pacific Daylight Time)'
+chakracore/Date/parseToStringResults.js	fail	error	test if Date.parse() can correctly parse outputs of Date.toString(): expected -62110953807000, got 1002950135000 (Date.parse('Fri Oct 12 0001 21:23:35 GMT-0752 (Pacific Standard Time)') returns wrong value.)
+chakracore/Date/parseToUTCStringAndToISOStringResults.js	fail	error	test if Date.parse() can correctly parse outputs of Date.toUTCString() and Date.toISOString(): expected -62110953807000, got 1002950193000 (Date.parse('Sat, 13 Oct 0001 05:16:33 GMT') returns wrong value.)
+chakracore/Date/toStringAndToUTCStringYearPadding.js	fail	error	test if Date.toString() and Date.toUTCString() pad positive years to four digits: expected Fri Oct 12 0001 22:16:33 GMT-0700 (Pacific Daylight Time), got Fri Oct 12 0001 21:23:35 GMT-0752 (Pacific Standard Time) (Date.toString() returns invalid value.)
+chakracore/EH/StackOverflow.js	fail	error	plain recursive call with modified arguments: both are -1 (Should be SO exception)
+chakracore/EH/alignment.js	fail	error	did not print pass
+chakracore/EH/hasBailedOutBug.js	fail	error	output differs at line 1: expected 'TypeError: Assignment to read-only properties is not allowed in strict mode', got 'TypeError: Attempted to assign to readonly property.'
+chakracore/EH/newso.js	fail	error	output differs at line 1: expected 'Error: Out of stack space', got 'RangeError: Maximum call stack size exceeded.'
+chakracore/EH/try.bug188541.v5.js	fail	error	output differs at line 12: expected 'Caught expected err=ReferenceError: Use before declaration', got 'Caught expected err=ReferenceError: Cannot access 'e' before initialization.'
+chakracore/EH/try2.js	fail	error	output differs at line 14: expected 'TypeError: The value of the property 'toISOString' is not a Function object', got 'TypeError: toISOString is not a function'
+chakracore/EH/try6.js	fail	error	output differs at line 19: expected 'SyntaxError: Invalid left-hand side in assignment.', got 'SyntaxError: Postfix ++ operator applied to value that is not a reference.'
+chakracore/EH/tryfinallybug0.js	fail	error	output differs at line 8: expected 'RangeError: The precision is out of range', got 'RangeError: toPrecision() argument must be between 1 and 100'
+chakracore/Error/CallNonFunction.js	fail	error	output differs at line 1: expected 'TypeError (-2146823286): Function expected', got 'TypeError (undefined): blah is not a function. (In 'blah()', 'blah' is 1)'
+chakracore/Error/ErrorCtorProps.js	fail	error	output differs at line 1: expected 'ReferenceError: 'RegExpError' is not defined', got 'ReferenceError: RegExpError is not defined'
+chakracore/Error/errorNum.js	fail	error	output differs at line 1: expected '-2146823279 'random' is not defined', got 'undefined random is not defined'
+chakracore/Error/outofmem.js	fail	error	output differs at line 2: expected 'String length is out of bound', got 'Out of memory'
+chakracore/Error/stack2.js	fail	error	output differs at line 1: expected 'Out of stack space', got 'Maximum call stack size exceeded.'
+chakracore/FixedFields/NonFixedFieldHoist.js	fail	error	output differs at line 2: expected 'TypeError: Function expected', got 'TypeError: obj.foo is not a function. (In 'obj.foo(10, i)', 'obj.foo' is 10)'
+chakracore/Function/FuncBody.bug227901.js	fail	error	output differs at line 1: expected 'Caught expected exception. Type of exception: Error: Out of stack space', got 'Caught expected exception. Type of exception: RangeError: Maximum call stack size exceeded.'
+chakracore/Function/FuncBody.bug232281.js	fail	error	output differs at line 1: expected 'Caught expected exception. Type of exception: Error: Out of stack space', got 'Caught expected exception. Type of exception: RangeError: Maximum call stack size exceeded.'
+chakracore/Function/FuncBody.js	fail	error	output differs at line 12: expected 'PASS: 100: new Function failed as expected. SyntaxError: Syntax error', got 'PASS: 100: new Function failed as expected. SyntaxError: Parser error'
+chakracore/Function/apply3.js	fail	error	output differs at line 2: expected 'Exception: TypeError : Function.prototype.apply: 'this' is not a Function object', got 'Exception: TypeError : noncallable.apply is not a function. (In 'noncallable.apply()', 'noncallable.apply' is an instance of Object)'
+chakracore/Function/arguments.es5.js	fail	error	formal arg: defineProperty: set non-enumerable/non-writable/delete, check enumeration: expected 1: 2;3: 4;, got 3: 4;1: 2; (accumulator)
+chakracore/Function/arguments3.js	fail	error	output differs at line 10: expected '0,2,3,length,callee', got '2,3,0,length,callee'
+chakracore/Function/argumentsLimits.js	fail	error	output differs at line 1: expected 'SyntaxError: Too many arguments', got 'arguments[65531] == 65531'
+chakracore/Function/builtinFuncHasOwnPropCallerArguments.js	fail	error	TypeError: Intl.Collator.prototype.compare called on value that's not a Collator
+chakracore/Function/call1.js	fail	error	output differs at line 3: expected 'ReferenceError (-2146823280): Invalid left-hand side in assignment', got 'In foo: 1. this.x: global.x'
+chakracore/Function/defernested.js	fail	error	output differs at line 47: expected 'SyntaxError: Invalid usage of 'arguments' in strict mode', got 'SyntaxError: Cannot modify 'arguments' in strict mode.'
+chakracore/Function/failnativecodeinstall.js	fail	timeout	Test timed out
+chakracore/Function/funcExpr.js	fail	error	output differs at line 3: expected 'check3: F_Test0(); @'F_Test0' is not defined', got 'check3: F_Test0(); @F_Test0 is not defined'
+chakracore/Function/prototype.js	fail	error	output differs at line 2: expected 'function() {', got 'function () { [native code] }'
+chakracore/Function/someMoreFuncExpr.js	fail	error	output differs at line 4: expected 'TypeError: Object expected', got 'TypeError: g2 is not a function. (In 'g2()', 'g2' is undefined)'
+chakracore/Function/undefThis.js	fail	error	output differs at line 1: expected 'TypeError: Object.prototype.valueOf: 'this' is null or undefined', got 'TypeError: undefined is not an object (evaluating '(1, Object.prototype.valueOf)()')'
+chakracore/GlobalFunctions/eval1.js	fail	error	output differs at line 17: expected 'function xxx(){}', got 'O.xxx'
+chakracore/GlobalFunctions/evalreturns.js	fail	error	output differs at line 8: expected 'hello', got 'undefined'
+chakracore/Intl/Collator.js	fail	error	Options resolution: expected default, got trad (Collation must not be taken through options object)
+chakracore/Intl/DateTimeFormat.js	fail	assert	Basic functionality: expected 00, got ’00 (assertFormat: fmt.formatToParts(date) did not match expected value)
+chakracore/Intl/GetCanonicalLocales.js	fail	error	Intl.getCanonicalLocales Functionality (according to ECMA 402 #sec-canonicalizelocalelist): RangeError: invalid language tag: zh-cmn
+chakracore/Intl/NumberFormat.js	fail	error	Default style option combinations: expected 123, got 00,123
+chakracore/Intl/NumberFormatOptions.js	fail	error	Test invalid options: expected true, got false (Exception didn't have the correct valid values when testing option:minimumSignificantDigits.
+chakracore/Intl/PluralRules.js	fail	error	Basic resolved options: expected true, got false (pluralCategories should not use uplrules_getKeywords)
+chakracore/Intl/common.js	fail	error	OSS-Fuzz #7950: Have option getters redefine themselves: expected , got 2026
+chakracore/JSON/arguments.js	fail	error	printed 'Fail' instead of pass
+chakracore/JSON/stackoverflow.js	fail	error	did not print pass
+chakracore/JSON/syntaxError.js	fail	error	output differs at line 1: expected 'SyntaxError: JSON.parse Error: Unexpected input at position:0', got 'SyntaxError: JSON Parse error: Unexpected EOF'
+chakracore/JSON/toJSON.js	fail	error	Error: Uncaught Error: {"c":3,"a":1,"b":2,"d":4} != {"a":1,"b":2,"c":3,"d":4}
+chakracore/JsBuiltIns/ChakraLib.js	fail	error	Access to __chakraLibrary work: ReferenceError: __chakraLibrary is not defined
+chakracore/LetConst/AssignmentToConst.js	fail	error	output differs at line 2: expected 'TypeError: Assignment to const', got 'TypeError: Attempted to assign to readonly property.'
+chakracore/LetConst/DeclOutofBlock.js	fail	error	output differs at line 1: expected 'SyntaxError: Declaration outside statement context', got 'SyntaxError: Unexpected identifier 'b''
+chakracore/LetConst/constreassign1.js	fail	error	output differs at line 2: expected 'TypeError: Assignment to const', got 'TypeError: Attempted to assign to readonly property.'
+chakracore/LetConst/defer3.js	fail	error	output differs at line 12: expected 'SyntaxError: Const must be initialized', got 'SyntaxError: Unexpected token ';'. const declared variable 'x' must have an initializer.'
+chakracore/LetConst/defer4.js	fail	error	output differs at line 1: expected 'TypeError: Function expected', got 'TypeError: Math is not a function. (In 'Math()', 'Math' is an instance of Math)'
+chakracore/LetConst/dop.js	fail	error	output differs at line 1: expected 'exception: TypeError: Cannot define property 'x': object is not extensible', got 'exception: TypeError: Attempting to define property on object that is not extensible.'
+chakracore/LetConst/dop1.js	fail	error	output differs at line 1: expected 'exception: TypeError: Cannot define property 'x': object is not extensible', got 'exception: TypeError: Attempting to define property on object that is not extensible.'
+chakracore/LetConst/eval1.js	fail	error	output differs at line 2: expected 'ReferenceError: 'x' is not defined', got 'ReferenceError: x is not defined'
+chakracore/LetConst/eval_fncdecl.js	fail	error	SyntaxError: Can't create duplicate variable in eval: 'i'
+chakracore/LetConst/letvar.js	fail	error	output differs at line 1: expected 'SyntaxError: Let/Const redeclaration', got 'SyntaxError: Cannot declare a var variable that shadows a let/const/class variable: 'x'.'
+chakracore/LetConst/r.js	fail	error	output differs at line 1: expected 'ReferenceError: 'x' is not defined', got 'ReferenceError: x is not defined'
+chakracore/LetConst/redeclaration.js	fail	error	output differs at line 2: expected 'SyntaxError: Let/Const redeclaration', got 'SyntaxError: Cannot declare a const variable twice: 'x'.'
+chakracore/LetConst/scopegen1.js	fail	error	ReferenceError: Cannot access 'print' before initialization.
+chakracore/LetConst/storeundecl_eval.js	fail	error	output differs at line 1: expected 'ReferenceError: Use before declaration', got 'ReferenceError: Cannot access 'x' before initialization.'
+chakracore/LetConst/tdz1.js	fail	error	output differs at line 1: expected 'ReferenceError: Use before declaration', got 'ReferenceError: Cannot access 'x' before initialization.'
+chakracore/LetConst/tdz2.js	fail	error	printed 'test4 failed, threw unexpected error: Cannot access 'u3056' before initialization.' instead of pass
+chakracore/LetConst/with.js	fail	error	output differs at line 4: expected 'ReferenceError: Use before declaration', got 'ReferenceError: Cannot access 'x' before initialization.'
+chakracore/Lib/construct.js	fail	error	output differs at line 1: expected '   Exception: somevar = new eval().  :: Function is not a constructor', got '   Exception: somevar = new eval().  :: function is not a constructor (evaluating 'new eval()')'
+chakracore/Lib/forin_lib.js	fail	error	output differs at line 81: expected '  $1 = ', got '  blah2 = Function'
+chakracore/Lib/noargs.js	fail	error	output differs at line 15: expected '}', got ''
+chakracore/Lib/uri.js	fail	error	output differs at line 2: expected '    47: Pass (URIError: The URI to be decoded is not a valid encoding)', got '    47: Pass (URIError: URI error)'
+chakracore/Number/toString.js	fail	error	output differs at line 13: expected 'RangeError: The number of fractional digits is out of range', got 'RangeError: toFixed() argument must be between 0 and 100'
+chakracore/Object/ObjectHeaderInlining_NewPropNoInlineCache.js	fail	error	did not print pass
+chakracore/Object/TypeSnapshotEnumeration.js	fail	error	output differs at line 51: expected 'test3(DictionaryTypeObject): [p, q]', got 'test3(DictionaryTypeObject): [p]'
+chakracore/Object/defineProperty.js	fail	error	output differs at line 2: expected 'TypeError: -2146827843', got 'TypeError: undefined'
+chakracore/Object/forinnonenumerableshadowing.js	fail	error	Enumerating RegExp constructor is a bit of a special case: expected $1, got undefined (for..in of RegExp constructor returns some special properties)
+chakracore/Object/null.js	fail	error	output differs at line 1: expected '0 Unable to get property 'y' of undefined or null reference', got '0 null is not an object (evaluating 'x.y')'
+chakracore/Object/objectCreationOptimizations.js	fail	error	output differs at line 2: expected 'a: 1', got '[object Object] b'
+chakracore/Object/propertyDescriptorNonObject.js	fail	error	Object.create in sloppy mode with `this` as a propertyDescriptor when it contains non-object properties: expected a TypeError, nothing was thrown (Should throw TypeError because property Symbol.toStringTag is defined on `this` and is a non-object.)
+chakracore/Object/stackobject_dependency.js	fail	error	did not print pass
+chakracore/Object/toStringWithGlobalObject.js	fail	error	TypeError: undefined is not an object (evaluating 'descriptor.writable')
+chakracore/Object/var.js	fail	error	output differs at line 2: expected ''undefvar' is not defined', got 'undefvar is not defined'
+chakracore/Operators/div.js	fail	error	output differs at line 314: expected 'a[9](1.7976931348623157e+308) / a[7](10) = 1.7976931348623157e+307', got 'a[9](1.7976931348623157e+308) / a[7](10) = 1.7976931348623158e+307'
+chakracore/Operators/instanceof.js	fail	error	output differs at line 211: expected ' Exception: new Object() instanceof new Object(). Invalid operand to 'instanceof': Function expected', got ' Exception: new Object() instanceof new Object(). new Object() is not a function. (evaluating 'new Object() instanceof new Object()')'
+chakracore/Operators/new.js	fail	error	output differs at line 1: expected 'test1: Test passed, expected TypeError-Object doesn't support this action', got 'test1: Test passed, expected TypeError-1 is not a constructor (evaluating 'new i')'
+chakracore/Operators/newBuiltin.js	fail	error	output differs at line 2: expected 'test1: Test passed, expected TypeError-Function is not a constructor', got 'test1: Test passed, expected TypeError-function is not a constructor (evaluating 'new eval()')'
+chakracore/Optimizer/IntDivTypeSpec.js	fail	error	output differs at line 4: expected '-0', got '0'
+chakracore/Optimizer/UnreachableCode.js	fail	error	output differs at line 1: expected 'SyntaxError: Invalid left-hand side in assignment.', got 'SyntaxError: Postfix ++ operator applied to value that is not a reference.'
+chakracore/Optimizer/marktempnumberontempobjects.js	fail	error	output differs at line 26: expected '2.3000000000000002', got '2.3000000000000003'
+chakracore/Optimizer/mul.js	fail	error	did not print pass
+chakracore/Optimizer/test105.js	fail	error	output differs at line 5: expected 'test1: 1.2000000000000001', got 'test1: 1.2000000000000002'
+chakracore/Optimizer/test119.js	fail	error	output differs at line 1: expected 'The value of the property '0' is not a Function object', got 'a[0] is not a function. (In 'a[0]()', 'a[0]' is 0)'
+chakracore/Optimizer/test128.js	fail	error	output differs at line 1: expected 'The value of the property '0' is not a Function object', got 'IntArr0[((shouldBailout ? IntArr0[({'
+chakracore/Optimizer/trycatch_assert.js	fail	error	output differs at line 1: expected 'Object doesn't support property or method 'randomFunc'', got 'obj0.randomFunc is not a function. (In 'obj0.randomFunc()', 'obj0.randomFunc' is undefined)'
+chakracore/Optimizer/trycatch_functional.js	fail	error	output differs at line 1: expected ''func2' is not defined', got 'func2 is not defined'
+chakracore/Prototypes/Prototype2.js	fail	error	output differs at line 1: expected '=== after object creation ===', got '0,1,2,3,4,5,6,7,8,9 after object creation'
+chakracore/Prototypes/initProto.js	fail	error	output differs at line 11: expected 'Date.prototype = err: TypeError: Date.prototype.toString: 'this' is not a Date object', got 'Date.prototype = err: TypeError: Type error'
+chakracore/Regex/Bug1153694.js	fail	error	SyntaxError: Left side of assignment is not a reference.
+chakracore/Regex/Bug15992535.js	fail	error	Regex parser correctly throws error if too many capturing groups: expected a RangeError, nothing was thrown (regex parsing throws when the regex has more than 2^15 - 1 capturing groups)
+chakracore/Regex/blue_102584_1.js	fail	error	output differs at line 29: expected 'expected : 'o' is not defined', got 'expected : o is not defined'
+chakracore/Regex/bug_OS14763260.js	fail	error	Verify last match invalidated as expected: expected 0, got undefined (RegExp.index property calculated correctly)
+chakracore/Regex/regexCharTrieStack.js	fail	error	printed 'Test should produce Stack over flow but didn't, case may need amending' instead of pass
+chakracore/Regex/regexSplitOptimization.js	fail	error	printed 'Fail actual value: 15' instead of pass
+chakracore/Strings/charAt.js	fail	error	output differs at line 18: expected 'Got a exception. String.prototype.charAt: 'this' is null or undefined', got 'Got a exception. Type error'
+chakracore/Strings/charCodeAt.js	fail	error	output differs at line 18: expected 'Got a exception. String.prototype.charCodeAt: 'this' is null or undefined', got 'Got a exception. Type error'
+chakracore/bailout/bailout-checkthis.js	fail	error	did not print pass
+chakracore/bailout/bailout-strict-exception.js	fail	error	output differs at line 1: expected 'RangeError: Array length must be assigned a finite positive integer', got 'RangeError: Invalid array length'
+chakracore/bailout/flags.js	fail	error	output differs at line 24: expected 'Math.LOG2E : 1.4426950408889633', got 'Math.LOG2E : 1.4426950408889634'
+chakracore/bailout/implicit_nosideeffect.js	fail	error	output differs at line 1: expected 'TypeError: Number.prototype.toString: 'this' is not a Number object', got 'SyntaxError: Left side of assignment is not a reference.'
+chakracore/es5/DateGetSet9.js	fail	error	output differs at line 3: expected 'NaN Date toISOString: RangeError : Number expected', got 'NaN Date toISOString: RangeError : Invalid Date'
+chakracore/es5/RegExpStrictDelete.js	fail	error	output differs at line 3: expected 'Testing: delete RegExp[$+]', got 'Testing: delete RegExp[$*]'
+chakracore/es5/TypeConversions.js	fail	error	Inline cache and freeze: make sure that inline cache is not used for frozen type: expected 0, got dummy (y[propName])
+chakracore/es5/array_length.js	fail	error	output differs at line 2: expected 'TypeError : Cannot redefine non-configurable property 'length'', got 'TypeError : Attempting to change enumerable attribute of unconfigurable property.'
+chakracore/es5/enumerable.js	fail	error	output differs at line 64: expected '  xx10: value 10', got '  length: 128 writable'
+chakracore/es5/freeze.js	fail	error	Add, delete, modify indexed elements of a typed array after freezing: TypeError: Attempting to store non-configurable property on a typed array at index: 0
+chakracore/es5/hasItem.js	fail	error	output differs at line 9: expected '  pass (xy)', got '  pass (x y)'
+chakracore/es5/seal.js	fail	error	Add, delete, modify indexed elements of a typed array after sealing: TypeError: Attempting to store non-configurable property on a typed array at index: 0
+chakracore/es5/settersArguments.js	fail	error	output differs at line 2: expected 'Setter functions must have exactly one parameter', got 'Unexpected token ')'. setter functions must have one parameter.'
+chakracore/es5/strictdefaultsetter.js	fail	error	printed 'fail 3' instead of pass
+chakracore/es5/valueof.js	fail	error	output differs at line 3: expected 'TypeError: Object.prototype.valueOf: 'this' is null or undefined', got 'TypeError: undefined is not an object (evaluating 'x.valueOf.call(undefined)')'
+chakracore/es6/ES6Promise.js	fail	assert	Test262Error: expected false, got true (Resolve function does not have 'name' own property)
+chakracore/es6/ES6PromiseAsync.js	fail	assert	Test262Error: output differs at line 138: expected 'Test #20 - Catch handler #1 called with err = TypeError: Function expected', got 'Test #20 - Catch handler #1 called with err = TypeError: Type error'
+chakracore/es6/ES6SubclassableAsync.js	fail	assert	Test262Error: printed 'Executing test #1 Subclass of Promise - basic functionality' instead of pass
+chakracore/es6/ES6Super.js	fail	error	evaluation of expression before making super property reference: expected a ReferenceError, got SyntaxError: super is not valid in this context. (super[value = 0])
+chakracore/es6/HTMLComments.js	fail	error	expected a SyntaxError, nothing was thrown (MultiLineComment without a line terminator throws a syntax error)
+chakracore/es6/RegExpApisTestWithStickyFlag.js	fail	error	RegExp.split() - ignores lastIndex: expected 0, got 3 (Sticky = true, lastIndex result on RegExp.split())
+chakracore/es6/bug_981217.js	fail	error	output differs at line 1: expected 'ReferenceError: Missing or invalid 'super' binding', got 'SyntaxError: super is not valid in this context.'
+chakracore/es6/bug_issue_5994.js	fail	error	ReferenceError: var_04 is not defined
+chakracore/es6/codePointAt.js	fail	error	output differs at line 1: expected 'TypeError: String.prototype.codePointAt: 'this' is null or undefined', got 'TypeError: Type error'
+chakracore/es6/definegettersetter.js	fail	error	__lookupGetter__ and __lookupSetter__ should look for accessors up the prototype chain: expected true, got false (data property on o shadows accessor property on prototype but __lookupGetter__ looks for the first accessor property, skipping all others, so should return getfn)
+chakracore/es6/destructuring.js	fail	error	Array destructuring basic functionality: expected 3, got 2 ('.next()' is called once per destructuring reference)
+chakracore/es6/destructuring_bugs.js	fail	assert	Destructuring bug fixes validation: expected a ReferenceError, got SyntaxError: Left side of assignment is not a reference. (Initializer in for..in is not valid but no assert should be thrown)
+chakracore/es6/es6HasInstance.js	fail	error	instanceof operator on callable object invokes get on 'prototype' property: expected a Error, nothing was thrown (undefined instanceof F)
+chakracore/es6/es6toLength.js	fail	timeout	Test timed out
+chakracore/es6/generator-strict-error.js	fail	error	output differs at line 1: expected 'SyntaxError: Invalid usage of 'arguments' in strict mode', got 'SyntaxError: 'arguments' is not a valid function name in strict mode.'
+chakracore/es6/instanceOfProto.js	fail	error	Issue #6507 : Use @@hasInstance of built-in prototype: threw TypeError: obj is not a function. (evaluating '"hello" instanceof obj') (instanceof should not throw)
+chakracore/es6/lambda-expr.js	fail	error	output differs at line 1: expected 'Expected ';'', got 'Unexpected token '/''
+chakracore/es6/letconst_eval_redecl.js	fail	error	output differs at line 5: expected 'ReferenceError: Let/Const redeclaration', got 'SyntaxError: Can't create duplicate variable in eval: 'x''
+chakracore/es6/letconst_global_shadow_builtins.js	fail	error	output differs at line 2: expected 'ReferenceError: Use before declaration', got 'ReferenceError: Cannot access 'Math' before initialization.'
+chakracore/es6/letconst_global_shadowing.js	fail	error	output differs at line 7: expected 'ReferenceError: Use before declaration', got 'ReferenceError: Cannot access 'x' before initialization.'
+chakracore/es6/normalize.js	fail	error	output differs at line 1: expected 'RangeError: Normalization form 'asd' is invalid. Expected one of: ['NFC', 'NFD', 'NFKC', 'NFKD'].', got 'RangeError: argument does not match any normalization form'
+chakracore/es6/nullPropertyDescriptor.js	fail	error	printed 'FAIL' instead of pass
+chakracore/es6/object-is.js	fail	error	Object.is(x, y), where Type(x) is function, returns true when Type(y) is function and x and y are the same function or same throw functions in sloppy mode, false otherwise: expected true, got false (Object.is should return true when comparing different throw type error methods on the same function)
+chakracore/es6/objlit-shorthand-error.js	fail	error	output differs at line 1: expected 'SyntaxError: Expected identifier', got 'SyntaxError: Unexpected token '}'. Expected ':' after property name.'
+chakracore/es6/proxy-issue884.js	fail	error	output differs at line 7: expected 'PASS', got 'FAIL'
+chakracore/es6/proxytest8.js	fail	error	ReferenceError: $ERROR is not defined
+chakracore/es6/proxytest9.js	fail	error	output differs at line 9: expected 'getOwnPropertyDescriptor trap for prop: a', got 'FAIL'
+chakracore/es6/regex-prototype-properties.js	fail	error	options exists on the prototype: got undefined (descriptor)
+chakracore/es6/regex-symbols.js	fail	error	String.prototype.match should run the built-in '@@match' when the '@@match' property of the 'regexp' argument is 'undefined': expected true, got false ('string' argument is coerced to String)
+chakracore/es6/regex-unicode-CaseInsensitive-all-i.js	fail	error	printed 'FAILED -- regex: /\\u029d/i should not match codepoint: a7b2' instead of pass
+chakracore/es6/regex-unicode-CaseInsensitive.js	fail	error	printed 'FAILED -- regex: /\\u13a0/i should not match codepoint: ab70' instead of pass
+chakracore/es6/regexflags.js	fail	error	RegExp.prototype.flags should return the flags in the correct order: expected gimusy, got gimsuy
+chakracore/es6/rest.js	fail	error	Rest parsing and errors: expected a ReferenceError, nothing was thrown (Var redeclaration throws with a non-simple parameter list inside an eval)
+chakracore/es6/stickyflag.js	fail	error	output differs at line 740: expected ' Result = ', got ' Result = null'
+chakracore/es6/stringtemplate_basic.js	fail	error	output differs at line 103: expected 'PASSED', got 'FAILED! (expected = '
+chakracore/es6/supersetter.js	fail	error	output differs at line 1: expected 'goodbye', got 'hello'
+chakracore/es6/toPrimitive.js	fail	error	Date Test: expected Mon Jun 30 2014 08:30:45 GMT-0700 (Pacific Daylight Time)10, got 1404142245012 ((fall back to OriginalToPrimitive) addition provides no hint resulting default hint which is string)
+chakracore/es6/unicode_escape_sequences.js	fail	error	SyntaxError: Invalid regular expression: invalid Unicode code point \\u{} escape
+chakracore/es6/unicode_regex_surrogate_atoms.js	fail	error	output differs at line 5: expected 'true', got 'false'
+chakracore/es6/unicode_regex_surrogate_utf8.js	fail	error	SyntaxError: Invalid regular expression: invalid backreference for Unicode pattern
+chakracore/es6/unscopablesWithScopeTest.js	fail	error	Operator precedence test: expected 1, got true ( should still be 1)
+chakracore/es6GeneratorJit/async-jit-bugs.js	fail	assert	Test262Error: did not print pass
+chakracore/es6GeneratorJit/jit-async-loop-body.js	fail	assert	Test262Error: output differs at line 6: expected 'Loop 3 completed', got end of output
+chakracore/es7/PromiseRejectionTracking.js	fail	assert	Test262Error: output differs at line 2: expected 'Uncaught promise rejection', got 'Executing test #2 - Reject promise with a catch reaction only.'
+chakracore/es7/asyncawait-syntax.js	fail	assert	Test262Error: expected a SyntaxError, nothing was thrown (AsyncMethod in class)
+chakracore/es7/atomics_test.js	fail	timeout	Test timed out
+chakracore/es7/globalThis.js	fail	error	ReferenceError: globalThis is not defined
+chakracore/fieldopts/CheckThis.js	fail	error	output differs at line 2: expected 'Object doesn't support property or method 'foo'', got 'this.foo is not a function. (In 'this.foo()', 'this.foo' is undefined)'
+chakracore/fieldopts/PropObjectPointerCopyProp.js	fail	error	did not print pass
+chakracore/fieldopts/fieldhoist5.js	fail	error	printed 'nokill_singleuse                        : 7 (per 1000 iteration, executed 1000 iterations)' instead of pass
+chakracore/fieldopts/fieldhoist_deletefld.js	fail	error	did not print pass
+chakracore/fieldopts/fieldhoist_objptrcopyprop.js	fail	error	did not print pass
+chakracore/fieldopts/fieldhoist_sideeffect.js	fail	error	output differs at line 1: expected 'PASS: test_add', got 'PASS: test_compare_less'
+chakracore/fieldopts/fieldhoist_stripbailouts.js	fail	error	output differs at line 1: expected ''ui8_1' is not defined', got 'ui8_1 is not defined'
+chakracore/fieldopts/objtypespec-add.js	fail	error	RangeError: Maximum call stack size exceeded.
+chakracore/fieldopts/redundanttype1.js	fail	error	output differs at line 2: expected '-1.5707963267948965', got '-1.5707963267948966'
+chakracore/fieldopts/redundanttype2.js	fail	error	did not print pass
+chakracore/inlining/bug1469518.js	fail	error	output differs at line 1: expected ''d' is not defined', got 'd is not defined'
+chakracore/strict/10.eval_sm.js	fail	error	output differs at line 8: expected 'Exception : ReferenceError: 'Test4_Inner' is not defined', got 'Exception : ReferenceError: Test4_Inner is not defined'
+chakracore/strict/11.this.js	fail	error	output differs at line 1: expected 'this         : [object global]', got 'this         : [object Object]'
+chakracore/strict/11.this_sm.js	fail	error	output differs at line 17: expected 'this         : [object global]', got 'this         : [object Object]'
+chakracore/strict/13.delete_sm.js	fail	error	output differs at line 4: expected 'Exception: reg.source TypeError', got 'Return: reg.source true'
+chakracore/strict/21.functionDeclaration.js	fail	error	output differs at line 5: expected 'Return: IterationStatement(do-while).Statement.FunctionDeclaration', got 'Exception: IterationStatement(do-while).Statement.FunctionDeclaration - SyntaxError'
+chakracore/strict/22.callerCalleeArguments.js	fail	error	output differs at line 5: expected 'hasOwnProperty(caller): true', got 'hasOwnProperty(caller): false'
+chakracore/strict/22.callerCalleeArguments_sm.js	fail	error	output differs at line 22: expected 'TypeError: 'arguments', 'callee' and 'caller' are restricted function properties and cannot be accessed in this context', got 'TypeError: 'arguments', 'callee', and 'caller' cannot be accessed in this context.'
+chakracore/strict/23.reservedWords.js	fail	error	output differs at line 2: expected 'SyntaxError: The use of a keyword for an identifier is invalid', got 'SyntaxError: Cannot use the keyword 'break' as a variable name.'
+chakracore/strict/basics_function_in_SM.js	fail	error	output differs at line 3: expected 'SyntaxError: Octal numeric literals and escape characters not allowed in strict mode', got 'SyntaxError: Decimal integer literals with a leading zero are forbidden in strict mode'
+chakracore/strict/comma_bug219390.js	fail	error	output differs at line 1: expected 'SyntaxError: Invalid usage of 'eval' in strict mode', got 'SyntaxError: Invalid parameters or function name in strict mode.'
+chakracore/strict/evalThis.js	fail	error	output differs at line 2: expected '[object global]', got '[object Object]'
+chakracore/strict/evalThisNested.js	fail	error	output differs at line 3: expected '[object global]', got '[object Object]'
+chakracore/strict/evalargs.js	fail	error	did not print pass
+chakracore/strict/nestedfnnameargs.js	fail	error	output differs at line 1: expected 'Invalid usage of 'eval' in strict mode', got ''eval' is not a valid function name in strict mode.'
+chakracore/strict/stricteval3-deferred.js	fail	error	output differs at line 1: expected 'Invalid usage of 'eval' in strict mode', got ''eval' is not a valid function name in strict mode.'
+chakracore/strict/strictkwd.js	fail	error	output differs at line 1: expected 'SyntaxError: The use of a keyword for an identifier is invalid', got 'SyntaxError: Cannot use 'yield' as a function name in strict mode.'
+chakracore/typedarray/IntegerIndexedExoticObject.js	fail	error	Numeric indices on TypedArray: expected false, got true (Int8Array -0 Reflect.set(a, prop))
+chakracore/typedarray/TypedArrayBuiltins.js	fail	error	TypedArray constructors treat explicit undefined/null first argument as zero: TypeError: undefined is not a constructor (evaluating 'new this[taCtor](undefined)')
+chakracore/typedarray/arraybufferType.js	fail	error	output differs at line 9: expected 'constructor', got 'slice'
+chakracore/typedarray/bug2230916.js	fail	error	printed 'FAIL' instead of pass
+chakracore/typedarray/bug2268573.js	fail	error	output differs at line 1: expected 'Number expected', got 'Cannot convert a symbol to a number'
+chakracore/typedarray/sort.js	fail	error	TypedArray.prototype.sort with a compare function with side effects: expected 5, got 10 (Float32Array.sort does not call compare function when all elements are NaN)
+chakracore/typedarray/typeofDetached.js	fail	error	TypeError: ArrayBuffer.detach is not a function. (In 'ArrayBuffer.detach(f32.buffer)', 'ArrayBuffer.detach' is undefined)
+chakracore/utf8/utf8_console_log_null_embedded.js	fail	error	output differs at line 1: expected 'abcdef', got 'abc def'
 duktape/bi-date/test-bi-date-makeday.js	fail	error	Error: Uncaught Error: MakeDay() result not a multiple of days
 duktape/bi-date/test-bi-date-parse-iso8601.js	fail	error	output differs at line 1: expected '0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0', got '0 28800000 0 28800000 0 28800000 0 0 0 0 0 0 0 28800000 0 28800000 0 28800000 0 28800000 0 28800000 0 28800000'
 duktape/bi-date/test-bi-date-prototype.js	fail	error	TypeError: Type error
@@ -72,6 +343,14 @@ duktape/regexp/test-regexp-quantifier-copies.js	fail	error	output differs at lin
 duktape/spec/test-spec-redeclare-global-nonconfig-plain.js	fail	error	TypeError: Can't declare global function 'NaN': property must be either configurable or both writable and enumerable
 duktape/stmt/test-stmt-for-in-lhs.js	fail	error	output differs at line 15: expected '7 ReferenceError', got '7 SyntaxError'
 duktape/wtf8/test-wtf8-json-encode.js	fail	error	output differs at line 1: expected '"foo<55296><56320>bar<55723><57325>quux<55296>baz<56320>quuux<56320><55296>quuuux"', got '"foo<55296><56320>bar<55723><57325>quux\\ud800baz\\udc00quuux\\udc00\\ud800quuuux"'
+echojs/date3.js	fail	error	output differs at line 1: expected '2000-09-01T00:00:00.000Z', got 'Fri Sep 01 2000 00:00:00 GMT-0700 (Pacific Daylight Time)'
+echojs/error-subclass1.js	fail	error	output differs at line 2: expected '[object ~MyOwnError]', got '[object MyOwnError]'
+echojs/function-overriding2.js	fail	error	TypeError: f is not a function. (In 'f()', 'f' is undefined)
+echojs/number-tointeger1.js	fail	error	TypeError: Number.toInteger is not a function. (In 'Number.toInteger(0)', 'Number.toInteger' is undefined)
+echojs/number1.js	fail	error	output differs at line 2: expected '[Number: 5]', got '5'
+echojs/symbol-hasinstance1.js	fail	error	output differs at line 1: expected 'true', got 'false'
+echojs/toStringTag1.js	fail	error	TypeError: undefined is not an object (evaluating 'Proxy.prototype[Symbol.toStringTag]')
+echojs/tostring5.js	fail	error	TypeError: Type error
 goquickjs/annexb/TestAnnexBBlockFunctionHoisting.js	fail	error	case 11: got 'function', expected 'object'
 goquickjs/annexb/TestAnnexBCallAssignmentTarget.js	fail	error	case 0: got 'f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError', expected 'f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError f,ReferenceError ok f,ReferenceError'
 goquickjs/builtinorder/TestHypotPrefersInfinityOverNaN.js	fail	error	case 8: got 'false', expected 'true'
@@ -228,6 +507,124 @@ jillclimb/vm_forward/bound_metadata.js	fail	error	Error: Uncaught Number: 1
 jillclimb/vm_function/inheritance_links.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_generator/delegate_abrupt.js	fail	error	got 'false', expected 'true'
 jillclimb/vm_generator/delegate_results.js	fail	error	Error: Uncaught Number: 99
+jint/ArgumentsCacheBehaviorTests/FreezingAMappedIndexPreservesUserSetAttributes.js	fail	error	got '{"0":9}', expected '{}'
+jint/ArrayBufferAllocationLimitTests/TheLargestAllocatableMaxByteLengthIsStillAccepted.js	fail	error	RangeError: Out of memory
+jint/EngineTests/ShouldHaveProperNotAFunctionErrorMessage.js	fail	assert	Error: Uncaught Error: assert
+jint/ErrorMessageSlotTests/CauseOptionMaterializesMessageThenCause.js	fail	error	got 'message,cause,originalLine,originalColumn,line,column,sourceURL,stack', expected 'message,cause'
+jint/ErrorMessageSlotTests/OwnPropertyNamesKeepMessageFirstThenAddedKeys.js	fail	error	got 'message,foo,bar,originalLine,originalColumn,line,column,sourceURL,stack', expected 'message,foo,bar'
+jint/ErrorMessageSlotTests/PreventExtensionsKeepsMessageReadableAndEnumerated.js	fail	error	got 'message,originalLine,originalColumn,line,column,sourceURL,stack', expected 'message'
+jint/EvalSuperTests/TheEvalCacheKeepsThePermittedAndForbiddenParsesApart.js	fail	error	got 'B,B,TypeError,B', expected 'B,B,SyntaxError,B'
+jint/GeneratorTests/ShouldRaiseAdditionChainSymbolCoercionErrorBeforeLaterOperandSideEffects.js	fail	error	got '[1,1]', expected '[0,0]'
+jint/GlobalPrototypeBindingTests/ProtoAssignmentAtGlobalScopeStillRunsTheInheritedSetter.js	fail	error	TypeError: Object.prototype.__proto__ called on null or undefined
+jint/NumericLiteralPrecisionTests/AWideRadixLiteralAgreesWithParseInt.js	fail	error	got 'false', expected 'true'
+jint/ParameterExpressionScopeTests/ADirectEvalInTheBodyDeclaresInTheBodysScope.js	fail	error	case 1: got 'undefined', expected 'kept'
+jint/ParameterExpressionScopeTests/TheParameterListDoesNotSeeTheBodysDeclarations.js	fail	error	case 5: ReferenceError: x is not defined
+jint/ShapeAddTransitionCacheTests/AChangeAfterWarmUpIsSeenByTheNextAdd.js	fail	error	case 4: got ':false', expected ':true'
+jint/StringTests/NormalizeNormalizesTheRunsAroundALoneSurrogate.js	fail	error	got 'é�ä', expected 'é�ä'
+kodjodevf/assignment_operators/strict_assignment_through_with_uses_the_initially_resolved_b.js	fail	error	ReferenceError: x is not defined
+kodjodevf/microbench/global_write_strict.js	fail	error	ReferenceError: global_var0 is not defined
+lebjs/builtins/Array/Array.prototype.copyWithin.js	fail	error	TypeError: Attempted to assign to readonly property.
+lebjs/builtins/Array/Array.prototype.reduceRight.js	fail	error	TypeError: Attempted to assign to readonly property.
+lebjs/builtins/JSON/JSON.stringify.js	fail	error	expected "{\\"bar\\":\\"baz\\",\\"foo\\":1}", got "{\\"foo\\":1,\\"bar\\":\\"baz\\"}"
+lebjs/builtins/Number/Number.prototype.toString.js	fail	error	expected "122200222200200002020000221212111212020212021222122122201112112001202200202210122011020121220102211210120110", got "122200222200200002020000221212102122102220022200122210011202210221020120101221200222221101210000020112122010"
+lebjs/builtins/Number/Number.range.js	fail	error	TypeError: Number.range is not a function. (In 'Number.range(a, b, c)', 'Number.range' is undefined)
+lebjs/builtins/Object/properties.js	fail	error	expected a TypeError, nothing was thrown
+lebjs/builtins/String/String.prototype.split.js	fail	error	TypeError: Attempted to assign to readonly property.
+lebjs/expression/template-literal.js	fail	error	expected "foo\\n    bar", got "foo\\r\\n    bar"
+lebjs/functions/function-name.js	fail	error	expected a TypeError, nothing was thrown
+lebjs/parsing/numeric_literal.js	fail	error	expected a SyntaxError, nothing was thrown
+lebjs/parsing/variable-names.js	fail	error	TypeError: Attempted to assign to readonly property.
+lebjs/prototype/extending-prototype.js	fail	error	TypeError: myString.hasProperty is not a function. (In 'myString.hasProperty("firstCharacter")', 'myString.hasProperty' is undefined)
+libjs/arguments-object.js	fail	error	lexical declaration named arguments takes the place of the arguments object: toEqual: expected _ReferenceError,1_, got _[object Arguments],1_
+libjs/builtins/Array/Array.prototype.sort.js	fail	error	Array.prototype.sort: an ordered run needs one comparison per adjacent pair: toBe: expected _4_, got _6_
+libjs/builtins/ArrayBuffer/ArrayBuffer-max-byte-length.js	fail	error	buffers of the largest byte length: RangeError: Out of memory
+libjs/builtins/Atomics/Atomics-resizable-buffer-out-of-bounds.js	fail	error	read-modify-write throws when the element straddles a buffer shrunk during coercion: toThrow: threw TypeError: Underlying ArrayBuffer has been detached from the view or out-of-bounds
+libjs/builtins/DataView/DataView.prototype.byteLength.js	fail	error	normal behavior: detached buffer: TypeError: Underlying ArrayBuffer has been detached from the view or out-of-bounds
+libjs/builtins/DataView/DataView.prototype.byteOffset.js	fail	error	normal behavior: detached buffer: TypeError: Underlying ArrayBuffer has been detached from the view or out-of-bounds
+libjs/builtins/Date/Date.prototype.toLocaleTimeString.js	fail	error	correct behavior: timeStyle may be set: toBe: expected _٥:٤٠:٥٠ م UTC_, got _٥:٤٠:٥٠ م التوقيت العالمي_
+libjs/builtins/DisposableStack/DisposableStack.prototype.dispose.js	fail	error	basic functionality: throws if dispose method throws: ReferenceError: ExpectationError is not defined
+libjs/builtins/Function/Function.prototype.toString.js	fail	assert	Test262Error: correct behavior: native function: toBe: expected _function debug() { [native code] }_, got _function nothing() {}_
+libjs/builtins/Intl/DateTimeFormat/DateTimeFormat.prototype.format.js	fail	error	timeStyle: time=long: toBe: expected _٥:٤٠:٥٠ م UTC_, got _٥:٤٠:٥٠ م التوقيت العالمي_
+libjs/builtins/Intl/DateTimeFormat/DateTimeFormat.prototype.formatToParts.js	fail	error	timeStyle: long: toEqual: expected _[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]_, got _[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]_
+libjs/builtins/Intl/DateTimeFormat/DateTimeFormat.prototype.resolvedOptions.js	fail	error	correct behavior: minute: toBe: expected _2-digit_, got _numeric_
+libjs/builtins/Intl/DisplayNames/DisplayNames.prototype.of.js	fail	error	correct behavior: option type language, display dialect: toBe: expected _inglés_, got _Inglés_
+libjs/builtins/Intl/DurationFormat/DurationFormat.prototype.format.js	fail	error	correct behavior: locale with preferred 2-digit hours: toBe: expected _01:02:03_, got _1:02:03_
+libjs/builtins/Intl/Intl-external-memory.js	fail	error	Intl objects count the memory of their ICU objects: Collator: ReferenceError: getExternalMemorySize is not defined
+libjs/builtins/Intl/Intl.getCanonicalLocales.js	fail	error	errors: well-formed tags that ICU cannot represent: toThrowWithMessage: expected a RangeError, nothing was thrown
+libjs/builtins/Intl/Locale/Locale.prototype.calendar.js	fail	error	normal behavior: option values are canonicalized without regard to case: toBe: expected _unknown_, got _UNKNOWN_
+libjs/builtins/Intl/Locale/Locale.prototype.collation.js	fail	error	normal behavior: option values are canonicalized without regard to case: toBe: expected _unknown_, got _UNKNOWN_
+libjs/builtins/Intl/Locale/Locale.prototype.firstDayOfWeek.js	fail	error	normal behavior: non-standard options: toBe: expected _infinity_, got _Infinity_
+libjs/builtins/Intl/Locale/Locale.prototype.getHourCycles.js	fail	error	normal behavior: subdivision region is used without a region subtag: toEqual: expected _h23_, got _h12_
+libjs/builtins/Intl/Locale/Locale.prototype.getTextInfo.js	fail	error	normal behavior: unknown likely script: toBeUndefined: got _ltr_
+libjs/builtins/Intl/Locale/Locale.prototype.numberingSystem.js	fail	error	normal behavior: option values are canonicalized without regard to case: toBe: expected _unknown_, got _UNKNOWN_
+libjs/builtins/Intl/NumberFormat/NumberFormat.prototype.format.js	fail	error	bigint: string values: TypeError: Failed to format a BigInt.
+libjs/builtins/Intl/NumberFormat/NumberFormat.prototype.formatRange.js	fail	error	correct behavior: string values: TypeError: failed to format a range
+libjs/builtins/Intl/PluralRules/PluralRules.prototype.selectRange.js	fail	error	correct behavior: basic functionality: toBe: expected _one_, got _other_
+libjs/builtins/Intl/Segmenter/Segmenter.prototype.segment.js	fail	error	correct behavior: returns segments object segment iterator: toBe: expected _Segmenter String Iterator_, got _Segment String Iterator_
+libjs/builtins/Number/Number.prototype.toString.js	fail	error	correct behavior: fractional radix conversion rounds at binary exponent boundaries: toBe: expected _0.1111111111111111111111111111111112_, got _0.11111111111111111111111111111111112_
+libjs/builtins/RegExp/RegExp-out-of-stack.js	fail	error	a regex that cannot compile for lack of stack throws instead of not matching: toBe: expected _matchAll : 0 0_, got _matchAll : 0 1_
+libjs/builtins/RegExp/RegExp.js	fail	timeout	Test timed out
+libjs/builtins/RegExp/RegExp.legacy.js	fail	error	They should be read only (strict mode): toBe: expected _TypeError: Cannot set property '$1' of [object RegExpConstructor] which has only a getter_, got _TypeError: Attempted to assign to readonly property._
+libjs/builtins/RegExp/RegExp.prototype._replace-length.js	fail	error	an overlapping match still runs named capture getters but its substitution is ignored: RangeError: Out of memory
+libjs/builtins/RegExp/RegExp.prototype._replace.js	fail	error	basic functionality: successful fast replace invalidates nonlegacy state: toBe: expected __, got _x_
+libjs/builtins/RegExp/RegExp.prototype.test-substring.js	fail	error	testing substrings without copying their characters: a, RegExp: ReferenceError: getStringExternalMemorySize is not defined
+libjs/builtins/RegExp/RegExp.prototype.test.js	fail	error	successful fast test invalidates nonlegacy state: toBe: expected __, got _P_
+libjs/builtins/SharedArrayBuffer/SharedArrayBuffer.js	fail	error	SharedArrayBuffer cannot be detached: toThrowWithMessage: expected a TypeError, got DataCloneError: The object can not be cloned.
+libjs/builtins/String/String.raw.js	fail	error	overflow stops after converting the offending literal or substitution: toThrowWithMessage: expected a RangeError, got TypeError:
+libjs/builtins/String/string-length-limit.js	fail	error	string representations include their separators and tags: toThrow: nothing was thrown
+libjs/builtins/Temporal/PlainMonthDay/PlainMonthDay.from.js	fail	error	correct behavior: ISO year -1000000000000005 is only used to apply overflow: toBe: expected _28_, got _29_
+libjs/builtins/Temporal/PlainTime/PlainTime.prototype.with.js	fail	error	correct behavior: argument can have a calendar property as long as it's undefined: toThrowWithMessage: did not expect _() => {
+libjs/builtins/Temporal/PlainYearMonth/PlainYearMonth.from.js	fail	error	errors: doesn't throw non-iso8601 calendar error when using a superset format string such as DateTime: toBe: expected _Invalid calendar identifier 'ladybird'_, got _'ladybird' is not a valid calendar identifier_
+libjs/builtins/TypedArray/TypedArray.prototype.filter.js	fail	error	errors: BigInt source shrunk during callback: toBe: expected _TypeError:2_, got _completed:2:2_
+libjs/builtins/TypedArray/TypedArray.prototype.sort.js	fail	error	detached buffer: DataCloneError: The object can not be cloned.
+libjs/builtins/TypedArray/TypedArray.prototype.subarray.js	fail	error	negative begin above the signed range: RangeError: Out of memory
+libjs/builtins/TypedArray/TypedArray.prototype.toSorted.js	fail	error	detached buffer: DataCloneError: The object can not be cloned.
+libjs/builtins/TypedArray/Uint8Array.prototype.toBase64.js	fail	error	errors: result too long for a string: RangeError: Out of memory
+libjs/builtins/TypedArray/Uint8Array.prototype.toHex.js	fail	error	errors: result too long for a string: RangeError: Out of memory
+libjs/builtins/TypedArray/typed-array-element-conversion.js	fail	error	normal behavior: NaN elements become the canonical NaN: toBeTrue: got _false_
+libjs/builtins/TypedArray/typed-array-length-above-int32-max.js	fail	error	RangeError: Out of memory
+libjs/builtins/TypedArray/typed-array-limits.js	fail	error	default species creation preserves constructor length limits: toThrowWithMessage: expected a RangeError, got ReferenceError: createDefaultTypedArray is not defined
+libjs/classes/class-definition-evaluation-order.js	fail	error	class definition evaluation order: a class named by a computed property key has its name while its static elements are evaluated: toBe: expected _named_, got __
+libjs/classes/class-inheritance.js	fail	error	super outside of derived class fails to parse: toThrowWithMessage: expected a SyntaxError, got TypeError: function is not a constructor (evaluating 'super()')
+libjs/classes/class-public-fields.js	fail	assert	Test262Error: anonymous function initializer is named by a computed key: toBe: expected _namedClass_, got __
+libjs/completion-values.js	fail	error	the value of statements in eval code: toBe: expected _2_, got _undefined_
+libjs/const-reassignment.js	fail	error	reassignment to const should run valueOf: toBeTrue: got _false_
+libjs/destructuring-binding-references.js	fail	error	object binding targets are resolved before getters and default initializers: toEqual: expected _binding:source,binding:sourceKey,key,binding:target,getter,binding:defaultValue_, got _binding:source,binding:sourceKey,key,getter,binding:defaultValue,binding:target_
+libjs/dictionary-delete-caching.js	fail	error	dictionary mode objects remain cacheable after property deletion: delete after the dictionary generation reaches its limit: ReferenceError: setDictionaryGeneration is not defined
+libjs/failed-set-error-messages.js	fail	error	array with a read-only length: toBe: expected _Cannot set property '1' of [object Array]_, got _Attempted to assign to readonly property._
+libjs/functions-parameter-scope.js	fail	error	generators and async functions: toEqual: expected _1,2_, got _2,2_
+libjs/functions-with-direct-eval.js	fail	error	a var from eval finds a parameter of a list without expressions: toBe: expected _5_, got _undefined_
+libjs/functions-with-rare-constructs.js	fail	error	a call as a target throws after evaluating the call, and before the value: ReferenceError: Left side of for-of statement is not a reference.
+libjs/functions/annex-b-eval-assignment-after-instantiation.js	fail	error	an eval block function keeps the assignment enabled at declaration instantiation: toEqual: expected _function_, got _function,function_
+libjs/functions/function-default-parameters.js	fail	error	SyntaxError: Unexpected token '=>'
+libjs/functions/function-lazy-prototype.js	fail	error	the prototype property of normal functions that never had it looked at: deleting length or name: toEqual: expected _length,prototype,name_, got _length,name,prototype_
+libjs/functions/function-name.js	fail	assert	Test262Error: names of native functions: toBe: expected _debug_, got _nothing_
+libjs/functions/function-new-target.js	fail	error	syntax error outside of function: toEval: did not expect _new.target_
+libjs/functions/function-own-property-shapes.js	fail	assert	Test262Error: redefining and deleting length and name: generator: toEqual: expected _length,prototype,name_, got _length,name,prototype_
+libjs/global-object-getter-setter-this-value.js	fail	error	getters on global object receive globalThis as this-value: strict getter via direct reference: toBe: expected _[object Object]_, got _undefined_
+libjs/labels.js	fail	error	trivia between a label and its colon: SyntaxError: Unexpected token ':'
+libjs/long-operator-chains.js	fail	error	chains of operators of any length, at the top level of code: logical operators: RangeError: Out of memory
+libjs/loops/for-in-shape-cache.js	fail	error	properties added to the target during enumeration do not hide inherited ones: toEqual: expected _own,inherited_, got _own_
+libjs/loops/for-scopes.js	fail	error	the first iteration is separate from closures created in the initializer: toBe: expected _0_, got _7_
+libjs/name-table-indices-past-instruction-fields.js	fail	error	identifiers of an executable past the first 65280: toEqual: expected _wideFunction,2,WideClass,2,'wideMissing' is not defined_, got _wideFunction,2,WideClass,2,wideMissing is not defined_
+libjs/operators/assignment-member-references.js	fail	error	nullish bases are rejected before the key of a store or delete is converted: toThrow: threw Error: The property key must not be converted
+libjs/operators/instanceof-basic.js	fail	assert	Test262Error: @@hasInstance is looked up through the [[Get]] of a host object the target inherits from: ReferenceError: createObjectWithGetHook is not defined
+libjs/panic-reachability-audit.js	fail	error	return outside function produces SyntaxError, not crash: toEval: did not expect _return_
+libjs/reference-text-near-stack-limit.js	fail	error	the text of a long chain of calls in an error near the call stack size limit: toEqual: expected _Cannot access property "x" on undefined object ".nope",undefined is not a function (evaluated from '<object>.nope')_, got _o.m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m().m( …
+libjs/regress/bytecode-generator-operand-lifetimes.js	fail	error	bytecode generator operand lifetime regressions: computed delete keeps the original base: toEqual: expected _false,true_, got _true,false_
+libjs/set-new-property-through-prototype-chain.js	fail	error	assigning a property the receiver does not have: respects a string object prototype's read-only indices: toBeFalse: got _true_
+libjs/string-concatenation.js	fail	error	oversized deferred concatenations throw: toThrowWithMessage: expected a RangeError, nothing was thrown
+libjs/super-computed-property-key.js	fail	error	super property base is resolved after the computed key is evaluated: toEqual: expected _second_, got _first_
+libjs/syntax/async-generators.js	fail	assert	Test262Error: parsing freestanding generators: simple: toEval: did not expect _async function *await() {}_
+libjs/syntax/destructuring-assignment.js	fail	error	array iterator closing: an elision steps the iterator without reading the value of the result: Error: value of an elided element
+libjs/syntax/function-hoisting.js	fail	error	Strict function does not hoist: toEqual: expected _'hoistInBlockStrictFunction' is not defined_, got _hoistInBlockStrictFunction is not defined_
+libjs/syntax/functions-in-tree-order-non-strict.js	fail	error	Error: Uncaught Failed: toBe: expected _1256MNQR3478CDHIOP_, got _2C4RIQM18PND7H53O6_
+libjs/syntax/functions-in-tree-order-strict.js	fail	error	Error: Uncaught Failed: toBe: expected _3478CDHIOP_, got _CP8437HDOI_
+libjs/syntax/generators.js	fail	error	yield-star yields delegated iterator results directly: toBe: expected _[object Object]_, got _[object Object]_
+libjs/syntax/latin1-source.js	fail	error	error positions count code units: toBeTrue: got _false_
+libjs/syntax/regex-literal-errors.js	fail	error	large quantifier bounds clamp before regex literal order validation: toEval: does not parse
+libjs/using-for-loops.js	fail	error	basic usage: dispose is called even if throw in for of loop: ReferenceError: ExpectationError is not defined
+libjs/with-basic.js	fail	assert	Test262Error: var patterns resolve their names before getting their values: toBe: expected _2_, got _undefined_
 lumen/array_input_observes_iterator_lookup_and_collects_before_conversion.js	fail	error	Error: Uncaught Error: snapshot
 lumen/bytecode/array_literal/literal_spread_observes_iterator_protocol.js	fail	error	Error: Uncaught Error: literal iterator protocol
 lumen/bytecode/for_in/deleted_key_rechecks_inherited_proxy_before_yielding.js	fail	error	got 'abd/', expected 'abd/bc'
@@ -246,6 +643,32 @@ lumen/tests/regex_huge_counts.js	fail	error	SyntaxError: Invalid regular express
 lumen/tests/regexp_literal_replace_observes_live_component_getters.js	fail	error	got 'xbx|yby|aba|0|prototype', expected 'xbx|yby|aba|0|own,prototype'
 lumen/tests/regexp_replacement_rechecks_exec_after_coercion_and_observes_last_index.js	fail	error	case 0: got 'b|bc|b|2|index,flags', expected 'a|bc|b|2|get,call,index,flags'
 lumen/tests/regexp_v_case_folding_precedes_set_operations_and_tracks_modifiers.js	fail	error	got 'false|false|true|false|false|false|false|true|false|true|true', expected 'false|false|true|false|true|false|false|true|false|true|true'
+njs-unit/unit/An_arrow_concise_body_inherits_In_an_arrow_block_body_does_n.js	fail	error	SyntaxError: Unexpected keyword 'in'. Expected a ';' following a return statement.
+njs-unit/unit/Array_length_setter_3.js	fail	error	case 7: got '100004,1,100000,100002,100003,,100004', expected '100004,100000,100003,,100004'
+njs-unit/unit/Arrays_3.js	fail	error	case 0: got '5,5', expected '5,undefined'
+njs-unit/unit/Fibonacci_2.js	fail	error	case 9: expected a ReferenceError, nothing was thrown
+njs-unit/unit/Large_sparse_slice_goes_through_the_non_fast_keys_path.js	fail	error	case 13: got ',1', expected ','
+njs-unit/unit/Large_sparse_slice_goes_through_the_non_fast_keys_path_7.js	fail	error	case 13: TypeError: Attempting to change value of a readonly property.
+njs-unit/unit/Memory_object_is_immutable.js	fail	error	ReferenceError: InternalError is not defined
+njs-unit/unit/Object_create_4.js	fail	error	case 11: TypeError: Attempting to change writable attribute of unconfigurable property.
+njs-unit/unit/Object_shorthand_methods_3.js	fail	error	case 3: TypeError: undefined is not an object (evaluating 'delete Math.max.length')
+njs-unit/unit/Strings.js	fail	error	case 2: got 'function f() {return 7}', expected 'undefined'
+njs-unit/unit/Variable_declarations_3.js	fail	error	case 10: TypeError: undefined is not an object (evaluating 'Object.getOwnPropertyDescriptor(this, 'a').value')
+njs-unit/unit/arrow_functions_global_this.js	fail	error	case 0: got '[object Object]', expected '[object global]'
+njs-unit/unit/eval.js	fail	error	case 7: TypeError: undefined is not an object (evaluating 'd.writable')
+njs-unit/unit/global_this.js	fail	error	case 0: got '[object Object]', expected '[object global]'
+njs-unit/unit/global_this_11.js	fail	error	case 6: TypeError: c is not a function. (In 'c(0)', 'c' is 1)
+njs-unit/unit/global_this_2.js	fail	error	case 0: got '1', expected '42'
+njs-unit/unit/global_this_8.js	fail	error	case 13: got '3', expected '0'
+njs-unit/unit/global_this_9.js	fail	error	case 3: ReferenceError: Array is not defined
+njs-unit/unit/test_21.js	fail	error	case 5: expected a ReferenceError, nothing was thrown
+njs-unit/unit/values_hash_long_vs_long_string_collision_4.js	fail	error	case 9: ReferenceError: x is not defined
+njs-unit/unit/very_long_test_under_MSAN_13.js	fail	error	case 13: got 'A||+||C', expected 'A|+|C'
+otto/runtime/TestTryCatchError.js	fail	error	got 'TypeError: 1 is not a function. (In '1()', '1' is 1)', expected 'TypeError: 1 is not a function'
+primjs/date_parse.js	fail	error	Error: Uncaught Error: invalid Date.parse("2020-03-04\\u0000extra"): expected NaN, got 1583280000000
+primjs/deep_nesting_stack_overflow.js	fail	error	RangeError: Maximum call stack size exceeded.
+primjs/label_break_super_key_order.js	fail	error	Error: Uncaught Error: message: got null is not an object (evaluating 'null["a"]'), expected cannot read property 'a' of null
+primjs/regexp_result_shape.js	fail	error	Error: Uncaught Error: result: 0:"ab"wec|1:"a"wec|2:"b"wec|length:3w|index:1wec|input:"xab"wec|groups:undefinedwec !== 0:"ab"wec|1:"a"wec|2:"b"wec|length:3w|groups:undefinedwec|index:1wec|input:"xab"wec
 quickjs/array-sort-identical-values.js	fail	assert	assertion failed: got |3,2,1,0|, expected |0,1,2,3|
 quickjs/atomics-store-leak.js	fail	assert	assertion failed: got |false|, expected |true|
 quickjs/bug1301.js	fail	assert	assertion failed: got |false|, expected |true|
@@ -572,6 +995,7 @@ spidermonkey/js1_8_5/regress/regress-609617.js	fail	assert	assertEq: got Left si
 spidermonkey/js1_8_5/regress/regress-610026.js	fail	assert	assertEq: got fail: expected InternalError: program too large, expected pass
 spidermonkey/js1_8_5/regress/regress-642247.js	fail	assert	assertEq: got undefined, expected number
 spidermonkey/js1_8_5/regress/regress-665355.js	fail	assert	assertEq: got false, expected true
+ssrlive/try_catch/engine_error_converted_to_string_in_catch.js	fail	error	got 'TypeError: a is not a function. (In 'a()', 'a' is 1)', expected 'TypeError: a is not a function'
 v8/array-concat.js	fail	timeout	Test timed out
 v8/array-isarray.js	fail	error	Did not throw exception, expected RangeError
 v8/big-array-literal.js	fail	timeout	Test timed out
@@ -625,11 +1049,11 @@ v8/harmony/function-tostring.js	fail	error	Failure: expected <"function () { [na
 v8/harmony/global-configurable.js	fail	error	ReferenceError: globalThis is not defined
 v8/harmony/iterator-concat.js	fail	error	Failure: expected <1> found <0>
 v8/harmony/modules-import-meta.js	fail	error	Failure: expected <"should match '/\\\\/modules-import-meta\\\\.mjs$/'"> found <"modules-import-meta.js">
-v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","1_dir_b","2","2_dir_b","3","3_dir_b","4","4_dir_b"]> found <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","2","3","4","1_dir_b","2_dir_b","3_dir_b","4_dir_b"]>
+v8/harmony/modules-import-rqstd-order-top-level-await-2.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","3","3_dir_b","1","1_dir_b","4","4_dir_b","2","2_dir_b"]> found <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","2","3","4","1_dir_b","2_dir_b","3_dir_b","4_dir_b"]>
 v8/harmony/modules-import-rqstd-order-top-level-await-3.js	fail	error	Failure: expected <["1","2_dir_a","3","4_dir_a","2","2_dir_b","4","4_dir_b"]> found <["1","2_dir_a","3","4_dir_a","2","4","2_dir_b","4_dir_b"]>
-v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","2","2_dir_b","2_ind","1","1_dir_b","1_ind","3","3_dir_b","3_ind","4","4_dir_b","4_ind"]> found <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","2","3","4","1_dir_b","2_dir_b","3_dir_b","4_dir_b","1_ind","2_ind","3_ind","4_ind"]>
-v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	Failure: expected <["1","2_dir_a","3_dir_a","4","2","2_dir_b","2_ind","3","3_dir_b"]> found <["1","2_dir_a","3_dir_a","4","2","3","2_dir_b","3_dir_b","2_ind"]>
-v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3","4_dir_a","1","1_dir_b","2","2_dir_b","2_ind","4","4_dir_b"]> found <["1_dir_a","2_dir_a","3","4_dir_a","1","2","4","1_dir_b","2_dir_b","4_dir_b","2_ind"]>
+v8/harmony/modules-import-rqstd-order-top-level-await-4.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","1_dir_b","1_ind","2","2_dir_b","2_ind","3","3_dir_b","3_ind","4","4_dir_b","4_ind"]> found <["1_dir_a","2_dir_a","3_dir_a","4_dir_a","1","2","3","4","1_dir_b","2_dir_b","3_dir_b","4_dir_b","1_ind","2_ind","3_ind","4_ind"]>
+v8/harmony/modules-import-rqstd-order-top-level-await-5.js	fail	error	Failure: expected <["1","2_dir_a","3_dir_a","4","3","3_dir_b","2","2_dir_b","2_ind"]> found <["1","2_dir_a","3_dir_a","4","2","3","2_dir_b","3_dir_b","2_ind"]>
+v8/harmony/modules-import-rqstd-order-top-level-await-6.js	fail	error	Failure: expected <["1_dir_a","2_dir_a","3","4_dir_a","2","2_dir_b","2_ind","4","4_dir_b","1","1_dir_b"]> found <["1_dir_a","2_dir_a","3","4_dir_a","1","2","4","1_dir_b","2_dir_b","4_dir_b","2_ind"]>
 v8/harmony/modules-import-rqstd-order-top-level-await-8.js	fail	error	Failure: expected <["1_udir_a","1_udir_b","1_uind","2"]> found <["1_udir_a","1_udir_b","2","1_uind"]>
 v8/harmony/modules-import-top-level-await-8.js	fail	error	Test did not run to completion
 v8/harmony/promise-any-overflow-1.js	fail	assert	Test262Error: promise was expected to reject
@@ -642,7 +1066,7 @@ v8/harmony/set-union.js	fail	error	Failure: expected <[45,46,47]> found <[42,43,
 v8/json-errors.js	fail	error	Failure: expected <"Unterminated string in JSON at position 7 (line 1 column 8)"> found <"JSON Parse error: Unterminated string">
 v8/json-stringify-recursive.js	fail	error	Did not throw exception, expected RangeError
 v8/lookup-behind-property.js	fail	error	Did not throw exception
-v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.4119313180335483>
+v8/math-random.js	fail	error	Failure: expected <0.07740188933548275> found <0.48674304407453195>
 v8/mjsunit-test-async.js	fail	error	unreachable
 v8/modules-export-star-as2.js	fail	error	Did not throw exception, expected ReferenceError
 v8/modules-init1.js	fail	error	TypeError: bar is not a function. (In 'bar()', 'bar' is 5)
@@ -763,3 +1187,27 @@ v8/verify-assert-false.js	fail	assert	ReferenceError: triggerAssertFalse is not 
 v8/verify-check-false.js	fail	error	ReferenceError: triggerCheckFalse is not defined
 v8/verify-no-fail.js	fail	error	Failure: expected <true> found <false>
 v8/weakrefs/basics.js	fail	error	Failure: expected <"calling FinalizationRegistry constructor without new is invalid"> found <"Constructor FinalizationRegistry requires 'new'">
+yantra/es/2023/disposables/async-disposable.js	fail	error	Test did not run to completion
+yantra/es/2023/disposables/disposable.js	fail	error	expected true, got false
+yantra/es5/Array/Typed/find.js	fail	error	expected 10, got 10
+yantra/es5/Function/bind.js	fail	error	expected 2, got 2
+yantra/es5/Function/closure.js	fail	error	TypeError: re.test is not a function. (In 're.test(text)', 're.test' is undefined)
+yantra/es5/Math/acosh.js	fail	error	expected 0.6223625037147786, got 0.6223625037147785
+yantra/es5/Objects/Date/getHours.js	fail	error	expected 15, got 4
+yantra/es5/Objects/Date/getMinutes.js	fail	error	expected 59, got 29
+yantra/es5/Objects/Date/parse.js	fail	assert	assertion failed
+yantra/es5/Objects/Date/setHours.js	fail	error	expected 177691530000, got 177736530000
+yantra/es5/Objects/Date/setMinutes.js	fail	error	expected 177704130000, got 177749130000
+yantra/es5/Objects/Date/setMonth.js	fail	error	expected 167161530000, got 167206530000
+yantra/es5/Objects/Date/setSeconds.js	fail	error	expected 177702342000, got 177747342000
+yantra/es5/Objects/Date/toDateString.js	fail	error	expected "Wed Jul 28 1993 14:39:07 GMT+0530 (India Standard Time)", got "Wed Jul 28 1993 14:39:07 GMT-0700 (Pacific Daylight Time)"
+yantra/es5/Objects/Date/toLocaleDateString.js	fail	error	expected "Donnerstag, 20. Dezember 2012", got "19.12.2012"
+yantra/es5/Objects/Date/toLocaleString.js	fail	error	expected "Thursday, 20 December 2012 08:30:00", got "19/12/2012, 19:00:00"
+yantra/es5/Objects/Date/toLocaleTimeString.js	fail	error	expected "4:45:30 AM", got "4:15:30 PM"
+yantra/es5/Objects/Date/toString.js	fail	error	expected "Tue Aug 19 1975 23:15:30 GMT+0530 (India Standard Time)", got "Tue Aug 19 1975 23:15:30 GMT-0700 (Pacific Daylight Time)"
+yantra/es5/Objects/Date/toTimeString.js	fail	error	expected "23:15:30 GMT+0530 (India Standard Time)", got "23:15:30 GMT-0700 (Pacific Daylight Time)"
+yantra/es5/Objects/Map/map.js	fail	error	expected "a1,1,b1,2,c1,3,,0", got "1,a1,2,b1,3,c1,0,"
+yantra/es5/Syntax/Operators/this.js	fail	error	expected [object Object], got undefined
+yantra/es6/Async/simple.js	fail	assert	Test262Error: assertion failed
+yantra/es6/Syntax/big-int/big-int-literal.js	fail	error	SyntaxError: Failed to parse String to BigInt
+yantra/es6/Syntax/generators/throw.js	fail	error	TypeError: undefined is not an object (evaluating 'a.value.toString')

@@ -1,0 +1,30 @@
+/*---
+description: libjs builtins/Temporal/ZonedDateTime/ZonedDateTime.prototype.toPlainDate.js
+info: source=libjs license=BSD-2-Clause rev=
+includes: [host.js, libjs.js]
+flags: [noStrict]
+---*/
+describe("correct behavior", () => {
+    test("length is 0", () => {
+        expect(Temporal.ZonedDateTime.prototype.toPlainDate).toHaveLength(0);
+    });
+
+    test("basic functionality", () => {
+        const zonedDateTime = new Temporal.ZonedDateTime(1625614921000000000n, "UTC");
+        const plainDate = zonedDateTime.toPlainDate();
+        expect(plainDate).toBeInstanceOf(Temporal.PlainDate);
+        expect(plainDate.year).toBe(2021);
+        expect(plainDate.month).toBe(7);
+        expect(plainDate.day).toBe(6);
+    });
+});
+
+describe("errors", () => {
+    test("this value must be a Temporal.ZonedDateTime object", () => {
+        expect(() => {
+            Temporal.ZonedDateTime.prototype.toPlainDate.call("foo");
+        }).toThrowWithMessage(TypeError, "Not an object of type Temporal.ZonedDateTime");
+    });
+});
+
+;__ce.end(undefined);

@@ -1,0 +1,15 @@
+/*---
+description: jint EngineTests::DateParseReturnsNaN
+info: source=jint license=BSD-2-Clause rev=ffa78510
+includes: [host.js, embedded.js]
+flags: [noStrict]
+---*/
+function assert(ok) { if (!ok) throw new Error('assert'); }
+function equal(a, b) { if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error('equal: ' + a + ' and ' + b); }
+
+                var d = Date.parse('not a date');
+                assert(isNaN(d));
+            
+;checkEval('ran', "ran");
+
+;__ce.end(undefined);

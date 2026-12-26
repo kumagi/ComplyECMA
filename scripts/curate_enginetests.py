@@ -35,7 +35,10 @@ GRAAL = os.path.join(JSE, "upstream-src/graaljs/js")
 IMPORT_BASE = {"v8": V8, "quickjs": os.path.join(JSE, "upstream-src/quickjs/tests"), "graaljs": GRAAL}
 # Taken out of Go and Rust projects by harvest_embedded.js, which already judged
 # every case on its own.
-EMBEDDED = ("goquickjs", "lumen", "jillclimb")
+EMBEDDED = ("goquickjs", "lumen", "jillclimb", "njs-unit", "otto", "jint", "kodjodevf", "ssrlive", "sandboxjs")
+# Files of the engines from javascript-zoo; harvest_zoo.py wrote into their headers
+# which helpers they need.
+ZOO = ("libjs", "brimstone", "njs", "chakracore", "yantra", "lebjs", "primjs", "echojs", "ant")
 
 FM = re.compile(r"\A/\*---\n(.*?)---\*/\n", re.S)
 COMMENT = re.compile(r"/\*.*?\*/|(?<![:\\'\"/])//[^\n]*", re.S)
@@ -196,6 +199,8 @@ def reason_to_exclude(key, src, body, scan):
     if not scan.get("goal"):
         # No AST: fall back to words, only for names that cannot be ordinary.
         free = {n for n in TRIGGER if len(n) > 7 and re.search(r"\b%s\b" % re.escape(n), code)}
+    if src in ZOO:
+        free -= {"testRunner", "WScript"}      # ours, from corpus/harness/chakra.js
     hit = sorted((ORDER.index(TRIGGER[n]), n) for n in free if n in TRIGGER)
     if key.startswith("spidermonkey-jit/modules/") and "import" in body:
         return SM, "parseModule / module loader"
@@ -262,7 +267,9 @@ def sm_shell(dirs):
 
 def patch_sm(s):
     # Assigning undeclared names breaks strict-mode tests.
-    return s.replace("\ngFailureExpected = false;", "\nvar gFailureExpected = false;")
+    s = s.replace("\ngFailureExpected = false;", "\nvar gFailureExpected = false;")
+    # ssrlive's parser wants the brace of an anonymous function on the same line.
+    return re.sub(r"(\bfunction\s*\([^()\n]*\))[ \t]*\n\s*\{", r"\1 {", s)
 
 
 LIB = re.compile(r"""^[ \t]*load\(\s*(libdir\s*\+\s*)?["']([^"']+)["']\s*\)\s*;?""", re.M)
@@ -365,6 +372,23 @@ def setup_fixture(inc, outdir):
     write(os.path.join(outdir, SETUP), "\n".join(parts) + "\nglobalThis.__ceShared = __ce;\n")
 
 
+def convert_test262(info, body, names, meta):
+    """Tests written for test262's own harness: they get that and nothing of ours."""
+    if re.search(r"\bsetTimeout\b", COMMENT.sub("", body)):
+        return None, (HOST, "setTimeout")
+    for n in names:
+        bundle(n, lambda n=n: read(os.path.join(JSE, "test262/harness", n[len("t262-"):])))
+    flags = [f for f in meta["flags"].split() if f in ("onlyStrict", "raw", "async")]
+    if "onlyStrict" not in flags and "raw" not in flags:
+        flags.insert(0, "noStrict")
+    fm = ["/*---"] + [l for l in info if l.startswith(("description:", "info:"))]
+    fm += ["includes: [" + ", ".join(names) + "]", "flags: [" + ", ".join(flags) + "]"]
+    if "negative" in meta:
+        phase, kind = meta["negative"].split(",")
+        fm += ["negative:", "  phase: " + phase, "  type: " + kind]
+    return "\n".join(fm + ["---*/"]) + "\n" + body, None
+
+
 def convert(key, src, rel, info, body, scan, parses=True):
     """-> (text, None) or (None, (reason, detail))"""
     flags, negative, expected = [], None, None
@@ -419,6 +443,16 @@ def convert(key, src, rel, info, body, scan, parses=True):
         if m:
             expected = m.group(1)
             body = body[:m.start()] + "\n"
+    elif src in ZOO:
+        meta = dict(l.split("=", 1) for l in info if re.match(r"(?:includes|flags|output|negative)=", l))
+        names = [n for n in meta.get("includes", "").split(",") if n]
+        if "flags" in meta:
+            return convert_test262(info, body, names, meta)
+        inc += names
+        if meta.get("output") == "pass":
+            body = "__ce.wantPass = true;\n" + body
+        elif "output" in meta:
+            expected = meta["output"]
     elif src in EMBEDDED:
         inc.append("embedded.js")
         is_async = "checkAsync(" in body
@@ -578,7 +612,7 @@ def main():
     shutil.copytree(os.path.join(RAW, "licenses"), os.path.join(OUT, "licenses"), dirs_exist_ok=True)
 
     excluded, kept = {}, Counter()
-    for f in ("graaljs-excluded.json", "embedded-excluded.json"):   # judged when harvested
+    for f in ("graaljs-excluded.json", "embedded-excluded.json", "zoo-excluded.json"):   # judged when harvested
         if os.path.exists(os.path.join(RAW, f)):
             excluded.update(json.load(open(os.path.join(RAW, f))))
     for key in sorted(scan):

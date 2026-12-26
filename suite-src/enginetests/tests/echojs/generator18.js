@@ -1,0 +1,25 @@
+/*---
+description: echojs generator18.js
+info: source=echojs license=MIT rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+// generator: esm
+// "string-keyed shorthand generator methods" from kangax
+
+var o = {
+    *"foo bar"() {
+        yield 5;
+        yield 6;
+    },
+};
+var iterator = o["foo bar"]();
+var item = iterator.next();
+var passed = item.value === 5 && item.done === false;
+item = iterator.next();
+passed &= item.value === 6 && item.done === false;
+item = iterator.next();
+passed &= item.value === undefined && item.done === true;
+console.log(passed);
+
+;__ce.end("1\n");

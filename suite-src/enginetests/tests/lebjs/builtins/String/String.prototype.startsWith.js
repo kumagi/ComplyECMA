@@ -1,0 +1,42 @@
+/*---
+description: lebjs builtins/String/String.prototype.startsWith.js
+info: source=lebjs license=Apache-2.0 rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+Test.expect(true, "foobar".startsWith("f"))
+Test.expect(true, "foobar".startsWith("fo"))
+Test.expect(true, "foobar".startsWith("foo"))
+Test.expect(true, "foobar".startsWith("foob"))
+Test.expect(true, "foobar".startsWith("fooba"))
+Test.expect(true, "foobar".startsWith("foobar"))
+Test.expect(false, "foobar".startsWith("foobar1"))
+Test.expect(true, "foobar".startsWith("f", 0))
+Test.expect(true, "foobar".startsWith("fo", 0))
+Test.expect(true, "foobar".startsWith("foo", 0))
+Test.expect(true, "foobar".startsWith("foob", 0))
+Test.expect(true, "foobar".startsWith("fooba", 0))
+Test.expect(true, "foobar".startsWith("foobar", 0))
+Test.expect(false, "foobar".startsWith("foobar1", 0))
+Test.expect(true, "foobar".startsWith("foo", []))
+Test.expect(true, "foobar".startsWith("foo", null))
+Test.expect(true, "foobar".startsWith("foo", undefined))
+Test.expect(true, "foobar".startsWith("foo", false))
+Test.expect(false, "foobar".startsWith("foo", true))
+Test.expect(true, "foobar".startsWith("foo", "foo"))
+Test.expect(true, "foobar".startsWith("foo", -1))
+Test.expect(false, "foobar".startsWith("foo", 42))
+Test.expect(true, "foobar".startsWith("bar", 3))
+Test.expect(true, "foobar".startsWith("bar", "3"))
+Test.expect(false, "foobar".startsWith("bar1", 3))
+Test.expect(false, "foobar".startsWith())
+Test.expect(true, "foobar".startsWith(""))
+Test.expect(true, "foobar".startsWith("", 0))
+Test.expect(true, "foobar".startsWith("", 1))
+Test.expect(true, "foobar".startsWith("", -1))
+Test.expect(true, "foobar".startsWith("", 42))
+Test.expect(true, "😀".startsWith("😀"))
+Test.expect(true, "😀".startsWith("\ud83d"))
+Test.expect(false, "😀".startsWith("\ude00"))
+Test.expect(false, "😀".startsWith("a"))
+;__ce.end(undefined);

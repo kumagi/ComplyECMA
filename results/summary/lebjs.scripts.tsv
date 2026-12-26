@@ -1,0 +1,688 @@
+arguments/a-read-of-another-key-exposes-one-object.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+arguments/alias-captured-by-a-function.js	fail	error	ReferenceError: arguments is not defined
+arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+arguments/alias-reads-before-the-declaration.js	fail	error	ReferenceError: arguments is not defined
+arguments/alias-reads-of-the-length-and-elements.js	fail	error	ReferenceError: arguments is not defined
+arguments/alias-shadowed-in-a-block.js	fail	error	ReferenceError: arguments is not defined
+arguments/alias-uses-other-than-reads-see-the-object.js	fail	error	ReferenceError: arguments is not defined
+arguments/annex-b-block-function-arguments.js	fail	error	SyntaxError: Unexpected token '{' (237:11)
+arguments/apply-with-spread-this.js	fail	error	ReferenceError: arguments is not defined
+arguments/async-arrow-destructured-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, got Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (157:9).
+arguments/async-arrow-yield-parameter-in-async-generator.js	fail	error	Expected test to throw error of type SyntaxError, got Error: ParserNotImplemented: Parsing `async` functions has not been implemented (157:1).
+arguments/async-arrow-yield-parameter-in-generator.js	fail	error	Expected test to throw error of type SyntaxError, got Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (157:9).
+arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	NullPointerException: Cannot invoke "xyz.lebster.core.node.statement.BlockStatement.executeWithoutNewContext(xyz.lebster.core.interpreter.Interpreter)" because "this.catchBody" is null
+arguments/forwarded-object-identity.js	fail	error	ReferenceError: arguments is not defined
+arguments/forwarded-object-writes.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (163:34).
+arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	ReferenceError: arguments is not defined
+arguments/indices-in-generators-and-async-functions.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (166:9).
+arguments/inline-elements.js	fail	error	ReferenceError: arguments is not defined
+arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Unexpected token 'return' (185:70)
+arguments/mapped-unmap-and-delete.js	fail	error	ReferenceError: arguments is not defined
+arguments/optional-apply.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (157:18).
+arguments/reads-after-a-forwarding-call-exposes-the-object.js	fail	error	ReferenceError: arguments is not defined
+arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+arguments/reads-of-the-length-and-elements.js	fail	error	ReferenceError: arguments is not defined
+arguments/super-call-from-an-async-arrow.js	fail	error	Error: ParserNotImplemented: Parsing new.target has not been implemented (169:20).
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	ReferenceError: arguments is not defined
+arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Unexpected token '`', expected ')' (169:43)
+arguments/with-binding-in-forwarding-call.js	fail	error	ReferenceError: with is not defined
+array-hole-store/hole-store.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+array-length/indices-around-int32-limit.js	fail	error	IndexOutOfBoundsException: Index 2147483647 out of bounds for length 0
+array-length/sparse-single-step-decrement.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+array-length/stores-that-only-remove-elements.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	NullPointerException: Cannot invoke "xyz.lebster.core.node.statement.BlockStatement.executeWithoutNewContext(xyz.lebster.core.interpreter.Interpreter)" because "this.catchBody" is null
+array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+array-methods/shift-on-sparse-private-arrays.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	ReferenceError: ArrayBuffer is not defined
+array-methods/spread-string-fast-path.js	fail	error	TypeError: String is not a constructor
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	Error: NotImplemented: Array.prototype.toLocaleString() has not been implemented.
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Error: Uncaught {
+assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	Error: Uncaught {
+assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	ReferenceError: Proxy is not defined
+assignment/add-inc-loop-fusion.js	fail	error	ReferenceError: i is not defined
+assignment/append-plain-object-index.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+assignment/compound-add-accessors.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (169:29).
+assignment/compound-add-super-instructions.js	fail	error	Error: Uncaught {
+assignment/compound-coercion-and-setter.js	fail	error	Error: Uncaught {
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Error: Uncaught {
+assignment/direct-single-arg-call.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (203:10).
+assignment/failed-strict-store-converts-key-once.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Error: Uncaught {
+assignment/logical-assignment-paths.js	fail	error	Error: Uncaught {
+assignment/member-reference-before-getter.js	fail	error	SyntaxError: Invalid left-hand side in for-loop (190:13)
+assignment/same-property-compound-updates.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+assignment/unresolvable-name-before-global-lexical.js	fail	error	ReferenceError: lateBinding is not defined
+assignment/updates-of-literal-indices.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+assignment/warm-element-updates.js	fail	error	ReferenceError: Float64Array is not defined
+assignment/warm-property-updates.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	TypeError: BigInt.asIntN is not a function
+bigint/comparisons-with-numbers.js	fail	error	Error: Uncaught {
+bigint/int64-boundaries.js	fail	error	ArithmeticException: BigInteger out of int range
+bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: Unexpected token '18446744073709551616', expected '[' (171:20)
+bigint/right-shift-by-2-to-the-63.js	fail	error	ArithmeticException: BigInteger out of int range
+builtins/regexp-literal-fastpath.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (167:9).
+captured-variables/catch-parameter-declared-again-by-var.js	fail	error	ReferenceError: Identifier 'e' has already been declared
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Error: Uncaught {
+captured-variables/default-values-that-refer-to-later-bindings.js	fail	error	SyntaxError: Unexpected token '{' (156:33)
+captured-variables/distinct-functions-without-upvalues.js	fail	error	ReferenceError: with is not defined
+captured-variables/function-declarations-instantiated-together.js	fail	error	SyntaxError: Unexpected token 'return' (155:68)
+captured-variables/generator-loop-and-outer-cells.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (154:9).
+captured-variables/generator-suspended-across-an-assignment.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (155:9).
+captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	Error: Uncaught {
+captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	ReferenceError: i is not defined
+captured-variables/loop-variable-of-a-generator-that-returns.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (156:9).
+captured-variables/operand-before-global-getter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+captured-variables/parameter-assigned-in-a-with-statement.js	fail	error	SyntaxError: Unexpected token 'return' (155:57)
+captured-variables/parameter-assigned-through-arguments.js	fail	error	ReferenceError: arguments is not defined
+captured-variables/parameter-declared-again-by-var.js	fail	error	Error: Uncaught {
+captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (160:52).
+captured-variables/per-iteration-bindings.js	fail	error	ReferenceError: Identifier 'fs' has already been declared
+captured-variables/this-before-and-after-super.js	fail	error	Error: Uncaught {
+captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Unexpected token 'x', expected ';' (159:13)
+class-fields/cached-definition-receivers.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+class-fields/define-on-returned-objects.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+class-fields/literal-initializers.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (161:9).
+class-inline-new/inline-new.js	fail	error	Error: ParserNotImplemented: Parsing private class fields has not been implemented (178:3).
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	Error: NotImplemented: The Function constructor has not been implemented.
+concatenation-memo/repeated-results-keep-their-contents.js	fail	error	OutOfMemoryError: Java heap space
+constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-literal-unchanged.js	fail	error	ReferenceError: WeakMap is not defined
+constant-array-literals/stores-into-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+date/make-day-large-year.js	fail	error	ReferenceError: Date is not defined
+date/make-day-month-rounding-order.js	fail	error	ReferenceError: Date is not defined
+date/month-carry-is-exact.js	fail	error	ReferenceError: Date is not defined
+date/parse-compact-utc-offset.js	fail	error	ReferenceError: Date is not defined
+destructuring/bindings-written-once-by-each-step.js	fail	error	Error: Uncaught {
+destructuring/duplicate-proto.js	fail	error	SyntaxError: actual=false, expected=true'
+destructuring/plain-array-close.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+destructuring/plain-array-step-throws.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Error: Uncaught {
+direct-eval/a-call-does-not-see-the-eval-scope-of-an-earlier-call.js	fail	error	Error: Uncaught {
+direct-eval/arguments-in-class-static-block.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (165:10).
+direct-eval/arguments-in-parameter-defaults.js	fail	error	ReferenceError: arguments is not defined
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: Unexpected token '{' (1:50)
+direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: Unexpected token '{' (209:33)
+direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	Error: Uncaught {
+direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	Error: Uncaught {
+direct-eval/generator-arguments.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (1:10).
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	ReferenceError: v is not defined
+direct-eval/private-name-in-class-heritage.js	fail	error	Expected test to throw error of type SyntaxError, got Error: ParserNotImplemented: Parsing private class fields has not been implemented (160:2).
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (8:13).
+direct-eval/var-in-a-function-created-by-eval.js	fail	error	Error: Uncaught {
+dynamic-function-cache/cache-observables.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (189:43).
+for-await-close/non-object-result.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (174:1).
+for-await-close/return-value.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (166:1).
+for-await-close/throw.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (174:1).
+for-in/array-keys-and-two-prototypes.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (158:10).
+for-in/holes.js	fail	error	NullPointerException: Cannot invoke "xyz.lebster.core.value.object.PropertyDescriptor.isEnumerable()" because "<local6>" is null
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Error: Uncaught {
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Error: Uncaught {
+for-in/own-keys-hide-the-keys-of-prototypes.js	fail	error	Error: Uncaught {
+for-in/prototype-that-changes-between-loops.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+for-in/proxy-as-a-prototype.js	fail	error	ReferenceError: Proxy is not defined
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	ReferenceError: Proxy is not defined
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Unexpected token 'f' (1:21)
+general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/a-key-that-for-in-gives-for-an-array-index-has-the-length-of-its-string.js	fail	error	NullPointerException: Cannot invoke "xyz.lebster.core.value.object.PropertyDescriptor.isEnumerable()" because "<local6>" is null
+general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/a-long-chain-of-bound-functions.js	fail	error	Error: NotImplemented: Function.prototype.bind() has not been implemented.
+general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	error	Error: killed by SIGKILL
+general/a-map-or-set-made-from-another-calls-replaced-iteration-methods.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (159:30).
+general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	SyntaxError: Invalid left-hand side in assignment (156:25)
+general/a-read-of-object-prototype-after-stores-before-its-first-use.js	fail	error	ReferenceError: Reflect is not defined
+general/a-store-to-object-prototype-before-its-first-use.js	fail	error	ReferenceError: Reflect is not defined
+general/a-subclass-of-map-or-set-made-from-a-map-or-set-calls-its-adder.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (157:5).
+general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	Error: ParserNotImplemented: Parsing tagged template literals has not been implemented (159:29).
+general/a-weakmap-entry-through-replacements-and-deletions.js	fail	error	ReferenceError: WeakMap is not defined
+general/accessor-import-meta.js	fail	error	Error: ParserNotImplemented: Parsing import / export statements has not been implemented (155:1).
+general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: Unexpected token 'undefined' (188:6)
+general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (166:1).
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	SyntaxError: Unexpected token ']' (162:7)
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (156:48).
+general/apply-forwards-the-parameters-and-the-extra-arguments.js	fail	error	ReferenceError: arguments is not defined
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	ReferenceError: arguments is not defined
+general/arguments-passed-on-after-a-parameter-is-assigned.js	fail	error	ReferenceError: arguments is not defined
+general/arguments-passed-on-after-a-parameter-is-declared-again.js	fail	error	SyntaxError: Unexpected token 'return' (161:34)
+general/arguments-passed-on-past-a-parameter-default.js	fail	error	ReferenceError: arguments is not defined
+general/arguments-passed-on-through-super.js	fail	error	Error: ParserNotImplemented: Parsing Super property access has not been implemented (156:73).
+general/array-filled-from-the-end-keeps-the-attributes-of-its-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/array-from-array-like-too-long.js	fail	error	Expected test to throw error of type RangeError, got Error: NotImplemented: ToIntegerOrInfinity returning values over 2^31-1 (4294967296) has not been implemented.
+general/array-from-gets-the-iterator-method-once.js	fail	error	Error: Uncaught {
+general/array-iteration-modified-after-an-iteration.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (156:44).
+general/array-iterator-cache-observes-data-slot-writes.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (170:44).
+general/array-iterator-reentrant-length.js	fail	error	Error: Uncaught {
+general/array-length-after-a-cached-property-store.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/array-literal-spread-of-each-kind-of-array.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (208:38).
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Error: Uncaught {
+general/array-skip-holes-proto-and-arraylike.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/arrow-function-own-keys.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/async-function-return-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (167:1).
+general/async-generator-return-realm.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (168:16).
+general/async-generator-throw-during-return-unwrap.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (166:2).
+general/async-generator-yield-realm.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (116:86).
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	ReferenceError: Int32Array is not defined
+general/atomics-pause-arguments.js	fail	error	ReferenceError: Atomics is not defined
+general/await-captures-then-before-running-its-job.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (166:1).
+general/backward-walk-over-sparse-indices-among-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	TypeError: BigInt.asUintN is not a function
+general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/bitwise-operations-on-elements-of-integer-fractional-and-int32-arrays-agree.js	fail	error	ReferenceError: Int32Array is not defined
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Error: Uncaught {
+general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: Reflect is not defined
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	Error: Uncaught {
+general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/calls-without-a-receiver-from-a-function-pass-undefined-or-the-global-object-as-this.js	fail	error	Error: Uncaught {
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/class-with-fields-accessors-and-inheritance.js	fail	error	Error: ParserNotImplemented: Parsing private class fields has not been implemented (155:11).
+general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	ReferenceError: Identifier 'fs' has already been declared
+general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	TypeError: r1.compile is not a function
+general/computed-property-store-value-survives-key-conversion.js	fail	error	Error: Uncaught {
+general/computed-super-property-evaluation-order.js	fail	error	SyntaxError: Unexpected token '[', expected '(' (159:16)
+general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (156:32).
+general/concat-of-packed-integer-and-fractional-arrays.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (163:9).
+general/conditions-compare-isHTMLDDA-with-null-loosely.js	fail	error	Error: Uncaught {
+general/conditions-compare-with-a-local-named-undefined.js	fail	error	SyntaxError: Unexpected token 'undefined' (155:15)
+general/const-assignment.js	fail	error	Error: Uncaught {
+general/constructor-storage-follows-conditional-property-order-and-prototype-changes.js	fail	error	Error: Uncaught {
+general/constructors-of-one-function-that-forward-to-init-methods-of-many-classes-nest-and-see-later-changes.js	fail	error	ReferenceError: arguments is not defined
+general/constructors-that-forward-their-arguments-to-an-init-method.js	fail	error	ReferenceError: arguments is not defined
+general/copying-a-map-or-set-observes-the-adder-getter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/cross-realm-join-cycle.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/current-realm-array-species-getter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/current-realm-array-species-inherited-getter.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/current-realm-array-species-is-not-a-constructor.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/current-realm-array-species-value.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/dataview-detached-during-length-conversion.js	fail	error	Expected test to throw error of type TypeError, got ReferenceError: ArrayBuffer is not defined
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	NumberFormatException: For input string: "9007199254740993000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 …
+general/delete-of-a-super-property-before-super.js	fail	error	Error: ParserNotImplemented: Parsing Super property access has not been implemented (156:49).
+general/delete-of-an-optional-chain-whose-last-link-short-circuits.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (156:36).
+general/deleted-properties-and-the-sites-that-read-them.js	fail	error	Error: Uncaught {
+general/deleting-many-properties-keeps-the-order-and-values-of-the-others.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/destructuring-declaration-source-survives-its-bindings.js	fail	error	ReferenceError: Identifier 'i' has already been declared
+general/destructuring-source-survives-nested-targets.js	fail	error	ReferenceError: Identifier 'o' has already been declared
+general/destructuring.js	fail	error	Error: Uncaught {
+general/dollar-substitutions-in-string-replacement.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+general/empty-counting-loops.js	fail	error	SyntaxError: Unexpected token 'return' (155:44)
+general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	Error: Uncaught {
+general/fill-through-a-setter-on-the-prototype.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/flatmap-reentry-during-abrupt-close.js	fail	error	Error: NotImplemented: Iterator.prototype.flatMap() has not been implemented.
+general/for-of-calls-a-throwing-return-method-once-when-left-normally.js	fail	error	Error: ParserNotImplemented: Parsing labels has not been implemented (158:6).
+general/for-of-close-outside-catch.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (156:9).
+general/for-of-reports-a-throwing-return-method-when-a-generator-returns.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (156:9).
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (179:44).
+general/for-of-with-two-bindings-over-entries.js	fail	error	SyntaxError: Invalid left-hand side in for-loop (185:13)
+general/foreign-lazy-has-instance.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/foreign-promise-await.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (168:15).
+general/forward-ctor-cache-respects-overridden-apply.js	fail	error	NullPointerException: Cannot invoke "xyz.lebster.core.node.statement.BlockStatement.executeWithoutNewContext(xyz.lebster.core.interpreter.Interpreter)" because "this.catchBody" is null
+general/forward-ctor-polymorphic-shared-prototype.js	fail	error	ReferenceError: arguments is not defined
+general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	ReferenceError: arguments is not defined
+general/freeze-of-an-object-with-its-own-shape-after-a-cached-store.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/function-length-after-deleting-initial-properties.js	fail	error	Error: Uncaught {
+general/function-own-keys-after-a-definition.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (157:9).
+general/function-own-keys-after-an-assignment.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/generator-delegated-return-destructuring.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (160:9).
+general/generator-nested-return.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (155:9).
+general/generator-return-runs-finally.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (155:23).
+general/generator.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (155:9).
+general/getter-of-caller.js	fail	error	TypeError: Cannot read property 'get' of undefined
+general/getters-setters-and-defineproperty.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/global-declaration-error-order.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+general/global-let-and-var.js	fail	error	Error: Uncaught {
+general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	ReferenceError: Proxy is not defined
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/init-methods-with-falsy-defaults-called-by-constructors-of-one-function.js	fail	error	ReferenceError: arguments is not defined
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (156:18).
+general/instanceof-sees-changes-after-a-cached-check.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: [1, 2, 3].values().chunks is not a function
+general/iterator-includes-non-number-skip.js	fail	error	Error: Uncaught {
+general/join-with-a-separator-that-shrinks-the-array.js	fail	error	Error: Uncaught {
+general/joins-of-arrays-of-strings.js	fail	error	Error: Uncaught {
+general/labelled-continue.js	fail	error	Error: ParserNotImplemented: Parsing labels has not been implemented (156:2).
+general/lengths-of-objects-read-at-a-warm-site.js	fail	error	ReferenceError: arguments is not defined
+general/let-per-iteration-and-closures.js	fail	error	ReferenceError: Identifier 'fs' has already been declared
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: Intl is not defined
+general/logical-not-of-each-kind-of-value.js	fail	error	Error: Uncaught {
+general/loop-conditions-of-each-kind.js	fail	error	Error: ParserNotImplemented: Parsing labels has not been implemented (196:37).
+general/loose-equality-of-each-kind-of-value.js	fail	error	Error: Uncaught {
+general/many-top-level-declarations-and-private-names.js	fail	error	ReferenceError: Identifier 'v0' has already been declared
+general/map-and-object-fromentries-read-each-entry-in-order.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/mapped-arguments-for-a-method-called-apply.js	fail	error	ReferenceError: arguments is not defined
+general/mapped-arguments-outlive-the-call.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (157:9).
+general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	ReferenceError: Identifier 'a' has already been declared
+general/masked-stores-through-a-post-incremented-index.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/math-functions-of-numbers-match-their-general-calls.js	fail	error	Error: NotImplemented: clz32 has not been implemented.
+general/math-log2-just-above-1.js	fail	error	Error: Uncaught {
+general/method-call-on-a-local-keeps-the-object-the-method-was-read-from.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (174:14).
+general/method-called-apply-gets-the-this-value.js	fail	error	ReferenceError: arguments is not defined
+general/method-calls-and-property-reads-on-numbers-and-an-object-in-a-loop.js	fail	error	Error: Uncaught {
+general/moving-array-elements-across-runs-of-holes.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/named-function-expression-and-arguments.js	fail	error	ReferenceError: arguments is not defined
+general/named-properties-of-arrays-array-literals-and-match-results.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/nested-bound-function-calls.js	fail	error	Error: ParserNotImplemented: Parsing new.target has not been implemented (167:20).
+general/normalize-of-long-runs-of-combining-marks-also-across-the-chunks-of-a-long-string.js	fail	error	Error: NotImplemented: String.prototype.normalize has not been implemented.
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Error: NotImplemented: String.prototype.normalize has not been implemented.
+general/number-parsefloat-and-number-parseint-are-the-globals.js	fail	error	Error: Uncaught {
+general/numeric-loads-and-loop-steps.js	fail	error	ReferenceError: Int16Array is not defined
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	SyntaxError: Unexpected token '(' (1:6)
+general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/object-prototype-tostring-of-primitives.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	ReferenceError: Proxy is not defined
+general/object-spread-copies-enumerable-data-properties-into-an-independent-object.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/object-with-index-keys-filled-from-the-end.js	fail	error	Error: Uncaught {
+general/one-line-methods-that-store-to-this-leave-a-frozen-object-and-a-read-only-property-unchanged.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/optional-chaining-and-nullish.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (156:21).
+general/order-of-the-constants-of-math.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/ordinary-call-reuses-a-constructor-frame.js	fail	error	Error: ParserNotImplemented: Parsing new.target has not been implemented (155:9).
+general/own-accessors-of-objects-that-share-a-shape.js	fail	error	Error: Uncaught {
+general/own-keys-of-many-scattered-indices-in-ascending-order.js	fail	error	ReferenceError: Reflect is not defined
+general/packed-array-elements.js	fail	error	SyntaxError: Class name cannot be a reserved word (256:24)
+general/packed-array-iteration-override.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (156:30).
+general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/plain-calls-pass-undefined-as-this-after-a-method-call.js	fail	error	Error: ParserNotImplemented: Parsing tagged template literals has not been implemented (184:10).
+general/prepended-strings-read-in-every-way.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/products-and-sums-of-products-stored-into-elements.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+general/promise-combinator-element-settlement-return-value.js	fail	error	ReferenceError: Promise is not defined
+general/promise-job-realm-after-revocation.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/promise-try-callback-order-and-promise-identity.js	fail	error	ReferenceError: Promise is not defined
+general/properties-added-to-built-in-objects.js	fail	error	Error: NotImplemented: Object.getOwnPropertyNames has not been implemented.
+general/properties-of-shapes-of-every-size.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/property-store-cache-does-not-add-to-string-primitives.js	fail	error	Error: Uncaught {
+general/prototype-method-through-alias-chain.js	fail	error	ReferenceError: arguments is not defined
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/regexp-calls-whose-results-are-unused-update-lastindex-and-the-legacy-properties.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/regexp-captures-of-a-short-string.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	Error: NotImplemented: RegExp.prototype [ @@match ] has not been implemented.
+general/regexp-input-after-subclass-match.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/regexp-legacy-properties-after-cross-realm-exec.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-legacy-static-property-order-and-identity.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-literal-offsets-and-result-storage.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/regexp-match-results-made-in-turn-by-two-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-matches-of-ascii-and-other-subjects-in-turn.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+general/regexp-replace-with-a-string-leaves-lastindex-and-legacy-properties.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+general/regexp-search-restores-lastindex-before-reading-the-index.js	fail	error	Error: NotImplemented: RegExp.prototype [ @@search ] has not been implemented.
+general/regexp-searches-for-a-case-insensitive-literal-or-a-leading-character-class-past-the-start.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (156:30).
+general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: Invalid regular expression '\\\\p{WSpace}': Unknown character property name {WSpace}
+general/repeated-stores-with-string-keys-that-are-array-indices.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/replace-and-replaceall-with-and-without-dollar-patterns.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+general/return-before-super-inside-try.js	fail	error	Error: Uncaught {
+general/return-property-from-changed-receiver.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/reused-call-frame-with-missing-and-surplus-arguments.js	fail	error	ReferenceError: arguments is not defined
+general/revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: Proxy is not defined
+general/shortest-nondecimal-number-strings.js	fail	error	Error: Uncaught {
+general/sloppy-deletes-of-non-configurable-properties-of-arrays-and-string-objects-return-false.js	fail	error	TypeError: String is not a constructor
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	ReferenceError: Proxy is not defined
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Error: Uncaught {
+general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/stores-at-the-length-of-an-array-with-room.js	fail	error	Error: NotImplemented: Object.preventExtensions has not been implemented.
+general/stores-to-literal-indices.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+general/strict-deletes-of-non-configurable-properties-of-arrays-and-string-objects-throw-a-typeerror.js	fail	error	TypeError: String is not a constructor
+general/strict-equality-of-each-kind-of-value.js	fail	error	Error: Uncaught {
+general/string-concatenation-conversion-order.js	fail	error	ReferenceError: Date is not defined
+general/string-exotic-define-own-property.js	fail	error	TypeError: String is not a constructor
+general/string-raw-joins-a-surrogate-pair-split-across-many-parts.js	fail	error	Error: NotImplemented: String.raw has not been implemented.
+general/string-replacement-at-surrogate-boundaries.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+general/string-replacement-callback-code-unit-positions.js	fail	error	Error: Uncaught {
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	Error: killed by SIGKILL
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/super-property-in-a-method-that-uses-this-only-through-super.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (155:36).
+general/switch-compares-the-discriminant-strictly.js	fail	error	TypeError: Number is not a constructor
+general/symbols-as-keys.js	fail	error	Error: NotImplemented: Object.getOwnPropertySymbols has not been implemented.
+general/template-literal-and-tagged-template.js	fail	error	Error: ParserNotImplemented: Parsing tagged template literals has not been implemented (160:4).
+general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	ReferenceError: Temporal is not defined
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+general/thenable-resolver-self-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/this-in-sloppy-and-strict-functions.js	fail	error	Error: Uncaught {
+general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	TypeError: "\\udfff\\udbff".toWellFormed is not a function
+general/try-finally-with-return-and-break.js	fail	error	Error: ParserNotImplemented: Parsing labels has not been implemented (157:4).
+general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	ReferenceError: Reflect is not defined
+general/typed-array-lookup-stops-before-a-proxy.js	fail	error	ReferenceError: Uint8Array is not defined
+general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	ReferenceError: Uint8Array is not defined
+general/typed-array-set-from-an-overlapping-long-view-of-the-same-type.js	fail	error	ReferenceError: Uint8Array is not defined
+general/typed-array-set-overlapping-shared-subarrays.js	fail	error	ReferenceError: Uint16Array is not defined
+general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	ReferenceError: ArrayBuffer is not defined
+general/walk-of-a-sparse-array-with-many-indices-sees-indices-added-by-the-callback.js	fail	error	SyntaxError: Unexpected token 'if' (156:84)
+general/with-scope-outside-a-block-binding.js	fail	error	ReferenceError: with is not defined
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (157:9).
+general/yield-delegation.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (155:9).
+global-variables/a-cached-global-assignment-does-not-write-a-read-only-property.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	ReferenceError: Proxy is not defined
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	ReferenceError: Proxy is not defined
+global-variables/cached-global-reads-see-a-redefined-or-deleted-property.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+global-variables/cached-globals-after-adding-and-deleting-properties.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	Error: Uncaught {
+global-variables/cached-globals-see-the-global-object-get-dense-elements.js	fail	error	Error: Uncaught {
+global-variables/cached-globals-see-the-global-object-grow.js	fail	error	Error: Uncaught {
+global-variables/class-fields-and-cached-sites-on-the-global-object.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+global-variables/declaration-property-order.js	fail	error	ReferenceError: Identifier 'f' has already been declared
+global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/delete-of-built-in-globals-before-and-after-their-first-read.js	fail	error	Error: Uncaught {
+global-variables/delete-resolves-global-binding.js	fail	error	ReferenceError: Proxy is not defined
+global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/enumeration-of-the-global-object.js	fail	error	Error: Uncaught {
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+global-variables/single-arg-global-call-fusion.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	ReferenceError: Proxy is not defined
+global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	ReferenceError: Proxy is not defined
+increment-index-reads/keys-in-calls-assignments-and-nested-reads.js	fail	error	Error: Uncaught {
+increment-index-reads/reads-other-than-elements.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+increment-index-reads/the-counter-keeps-its-new-value-when-the-read-throws.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+increment-index-reads/the-read-sees-the-updated-counter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+intl-collator-cache/cache-observables.js	fail	error	Error: NotImplemented: String.prototype.localeCompare has not been implemented.
+intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/lone-surrogates.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/long-runs.js	fail	error	Error: NotImplemented: String.prototype.localeCompare has not been implemented.
+intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: Intl is not defined
+intl-collator/numeric-order.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/search-collation.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	ReferenceError: Intl is not defined
+intl-collator/uppercase-collation.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: Date is not defined
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/partial-date-ranges.js	fail	error	ReferenceError: Date is not defined
+intl-datetimeformat/range-field-letters.js	fail	error	ReferenceError: Date is not defined
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/style-hour-cycle.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	ReferenceError: Intl is not defined
+intl-datetimeformat/zone-name-through-alias.js	fail	error	ReferenceError: Date is not defined
+intl-displaynames/localized-codes.js	fail	error	ReferenceError: Intl is not defined
+intl-displaynames/non-ascii-codes.js	fail	error	ReferenceError: Intl is not defined
+intl-durationformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-durationformat/localized-units.js	fail	error	ReferenceError: Intl is not defined
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/long-list.js	fail	error	ReferenceError: Intl is not defined
+intl-listformat/surrogate-pair.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/region-overrides-without-region-data.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/supported-time-zones.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/und-hour-cycles.js	fail	error	ReferenceError: Intl is not defined
+intl-locale/variant-length.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/exponent-directional-rounding.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/plural-forms.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: Intl is not defined
+intl-numberformat/unit-pattern-without-digits.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/exact-integer-inputs.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/exponent-directional-rounding.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/range-end-category.js	fail	error	ReferenceError: Intl is not defined
+intl-pluralrules/values-rounded-to-zero.js	fail	error	ReferenceError: Intl is not defined
+intl-relativetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: Intl is not defined
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: Intl is not defined
+intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	ReferenceError: Intl is not defined
+intl-segmenter/word-and-grapheme-indices.js	fail	error	ReferenceError: Intl is not defined
+intl-segmenter/word-like-rule-status.js	fail	error	ReferenceError: Intl is not defined
+intl-tolocalestring-cache/cache-observables.js	fail	error	RangeError: toString() radix argument must be between 2 and 36
+iteration-without-results/async-generator-await-realm.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (173:15).
+iteration-without-results/borrowed-collection-entries.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-helper-next.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (116:86).
+iteration-without-results/borrowed-helper-return.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (116:86).
+iteration-without-results/builtin-result-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (158:52).
+iteration-without-results/exhausted-built-in-iterators-stay-done-and-keep-their-kind.js	fail	error	Error: NotImplemented: RegExp.prototype [ @@matchAll ] has not been implemented.
+iteration-without-results/generator-reentry-realm.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (116:86).
+iteration-without-results/generator-result-realm.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (156:23).
+iteration-without-results/map-entry-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+iteration-without-results/plain-array-for-of-close.js	fail	error	Error: Uncaught {
+iteration-without-results/plain-array-from-close.js	fail	error	Error: Uncaught {
+iteration-without-results/skipped-step-error-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/the-next-method-of-another-kind-of-built-in-iterator-throws.js	fail	error	Error: Uncaught {
+iteration-without-results/the-result-that-yield-passes-through-is-read-by-the-loop.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (165:9).
+iteration-without-results/yield-star-result-getter-resumption.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (170:23).
+json/index-keys-and-repeated-index-keys.js	fail	error	Error: Uncaught {
+json/stringify-of-a-deep-chain-of-shared-objects-and-then-of-a-cycle.js	fail	error	Error: Uncaught {
+json/stringify-sees-changes-that-its-calls-make-to-later-objects.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+native-calls/a-native-function-called-during-a-native-construction-sees-no-new-target.js	fail	error	TypeError: Number is not a constructor
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+native-calls/push-and-pop-on-other-receivers.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+native-calls/state-of-a-resolve-function-that-is-a-weak-key.js	fail	error	ReferenceError: Promise is not defined
+native-calls/synchronous-context.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (116:86).
+object-assign-merge/assign-observables.js	fail	error	Error: Uncaught {
+object-assign/elements-of-the-source.js	fail	error	Error: Uncaught {
+object-assign/getter-mutating-the-source.js	fail	error	ConcurrentModificationException:
+object-assign/inherited-read-only-property.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+object-assign/inherited-setter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+object-assign/key-order.js	fail	error	ReferenceError: Reflect is not defined
+object-assign/proto-key.js	fail	error	Error: Uncaught {
+object-freeze-private/freeze-private.js	fail	error	Error: ParserNotImplemented: Parsing private class fields has not been implemented (152:3).
+promises/allsettled-custom-resolve.js	fail	error	ReferenceError: Promise is not defined
+promises/any-unrelated-resolve.js	fail	error	ReferenceError: Promise is not defined
+promises/combinator-then.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (188:9).
+promises/saved-capability-executor.js	fail	error	ReferenceError: Promise is not defined
+promises/split-capability.js	fail	error	ReferenceError: Promise is not defined
+prototype-reads/cached-prototype-reads-see-the-prototype-grow.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+prototype-reads/forwarded-method-calls-see-changes.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/indices-past-the-end-of-shared-strings-are-inherited.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/megamorphic-read-mutations.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js	fail	error	Error: Uncaught {
+prototype-reads/own-property-after-delete-shadows-a-cached-read.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/primitive-prototype-mutations.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/sites-shared-by-numbers-and-objects-read-number-prototype.js	fail	error	Error: Uncaught {
+prototype-reads/string-prototype-mutations.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	ReferenceError: Proxy is not defined
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	ReferenceError: Proxy is not defined
+proxy/a-proxy-installed-as-a-prototype-after-a-store-site-cached-an-addition.js	fail	error	ReferenceError: Proxy is not defined
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	ReferenceError: Proxy is not defined
+proxy/class-fields-on-a-proxy-receiver.js	fail	error	Error: ParserNotImplemented: Parsing private class fields has not been implemented (163:2).
+proxy/for-in-over-a-proxy.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+proxy/forwarded-named-read-preserves-the-getter-receiver.js	fail	error	ReferenceError: Proxy is not defined
+proxy/get-trap-defining-a-property-with-a-concatenated-key.js	fail	error	ReferenceError: Proxy is not defined
+proxy/get-trap-defining-a-property-with-a-new-key-and-returning-another-value.js	fail	error	ReferenceError: Proxy is not defined
+proxy/getownpropertydescriptor-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	ReferenceError: Proxy is not defined
+proxy/global-assignment-around-getter.js	fail	error	ReferenceError: Proxy is not defined
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	ReferenceError: Proxy is not defined
+proxy/has-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	ReferenceError: Proxy is not defined
+proxy/instanceof-with-proxies.js	fail	error	ReferenceError: Proxy is not defined
+proxy/private-fields-are-no-own-keys.js	fail	error	Error: ParserNotImplemented: Parsing private class fields has not been implemented (156:2).
+proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	ReferenceError: Proxy is not defined
+proxy/super-property-accesses-with-a-proxy-as-the-prototype-of-the-home-object.js	fail	error	SyntaxError: Unexpected token '.', expected '(' (160:42)
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	ReferenceError: using is not defined
+reentry/array-arguments.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+reentry/array-elements.js	fail	error	Error: ParserNotImplemented: Parsing `static` class elements has not been implemented (191:10).
+reentry/collections.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (174:6).
+reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	ReferenceError: Proxy is not defined
+reentry/objects.js	fail	error	ConcurrentModificationException:
+reentry/operators-continue-after-their-operands-call-functions.js	fail	error	SyntaxError: Unexpected token 'return' (189:76)
+reentry/regexp.js	fail	error	Error: NotImplemented: RegExp.prototype [ @@split ] has not been implemented.
+reentry/resizable-buffers.js	fail	error	ReferenceError: ArrayBuffer is not defined
+regexp-cache/pattern-and-flags.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-literal-lending/a-literal-in-a-loop-after-a-test-getter-is-defined.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+regexp-literal-lending/assigned-exec.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	Error: Uncaught {
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/assigned-test.js	fail	error	Error: Uncaught {
+regexp-literal-lending/callee-that-is-not-the-string-method.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/method-found-through-a-proxy.js	fail	error	ReferenceError: Proxy is not defined
+regexp-literal-lending/method-getter.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/receiver-of-a-call-that-evaluates-the-literal-again.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+regexp-literal-lending/replacer.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/sticky-and-global-literals-in-loops.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	TypeError: String is not a constructor
+regexp-literal-lending/symbol-methods.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+regexp-modified/assigned-exec.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/assigned-symbol-match.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/exec-changed-during-replace.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/length-of-the-result-of-exec.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/own-properties.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/prototype-modified-during-split.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/recompiled-during-replace.js	fail	error	Error: NotImplemented: Object.defineProperty has not been implemented.
+regexp-modified/redefined-flag-getter.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/reentrant-match-all.js	fail	error	Error: NotImplemented: RegExp.prototype [ @@matchAll ] has not been implemented.
+regexp-modified/species-constructor.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/species-getter-of-regexp.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-modified/subclass.js	fail	error	Error: ParserNotImplemented: Parsing Super property access has not been implemented (158:65).
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	Error: killed by SIGKILL
+regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+regexp-non-ascii/legacy-static-getters.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-non-ascii/nested-alt-dispatch-limit.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+regexp-non-ascii/replace-joins-lone-surrogates.js	fail	error	Error: NotImplemented: String.prototype.replace has not been implemented.
+regexp-result-storage/1-captures.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-result-storage/16-captures.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-result-storage/captures-after-adding-an-element-and-a-property.js	fail	error	Error: NotImplemented: RegExp.prototype.exec has not been implemented.
+regexp-result-storage/legacy-statics-groups.js	fail	error	Error: NotImplemented: RegExp.prototype.test has not been implemented.
+sort/short-length-returns-without-element-access.js	fail	error	Error: NotImplemented: Object.freeze has not been implemented.
+spread-arguments/lone-spread.js	fail	error	Error: ParserNotImplemented: Parsing Generator function expressions has not been implemented (213:32).
+string-appends/conversions-and-reads-of-prepends.js	fail	error	Error: ParserNotImplemented: Parsing labels has not been implemented (236:7).
+string-appends/generators-and-async-functions.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (168:9).
+string-appends/hidden-readers-see-every-append.js	fail	error	ReferenceError: arguments is not defined
+string-appends/reads-between-appends-keep-their-values.js	fail	error	Error: Uncaught {
+string-appends/text-of-appends.js	fail	error	ReferenceError: Identifier 'cases' has already been declared
+string-mappings/html-attribute-quotes.js	fail	error	TypeError: "hi".anchor is not a function
+string-mappings/locale-case.js	fail	error	Error: NotImplemented: String.prototype.toLocaleUpperCase has not been implemented.
+string-mappings/lowercase-final-sigma.js	fail	error	Error: killed by SIGKILL
+string-mappings/normalize-combining-marks.js	fail	error	Error: NotImplemented: String.prototype.normalize has not been implemented.
+string-mappings/unicode-17-casing.js	fail	error	Error: Uncaught {
+super-inline/super-observables.js	fail	error	Error: NotImplemented: Creating classes without constructors has not been implemented.
+tagged-template/member-receiver.js	fail	error	SyntaxError: Unexpected token '`', expected ')' (162:29)
+tagged-template/optional-member-receiver.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (155:27).
+tagged-template/with-receiver.js	fail	error	Error: ParserNotImplemented: Parsing tagged template literals has not been implemented (157:22).
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	ReferenceError: arguments is not defined
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	ReferenceError: arguments is not defined
+tail-calls/apply-with-a-typed-array.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (187:6).
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/bound-function.js	fail	error	ReferenceError: f is not defined
+tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/call-through-a-bound-function.js	fail	error	ReferenceError: f is not defined
+tail-calls/closure-of-a-per-iteration-binding.js	fail	error	Error: Uncaught {
+tail-calls/constructor-and-generator.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (158:9).
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	ReferenceError: Reflect is not defined
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/native-function.js	fail	error	ReferenceError: Reflect is not defined
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+tail-calls/spread-arguments-a-million-deep.js	fail	error	ReferenceError: arguments is not defined
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Error: Uncaught {
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RangeError: Maximum call stack size exceeded
+temporal-calendars/date-add-large-deltas.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/field-access-order.js	fail	error	ReferenceError: Proxy is not defined
+temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: Intl is not defined
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	Error: Uncaught {
+temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	ReferenceError: Temporal is not defined
+temporal-calendars/unknown-era-order.js	fail	error	Error: Uncaught {
+temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/date-to-instant.js	fail	error	ReferenceError: Date is not defined
+temporal-namespace/delete-now.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/enumerable-property.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/foreign-new-target.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+temporal-namespace/freeze.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/locale-string.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/own-property-order.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: Temporal is not defined
+temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	Error: Uncaught {
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	Error: ParserNotImplemented: Parsing optional chaining has not been implemented (155:24).
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: Temporal is not defined
+temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	ReferenceError: Temporal is not defined
+typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/base64-and-hex-round-trip.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/base64-options.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/constant-index-fast-path.js	fail	error	ReferenceError: Int8Array is not defined
+typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	ReferenceError: Int8Array is not defined
+typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	ReferenceError: ArrayBuffer is not defined
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	ReferenceError: DataView is not defined
+typed-array/element-access.js	fail	error	ReferenceError: Int8Array is not defined
+typed-array/immutable-element-descriptors.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/immutable-element-store.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/iteration-over-shared-buffers.js	fail	error	ReferenceError: BigUint64Array is not defined
+typed-array/large-index.js	fail	error	ReferenceError: Float64Array is not defined
+typed-array/length.js	fail	error	Error: ParserNotImplemented: Parsing class getters & setters has not been implemented (161:6).
+typed-array/little-endian.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/long-sort.js	fail	error	ReferenceError: Float64Array is not defined
+typed-array/out-of-bounds-store-after-an-in-bounds-store.js	fail	error	ReferenceError: Int32Array is not defined
+typed-array/search-and-int-join.js	fail	error	ReferenceError: Int16Array is not defined
+typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	ReferenceError: Int8Array is not defined
+typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	ReferenceError: Uint8Array is not defined
+typed-array/sort-of-each-integer-element-type.js	fail	error	ReferenceError: Int8Array is not defined
+typed-array/sort-shared-and-ordinary.js	fail	error	ReferenceError: ArrayBuffer is not defined
+typedarray-apply/apply-observables.js	fail	error	ReferenceError: Uint8Array is not defined
+typedarray-subarray/subarray-observables.js	fail	error	ReferenceError: Uint8Array is not defined
+uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	ReferenceError: ArrayBuffer is not defined
+uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	ReferenceError: SharedArrayBuffer is not defined
+uri/decoding-across-chunks.js	fail	error	ReferenceError: unescape is not defined
+uri/encodeuri-safe-prefix.js	fail	error	ReferenceError: encodeURI is not defined
+uri/encodeuricomponent-safe-prefix.js	fail	error	ReferenceError: encodeURIComponent is not defined
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	Error: Uncaught {
+using/async-dispose-sync-between-nulls.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (168:1).
+using/async-generator-return.js	fail	error	Error: ParserNotImplemented: Parsing `async` functions has not been implemented (167:1).
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	SyntaxError: Unexpected token 'b' (164:22)
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	SyntaxError: Unexpected token 'v', expected ';' (167:12)
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	Error: ParserNotImplemented: Parsing Generator function declarations has not been implemented (159:9).
+weak-collections/delete-all-primitives-then-lookup.js	fail	error	ReferenceError: WeakMap is not defined
+weak-collections/getorinsertcomputed-checks-the-key-and-the-callback-first.js	fail	error	Error: Uncaught {
+weak-collections/shared-keys.js	fail	error	ReferenceError: WeakMap is not defined
+weak-collections/three-collections.js	fail	error	ReferenceError: WeakMap is not defined
+weak-collections/two-collections-first-deleted-first.js	fail	error	ReferenceError: WeakMap is not defined
+weak-collections/two-collections-second-deleted-first.js	fail	error	ReferenceError: WeakMap is not defined

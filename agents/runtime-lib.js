@@ -38,7 +38,7 @@ function genericRuntime(extra, opts) {
     // Strict-mode-safe global probe: top-level this is undefined in strict
     // mode on some engines (e.g. MuJS), and indirect eval is banned there.
     // Function() always builds a sloppy function whose this is the global.
-    try { var f = Function("return this")(); if (f) { return f; } } catch (e) {}
+    try { var f = Function("return this")(); if (f) { return f; } } catch (e1) {}
     return undefined;
   })();
   if (typeof g.print !== "function") {
@@ -55,7 +55,7 @@ function genericRuntime(extra, opts) {
     }
   }
   var nat = null;
-  try { nat = ${native} || g["\\x24262"] || null; } catch (e) {}
+  try { nat = ${native} || g["\\x24262"] || null; } catch (e2) {}
   var $262 = {
     global: g,
     gc: function () { if (typeof g.gc === "function") { g.gc(); } },
@@ -93,20 +93,20 @@ function genericRuntime(extra, opts) {
     var names = ["gc", "evalScript", "detachArrayBuffer", "createRealm", "agent", "IsHTMLDDA", "AbstractModuleSource"];
     for (var i = 0; i < names.length; i++) {
       var v;
-      try { v = nat[names[i]]; } catch (e) { v = undefined; }
+      try { v = nat[names[i]]; } catch (e3) { v = undefined; }
       if (v !== undefined && v !== null) {
         if (names[i] === "IsHTMLDDA" || names[i] === "agent" || names[i] === "AbstractModuleSource") { $262[names[i]] = v; }
         else { $262[names[i]] = (function (f) { return function (a) { return f.call(nat, a); }; })(v); }
       }
     }
-    try { if (nat.createIsHTMLDDA) { $262.IsHTMLDDA = nat.createIsHTMLDDA(); } } catch (e) {}
+    try { if (nat.createIsHTMLDDA) { $262.IsHTMLDDA = nat.createIsHTMLDDA(); } } catch (e4) {}
     // createRealm() of Kiesel and Nova hands back the new realm's global object, not a
     // $262: install this runtime in that realm and return its $262.
     if (typeof nat.createRealm === "function") {
       $262.createRealm = function () {
         var r = nat.createRealm.call(nat);
         if (r && r.global === undefined && r.globalThis === r) {
-          try { r.eval(this.source); } catch (e) {}
+          try { r.eval(this.source); } catch (e5) {}
           if (r.$262) { return r.$262; }
           return { global: r, evalScript: function (code) { return r.eval(code); } };
         }
@@ -119,12 +119,12 @@ function genericRuntime(extra, opts) {
       Object.defineProperty($262, "IsHTMLDDA", { configurable: true, enumerable: true,
         get: function () { throw new Error("$262.IsHTMLDDA is not supported by this engine"); },
         set: function (v) { Object.defineProperty($262, "IsHTMLDDA", { value: v, configurable: true, writable: true, enumerable: true }); } });
-    } catch (e) {}
+    } catch (e6) {}
   }
 ${extra || ""}
   try {
     Object.defineProperty(g, "$262", { value: $262, writable: true, enumerable: false, configurable: true });
-  } catch (e) {
+  } catch (e7) {
     g.$262 = $262;
   }
 })();

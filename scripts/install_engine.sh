@@ -447,6 +447,7 @@ bazel)
   ;;
 
 *)
+  [ "$(field install)" != zoo ] || exec "$HERE/install_zoo.sh" "$ENGINE"
   die "unknown engine: $ENGINE (see engines.yaml)"
   ;;
 esac

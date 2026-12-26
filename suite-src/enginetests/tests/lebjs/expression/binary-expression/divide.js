@@ -1,0 +1,101 @@
+/*---
+description: lebjs expression/binary-expression/divide.js
+info: source=lebjs license=Apache-2.0 rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+Test.expect(NaN, NaN / NaN);
+Test.expect(NaN, NaN / Infinity);
+Test.expect(NaN, NaN / (-Infinity));
+Test.expect(NaN, NaN / (-0));
+Test.expect(NaN, NaN / 0);
+Test.expect(NaN, NaN / 3);
+Test.expect(NaN, NaN / 13);
+Test.expect(NaN, NaN / 'str');
+Test.expect(NaN, NaN / (-14));
+Test.expect(NaN, Infinity / NaN);
+Test.expect(NaN, Infinity / Infinity);
+Test.expect(NaN, Infinity / (-Infinity));
+Test.expect(-Infinity, Infinity / (-0));
+Test.expect(Infinity, Infinity / 0);
+Test.expect(Infinity, Infinity / 3);
+Test.expect(Infinity, Infinity / 13);
+Test.expect(NaN, Infinity / 'str');
+Test.expect(-Infinity, Infinity / (-14));
+Test.expect(NaN, (-Infinity) / NaN);
+Test.expect(NaN, (-Infinity) / Infinity);
+Test.expect(NaN, (-Infinity) / (-Infinity));
+Test.expect(Infinity, (-Infinity) / (-0));
+Test.expect(-Infinity, (-Infinity) / 0);
+Test.expect(-Infinity, (-Infinity) / 3);
+Test.expect(-Infinity, (-Infinity) / 13);
+Test.expect(NaN, (-Infinity) / 'str');
+Test.expect(Infinity, (-Infinity) / (-14));
+Test.expect(NaN, (-0) / NaN);
+Test.expect(-0, (-0) / Infinity);
+Test.expect(0, (-0) / (-Infinity));
+Test.expect(NaN, (-0) / (-0));
+Test.expect(NaN, (-0) / 0);
+Test.expect(-0, (-0) / 3);
+Test.expect(-0, (-0) / 13);
+Test.expect(NaN, (-0) / 'str');
+Test.expect(0, (-0) / (-14));
+Test.expect(NaN, 0 / NaN);
+Test.expect(0, 0 / Infinity);
+Test.expect(-0, 0 / (-Infinity));
+Test.expect(NaN, 0 / (-0));
+Test.expect(NaN, 0 / 0);
+Test.expect(0, 0 / 3);
+Test.expect(0, 0 / 13);
+Test.expect(NaN, 0 / 'str');
+Test.expect(-0, 0 / (-14));
+Test.expect(NaN, 3 / NaN);
+Test.expect(0, 3 / Infinity);
+Test.expect(-0, 3 / (-Infinity));
+Test.expect(-Infinity, 3 / (-0));
+Test.expect(Infinity, 3 / 0);
+Test.expect(1, 3 / 3);
+Test.expect(0.23076923076923078, 3 / 13);
+Test.expect(NaN, 3 / 'str');
+Test.expect(-0.21428571428571427, 3 / (-14));
+Test.expect(NaN, 13 / NaN);
+Test.expect(0, 13 / Infinity);
+Test.expect(-0, 13 / (-Infinity));
+Test.expect(-Infinity, 13 / (-0));
+Test.expect(Infinity, 13 / 0);
+Test.expect(4.333333333333333, 13 / 3);
+Test.expect(1, 13 / 13);
+Test.expect(NaN, 13 / 'str');
+Test.expect(-0.9285714285714286, 13 / (-14));
+Test.expect(NaN, 'str' / NaN);
+Test.expect(NaN, 'str' / Infinity);
+Test.expect(NaN, 'str' / (-Infinity));
+Test.expect(NaN, 'str' / (-0));
+Test.expect(NaN, 'str' / 0);
+Test.expect(NaN, 'str' / 3);
+Test.expect(NaN, 'str' / 13);
+Test.expect(NaN, 'str' / 'str');
+Test.expect(NaN, 'str' / (-14));
+Test.expect(NaN, (-14) / NaN);
+Test.expect(-0, (-14) / Infinity);
+Test.expect(0, (-14) / (-Infinity));
+Test.expect(Infinity, (-14) / (-0));
+Test.expect(-Infinity, (-14) / 0);
+Test.expect(-4.666666666666667, (-14) / 3);
+Test.expect(-1.0769230769230769, (-14) / 13);
+Test.expect(NaN, (-14) / 'str');
+Test.expect(1, (-14) / (-14));
+Test.expect(0.5, 1
+/2);
+Test.expect(0.5, true / 2);
+Test.expect(0, false / 2);
+Test.expect(NaN, this / 2);
+{
+    let object = { in: 1, foo: 2};
+    Test.expect(1, object.foo / 2);
+    Test.expect(0.5, object.in / 2);
+}
+Test.expect(0, null / 2);
+Test.expect(NaN, undefined / 2);
+Test.expect(Infinity, Infinity / 2);
+;__ce.end(undefined);

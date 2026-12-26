@@ -12,7 +12,7 @@
 //       one file per upstream test function, from the cases that hold elsewhere
 //
 // A case holds when two engines outside its project get the recorded value
-// (see `agreed`). ONLY=jillclimb leaves the other projects as they are. Needs a current
+// (see `agreed`). ONLY=jillclimb,otto leaves the other projects as they are. Needs a current
 // @babel/parser and @babel/traverse; test262-harness's are too old.
 'use strict';
 const fs = require('fs');
@@ -25,8 +25,16 @@ const META = {
   goquickjs: { source: 'go-quickjs', lic: 'MIT', files: ['goquickjs.jsonl', 'goquickjs-2.jsonl'] },
   lumen: { source: 'lumen', lic: 'MIT', files: ['lumen.jsonl'] },
   jillclimb: { source: 'jillclimb', lic: 'Apache-2.0', files: ['jillclimb.jsonl'] },
+  // written by harvest_strings.py, which reads the expectations out of the test code
+  'njs-unit': { source: 'njs', lic: 'BSD-2-Clause', files: ['njs-unit.jsonl'] },
+  otto: { source: 'otto', lic: 'MIT', files: ['otto.jsonl'] },
+  jint: { source: 'jint', lic: 'BSD-2-Clause', files: ['jint.jsonl'] },
+  kodjodevf: { source: 'js_interpreter', lic: 'MIT', files: ['kodjodevf.jsonl'] },
+  ssrlive: { source: 'ssrlive/javascript', lic: 'MIT', files: ['ssrlive.jsonl'] },
+  sandboxjs: { source: 'SandboxJS', lic: 'MIT', files: ['sandboxjs.jsonl'] },
 };
-if (process.env.ONLY) for (const id of Object.keys(META)) if (id !== process.env.ONLY) delete META[id];
+const only = process.env.ONLY && process.env.ONLY.split(',');
+if (only) for (const id of Object.keys(META)) if (!only.includes(id)) delete META[id];
 const REV = JSON.parse(fs.readFileSync(path.join(recDir, 'revisions.json')));
 
 const MSG = 'Engine-specific stack trace or error text';
@@ -205,7 +213,7 @@ if (mode === 'cases') {
   // results: <engine>.enginetests.json of the case run
   const pass = new Map();
   for (const f of fs.readdirSync(resDir)) {
-    const m = /^(\w+)\.enginetests\.json$/.exec(f);
+    const m = /^([\w-]+)\.enginetests\.json$/.exec(f);
     if (!m) continue;
     for (const r of JSON.parse(fs.readFileSync(path.join(resDir, f)))) {
       if (!r.result.pass) continue;
@@ -217,7 +225,7 @@ if (mode === 'cases') {
   const drop = dropFile ? JSON.parse(fs.readFileSync(dropFile)) : {};
   const V8TEXT = new Set(['node', 'goquickjs', 'lumen']);  // engines that copy V8's messages
   const agreed = (id, key, { text, locale }) => {
-    const by = [...(pass.get(key) || [])].filter((e) => e !== id);
+    const by = [...(pass.get(key) || [])].filter((e) => e !== id.replace('-unit', ''));
     // Formatted text follows each engine's own locale data: ask for more agreement.
     if (by.length < (locale ? 4 : 2)) return CONS;
     return text && by.every((e) => V8TEXT.has(e)) ? MSG : null;

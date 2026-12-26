@@ -213,20 +213,6 @@
   status: ready
   note: linusg/kiesel. Needs a Zig toolchain (installed to $JSE/zig).
 
-- id: engine262
-  name: engine262 (JS on Node)
-  family: js-on-js
-  runner: harness
-  host_type: engine262
-  binary: tools/node_modules/.bin/engine262
-  install: engine262
-  status: deferred
-  note: >-
-    ECMAScript engine implemented in JavaScript, run on Node. Fun meta-entry
-    but ~100x slower than native engines; full test262 would take days.
-    Excluded from comparison per user direction; partial results kept in
-    results/raw/engine262.* if present.
-
 - id: nashorn
   name: Nashorn (Java, legacy)
   homepage: https://github.com/openjdk/nashorn
@@ -556,25 +542,713 @@
   note: Needs a WebKit build (very heavy). Bun's embedded JSC fork is the
     practical proxy for JSC coverage.
 
+- id: ant
+  name: Ant (C)
+  homepage: https://github.com/theMackabu/ant
+  version: "development version"
+  source: https://github.com/theMackabu/ant
+  commit: 7218add43981002ad6d014d93a411408cd984836
+  commit_date: "2026-12-24"
+  about: >-
+    Ant is a small JavaScript runtime written in C, with async functions, an
+    HTTP server, a foreign function interface and cryptography in a few
+    megabytes.
+  family: ant
+  runner: harness
+  host_type: ant
+  binary: zoo/ant/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: brimstone
+  name: Brimstone (Rust)
+  homepage: https://github.com/Hans-Halverson/brimstone
+  version: "development version"
+  source: https://github.com/Hans-Halverson/brimstone
+  commit: 3688945d79de34d3a6d01e76894a62d5a5848680
+  commit_date: "2026-12-07"
+  about: >-
+    Brimstone is a JavaScript engine written from scratch in Rust. It runs
+    bytecode on a register machine modelled on V8's Ignition and has its own
+    regular expression engine.
+  family: rust
+  runner: harness
+  host_type: brimstone
+  binary: zoo/brimstone/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
 - id: libjs
-  name: LibJS (SerenityOS)
-  family: c++
+  name: LibJS (Ladybird, C++)
+  homepage: https://ladybirdbrowser.github.io/libjs-website/
+  version: "development version"
+  source: https://github.com/LadybirdBrowser/ladybird
+  commit: a4760338c8fe2a96874c00ba9aa19e79e4673767
+  commit_date: "2026-12-25"
+  about: >-
+    LibJS is the JavaScript engine of the Ladybird browser. It began in
+    SerenityOS and was written from scratch.
+  family: ladybird
   runner: harness
   host_type: libjs
-  binary: libjs/Build/lagom/LibJS
-  install: libjs
-  status: deferred
-  note: SerenityOS engine; Lagom build is heavy and fiddly.
+  binary: zoo/libjs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: chakracore
+  name: ChakraCore (Microsoft, C++)
+  homepage: https://github.com/chakra-core/ChakraCore
+  version: "development version"
+  source: https://github.com/chakra-core/ChakraCore
+  commit: 97e68c9174209413f621deb2f963941550ef6f22
+  commit_date: "2026-02-19"
+  about: >-
+    ChakraCore is the engine of the original Microsoft Edge, open-sourced in
+    2016. Microsoft ended its support in 2021; a community keeps it building.
+  family: chakra
+  runner: harness
+  host_type: chakracore
+  binary: zoo/chakracore/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Run with its own -test262 switch, and with Intl.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: dmdscript
+  name: DMDScript (D)
+  homepage: https://www.digitalmars.com/dscript/
+  version: "development version"
+  source: https://github.com/DigitalMars/DMDScript
+  commit: 45a0ba2b11162e90de7e96876289c3020ab208f5
+  commit_date: "2026-03-03"
+  about: >-
+    DMDScript is Digital Mars's implementation of ECMAScript 3 in the D
+    programming language.
+  family: dmdscript
+  runner: harness
+  host_type: dmdscript
+  binary: zoo/dmdscript/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: echojs
+  name: EchoJS (compiler, LLVM)
+  homepage: https://github.com/toshok/echojs
+  version: "0.3.0"
+  source: https://github.com/toshok/echojs
+  commit: dcc35ebb8fab9e2c497525ab20c0cd1b37f1f18a
+  commit_date: "2026-08-06"
+  about: >-
+    EchoJS compiles JavaScript ahead of time to native code through LLVM. It
+    aims at ECMAScript 2015.
+  family: echojs
+  runner: harness
+  host_type: echojs
+  binary: zoo/echojs/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    A compiler: every test is compiled to a program, which then runs.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: engine262
+  name: engine262 (JavaScript)
+  homepage: https://engine262.js.org/
+  version: "development version"
+  source: https://github.com/engine262/engine262
+  commit: a1ac5e00b9f7f25bbd5bf4745962d2d499d55b5d
+  commit_date: "2026-12-25"
+  about: >-
+    engine262 implements the ECMAScript specification in JavaScript as literally
+    as it can, to try out proposals and to check the specification and test262.
+    Speed is not a goal.
+  family: engine262
+  runner: harness
+  host_type: engine262
+  binary: zoo/engine262/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Runs on Node.js.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: escargot
+  name: Escargot (Samsung, C++)
+  homepage: https://github.com/Samsung/escargot
+  version: "development version"
+  source: https://github.com/Samsung/escargot
+  commit: 835930703ff9338ae6fed045ef8bacb50053e582
+  commit_date: "2026-12-25"
+  about: >-
+    Escargot is Samsung's lightweight engine for devices such as phones and
+    televisions.
+  family: escargot
+  runner: harness
+  host_type: escargot
+  binary: zoo/escargot/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: fastschema-qjs
+  name: fastschema/qjs (Go)
+  homepage: https://github.com/fastschema/qjs
+  version: "development version"
+  source: https://github.com/fastschema/qjs
+  commit: ca64ad916d18f9733fb692e6b1b068749617ecf1
+  commit_date: "2026-12-25"
+  about: >-
+    qjs brings QuickJS-NG to Go without cgo: the engine is compiled to
+    WebAssembly and runs in the Wazero runtime.
+  family: quickjs
+  runner: harness
+  host_type: fastschema-qjs
+  binary: zoo/fastschema-qjs/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    The project is a library; tools/zoo/fastschema-qjs is a small shell around
+    it.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: hako
+  name: Hako (.NET)
+  homepage: https://github.com/6over3/hako
+  version: "development version"
+  source: https://github.com/6over3/hako
+  commit: b06576afc382028cf849fa36e9bfd15115be5a71
+  commit_date: "2026-01-04"
+  about: >-
+    Hako embeds a QuickJS compiled to WebAssembly in .NET and Go programs.
+  family: quickjs
+  runner: harness
+  host_type: hako
+  binary: zoo/hako/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    The project is a library; tools/zoo/hako is a small shell around its .NET
+    version.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: jint
+  name: Jint (.NET)
+  homepage: https://github.com/sebastienros/jint
+  version: "development version"
+  source: https://github.com/sebastienros/jint
+  commit: ffa785107e83828b353440f58d4f60a5f00eadfa
+  commit_date: "2026-12-25"
+  about: >-
+    Jint is a JavaScript interpreter for .NET, made for giving programs a
+    scripting language without generating code.
+  family: jint
+  runner: harness
+  host_type: jint
+  binary: zoo/jint/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: js-interpreter
+  name: JS-Interpreter (JavaScript)
+  homepage: https://neil.fraser.name/software/JS-Interpreter/docs.html
+  version: "development version"
+  source: https://github.com/NeilFraser/JS-Interpreter
+  commit: 7577f0e9c6402f59cf0849b45a03e3df92039021
+  commit_date: "2026-12-11"
+  about: >-
+    JS-Interpreter is a sandboxed ECMAScript 5 interpreter in JavaScript. It
+    runs a program step by step and can save and restore its state.
+  family: js-interpreter
+  runner: harness
+  host_type: js-interpreter
+  binary: zoo/js-interpreter/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Runs on Node.js.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: kodjodevf
+  name: js_interpreter (Dart)
+  homepage: https://github.com/kodjodevf/js_interpreter
+  version: "development version"
+  source: https://github.com/kodjodevf/js_interpreter
+  commit: be7d1c1fc129cd39fc32602d2545e6069d4ee061
+  commit_date: "2026-06-25"
+  about: >-
+    js_interpreter, by kodjodevf, is a JavaScript interpreter in pure Dart for
+    Dart and Flutter programs.
+  family: kodjodevf
+  runner: harness
+  host_type: kodjodevf
+  binary: zoo/kodjodevf/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: lebjs
+  name: LebJS (Java)
+  homepage: https://github.com/LebsterFace/LebJS
+  version: "development version"
+  source: https://github.com/LebsterFace/LebJS
+  commit: d56801a66d589c4ab771f987d0d4c192ee83ef68
+  commit_date: "2026-07-12"
+  about: >-
+    LebJS is an unfinished JavaScript interpreter in Java, a personal project.
+  family: lebjs
+  runner: harness
+  host_type: lebjs
+  binary: zoo/lebjs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: modernc-quickjs
+  name: modernc QuickJS (Go)
+  homepage: https://modernc.org/quickjs
+  version: "development version"
+  source: https://gitlab.com/cznic/quickjs
+  commit: 5bdec08f6f5d024aca83619cfdcee6e68ee4c2bb
+  commit_date: "2026-12-25"
+  about: >-
+    This is QuickJS translated from C to pure Go by the modernc.org C compiler,
+    for use without cgo.
+  family: quickjs
+  runner: harness
+  host_type: modernc-quickjs
+  binary: zoo/modernc-quickjs/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    The project is a library; tools/zoo/modernc-quickjs is a small shell around
+    it.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: mquickjs
+  name: MicroQuickJS (Bellard, C)
+  homepage: https://bellard.org/mquickjs/
+  version: "development version"
+  source: https://github.com/bellard/mquickjs
+  commit: 7dbcb772e3370951dda120de9ce38a749b5ca6eb
+  commit_date: "2026-11-21"
+  about: >-
+    MicroQuickJS is Fabrice Bellard's engine for embedded systems. It runs a
+    stricter subset close to ECMAScript 5 in as little as 10 kB of memory.
+  family: quickjs
+  runner: harness
+  host_type: mquickjs
+  binary: zoo/mquickjs/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    It leaves out parts of ECMAScript 5 on purpose, such as eval of anything but
+    global code.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: niljs
+  name: NiL.JS (.NET)
+  homepage: https://github.com/nilproject/NiL.JS
+  version: "development version"
+  source: https://github.com/nilproject/NiL.JS
+  commit: 40f10a165bc640fe62c41ede85f62c9b42a40c98
+  commit_date: "2026-11-22"
+  about: >-
+    NiL.JS is a JavaScript interpreter for .NET that supports ECMAScript 2015
+    and parts of later editions.
+  family: niljs
+  runner: harness
+  host_type: niljs
+  binary: zoo/niljs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: njs
+  name: njs (nginx, C)
+  homepage: https://nginx.org/en/docs/njs/
+  version: "development version"
+  source: https://github.com/nginx/njs
+  commit: 5dd73bb5edb49579c3d6d433bf054fe712e4553d
+  commit_date: "2026-12-25"
+  about: >-
+    njs is nginx's own engine for scripting the web server. It implements a
+    subset of the language and always runs in strict mode.
+  family: njs
+  runner: harness
+  host_type: njs
+  binary: zoo/njs/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    It has no sloppy mode, so tests that need one fail.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: nocturnejs
+  name: NocturneJS (MoonBit)
+  homepage: https://github.com/Lampese/NocturneJS
+  version: "development version"
+  source: https://github.com/Lampese/NocturneJS
+  commit: a418a962bdeb2933bbb4ff08788e2a7e3b12d5ea
+  commit_date: "2026-01-30"
+  about: >-
+    NocturneJS is a JavaScript engine written in MoonBit.
+  family: nocturnejs
+  runner: harness
+  host_type: nocturnejs
+  binary: zoo/nocturnejs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: otto
+  name: otto (Go)
+  homepage: https://github.com/robertkrimen/otto
+  version: "development version"
+  source: https://github.com/robertkrimen/otto
+  commit: 1c0d1baa6fc24214f8399c0d8907189d1fd76afa
+  commit_date: "2026-12-12"
+  about: >-
+    otto is an ECMAScript 5 interpreter in pure Go. Goja began with its parser.
+    Regular expressions go through Go's own engine, which lacks some of
+    JavaScript's features.
+  family: otto
+  runner: harness
+  host_type: otto
+  binary: zoo/otto/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: porffor
+  name: Porffor (compiler, JavaScript)
+  homepage: https://porffor.dev/
+  version: "development version"
+  source: https://github.com/CanadaHonk/porffor
+  commit: 224be45c7bc88b3f1d282f75b5854ae4bda69230
+  commit_date: "2026-12-25"
+  about: >-
+    Porffor compiles JavaScript ahead of time to WebAssembly and native
+    programs. It is written in JavaScript and research in progress.
+  family: porffor
+  runner: harness
+  host_type: porffor
+  binary: zoo/porffor/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    A compiler: every test is compiled to a program, which then runs. Measured
+    without optimization (-O0 --no-flto), which its own test262 runner falls
+    back to.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: primjs
+  name: PrimJS (ByteDance, QuickJS-derived)
+  homepage: https://github.com/lynx-family/primjs
+  version: "development version"
+  source: https://github.com/lynx-family/primjs
+  commit: f95a5776620c6db44acd50aa98659c2dd4135a15
+  commit_date: "2026-12-25"
+  about: >-
+    PrimJS is the engine of ByteDance's Lynx framework for mobile apps, derived
+    from an early QuickJS.
+  family: quickjs
+  runner: harness
+  host_type: primjs
+  binary: zoo/primjs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: quanta
+  name: Quanta (C++)
+  homepage: https://github.com/solarbrowser/quanta
+  version: "development version"
+  source: https://github.com/solarbrowser/quanta
+  commit: 673819fbbee313fc8b674ff941d2cb81043c20a2
+  commit_date: "2026-12-23"
+  about: >-
+    Quanta is an experimental engine in C++, made for the Solar browser.
+  family: quanta
+  runner: harness
+  host_type: quanta
+  binary: zoo/quanta/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: qv4
+  name: QV4 (Qt, C++)
+  homepage: https://wiki.qt.io/V4
+  version: "development version"
+  source: https://github.com/qt/qtdeclarative
+  commit: 250511ccd8f77e2313d064a0e415a981d866bb31
+  commit_date: "2026-12-22"
+  about: >-
+    QV4 is the engine behind Qt's QML and its QJSEngine class.
+  family: qv4
+  runner: harness
+  host_type: qv4
+  binary: zoo/qv4/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: sobek
+  name: Sobek (Go)
+  homepage: https://github.com/grafana/sobek
+  version: "development version"
+  source: https://github.com/grafana/sobek
+  commit: 32fe722227d320ae01e313e8d8e6c0c0cc732721
+  commit_date: "2026-12-14"
+  about: >-
+    Sobek is Grafana's fork of Goja for the load tester k6. It adds ECMAScript
+    modules.
+  family: goja
+  runner: harness
+  host_type: sobek
+  binary: zoo/sobek/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: ssrlive
+  name: ssrlive/javascript (Rust)
+  homepage: https://github.com/ssrlive/javascript
+  version: "development version"
+  source: https://github.com/ssrlive/javascript
+  commit: 2ed3c77394d5c329f2a338420081b677df013332
+  commit_date: "2026-11-01"
+  about: >-
+    This is a JavaScript engine written in Rust by ssrlive.
+  family: ssrlive
+  runner: harness
+  host_type: ssrlive
+  binary: zoo/ssrlive/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: starlingmonkey
+  name: StarlingMonkey (SpiderMonkey in Wasm)
+  homepage: https://github.com/bytecodealliance/StarlingMonkey
+  version: "development version"
+  source: https://github.com/bytecodealliance/StarlingMonkey
+  commit: 53b04a125e4190a2445cfe531af3c4a202d44f97
+  commit_date: "2026-12-02"
+  about: >-
+    StarlingMonkey is the Bytecode Alliance's JavaScript runtime for WebAssembly
+    components, built on SpiderMonkey's interpreter.
+  family: spidermonkey
+  runner: harness
+  host_type: starlingmonkey
+  binary: zoo/starlingmonkey/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Runs in Wasmtime, compiled ahead of time.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: sval
+  name: sval (JavaScript)
+  homepage: https://github.com/Siubaak/sval
+  version: "development version"
+  source: https://github.com/Siubaak/sval
+  commit: 392294c5318eb19ad379e35ddea49f248d1fcff9
+  commit_date: "2026-12-05"
+  about: >-
+    sval is a JavaScript interpreter in JavaScript, for places where eval is not
+    allowed. It interprets the syntax and takes the built-in objects from its
+    host.
+  family: sval
+  runner: harness
+  host_type: sval
+  binary: zoo/sval/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Runs on Node.js, whose built-in objects it uses.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: syoyo
+  name: LightJS (C++)
+  homepage: https://github.com/syoyo/lightjs
+  version: "development version"
+  source: https://github.com/syoyo/lightjs
+  commit: 3f18478e6f42a677dc09c1c22ff5207d5922b1df
+  commit_date: "2026-05-07"
+  about: >-
+    LightJS is a tree-walking JavaScript interpreter in C++ by syoyo.
+  family: syoyo
+  runner: harness
+  host_type: syoyo
+  binary: zoo/syoyo/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: wine
+  name: Wine JScript (C)
+  homepage: https://www.winehq.org/
+  version: "development version"
+  source: https://gitlab.winehq.org/wine/wine
+  commit: 4b6832c74120862389b8a273a68a00efd1fbc288
+  commit_date: "2026-12-23"
+  about: >-
+    Wine's jscript.dll is a free reimplementation of Microsoft's JScript, the
+    ECMAScript 3 engine of Windows Script Host and old Internet Explorer.
+  family: wine
+  runner: harness
+  host_type: wine
+  binary: zoo/wine/run
+  install: zoo
+  status: ready
+  variant_note: >-
+    Run through Wine's cscript.
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
 
 - id: xs
-  name: Moddable XS
-  family: c
+  name: XS (Moddable, C)
+  homepage: https://www.moddable.com/
+  version: "development version"
+  source: https://github.com/Moddable-OpenSource/moddable
+  commit: 5ecb509b60e88d3313044f8f2c725e4d14c06b88
+  commit_date: "2026-12-10"
+  about: >-
+    XS is the engine of the Moddable SDK. It brings current ECMAScript to
+    microcontrollers.
+  family: xs
   runner: harness
   host_type: xs
-  binary: xs/xs
-  install: xs
-  status: deferred
-  note: Moddable SDK build; medium effort.
+  binary: zoo/xs/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: yantra
+  name: YantraJS (.NET)
+  homepage: https://github.com/yantrajs/yantra
+  version: "development version"
+  source: https://github.com/yantrajs/yantra
+  commit: 466ab2d2e08765dd167c5092bd708eff61d35793
+  commit_date: "2026-12-01"
+  about: >-
+    YantraJS is a JavaScript engine for .NET that compiles scripts to .NET's
+    intermediate language.
+  family: yantra
+  runner: harness
+  host_type: yantra
+  binary: zoo/yantra/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: yavashark
+  name: Yavashark (Rust)
+  homepage: https://github.com/Sharktheone/yavashark
+  version: "development version"
+  source: https://github.com/Sharktheone/yavashark
+  commit: 4b367dc969bfe27def7ceddabcea020953db242c
+  commit_date: "2026-12-24"
+  about: >-
+    Yavashark is a JavaScript and TypeScript engine written in Rust.
+  family: yavashark
+  runner: harness
+  host_type: yavashark
+  binary: zoo/yavashark/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
+
+- id: zhuzilin
+  name: es (zhuzilin, C++)
+  homepage: https://github.com/zhuzilin/es
+  version: "development version"
+  source: https://github.com/zhuzilin/es
+  commit: 943e5c09470813e26404bd3920b93601fcc5b46b
+  commit_date: "2026-02-10"
+  about: >-
+    es is an ECMAScript 5 interpreter in C++ by zhuzilin.
+  family: zhuzilin
+  runner: harness
+  host_type: zhuzilin
+  binary: zoo/zhuzilin/run
+  install: zoo
+  status: ready
+  note: >-
+    Built in a container by the recipe of ivankra/javascript-zoo
+    (scripts/install_zoo.sh). Agent: a row in agents/shells.js.
 
 - id: deno
   name: Deno (V8)
@@ -584,14 +1258,6 @@
   note: >-
     Deno treats every .js as an ES module (always strict), so classic-script
     test262 cases cannot run faithfully. Not a good fit; skipped.
-
-- id: chakra
-  name: ChakraCore
-  family: chakra
-  runner: harness
-  status: deferred
-  note: Microsoft engine, archived 2021. Historical interest only; build is
-    heavy and toolchain is dated.
 
 - id: tamarin
   name: Tamarin (AVM+)

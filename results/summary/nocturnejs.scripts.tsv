@@ -1,0 +1,260 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
+arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: error: expected ';':65:27
+array-length/indices-around-int32-limit.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
+array-methods/splice-of-long-arrays.js	fail	timeout	Test timed out
+array-methods/to-locale-string-cross-realm.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+array-methods/to-locale-string.js	fail	error	Values differ: actual=1234.5,1, expected=1.234,5,1
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
+assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
+bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: invalid bit length
+bigint/int64-boundaries.js	fail	error	Error: Error: Received unexpected signal: SIGABRT
+builtins/regexp-literal-fastpath.js	fail	error	Values differ: actual=undefined, expected=the quick brown ᶠᵒˣ
+captured-variables/generator-loop-and-outer-cells.js	fail	error	Array[0]: actual=3, expected=1
+captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: error: expected ';':57:13
+date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
+date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1598918400000, expected=1472688000000
+date/month-carry-is-exact.js	fail	error	Values differ: actual=0001-09-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-2400): actual=false, expected=true
+direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: invalid identifier
+direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
+direct-eval/arguments-in-parameter-defaults.js	fail	error	Error: error: invalid identifier
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Error: error: invalid identifier
+direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception
+direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	Error: error: invalid identifier
+direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
+for-in/array-keys-and-two-prototypes.js	fail	error	Array[2]: actual=2, expected=a
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array length: actual=3, expected=4
+for-in/proxy-as-a-prototype.js	fail	error	Array length: actual=5, expected=3
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	first prototype retained on lookahead retry: actual=0, expected=1
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=1.0000000000000001e-307, expected=1e-307
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	Error: error: cannot declare global function
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	Error: error: invalid identifier
+general/a-long-chain-of-bound-functions.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	timeout	Test timed out
+general/accessor-import-meta.js	fail	error	SyntaxError: error: expected ';':54:20
+general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	Test did not run to completion
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=128
+general/async-function-return-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/async-generator-return-realm.js	fail	error	expected return to reject
+general/async-generator-yield-realm.js	fail	error	immediate yield result: expected generator.Object.prototype, observed caller.Object.prototype
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	TypeError: not a function
+general/atomics-pause-arguments.js	fail	error	TypeError: not an integral number
+general/binary-first-use-after-global-mutations.js	fail	error	Values differ: actual=function toString() {
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	Values differ: actual=top, expected=block
+general/builtin-namespace-first-use-in-another-realm.js	fail	error	Values differ: actual=function () {
+general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	timeout	Test timed out
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
+general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9
+general/cross-realm-join-cycle.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	numeric literal: actual=900719925.4740993, expected=9007199254740994
+general/flatmap-reentry-during-abrupt-close.js	fail	error	Array length: actual=1, expected=2
+general/for-of-close-outside-catch.js	fail	error	Values differ: actual=undefined, expected=[object Object]
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	a replaced next method of the array iterators of another realm: actual=6, expected=4
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=3, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=3, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=3, expected=6
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=3, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=2, expected=5
+general/generator-delegated-return-destructuring.js	fail	error	Values differ: actual=3, expected=2
+general/getter-of-caller.js	fail	error	TypeError: cannot convert to object
+general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	Error: error: 2
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Values differ: actual=false, expected=true
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: not a function
+general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
+general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: undefined variable
+general/math-log2-just-above-1.js	fail	error	Values differ: actual=3.3306690738754696e-16, expected=3.203426503814917e-16
+general/order-of-the-constants-of-math.js	fail	error	Array[1]: actual=LN2, expected=LN10
+general/padstart-and-padend-of-short-strings.js	fail	error	TypeError: cannot convert symbol to string
+general/pending-revoked-promise-handler-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
+general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-captures-of-a-short-string.js	fail	error	Values differ: actual=undefined, expected=12345678
+general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=undefined, expected=first
+general/regexp-legacy-static-property-order-and-identity.js	fail	error	Values differ: actual=5, expected=24
+general/regexp-literal-offsets-and-result-storage.js	fail	error	Values differ: actual=undefined, expected=😀ab😀
+general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	Values differ: actual=, expected=
+general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/regexp-replace-with-a-string-leaves-lastindex-and-legacy-properties.js	fail	error	Values differ: actual=undefined, expected=3
+general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: invalid regular expression
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: undefined variable
+general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
+general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	ReferenceError: undefined variable
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Expected an exception
+general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/with-scope-outside-a-block-binding.js	fail	error	Values differ: actual=3, expected=[object Object]
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=2
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Array length: actual=4, expected=3
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=4, expected=3
+global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
+global-variables/delete-resolves-global-binding.js	fail	error	Values differ: actual=0, expected=1
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	read/found property vanishes (strict, cold): result: actual=undefined, expected=ReferenceError
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Values differ: actual=1, expected=2
+intl-collator-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
+intl-collator/comparisons-are-a-consistent-order.js	fail	error	ReferenceError: undefined variable
+intl-collator/lone-surrogates.js	fail	error	ReferenceError: undefined variable
+intl-collator/long-runs.js	fail	error	Values differ: actual=1, expected=-1
+intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: undefined variable
+intl-collator/numeric-order.js	fail	error	ReferenceError: undefined variable
+intl-collator/search-collation.js	fail	error	ReferenceError: undefined variable
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Error: error: undefined variable
+intl-collator/uppercase-collation.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	Error: error: undefined variable
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/partial-date-ranges.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/range-field-letters.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/regional-day-numbering.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/style-hour-cycle.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/week-year-pattern.js	fail	error	ReferenceError: undefined variable
+intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Error: error: undefined variable
+intl-datetimeformat/zone-name-through-alias.js	fail	error	Error: error: undefined variable
+intl-displaynames/localized-codes.js	fail	error	ReferenceError: undefined variable
+intl-displaynames/non-ascii-codes.js	fail	error	ReferenceError: undefined variable
+intl-durationformat/format-matches-formattoparts.js	fail	error	ReferenceError: undefined variable
+intl-durationformat/localized-units.js	fail	error	ReferenceError: undefined variable
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: undefined variable
+intl-listformat/contextual-conjunctions.js	fail	error	ReferenceError: undefined variable
+intl-listformat/format-matches-formattoparts.js	fail	error	ReferenceError: undefined variable
+intl-listformat/long-list.js	fail	error	ReferenceError: undefined variable
+intl-listformat/surrogate-pair.js	fail	error	ReferenceError: undefined variable
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: undefined variable
+intl-locale/calendar-preferences-are-canonical.js	fail	error	ReferenceError: undefined variable
+intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	ReferenceError: undefined variable
+intl-locale/region-overrides-without-region-data.js	fail	error	ReferenceError: undefined variable
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: undefined variable
+intl-locale/supported-time-zones.js	fail	error	ReferenceError: undefined variable
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	ReferenceError: undefined variable
+intl-locale/und-hour-cycles.js	fail	error	Error: error: undefined variable
+intl-locale/variant-length.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/accounting-approximately-sign.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/ascii-inputs.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/compact-magnitudes.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/compact-pattern-without-digits.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/exponent-directional-rounding.js	fail	error	Error: error: undefined variable
+intl-numberformat/format-matches-formattoparts.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/plural-forms.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/trailing-zero-display.js	fail	error	ReferenceError: undefined variable
+intl-numberformat/unit-pattern-without-digits.js	fail	error	ReferenceError: undefined variable
+intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	ReferenceError: undefined variable
+intl-pluralrules/exact-integer-inputs.js	fail	error	ReferenceError: undefined variable
+intl-pluralrules/exponent-directional-rounding.js	fail	error	Error: error: undefined variable
+intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	ReferenceError: undefined variable
+intl-pluralrules/range-end-category.js	fail	error	ReferenceError: undefined variable
+intl-pluralrules/values-rounded-to-zero.js	fail	error	ReferenceError: undefined variable
+intl-relativetimeformat/format-matches-formattoparts.js	fail	error	ReferenceError: undefined variable
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: undefined variable
+intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	ReferenceError: undefined variable
+intl-segmenter/word-and-grapheme-indices.js	fail	error	ReferenceError: undefined variable
+intl-segmenter/word-like-rule-status.js	fail	error	ReferenceError: undefined variable
+intl-tolocalestring-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
+iteration-without-results/async-generator-await-realm.js	fail	error	await should recognize the generator realm's promise
+iteration-without-results/borrowed-collection-entries.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/borrowed-helper-next.js	fail	error	TypeError: not a function
+iteration-without-results/borrowed-helper-return.js	fail	error	TypeError: not a function
+iteration-without-results/builtin-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Values differ: actual=key, expected=value
+iteration-without-results/generator-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+iteration-without-results/map-entry-realm.js	fail	error	Values differ: actual=, expected=
+iteration-without-results/skipped-step-error-realm.js	fail	error	Values differ: actual=false, expected=true
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	fail	error	Values differ: actual=SyntaxError, expected=SyntaxError
+promises/allsettled-custom-resolve.js	fail	error	TypeError: cannot convert to object
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	fail	error	[]: actual=main, expected=other
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Array length: actual=2, expected=1
+proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=8, expected=5
+proxy/global-assignment-around-getter.js	fail	error	Array length: actual=3, expected=4
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=7, expected=10
+proxy/super-property-accesses-with-a-proxy-as-the-prototype-of-the-home-object.js	fail	error	Array length: actual=2, expected=4
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: error: expected ';':56:11
+reentry/objects.js	fail	error	Values differ: actual=3, expected=2
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=2, expected=4
+regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=undefined, expected=b
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	timeout	Test timed out
+regexp-non-ascii/legacy-static-getters.js	fail	error	Values differ: actual=undefined, expected=é
+regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=undefined, expected=foo
+sort/default-comparison-coercion.js	fail	error	Values differ: actual=1, expected=0
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: cannot set property
+string-mappings/locale-case.js	fail	error	Values differ: actual=I, expected=İ
+tagged-template/optional-member-receiver.js	fail	error	SyntaxError: error: invalid optional chain in tagged template:53:31
+tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: error: stack overflow
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: error: stack overflow
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	Error: error: stack overflow
+tail-calls/bound-function.js	fail	error	Error: error: stack overflow
+tail-calls/call-a-million-deep.js	fail	error	Error: error: stack overflow
+tail-calls/call-through-a-bound-function.js	fail	error	Error: error: stack overflow
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	Error: error: stack overflow
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	Error: error: stack overflow
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	Error: error: stack overflow
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	Reflect.apply: actual=false, expected=true
+tail-calls/spread-arguments-a-million-deep.js	fail	error	Error: error: stack overflow
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=not a function, expected=1 is not a function
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	Error: error: stack overflow
+temporal-calendars/date-add-large-deltas.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/field-access-order.js	fail	error	Error: error: undefined variable
+temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/hebrew-date-fields.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	+275760-10-01[u-ca=iso8601]: actual=function ReferenceError() {
+temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	ReferenceError: undefined variable
+temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=ReferenceError: undefined variable, expected=TypeError
+temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/date-to-instant.js	fail	error	TypeError: not a function
+temporal-namespace/delete-now.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/enumerable-property.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/foreign-new-target.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/freeze.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/locale-string.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/own-property-order.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	ReferenceError: undefined variable
+temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/boundary-date-time-limits.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	Error: error: undefined variable
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	ReferenceError: undefined variable
+temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	Error: error: undefined variable
+typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	TypeError: not a function
+typed-array/base64-and-hex-round-trip.js	fail	error	TypeError: not a function
+typed-array/base64-options.js	fail	error	TypeError: not a function
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: not a function
+typed-array/immutable-element-descriptors.js	fail	error	TypeError: not a function
+typed-array/immutable-element-store.js	fail	error	TypeError: not a function
+typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: not a function
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Values differ: actual=false, expected=true
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Values differ: actual=false, expected=true
+uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	TypeError: not a function
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	Array length: actual=1, expected=3
+uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	Values differ: actual=false, expected=true
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: error: expected ';':58:24
+using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: error: expected ';':67:14
+using/async-generator-return.js	fail	error	SyntaxError: error: expected ';':66:14
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	SyntaxError: error: expected ';':58:8
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	SyntaxError: error: expected ';':65:12
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	SyntaxError: error: expected ';':57:28

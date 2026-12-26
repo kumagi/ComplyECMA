@@ -1,0 +1,31 @@
+/*---
+description: yantra es5/Objects/Object/mixed.js
+info: source=yantra license=Apache-2.0 rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+var a = {
+    '\t': '\\t',
+    '\v': '\\v',
+    '\f': '\\f',
+    '\b': '\\b',
+    '\r': '\\r',
+    '\n': '\\n',
+    '\\': '\\\\',
+    '\'': '\\\'',
+    '\'': '\\\'',
+    '\`': '\\\`',
+    '<' : '<<',
+    '\u2028': '\\u2028',
+    '\u2029': '\\u2029',
+    '\u0085': '\\u0085' // nextLine
+};
+
+assert.strictEqual('\\t', a['\t']);
+
+var b = { a: 1 };
+
+b = (b || (b = {}));
+
+assert.strictEqual(1, b.a);
+;__ce.end(undefined);

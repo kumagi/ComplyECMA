@@ -110,6 +110,22 @@ README.md explains the pipeline and how to measure; this file is what the code d
   its workers end with their script; `jsshell.js` mends both, or `Atomics.waitAsync` hangs.
   The mozjs 45 sources are now only where the Mozilla tests were harvested from
   (`harvest_enginetests*.py`); nothing downloads them any more.
+- Engines with `install: zoo` are built by `scripts/install_zoo.sh` from ivankra/javascript-zoo
+  at a fixed revision, with our overlays from `tools/zoo/<id>/`. Each ends as `$JSE/zoo/<id>/run`
+  with its own libraries beside it. Their agents are rows of one table, `agents/shells.js`; a new
+  shell of that kind needs a row there and a one-line file with its name.
+- After adding an engine, check that its agent tells passes from failures (a thrown error, an early
+  error, a rejected promise, a module): several shells end with status 0 after an error.
+- ChakraCore must be built with clang 19: a newer one miscompiles its number conversions, and
+  hundreds of tests then fail without a hint.
+- Brimstone and LibJS reserve their heap in one piece and need a higher `ulimit -d` (`measure.sh`).
+- YantraJS needs `MEM=14G` with `PARALLEL=1` for test262, and hangs after an uncaught Test262Error:
+  leave it out of `retry_timeouts.py`.
+- Porffor compiles every test with a C compiler (2 s each) and keeps each program, 4 MB, in
+  `~/.cache/porffor/build`: prune that during a sweep or the disk fills up.
+- EchoJS compiles too, and on some module cycles its compiler loops, writing warnings by the gigabyte after the
+  harness has given up on it: `tools/zoo/box/echojs-run` therefore limits its time and its log.
+- StarlingMonkey is compiled ahead of time for the CPU of the machine that built it.
 - Rhino: engine and shell are two jars since 1.8. The shell ends with status 3 and a line on
   stdout after an unhandled rejection; `rhino.js` ignores that, as for the others.
 - `evalScript` of an agent gets test262-stream's record (`contents`, `attrs`), not a string.
@@ -129,6 +145,12 @@ README.md explains the pipeline and how to measure; this file is what the code d
   call (`geval = eval` fails), V7 has no accessors in object literals: either once failed
   every test that included the file. After changing the harness or adding a source, look
   for pairs of engine and source with no passes at all.
+- Small engines fail on shared code in ways that look like their own failures (EchoJS once lost
+  7,500 tests to one file). Known pitfalls: no hoisting of `Test262Error` in LebJS, no `arguments`
+  in some functions, a shell's native `assert` (JerryScript, YantraJS), `Object.create` missing.
+  When one source has almost no passes on one engine, run a few of its tests by hand first.
+- Lines in `corpus/harness/` marked `agents/shells.js edits this line` are rewritten for single
+  engines by the `edit` (or `plain`) key of their row in `agents/shells.js`. Change both together.
 - `FAMILY` in gen_report.py names engines that share their origin; an enginetest that only its
   own family passes is not counted. A new engine can so change the number of tests.
 - Missing `$262` hooks must throw `$262.x is not supported by this engine`;
@@ -191,6 +213,8 @@ README.md explains the pipeline and how to measure; this file is what the code d
   names) in one order; `layout()` in common.js relies on it. Pages without a field don't load them.
 - Treat engines alike: the front page opens on all of them together, orders come from scores or
   names, and no engine is a default, an example in prose or a highlight.
+- Tables with a column per engine get their number as `--n` and derive their widths from it; numbers
+  in them carry no percent sign. Look at them again when engines are added.
 - Dark theme only; passing is JavaScript yellow (`--js`), the second engine of a comparison cyan.
   Heat cells flip their ink at 45% (`heat` in report_site.py). `og_cards.py` repeats the colours.
 - `assets/font.woff2` is a Latin subset of Adwaita Sans; `font-OFL.txt` must stay beside it.

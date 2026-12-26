@@ -161,7 +161,7 @@
 
   function __executeCode(code) {
     if (typeof code === "function") return code();
-    if (typeof code === "string") return eval(code);
+    if (typeof code === "string") return eval(code);  // agents/shells.js edits this line
     __failMsg("Given code is neither function nor string, but " + (typeof code) +
               ": <" + __pretty(code) + ">");
   }

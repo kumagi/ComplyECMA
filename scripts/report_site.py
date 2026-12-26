@@ -49,7 +49,9 @@ SUITE_DESC = {
 PROJECT = {"ekuma": "ekuma", "v8": "node", "spidermonkey": "spidermonkey", "spidermonkey-jit": "spidermonkey",
            "jerryscript": "jerryscript", "duktape": "duktape", "goquickjs": "goquickjs", "lumen": "lumen",
            "jillclimb": "jillclimb",
-           "graaljs": "graaljs", "nova": "nova", "quickjs": "quickjs", "rhino": "rhino", "v7": "v7"}
+           "graaljs": "graaljs", "nova": "nova", "quickjs": "quickjs", "rhino": "rhino", "v7": "v7",
+           "njs-unit": "njs", **{i: i for i in ("ant", "brimstone", "chakracore", "echojs", "jint", "kodjodevf", "lebjs", "libjs",
+                                                "njs", "otto", "primjs", "ssrlive", "yantra")}}
 SPECIMEN = "scripts:direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js"
 # pages that have moved: old address -> new one
 MOVED = {"cat/intl-time.html": "cat/dates.html", "cat/metaprog.html": "cat/proxies.html", "cat/memory.html": "cat/crash.html",
@@ -199,7 +201,7 @@ def mem_state(r):
         n = max(int(k) for k in r["runs"])
         return "full", "full", f"ran out of memory within {n:,} steps"
     k = max(0, r["kept"])
-    return ("ok", "", f"{k} MiB kept per 100 steps") if k < KEPT else ("kept", f"{k:,}", f"{k:,} MiB kept per 100 steps")
+    return ("ok", "", f"{k} MiB kept per 100 steps") if k < KEPT else ("kept", f"{k}" if k < 1000 else f"{k / 1000:.1f}k", f"{k:,} MiB kept per 100 steps")
 
 
 def slow_state(r):
@@ -213,7 +215,7 @@ def slow_state(r):
         return "kept", ">40", "stopped after 40 seconds"
     if NOMEM.search(w):
         return "full", "full", "ran out of memory"
-    return ("full", "crash", "the process died") if CRASH.search(w) else ("none", "·", reason(w))
+    return ("full", "died", "the process died") if CRASH.search(w) else ("none", "·", reason(w))
 
 
 class Site:
@@ -490,7 +492,7 @@ class Site:
                 rows += (f'<tr{" class=fam" if not k else ""}><td class="fm">{esc(fam) if not k else ""}</td>'
                          f'<td class="no">{self.no[c]}</td><th scope="row"><a href="{base}cat/{c}.html">{esc(n)}</a></th>'
                          f'<td class="n">{self.cat_n[c]:,}</td>{cells}</tr>')
-        return (f'<div class="scroll"><table class="eq"><thead><tr><th colspan="4"></th>{head}</tr></thead>'
+        return (f'<div class="scroll"><table class="eq" style="--n:{len(self.ids)}"><thead><tr><th colspan="4"></th>{head}</tr></thead>'
                 f'<tbody>{rows}</tbody></table></div>')
 
     @staticmethod
@@ -549,12 +551,12 @@ class Site:
                 "<td>" + heat(*self.area[suite][a].get(i, (0, 0)),
                               href=f"{base}engine/{i}/tests/{suite}/?{q}&r=fail&sort=myfails",
                               tip="{} · {}: {:,} of {:,} pass".format(
-                                  a, self.name[i], *self.area[suite][a].get(i, (0, 0))))
+                                  a, self.name[i], *self.area[suite][a].get(i, (0, 0)))).replace("%</", "</")
                 + "</td>" for i in eng)
             return (f'<tr><th scope="row"><a href="{base}tests/{suite}/?{q}">{esc(a)}'
                     f'</a></th><td class="num muted"><span>{n:,}</span></td>{tds}</tr>')
         ar = [(a, n) for a, n in self.area_n[suite].most_common() if a in self.area[suite]]
-        tbl = ('<div class="scroll"><table class="heat areas"><thead><tr>'
+        tbl = (f'<div class="scroll"><table class="heat areas" style="--n:{len(eng)}"><thead><tr>'
                f'<th>{"Area" if suite == "test262" else "Project"}</th><th>Tests</th>{head}</tr></thead><tbody>%s</tbody></table></div>')
         h = tbl % "".join(row(a, n) for a, n in ar[:limit])
         if len(ar) > limit:
@@ -635,7 +637,7 @@ class Site:
         rack += "".join(
             f'<button type="button" data-i="{i}" data-sub="{esc(self.sub[i])}" data-t="{pct(*self.score[i]["test262"])}" '
             f'data-s="{pct(*self.score[i]["stress"])}" aria-pressed="false"><canvas aria-hidden="true"></canvas>'
-            f'<b>{esc(self.name[i])}</b><span>{pct(*self.score[i]["test262"])}</span></button>' for i in self.ids)
+            f'<b>{esc(self.name[i]).replace("/", "/<wbr>")}</b><span>{pct(*self.score[i]["test262"])}</span></button>' for i in self.ids)
         body = f"""
 <header class="hero big"><h1>{self.n_all:,} ways to get JavaScript wrong.</h1>
 <p class="lede">Every light below is one test. The more engines get it right, the brighter it is. <a href="#engines">Choose an engine</a> to see its own lights.</p></header>
@@ -671,7 +673,7 @@ The numbers match the lower band of lights. Select a meter to see what that engi
             src = Counter(r["src"] for r in rows).most_common()
             lic = sorted({r["lic"] for r in rows if r["lic"]})
             cells = "".join(f'<li>{self.meter(*self.cat[c][i], f"?e={i}&r=fail&sort=myfails", self.name[i])}'
-                            f'<b>{pct(*self.cat[c][i], 0)}</b><span>{esc(self.name[i])}</span></li>' for i in self.ids)
+                            f'<b>{pct(*self.cat[c][i], 0).rstrip("%")}</b><span>{esc(self.name[i])}</span></li>' for i in self.ids)
             body = f"""
 <header class="hero"><div class="crumb"><a href="../index.html">Home</a>/<a href="./">Categories</a>/</div>
 <div class="numbered">{self.dots(self.no[c], "js")}<h1>{esc(name)}</h1></div><p class="lede">{esc(desc)} <b>{len(rows):,} tests</b>.</p></header>
@@ -750,7 +752,12 @@ The last column leaves those out.</p>
 <div class="scroll"><table class="data fit"><thead><tr><th>Engine</th><th class="r">Tests from its project</th><th class="r">Passes of those</th>
 <th class="r">All stress tests</th><th class="r">Without its own</th></tr></thead><tbody>{''.join(own)}</tbody></table></div></section>
 {self.versions('../engine/')}
-<section><h2>Not measured</h2><div class="scroll"><table class="data fit"><tbody>{defer}</tbody></table></div></section>
+<section><h2>Not measured</h2><div class="prose"><p>Many engines here come from the <a href="https://zoo.js.org/">JavaScript engines zoo</a>,
+whose build recipes we use. Of the engines listed there, those with a change to their code in 2026 were added, except:</p>
+<ul><li><b>tiny-js, bali, SandboxJS, qsa and JS-Interpreter by echosoar</b> cannot load the files every test262 test needs.</li>
+<li><b>AssemblyScript, elk, Espruino, ts2c and ucode</b> run languages close to JavaScript, by their own account.</li>
+<li><b>sablejs</b> compiles to JavaScript that another engine runs, and <b>ejscript</b> has become a TypeScript library.</li>
+<li><b>BESEN and mJS</b> changed only their documentation.</li><li><b>Mocha</b>, Netscape's first engine, has no free license.</li></ul></div><div class="scroll"><table class="data fit"><tbody>{defer}</tbody></table></div></section>
 <section id="sources"><h2>Sources and licenses</h2><p class="sub">Each test file keeps its upstream copyright and license header.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Upstream suite</th><th>License</th><th>Revision</th>
 <th class="r">Tests</th></tr></thead><tbody>{srcs}</tbody></table></div></section>"""
@@ -793,7 +800,7 @@ The last column leaves those out.</p>
                           f'{"" if label else f"<span class=vh>{esc(tip)}</span>"}</span></td>')
             out += (f'<tr class="t" id="{x["id"]}"><th scope="row"><button type="button" aria-expanded="false">{esc(x["title"])}</button></th>{cells}</tr>'
                     f'<tr class="det" hidden><td colspan="{len(ids) + 1}">{self.mem_detail(x, ids, state, kind)}</td></tr>')
-        return (f'<div class="scroll"><table class="heat mem"><thead><tr><th></th>{head}</tr></thead>'
+        return (f'<div class="scroll"><table class="heat mem" style="--n:{head.count("</th>")}"><thead><tr><th></th>{head}</tr></thead>'
                 f'<tbody>{foot}{out}</tbody></table></div>')
 
     def mem_detail(self, x, ids, state, kind):
@@ -842,7 +849,8 @@ The last column leaves those out.</p>
         n = sum(x["group"] != "control" for x in mem)
         out = ""
         if self.mem_out:
-            names = " and ".join(self.name[i] for i in self.mem_out)
+            names = [self.name[i] for i in self.mem_out]
+            names = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
             out = (f'<p>{esc(names)} kept even the ordinary garbage of the first group in the way it is run here, so the other cases '
                    f'would say nothing about it.</p>')
         body = f"""
@@ -860,7 +868,7 @@ make 1 MiB of garbage per step, so 100 is often all of it. Select a row to see i
 <p class="sub">{len(self.mem["slow"])} programs that are cheap with the right algorithm and expensive with the obvious one. A lit cell finished within
 {SLOW} seconds, a number is the seconds it took.</p>
 {self.mem_table(self.mem["slow"], [i for i in self.ids if any(i in x["e"] for x in self.mem["slow"])], slow_state, "slow")}
-<div class="key"><span><i class="ok"></i>within {SLOW} seconds</span><span><b>&gt;40</b> stopped after 40 seconds</span><span><b>crash</b> the process died</span>
+<div class="key"><span><i class="ok"></i>within {SLOW} seconds</span><span><b>&gt;40</b> stopped after 40 seconds</span><span><b>died</b> the process crashed</span>
 <span><b>full</b> ran out of memory</span><span><b>·</b> not supported or refused</span></div></section>
 <section class="prose"><h2>How to read this</h2>
 <p><b>None of this is conformance.</b> ECMAScript does not say when memory is released, so these results count towards no score.
@@ -871,6 +879,8 @@ passed to <code>eval</code>: with a small heap it stops growing. And an engine t
 engine itself cancels out. Every eighth step asks for a garbage collection where the shell has a way to do so. When something stayed, 1,024 steps tell a leak
 from a cache that fills up. Slow engines run 16 and 64 steps. Engines on the JVM get a heap of 300 MiB, and JerryScript has 20 MiB.
 Less than {KEPT} MiB for 100 steps counts as given back.</p>{out}
+<p>Porffor, EchoJS and Wine are missing here. The first two compile each program before they run it, and Wine runs in a container,
+so the peak memory of the process would not be that of the program.</p>
 <p>Times come from one run on a machine that was running two other programs as well: read them as orders of magnitude.</p>
 <p>To run the programs yourself, see <a href="https://github.com/kumagi/ComplyECMA/tree/main/memory"><code>memory/</code> in the repository</a>.</p></section>"""
         rate = [[1000 if mem_state(x["e"].get(i))[0] == "ok" else 0 for x in mem if x["group"] != "control"] for i in ids]
@@ -1033,7 +1043,7 @@ The columns after test262 split it by top-level directory.</p></header>
             left = (f' {self.n_excl:,} more <a href="{base}tests/excluded/">were left out</a> because they do not test the language.' if stress else "")
             cats = (f'<section><h2>By category</h2><p class="sub">Select a meter to see what that engine fails there.</p>{self.meters(base)}</section>' if stress else "")
             what = (("By project", "Where the tests come from. An engine tends to do best on its own project's tests.") if stress
-                    else ("By area", "Largest areas first. Select a cell to see what that engine fails there."))
+                    else ("By area", "Percent of tests that pass, largest areas first. Select a cell to see what that engine fails there."))
             title = SUITE_NAME[s][0].upper() + SUITE_NAME[s][1:] if stress else s
             body = f"""
 <header class="hero"><div class="crumb"><a href="{base}index.html">Home</a>/<a href="../">Tests</a>/</div>

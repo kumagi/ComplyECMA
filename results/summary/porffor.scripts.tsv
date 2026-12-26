@@ -1,0 +1,335 @@
+arguments/alias-uses-other-than-reads-see-the-object.js	fail	error	Values differ: actual=[object Array], expected=[object Arguments]
+arguments/annex-b-block-function-arguments.js	fail	error	TypeError: Cannot convert undefined or null to object
+arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	Values differ: actual=0, expected=2
+arguments/forwarded-object-writes.js	fail	error	Values differ: actual=7, expected=9
+arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	TypeError: Cannot redefine property: length
+arguments/lexical-declarations-named-arguments.js	fail	error	an eval that declares a var over a let declaration: actual=ok, expected=SyntaxError
+arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=1, expected=10
+arguments/uses-other-than-reads-see-the-object.js	fail	error	Values differ: actual=false, expected=true
+array-hole-store/hole-store.js	fail	error	Values differ: actual=false, expected=true
+array-length/indices-around-int32-limit.js	fail	error	Values differ: actual=0, expected=2147483650
+array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	Array length: actual=3, expected=2
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	Values differ: actual=true, expected=false
+array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	Values differ: actual=true, expected=false
+array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	Values differ: actual=0, expected=199
+array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	Values differ: actual=20, expected=0
+array-methods/spread-string-fast-path.js	fail	error	Array length: actual=3, expected=1
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+array-methods/to-locale-string.js	fail	error	Values differ: actual=0.5, expected=50%
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3
+assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=11, expected=14
+assignment/add-inc-loop-fusion.js	fail	error	Array[0]: actual=4, expected=6
+assignment/append-plain-object-index.js	fail	error	Values differ: actual=undefined, expected=inherited
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true
+assignment/direct-single-arg-call.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+assignment/member-reference-before-value.js	fail	error	Values differ: actual=undefined, expected=undefinedv
+assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
+assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	Values differ: actual=undefined, expected=true
+assignment/unresolvable-name-before-global-lexical.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+assignment/updates-of-literal-indices.js	fail	error	Array length: actual=0, expected=2
+assignment/warm-element-updates.js	fail	error	Values differ: actual=2, expected=1
+bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	RangeError: Cannot use non-integer as BigInt
+bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	TypeError: Cannot mix BigInts and non-BigInts in numeric expressions
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	Values differ: actual=false, expected=true
+bigint/int64-boundaries.js	fail	error	Values differ: actual=1, expected=-1
+bigint/literals-across-word-boundaries.js	fail	error	Values differ: actual=undefined, expected=1
+bigint/map-and-set-keys.js	fail	error	Values differ: actual=undefined, expected=pos
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	Values differ: actual=a, expected=1
+captured-variables/catch-parameter-declared-again-by-var.js	fail	error	Values differ: actual=1, expected=2
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
+captured-variables/discarded-updates.js	fail	error	Values differ: actual=false, expected=true
+captured-variables/let-read-before-its-initialization.js	fail	error	Expected an exception
+captured-variables/let-whose-initialization-a-switch-skips.js	fail	error	Values differ: actual=undefined, expected=ReferenceError
+captured-variables/locals-of-a-script-assigned-by-a-closure.js	fail	error	loop variable: actual=8, expected=6
+captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	TypeError: Cannot get property of null
+captured-variables/parameter-assigned-through-arguments.js	fail	error	Values differ: actual=1, expected=7
+class-fields/cached-definition-receivers.js	fail	error	Array length: actual=0, expected=2
+class-fields/define-on-returned-objects.js	fail	error	Array length: actual=0, expected=2
+class-fields/literal-initializers.js	fail	error	TypeError: value is not a constructor
+class-inline-new/inline-new.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+date/make-day-large-year.js	fail	error	Values differ: actual=-86400000, expected=NaN
+date/make-day-month-rounding-order.js	fail	error	Values differ: actual=1577836800000, expected=1588291200000
+date/month-carry-is-exact.js	fail	error	Values differ: actual=0000-05-01T00:00:00.000Z, expected=0000-09-01T00:00:00.000Z
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-07): actual=false, expected=true
+destructuring/bindings-written-once-by-each-step.js	fail	error	Values differ: actual=false, expected=true
+destructuring/plain-array-close.js	fail	error	Values differ: actual=undefined, expected=20
+direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
+direct-eval/a-call-does-not-see-the-eval-scope-of-an-earlier-call.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
+direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: Cannot declare arguments in eval code in parameters
+direct-eval/declarations-in-catch-clauses.js	fail	error	Error: .cache/porffor/build/jrxprv/porf_main.c:2548:19: error: passing 'i32' (aka 'int') to parameter of incompatible type 'jsval' (aka 'struct jsval')
+direct-eval/generator-arguments.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+direct-eval/spread-calls-of-eval.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	s(): actual=undefined, expected=[object Object]
+direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
+dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+for-await-close/non-object-result.js	fail	error	Expected iterator closing to reject
+for-in/array-keys-and-two-prototypes.js	fail	error	Array length: actual=6, expected=9
+for-in/holes.js	fail	error	Array length: actual=2, expected=3
+for-in/keys-added-during-the-loop-come-up-only-from-prototypes.js	fail	error	Array length: actual=2, expected=3
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array length: actual=3, expected=4
+for-in/own-keys-hide-the-keys-of-prototypes.js	fail	error	Array length: actual=4, expected=5
+for-in/proxy-as-a-prototype.js	fail	error	Array length: actual=1, expected=2
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	first prototype retained on lookahead retry: actual=0, expected=1
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=1.0000000000000001e+23, expected=1e+23
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	a lexical declaration: actual=false, expected=true
+general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/a-long-chain-of-bound-functions.js	fail	error	Error: porffor: out of memory (span 20 pages; heap_top=2147467264)
+general/a-map-or-set-made-from-another-calls-replaced-iteration-methods.js	fail	error	an own Symbol.iterator of the Map[0]: actual=1, expected=2
+general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	Values differ: actual=y, expected=
+general/a-store-to-object-prototype-before-its-first-use.js	fail	error	the position in Reflect.ownKeys: actual=false, expected=true
+general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	Values differ: actual=7, expected=2
+general/an-object-with-more-than-65535-properties.js	fail	error	the first property: actual=undefined, expected=0
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=a
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	Values differ: actual=1, expected=a
+general/array-filled-from-the-end-keeps-the-attributes-of-its-elements.js	fail	error	Values differ: actual=changed, expected=ro
+general/array-iteration-modified-after-an-iteration.js	fail	error	Array length: actual=2, expected=1
+general/array-iterator-reentrant-length.js	fail	error	Values differ: actual=b, expected=a
+general/array-literal-spread-of-each-kind-of-array.js	fail	error	Array[2]: actual=undefined, expected=inherited
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Array length: actual=2, expected=3
+general/async-function-return-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/async-generator-return-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/async-generator-throw-during-return-unwrap.js	fail	error	Array length: actual=1, expected=3
+general/async-generator-yield-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	a count of two: actual=0, expected=2
+general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument must be an integral Number
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	Values differ: actual=0, expected=1
+general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/built-in-constructors-take-the-prototype-of-new-target.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	assignment to a read-only property of a with scope: actual=no error, expected=TypeError
+general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
+general/cross-realm-join-cycle.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	Values differ: actual=false, expected=true
+general/current-realm-array-species-getter.js	fail	error	Values differ: actual=0, expected=1
+general/current-realm-array-species-inherited-getter.js	fail	error	Values differ: actual=, expected=
+general/current-realm-array-species-is-not-a-constructor.js	fail	error	Values differ: actual=false, expected=true
+general/current-realm-array-species-value.js	fail	error	Values differ: actual=false, expected=true
+general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	Array[0]: actual=param, expected=field
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	a replaced next method of Map iterators[0]: actual=k, expected=v
+general/foreign-lazy-has-instance.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/foreign-promise-await.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	Values differ: actual=2, expected=0
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
+general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
+general/generator-nested-return.js	fail	error	Values differ: actual=second, expected=first
+general/getter-of-caller.js	fail	error	TypeError: Cannot get property of null
+general/global-declaration-error-order.js	fail	assert	Values differ: actual=function Test262Error() { [native code] }, expected=function SyntaxError() { [native code] }
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	the trap called by the stores: actual=0, expected=23
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	the setter called by the stores: actual=0, expected=23
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	Values differ: actual=false, expected=true
+general/instanceof-sees-changes-after-a-cached-check.js	fail	error	TypeError: instanceof prototype is not an object
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError:
+general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
+general/joins-of-arrays-of-strings.js	fail	error	Values differ: actual=a-a+b, expected=a-
+general/lengths-of-objects-read-at-a-warm-site.js	fail	error	Values differ: actual=undefined, expected=0
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	timeout	Test timed out
+general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught Error: $262.IsHTMLDDA is not supported by this engine
+general/many-top-level-declarations-and-private-names.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+general/map-and-object-fromentries-read-each-entry-in-order.js	fail	error	Values differ: actual=undefined, expected=v0
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	Values differ: actual=70, expected=38
+general/mapped-arguments-for-a-method-called-apply.js	fail	error	Values differ: actual=false, expected=true
+general/mapped-arguments-outlive-the-call.js	fail	error	Values differ: actual=1, expected=2
+general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	Values differ: actual=2, expected=4
+general/masked-stores-through-a-post-incremented-index.js	fail	error	a store into a frozen array: actual=false, expected=true
+general/math-functions-of-numbers-match-their-general-calls.js	fail	error	max: actual=0, expected=0
+general/nested-bound-function-calls.js	fail	error	Error: porffor: out of memory (span 45 pages; heap_top=2147295232)
+general/normalize-of-long-runs-of-combining-marks-also-across-the-chunks-of-a-long-string.js	fail	error	Values differ: actual=false, expected=true
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	Values differ: actual=??, expected=e??
+general/number-parsefloat-and-number-parseint-are-the-globals.js	fail	error	Values differ: actual=false, expected=true
+general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	Values differ: actual=[object number], expected=[object object]
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object boolean], expected=[object object]
+general/own-keys-of-many-scattered-indices-in-ascending-order.js	fail	error	number of keys: actual=34465, expected=100001
+general/packed-array-elements.js	fail	error	Values differ: actual=true, expected=false
+general/packed-array-iteration-override.js	fail	error	Values differ: actual=20, expected=2
+general/padstart-and-padend-of-short-strings.js	fail	error	Error: porffor: out of memory (span 262144 pages; heap_top=1531904)
+general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+general/products-and-sums-of-products-stored-into-elements.js	fail	error	a store into a frozen array: actual=false, expected=true
+general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
+general/promise-job-realm-after-revocation.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	Array length: actual=0, expected=2
+general/regexp-input-after-subclass-match.js	fail	error	TypeError: RegExp legacy static properties are unavailable after a subclass match
+general/regexp-legacy-properties-after-cross-realm-exec.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-legacy-static-property-order-and-identity.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-literal-offsets-and-result-storage.js	fail	error	TypeError: Cannot get property of null
+general/regexp-match-results-made-in-turn-by-two-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+general/return-before-super-inside-try.js	fail	error	Array length: actual=2, expected=1
+general/revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: ShadowRealm is not defined
+general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444424000000000000000, expected=314404114120102000000000000000000000000
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\?, expected=\\u2028
+general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	Values differ: actual=1, expected=0
+general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Values differ: actual=6, expected=5
+general/stores-at-the-length-of-an-array-with-room.js	fail	error	Values differ: actual=6, expected=5
+general/stores-to-literal-indices.js	fail	error	Array length: actual=0, expected=1
+general/string-concatenation-conversion-order.js	fail	error	Values differ: actual=false, expected=true
+general/string-of-a-symbol-with-a-lone-surrogate.js	fail	error	Values differ: actual=Symbol( ), expected=Symbol(?)
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	Expected an exception
+general/thenable-resolver-self-resolution-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+general/tofixed-and-toprecision-truncate-their-digit-counts.js	fail	error	toFixed of NaN digits: actual=2.500000, expected=3
+general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	the position in Reflect.ownKeys: actual=false, expected=true
+general/typed-array-lookup-stops-before-a-proxy.js	fail	error	unexpected lookup beyond the typed array
+general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	Array length: actual=3, expected=2
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=2
+global-variables/a-cached-global-assignment-does-not-write-a-read-only-property.js	fail	error	Values differ: actual=4, expected=3
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Array length: actual=1, expected=3
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=2, expected=3
+global-variables/cached-global-reads-see-a-redefined-or-deleted-property.js	fail	error	Values differ: actual=data, expected=getter
+global-variables/cached-globals-after-adding-and-deleting-properties.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+global-variables/class-fields-and-cached-sites-on-the-global-object.js	fail	error	the type of Map after the deletion: actual=function, expected=undefined
+global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
+global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/delete-resolves-global-binding.js	fail	error	Values differ: actual=0, expected=1
+global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+global-variables/single-arg-global-call-fusion.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function ReferenceError() { [native code] }
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Values differ: actual=1, expected=2
+global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: Dynamic code evaluation is not supported
+intl-collator/long-runs.js	fail	error	Values differ: actual=-1, expected=1
+intl-collator/numeric-order.js	fail	error	en: actual=false, expected=true
+intl-collator/search-collation.js	fail	error	Values differ: actual=eor, expected=default
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=true, expected=false
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	mixed date+time skeleton should complete missing day: actual=false, expected=true
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=1 ? 2, expected=1???2
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=June 15, 1 Anno Domini, expected=??1?6?15?
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=Wednesday, May ?, ? Reiwa, expected=???????????
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=43 BE, expected=-57 BE
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=March ? May 2024, expected=??????? ?? ????? ????
+intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=Thursday, January 1, 1970 at 0:00 AM, expected=1970?1?1???? 0:00 AM
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
+intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	Values differ: actual=1/1/1970, GMT, expected=1/1/1970, Greenwich Mean Time
+intl-datetimeformat/zone-name-through-alias.js	fail	error	Values differ: actual=GMT, expected=Greenwich Mean Time
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=English (United States), expected=American English
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1 year, 2 months, expected=??? ??????
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=1 hr, 2 min, 3 sec, expected=1 val. 2 min. 3 sek.
+intl-listformat/contextual-conjunctions.js	fail	error	Values differ: actual=???? and abc, expected=???? ?-abc
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-Latn-AT-u-nu-thai, expected=de-AT-u-nu-thai
+intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=1, expected=3
+intl-locale/region-overrides-without-region-data.js	fail	error	Values differ: actual=7, expected=1
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-t-a0-foo-b0-zzz-b0-aaa, expected=en-t-a0-foo-b0-aaa-b0-zzz
+intl-locale/variant-length.js	fail	timeout	Test timed out
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=12K, expected=elfu�12
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44?100????., expected=44????. ? 100????.
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3 ? 5 thousand, expected=3?5 thousand
+intl-numberformat/plural-forms.js	fail	error	Values differ: actual=1E3 meter, expected=1E3 ??????
+intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=-2 years, expected=?-?????
+intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=many, expected=one
+intl-pluralrules/exponent-directional-rounding.js	fail	error	Values differ: actual=many, expected=other
+intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	Values differ: actual=one, expected=other
+intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=one, expected=other
+intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=many, expected=other
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	Values differ: actual=yesterday, expected=??
+intl-segmenter/word-and-grapheme-indices.js	fail	error	Array length: actual=4, expected=10
+intl-segmenter/word-like-rule-status.js	fail	error	Values differ: actual=true, expected=false
+iteration-without-results/async-generator-await-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-collection-entries.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-helper-next.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-helper-return.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/builtin-result-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/destructure-foreign-collection-entries.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/generator-reentry-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/generator-result-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/map-entry-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	Values differ: actual=0, expected=1
+iteration-without-results/plain-array-for-of-close.js	fail	error	Values differ: actual=undefined, expected=20
+iteration-without-results/plain-array-from-close.js	fail	error	Values differ: actual=undefined, expected=20
+iteration-without-results/skipped-step-error-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+iteration-without-results/the-result-that-yield-passes-through-is-read-by-the-loop.js	fail	error	Array length: actual=3, expected=4
+iteration-without-results/yield-star-result-getter-resumption.js	fail	error	Array length: actual=3, expected=4
+json/a-gap-whose-copies-form-a-pair.js	fail	error	Values differ: actual=false, expected=true
+native-calls/a-native-function-called-during-a-native-construction-sees-no-new-target.js	fail	error	Values differ: actual=NaN, expected=0
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+native-calls/push-and-pop-on-other-receivers.js	fail	error	Values differ: actual=9, expected=undefined
+native-calls/synchronous-context.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+object-assign/elements-of-the-source.js	fail	error	Values differ: actual=true, expected=false
+object-assign/getter-mutating-the-source.js	fail	error	Values differ: actual=3, expected=2
+object-assign/inherited-read-only-property.js	fail	error	Values differ: actual=false, expected=true
+object-assign/inherited-setter.js	fail	error	Array length: actual=2, expected=1
+promises/allsettled-custom-resolve.js	fail	error	Array length: actual=0, expected=4
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Array length: actual=0, expected=1
+proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	Values differ: actual=0, expected=1
+proxy/class-fields-on-a-proxy-receiver.js	fail	error	Array length: actual=0, expected=1
+proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=2, expected=3
+proxy/global-assignment-around-getter.js	fail	error	Array length: actual=2, expected=4
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=7, expected=10
+proxy/instanceof-with-proxies.js	fail	error	Values differ: actual=false, expected=true
+proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	Array length: actual=0, expected=4
+reentry/array-arguments.js	fail	error	Values differ: actual=, expected=TypeError
+reentry/array-elements.js	fail	error	Values differ: actual=4, expected=3
+reentry/collections.js	fail	error	Values differ: actual=undefined, expected=1
+reentry/objects.js	fail	error	Values differ: actual=3, expected=2
+reentry/regexp.js	fail	error	Values differ: actual=false, expected=true
+regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	Values differ: actual=ab, expected=0
+regexp-literal-lending/method-getter.js	fail	error	Values differ: actual=0, expected=2
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=2, expected=4
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=0, expected=4
+regexp-literal-lending/symbol-methods.js	fail	error	Values differ: actual=2, expected=4
+regexp-modified/prototype-modified-during-split.js	fail	error	Array[0]: actual=a,b, expected=a
+regexp-modified/redefined-flag-getter.js	fail	error	Values differ: actual=g, expected=
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	RangeError: Regex backtrack stack overflow
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	Values differ: actual=true, expected=false
+regexp-result-storage/1-captures.js	fail	error	Values differ: actual=false, expected=true
+regexp-result-storage/16-captures.js	fail	error	Values differ: actual=false, expected=true
+regexp-result-storage/legacy-statics-groups.js	fail	error	Values differ: actual=, expected=o
+sort/short-length-returns-without-element-access.js	fail	error	Array length: actual=6, expected=1
+spread-arguments/lone-spread.js	fail	error	own iterator[0]: actual=1, expected=7
+string-appends/conversions-of-appended-values.js	fail	error	Values differ: actual=no error, expected=0123456789abcdefghijklmnopqrstuvwxyzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+string-mappings/html-attribute-quotes.js	fail	error	Values differ: actual=<a href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa …
+string-mappings/locale-case.js	fail	error	Values differ: actual=??, expected=?
+string-mappings/normalize-combining-marks.js	fail	error	Values differ: actual=false, expected=true
+tagged-template/optional-member-receiver.js	fail	error	TypeError: Cannot read properties of undefined (reading '0')
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/apply-with-a-typed-array.js	fail	error	Array length: actual=3, expected=2
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/bound-function.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/call-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/call-through-a-bound-function.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/indirect-and-proxy-tail-calls.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+tail-calls/spread-arguments-a-million-deep.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=, expected=1 is not a function
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	Error: Error: Received unexpected signal: SIGSEGV
+temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=gregory, expected=islamic-tbla
+temporal-namespace/date-to-instant.js	fail	error	TypeError:
+temporal-namespace/foreign-new-target.js	unmeasurable		Error: Uncaught Error: $262.createRealm is not supported by this engine
+temporal-namespace/own-property-order.js	fail	error	Array[0]: actual=ZonedDateTime, expected=Now
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: duration out of range
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true
+temporal-time-zones/iana-dot-segments.js	fail	error	RangeError: invalid ISO 8601 string
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	total day -1h from 2011-12-31: actual=false, expected=true
+typed-array/constant-index-fast-path.js	fail	error	Values differ: actual=3.5, expected=undefined
+typed-array/element-access.js	fail	error	Values differ: actual=5, expected=undefined
+typed-array/immutable-element-descriptors.js	fail	error	Values differ: actual=true, expected=false
+typed-array/immutable-element-store.js	fail	error	Values differ: actual=3, expected=0
+typed-array/length.js	fail	error	Values differ: actual=2, expected=99
+typedarray-apply/apply-observables.js	fail	error	Values differ: actual=ABCD, expected=AB
+using/async-dispose-sync-between-nulls.js	fail	error	Array[2]: actual=t2:2, expected=stack-done
+weak-collections/getorinsertcomputed-checks-the-key-and-the-callback-first.js	fail	error	Values differ: actual=true, expected=false

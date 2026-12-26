@@ -2,7 +2,7 @@
 
 How closely do JavaScript engines follow ECMAScript, and what do they do with
 JavaScript written to break them? ComplyECMA runs the same three test suites on
-24 engines and publishes every single verdict:
+58 engines and publishes every single verdict:
 
 **<https://comply-ecma.kumagi.com/>**
 
@@ -10,7 +10,7 @@ JavaScript written to break them? ComplyECMA runs the same three test suites on
 |---|---|---|
 | `test262` | the official conformance suite, at a [pinned revision](results/test262-revision.txt) | 54,110 |
 | `scripts` | adversarial and regression scripts of [Ekuma](https://github.com/hajimehoshi/ekuma) | 915 |
-| `enginetests` | regression tests of twelve engine projects, [curated](enginetests/SOURCES.md) | 13,635 |
+| `enginetests` | regression tests of 26 engine projects, [curated](enginetests/SOURCES.md) | 20,720 |
 
 The site shows the last two together as "stress tests", sorted into 16 categories by what
 they test (`scripts/categories.py`).
@@ -36,6 +36,10 @@ Some engines need more to build: Boa, Nova, Lumen and quickjs-oxide a Rust
 toolchain (rustup); Hermes and JerryScript CMake; Kiesel, Goja and go-quickjs fetch Zig
 or Go themselves. jillclimb fetches Bazel, which brings compilers of its own (several GB).
 Prebuilt and quick to try: `bun`, `llrt`, `graaljs`, `beastjs`, `rhino`, `nashorn`.
+The 34 engines with `install: zoo` are built in containers by the recipes of
+[javascript-zoo](https://github.com/ivankra/javascript-zoo) and need only podman or
+docker, but a lot of disk space: up to 10 GB for one engine. EchoJS and Wine also run in
+a container (`tools/zoo/box/in.sh`).
 
 Expect the same verdicts, except on a slow machine: a few tests come close to the
 limits on time and then fail with "timed out" or "killed by SIGKILL". Building all
@@ -66,7 +70,7 @@ python3 -m http.server -d report
 | `results/memory.json` | what `memory/measure.py` found |
 | `agents/` | how to run each engine under [eshost](https://github.com/tc39/eshost) |
 | `corpus/` | harness files the tests load, and the inputs to rebuild the suite |
-| `tools/` | command-line runners for engines without a suitable one |
+| `tools/` | command-line runners for engines without a suitable one, and our changes to the zoo's recipes (`tools/zoo/`) |
 | `scripts/` | everything else, see below |
 
 Raw measurements (about 1 GB) and the generated site are not included.

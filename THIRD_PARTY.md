@@ -21,6 +21,20 @@ texts are in [enginetests/licenses/](enginetests/licenses/), and every file in
 | `…/quickjs` | QuickJS-NG | MIT |
 | `…/nova` | Nova | MPL-2.0 |
 | `…/v7/large_ast.js` | Cesanta V7 | GPL-2.0-only |
+| `…/ant` | Ant | MIT |
+| `…/brimstone` | Brimstone | MIT |
+| `…/chakracore` | ChakraCore | MIT |
+| `…/echojs` | EchoJS | MIT |
+| `…/jint` | Jint | BSD-2-Clause |
+| `…/kodjodevf` | js_interpreter, by kodjodevf | MIT |
+| `…/lebjs` | LebJS | Apache-2.0 |
+| `…/libjs` | LibJS, of Ladybird | BSD-2-Clause |
+| `…/njs`, `…/njs-unit` | njs | BSD-2-Clause |
+| `…/otto` | otto | MIT |
+| `…/primjs` | PrimJS, of Lynx | Apache-2.0 |
+| `…/sandboxjs` | SandboxJS | MIT |
+| `…/ssrlive` | ssrlive/javascript | MIT |
+| `…/yantra` | YantraJS | Apache-2.0 |
 | `suite-src/scripts`, `corpus/scripts-harness` | Ekuma, testdata/scripts | 0BSD |
 
 **Changes.** The tests are modified copies: `scripts/curate_enginetests.py` puts
@@ -33,6 +47,8 @@ made files of them that check the script's value.
 that name (BSD-3-Clause), `quickjs.js` QuickJS-NG's `assert.js` (MIT),
 `graaljs.js` GraalJS's `assert.js` (UPL-1.0), `sm-*.js` Mozilla's shell helpers
 (MPL-2.0), `tools/goquickjs-run/` go-quickjs's test262 runner (MIT), and
+`tools/zoo/` recipes and shells of
+[javascript-zoo](https://github.com/ivankra/javascript-zoo) (MIT, Ivan Krasilnikov) that we changed, and
 `tools/jillclimb-run/main.rs` jillclimb's conformance embedder (Apache-2.0,
 Copyright 2026 OpenAI). The
 wordmark's outlines are traced from Adwaita Sans (OFL-1.1), and the site's font

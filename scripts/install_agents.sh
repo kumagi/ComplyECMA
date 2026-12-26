@@ -16,7 +16,7 @@ E="$JSE/tools/test262-harness/node_modules/eshost/lib"
 # Everything in lib/agents/ becomes a host type, so shared code stays in lib/.
 for f in "$SRC"/*; do
   case "$(basename "$f")" in
-    cli-agent.js|vm-agent.js|runtime-lib.js|host-vm.cjs|host-eval.cjs|dependencies.js|write-sources.js) cp "$f" "$E/" ;;
+    cli-agent.js|shells.js|vm-agent.js|runtime-lib.js|host-vm.cjs|host-eval.cjs|dependencies.js|write-sources.js) cp "$f" "$E/" ;;
     *) cp "$f" "$E/agents/" ;;
   esac
 done

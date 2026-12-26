@@ -15,8 +15,10 @@
   def("parse", function (code) { Function(code); });
   def("syntaxParse", function (code) { Function(code); });
   def("compile", function (code) { Function(code); });
-  Object.defineProperty(g, "objectEmulatingUndefined", { configurable: true,
-    get: function () { var v = $262.IsHTMLDDA; return function () { return v; }; } });
+  try {  // DMDScript has no defineProperty
+    Object.defineProperty(g, "objectEmulatingUndefined", { configurable: true,
+      get: function () { var v = $262.IsHTMLDDA; return function () { return v; }; } });
+  } catch (e) {}
   // Compare classes, not message texts.
   if (typeof g.assertErrorMessage === "function") {
     g.assertErrorMessage = function (f, ctor) {

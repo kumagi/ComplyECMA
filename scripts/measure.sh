@@ -9,6 +9,9 @@ set -uo pipefail
 JSE="${JSE:-$HOME/develop/jsengines}"
 export PATH="$JSE/node/bin:$JSE/jre/bin:$PATH"
 # Mozilla's Date tests compute their expectations for US Pacific time.
+export DOTNET_ROOT="$JSE/zoo/dotnet"
+# .NET starts a dozen threads for every short run otherwise.
+export DOTNET_PROCESSOR_COUNT=2 DOTNET_gcConcurrent=0
 export TZ=America/Los_Angeles LANG=C.UTF-8 LC_ALL=C.UTF-8
 OUT="$1"; shift
 mkdir -p "$OUT" "$JSE/tools/run"
@@ -33,6 +36,8 @@ declare -A BIN=([node]=node/bin/node [bun]=bun/bun [goja]=goja/bin/goja
 
 run() {
   local id="${1%%:*}" suite="${1#*:}" out="$OUT/${1%%:*}.${1#*:}" extra=() pat
+  # A core limit of one byte, not 0: only that keeps the kernel from handing every crash to
+  # the system's crash reporter, which takes a second for each and one at a time.
   # dash takes one ulimit option per call. exec, so the harness timeout kills the engine itself; the limits catch
   # what it cannot: 60 s of CPU and 3 GB of memory per test. LLRT's allocator reserves
   # more address space than any data limit allows, so only the cgroup below bounds it.
@@ -40,13 +45,14 @@ run() {
   [ "$id" = llrt ] && mem=
   # Of the limit, SpiderMonkey's reservation for compiled code alone takes 2 GB.
   [ "$id" = spidermonkey ] && mem='ulimit -d 5000000;'
+  case "$id" in brimstone|libjs) mem='ulimit -d 12000000;' ;; esac   # reserve their heap in one piece
   if systemd-run --user --scope -q true 2>/dev/null; then
     cage=(systemd-run --user --scope -q -p MemoryMax="$MEM" -p MemorySwapMax=0 -p OOMPolicy=continue)
   elif [ "$id" = llrt ]; then echo "SKIP $1 (no cgroup to bound its memory)"; return; fi
-  local w="$JSE/tools/run/$id.sh" bin="$JSE/${BIN[$id]}"
+  local w="$JSE/tools/run/$id.sh" bin="$JSE/${BIN[$id]:-zoo/$id/run}"  # tools/zoo puts its builds there
   case "$id" in quickjsorig) [ -x "$bin" ] || bin="$JSE/quickjs-orig-bin/qjs" ;; esac
   [ -x "$bin" ] || { echo "SKIP $1 (no binary)"; return; }
-  printf '#!/bin/sh\nulimit -t 60; %s ulimit -c 0\nunset JAVA_TOOL_OPTIONS\nexec "%s" "$@"\n' "$mem" "$bin" > "$w.$$.${suite%%=*}" && chmod +x "$w.$$.${suite%%=*}" && mv "$w.$$.${suite%%=*}" "$w"
+  printf '#!/bin/sh\nulimit -t 60; %s\nunset JAVA_TOOL_OPTIONS\nexec prlimit --core=1:1 "%s" "$@"\n' "$mem" "$bin" > "$w.$$.${suite%%=*}" && chmod +x "$w.$$.${suite%%=*}" && mv "$w.$$.${suite%%=*}" "$w"
   [ "$id" = nova ] && extra+=(--host-args "eval -n")
   case "$suite" in
     test262) cd "$JSE/test262"; pat='test/**/*.js' ;;
@@ -57,7 +63,8 @@ run() {
     enginetests) cd "$JSE"; pat="$JSE/enginetests/tests/**/*.js"
       extra+=(--includes-dir "$JSE/enginetests/harness") ;;
     etree=*) cd "$JSE"; pat="${suite#etree=}/enginetests/tests/**/*.js"; out="$OUT/$id.enginetests"
-      extra+=(--includes-dir "$JSE/enginetests/harness") ;;
+      local h="${suite#etree=}/enginetests/harness"; [ -d "$h" ] || h="$JSE/enginetests/harness"
+      extra+=(--includes-dir "$h") ;;
     stree=*) cd "$JSE"; pat="${suite#stree=}/testdata/scripts/**/*.js"; out="$OUT/$id.scripts"
       extra+=(--includes-dir "$JSE/scripts-suite/harness") ;;
     tree=*) cd "${suite#tree=}"; pat='test/**/*.js'; out="$OUT/$id" ;;

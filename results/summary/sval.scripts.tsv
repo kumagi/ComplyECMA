@@ -1,0 +1,274 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=object, expected=function
+arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	RangeError: Maximum call stack size exceeded
+arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: Unexpected identifier 'arguments'
+arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=1, expected=10
+arguments/super-call-from-an-async-arrow.js	fail	error	TypeError: yield* (intermediate value) , t.find.set , t.find.set , l)(intermediate value) is not iterable
+arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: Identifier 'self' has already been declared
+array-hole-store/hole-store.js	fail	error	RangeError: Maximum call stack size exceeded
+array-length/stores-to-receivers-that-are-not-plain-arrays.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	RangeError: Maximum call stack size exceeded
+array-methods/shift-on-sparse-private-arrays.js	fail	error	TypeError: Cannot set property 1 of [object Array] which has only a getter
+array-methods/to-locale-string-cross-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	Array length: actual=8, expected=7
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[3]: actual=key target, expected=get
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=9, expected=14
+assignment/append-plain-object-index.js	fail	error	Values differ: actual=1, expected=undefined
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=0, expected=1
+assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true
+assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=2, expected=1
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	timeout	Test timed out
+bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: Unexpected token
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	Values differ: actual=number, expected=function
+captured-variables/discarded-updates.js	fail	error	Values differ: actual=false, expected=true
+captured-variables/generator-loop-and-outer-cells.js	fail	error	Array[0]: actual=3, expected=1
+captured-variables/parameter-assigned-by-eval-in-a-nested-function.js	fail	error	Values differ: actual=1, expected=5
+captured-variables/parameter-assigned-by-eval.js	fail	error	Values differ: actual=1, expected=4
+captured-variables/parameter-assigned-through-arguments.js	fail	error	Values differ: actual=1, expected=7
+captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	Array[0]: actual=3, expected=1
+captured-variables/per-iteration-bindings.js	fail	error	Array[2]: actual=102, expected=100
+captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: Unexpected identifier 'x'
+class-fields/define-on-returned-objects.js	fail	error	Values differ: actual=undefined, expected=1
+class-fields/literal-initializers.js	fail	error	Values differ: actual=undefined, expected=5
+class-inline-new/inline-new.js	fail	error	Values differ: actual=false, expected=true
+date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0
+date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000
+date/month-carry-is-exact.js	fail	error	RangeError: Invalid time value
+destructuring/plain-array-close.js	fail	error	RangeError: Maximum call stack size exceeded
+destructuring/plain-array-step-throws.js	fail	error	Values differ: actual=true, expected=false
+direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	Values differ: actual=undefined, expected=function
+direct-eval/a-call-does-not-see-the-eval-scope-of-an-earlier-call.js	fail	error	ReferenceError: x is not defined
+direct-eval/arguments-in-class-static-block.js	fail	error	Values differ: actual=ReferenceError, expected=SyntaxError
+direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: Identifier 'arguments' has already been declared
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	Values differ: actual=string, expected=function
+direct-eval/closures-made-by-eval-code-outlive-the-caller.js	fail	error	ReferenceError: count is not defined
+direct-eval/declarations-in-catch-clauses.js	fail	error	Values differ: actual=number, expected=function
+direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=function, expected=number
+direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	Values differ: actual=function, expected=number
+direct-eval/one-source-at-one-site-sees-the-current-values.js	fail	error	ReferenceError: x is not defined
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	Values differ: actual=none, expected=param
+direct-eval/spread-calls-of-eval.js	fail	error	ReferenceError: x is not defined
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: Invalid or unexpected token
+direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
+dynamic-function-cache/cache-observables.js	fail	error	Values differ: actual=false, expected=true
+for-await-close/non-object-result.js	fail	error	Expected iterator closing to reject
+for-await-close/throw.js	fail	error	Expected iterator closing to reject
+for-in/array-keys-and-two-prototypes.js	fail	error	Array[2]: actual=2, expected=a
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Array[1]: actual=1, expected=2
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array length: actual=3, expected=4
+for-in/proxy-as-a-prototype.js	fail	error	Array[1]: actual=getPrototypeOf, expected=gopd:b
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	shadowing chain calls getPrototypeOf once: actual=2, expected=1
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=1.0000000000000001e+23, expected=1e+23
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	assert	ReferenceError: assert is not defined
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	Values differ: actual=function f() {}, expected=1
+general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	ReferenceError: x is not defined
+general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	Values differ: actual=5, expected=0
+general/a-subclass-of-map-or-set-made-from-a-map-or-set-calls-its-adder.js	fail	error	Array length: actual=0, expected=2
+general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	Values differ: actual=7, expected=2
+general/accessor-import-meta.js	fail	error	SyntaxError: Cannot use 'import.meta' outside a module (50:0)
+general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	Array[0]: actual=undefined, expected=1
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	SyntaxError: Unexpected token
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	Values differ: actual=1, expected=a
+general/array-iteration-modified-after-an-iteration.js	fail	assert	TypeError: assert.compareArray is not a function
+general/array-iterator-cache-observes-data-slot-writes.js	fail	assert	TypeError: assert.sameValue is not a function
+general/array-literal-spread-of-each-kind-of-array.js	fail	error	RangeError: Maximum call stack size exceeded
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	Values differ: actual=true, expected=false
+general/arrow-function-own-keys.js	fail	error	Array length: actual=5, expected=3
+general/async-function-return-resolution-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/async-generator-return-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/async-generator-throw-during-return-unwrap.js	fail	error	Array length: actual=1, expected=3
+general/async-generator-yield-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	the resolutions[0]: actual=3ok, expected=0ok
+general/atomics-pause-arguments.js	fail	error	TypeError: Atomics.pause argument must be undefined or an integer
+general/binary-constructor-prototype-falls-back-to-another-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/binary-first-use-after-global-mutations.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	SyntaxError: Identifier 'arguments' has already been declared
+general/built-in-constructors-take-the-prototype-of-new-target.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/builtin-namespace-first-use-in-another-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: Invalid regular expression: /qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq …
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError
+general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	Array[0]: actual=3, expected=0
+general/computed-property-store-value-survives-key-conversion.js	fail	error	Values differ: actual=9, expected=1
+general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=8, expected=9
+general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Uncaught exception: Error: $262.IsHTMLDDA is not supported by this engine
+general/conditions-compare-with-a-local-named-undefined.js	fail	error	Values differ: actual=different, expected=equal
+general/cross-realm-join-cycle.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/delete-of-a-super-property-before-super.js	fail	error	Array[0]: actual=key, expected=ReferenceError
+general/fill-through-a-setter-on-the-prototype.js	fail	error	RangeError: Maximum call stack size exceeded
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	RangeError: Maximum call stack size exceeded
+general/foreign-lazy-has-instance.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/foreign-promise-await.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/forward-ctor-cache-respects-overridden-apply.js	fail	error	RangeError: Maximum call stack size exceeded
+general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	assert	TypeError: assert.sameValue is not a function
+general/freeze-of-an-object-with-its-own-shape-after-a-cached-store.js	fail	error	Values differ: actual=undefined, expected=TypeError
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5
+general/generator-delegated-return-destructuring.js	fail	error	Array length: actual=1, expected=2
+general/generator-nested-return.js	fail	error	Values differ: actual=second, expected=first
+general/getter-of-caller.js	fail	error	TypeError: Cannot read properties of undefined (reading 'get')
+general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }
+general/global-lexical-bindings-throw-before-initialization-on-every-access.js	fail	error	the first write: actual=false, expected=true
+general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	Error: Uncaught exception: 2
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	RangeError: Maximum call stack size exceeded
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	the setter called by the stores: actual=NaN, expected=undefined
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	TypeError: (intermediate value).chunks is not a function
+general/iterator-includes-non-number-skip.js	fail	error	Values differ: actual=false, expected=true
+general/let-per-iteration-and-closures.js	fail	error	Array[0]: actual=3, expected=0
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	Error: killed by SIGKILL
+general/loop-conditions-of-each-kind.js	unmeasurable		Error: Uncaught exception: Error: $262.IsHTMLDDA is not supported by this engine
+general/many-top-level-declarations-and-private-names.js	fail	error	Values differ: actual=undefined, expected=function
+general/mapped-arguments-for-a-method-called-apply.js	fail	error	TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them
+general/mapped-arguments-outlive-the-call.js	fail	error	Values differ: actual=1, expected=2
+general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	Values differ: actual=2, expected=4
+general/method-call-on-a-local-keeps-the-object-the-method-was-read-from.js	fail	error	SyntaxError: Identifier 'self' has already been declared
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Array length: actual=6, expected=5
+general/object-prototype-is-immutable-across-realms.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	Values differ: actual=[object number], expected=[object object]
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	Values differ: actual=[object boolean], expected=[object object]
+general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=abs, expected=E
+general/packed-array-elements.js	fail	error	TypeError: Cannot read properties of undefined (reading 'push')
+general/pending-revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/promise-combinator-element-settlement-return-value.js	fail	error	Values differ: actual=undefined, expected=[object Object]
+general/promise-job-realm-after-revocation.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/promise-reaction-self-resolution-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-input-after-subclass-match.js	fail	error	Values differ: actual=false, expected=true
+general/regexp-legacy-properties-after-cross-realm-exec.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/regexp-legacy-static-property-order-and-identity.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/regexp-match-results-made-in-turn-by-two-realms.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	Array length: actual=3, expected=2
+general/repeated-stores-with-string-keys-that-are-array-indices.js	fail	error	the setter called by the stores to a hole: actual=xy, expected=undefined
+general/return-before-super-inside-try.js	fail	error	Array length: actual=0, expected=1
+general/return-value-survives-iterator-close.js	fail	error	Values differ: actual=[object Object], expected=1
+general/revoked-promise-handler-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	ReferenceError: ShadowRealm is not defined
+general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444424000000000000000, expected=314404114120102000000000000000000000000
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	error	Error: killed by SIGKILL
+general/template-literals.js	fail	error	Values differ: actual=<A|1|ignored2>, expected=<A|1|B2>
+general/thenable-resolver-self-resolution-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+general/with-scope-outside-a-block-binding.js	fail	error	Values differ: actual=3, expected=[object Object]
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=2
+global-variables/a-cached-global-assignment-does-not-write-a-read-only-property.js	fail	error	Values differ: actual=4, expected=3
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	Array[1]: actual=rhs, expected=true
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	Array length: actual=4, expected=3
+global-variables/cached-globals-after-adding-and-deleting-properties.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	Values differ: actual=property 2, expected=binding
+global-variables/cached-globals-see-the-global-object-get-dense-elements.js	fail	error	Values differ: actual=2, expected=3
+global-variables/cached-globals-see-the-global-object-grow.js	fail	error	Values differ: actual=2, expected=3
+global-variables/class-fields-and-cached-sites-on-the-global-object.js	fail	error	a cached store to undefined: actual=, expected=TypeError
+global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true
+global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+global-variables/delete-of-built-in-globals-before-and-after-their-first-read.js	fail	error	the deletion of NaN in strict code: actual=, expected=TypeError
+global-variables/delete-resolves-global-binding.js	fail	error	SyntaxError: Delete of an unqualified identifier in strict mode
+global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+global-variables/enumeration-of-the-global-object.js	fail	error	the inherited WeakSet in for-in: actual=1, expected=0
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	Values differ: actual=1, expected=2
+global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	Values differ: actual=undefined, expected=ReferenceError
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=th-u-co-emoji, expected=th
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	fsd=1 sub-100ms collapsed: actual=00:00:00.0 – 00:00:00.0, expected=00:00:00.0
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=01 – 02, expected=01 – 02
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=令和6年٥月١٠日金曜日, expected=令和٦年٥月١٠日金曜日
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین, expected=فروردین تا خرداد ۱۴۰۳
+intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 午前12:00, expected=1970年1月1日木曜日 午前12:00
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }
+intl-datetimeformat/week-year-pattern.js	fail	error	Error: #
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan)
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit
+intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai
+intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=4, expected=3
+intl-locale/region-overrides-without-region-data.js	fail	error	Array length: actual=2, expected=1
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7
+intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23
+intl-locale/variant-length.js	fail	error	Values differ: actual=undefined, expected=12345678
+intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00)
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand
+intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان
+intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=many, expected=one
+intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=two
+intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=many
+iteration-without-results/async-generator-await-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-collection-entries.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-helper-next.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/borrowed-helper-return.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/builtin-result-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/destructure-foreign-collection-entries.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/generator-reentry-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/generator-result-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/map-entry-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	RangeError:
+iteration-without-results/plain-array-for-of-close.js	fail	error	RangeError: Maximum call stack size exceeded
+iteration-without-results/plain-array-from-close.js	fail	error	RangeError: Maximum call stack size exceeded
+iteration-without-results/skipped-step-error-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+iteration-without-results/the-result-that-yield-passes-through-is-read-by-the-loop.js	fail	error	Array length: actual=9, expected=4
+iteration-without-results/yield-star-result-getter-resumption.js	fail	error	Array length: actual=3, expected=4
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+native-calls/push-and-pop-on-other-receivers.js	fail	error	
+native-calls/synchronous-context.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+object-assign-merge/assign-observables.js	fail	error	SyntaxError: Identifier 'self' has already been declared
+object-assign/elements-of-the-source.js	fail	error	RangeError: Maximum call stack size exceeded
+object-assign/proto-key.js	fail	error	Values differ: actual=undefined, expected=3
+promises/allsettled-custom-resolve.js	fail	error	TypeError: Cannot read properties of undefined (reading 'call')
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	RangeError: Maximum call stack size exceeded
+proxy/class-fields-on-a-proxy-receiver.js	fail	error	Array length: actual=2, expected=1
+proxy/for-in-over-a-proxy.js	fail	error	Array length: actual=7, expected=5
+proxy/global-assignment-around-getter.js	fail	error	Array length: actual=3, expected=4
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	Array length: actual=9, expected=10
+proxy/private-fields-are-no-own-keys.js	fail	error	Values differ: actual=1, expected=0
+proxy/super-property-accesses-with-a-proxy-as-the-prototype-of-the-home-object.js	fail	error	RangeError: Maximum call stack size exceeded
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: Unexpected identifier 'resource'
+reentry/array-elements.js	fail	error	TypeError: seen.push is not a function
+reentry/collections.js	fail	error	Values differ: actual=0, expected=2
+reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	SyntaxError: Delete of an unqualified identifier in strict mode
+reentry/objects.js	fail	error	Values differ: actual=false, expected=true
+regexp-modified/subclass.js	fail	error	Values differ: actual=xabab, expected=axax
+spread-arguments/lone-spread.js	fail	error	ReferenceError: arr is not defined
+string-appends/hidden-readers-see-every-append.js	fail	error	ReferenceError: r is not defined
+super-inline/super-observables.js	fail	error	Values differ: actual=undefined, expected=2
+tagged-template/optional-member-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+tagged-template/with-receiver.js	fail	error	Values differ: actual=[object Object], expected=[object Object]
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/apply-with-a-typed-array.js	fail	error	Array length: actual=3, expected=2
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/call-through-a-bound-function.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/closure-of-a-per-iteration-binding.js	fail	error	Array[0]: actual=1, expected=0
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+tail-calls/spread-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=g is not a function, expected=1 is not a function
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RangeError: Maximum call stack size exceeded
+temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=islamic, expected=islamic-tbla
+temporal-calendars/unknown-era-order.js	fail	error	Values differ: actual=false, expected=true
+temporal-namespace/foreign-new-target.js	unmeasurable		Error: Uncaught exception: Error: $262.createRealm is not supported by this engine
+temporal-namespace/own-property-order.js	fail	error	Array[0]: actual=PlainMonthDay, expected=Now
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	Error: Uncaught exception: Error: Temporal error: Internal error: .
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: Temporal error: DateDuration and TimeDuration must agree if both are not zero.
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	total day -1h from 2011-12-31: actual=false, expected=true
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: (intermediate value).sliceToImmutable is not a function
+typed-array/immutable-element-descriptors.js	fail	error	TypeError: (intermediate value).transferToImmutable is not a function
+typed-array/immutable-element-store.js	fail	error	TypeError: (intermediate value).buffer.transferToImmutable is not a function
+typedarray-apply/apply-observables.js	fail	error	Values differ: actual=ABCD, expected=AB
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: Unexpected identifier 'a'
+using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: Unexpected identifier 'a'
+using/async-generator-return.js	fail	error	SyntaxError: Unexpected identifier 'a'
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	SyntaxError: Unexpected identifier 'a'
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	SyntaxError: Unexpected identifier 'v'
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	SyntaxError: Unexpected identifier 'a'

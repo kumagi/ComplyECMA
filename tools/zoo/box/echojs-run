@@ -1,0 +1,12 @@
+#!/bin/sh
+# ejs compiles ahead of time: build the file, then run it. Only inside the container of tools/zoo/box.
+# On some module cycles ejs loops for ever and writes warnings by the gigabyte, and the harness
+# kills only this script: so ejs gets its own time limit and its log is cut.
+t=$(mktemp -d); trap 'rm -rf "$t"' EXIT
+find /tmp -maxdepth 1 -name 'tmp.*' -mmin +5 -exec rm -rf {} + 2>/dev/null
+for f in "$@"; do :; done
+cd "$(dirname "$f")" || exit 2
+{ TMPDIR=$t timeout -k 1 25 /opt/echojs/bin/ejs -O0 -q --warn-on-undeclared -o "$t/a" "$(basename "$f")" 2>&1
+  echo $? > "$t/rc"; } | head -c 200000 > "$t/log"
+[ "$(cat "$t/rc" 2>/dev/null)" = 0 ] || { cat "$t/log" >&2; exit 1; }
+timeout -k 1 30 "$t/a"

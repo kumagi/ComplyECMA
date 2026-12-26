@@ -1,0 +1,826 @@
+arguments/a-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: unexpected character in expression
+arguments/alias-read-of-another-key-exposes-one-object.js	fail	error	SyntaxError: unexpected character in expression
+arguments/alias-reads-before-the-declaration.js	fail	error	SyntaxError: unexpected character in expression
+arguments/alias-reads-of-the-length-and-elements.js	fail	error	SyntaxError: unexpected character in expression
+arguments/alias-shadowed-in-a-block.js	fail	error	SyntaxError: unexpected character in expression
+arguments/alias-uses-other-than-reads-see-the-object.js	fail	error	Error: { message: "Values differ: actual=[object Array], expected=[object Arguments]" }
+arguments/annex-b-block-function-arguments.js	fail	error	SyntaxError: missing formal parameter
+arguments/apply-with-spread-this.js	fail	error	SyntaxError: unexpected character in expression
+arguments/forwarded-arguments-of-a-math-function-with-a-replaced-array-iterator-next.js	fail	error	SyntaxError: unexpected character in expression
+arguments/forwarded-object-identity.js	fail	error	SyntaxError: unexpected character in expression
+arguments/forwarded-object-writes.js	fail	error	SyntaxError: unexpected character in expression
+arguments/index-reads-after-key-conversion-grows-the-stack.js	fail	error	SyntaxError: unexpected character in expression
+arguments/indices-in-generators-and-async-functions.js	fail	error	SyntaxError: function name expected
+arguments/length-reads-after-the-object-exists-see-changes.js	fail	error	Error: { message: "Array[2]: actual=2, expected=7" }
+arguments/lexical-declarations-named-arguments.js	fail	error	SyntaxError: unexpected character in expression
+arguments/mapped-unmap-and-delete.js	fail	error	SyntaxError: unexpected character in expression
+arguments/optional-apply.js	fail	error	SyntaxError: unexpected character in expression
+arguments/reads-after-a-forwarding-call-exposes-the-object.js	fail	error	SyntaxError: unexpected character in expression
+arguments/reads-at-a-variable-index-see-writes-to-the-object.js	fail	error	Error: { message: "Values differ: actual=y, expected=written" }
+arguments/super-call-from-an-async-arrow.js	fail	error	SyntaxError: unexpected character in expression
+arguments/surplus-args-rest-and-leaf-calls.js	fail	error	SyntaxError: unexpected character in expression
+arguments/uses-other-than-reads-see-the-object.js	fail	error	SyntaxError: function name expected
+arguments/with-binding-in-forwarding-call.js	fail	error	SyntaxError: unexpected character in expression
+array-hole-store/hole-store.js	fail	error	Error: { message: "Values differ: actual=true, expected=false" }
+array-length/indices-around-int32-limit.js	fail	error	SyntaxError: unexpected character in expression
+array-length/sparse-single-step-decrement.js	fail	error	TypeError: invalid array subscript
+array-length/stores-of-values-that-are-not-smaller-index-numbers.js	fail	error	SyntaxError: unexpected character in expression
+array-length/stores-that-only-remove-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-length/stores-to-fixed-lengths-and-fixed-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-length/stores-to-receivers-that-are-not-plain-arrays.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/copies-of-each-kind-of-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/copies-of-short-arrays-and-of-long-arrays-cut-short.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/copies-read-holes-through-the-prototype-and-keep-the-length-read-first.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/copywithin-of-each-kind-of-elements-holes-and-accessors.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/fill-over-holes-prefixes-and-each-kind-of-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/filter-over-changing-match-rates.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/map-over-holes-and-callbacks-that-change-the-array.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/pop-and-method-call-add-fusion.js	fail	error	TypeError: not a function
+array-methods/push-pop-storage-transitions.js	fail	error	TypeError: not a function
+array-methods/reduce-sort-and-flatmap-over-each-kind-of-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/reverse-and-fill-of-each-kind-of-elements.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/shift-on-sparse-private-arrays.js	fail	error	Error: { message: "Values differ: actual=true, expected=false" }
+array-methods/sort-reentrant-throw-and-typedarray-resize.js	fail	error	TypeError: not a function
+array-methods/splice-of-long-arrays.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/spread-string-fast-path.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/to-locale-string-cross-realm.js	fail	error	SyntaxError: unexpected character in expression
+array-methods/to-locale-string.js	fail	error	SyntaxError: expecting ']'
+array-methods/unshift-of-long-arrays.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-array-destructuring-keeps-the-old-value-when-the-iterator-value-getter-throws.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-compound-member-assignment-stores-through-the-setter-that-coercion-installs.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-destructuring-store-calls-the-global-setter-that-the-source-getter-defines.js	fail	error	SyntaxError: unexpected character in expression
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	SyntaxError: unexpected character in expression
+assignment/append-plain-object-index.js	fail	error	SyntaxError: catch variable already exists
+assignment/assignment-results-read-from-the-variable.js	fail	error	SyntaxError: unexpected character in expression
+assignment/compound-add-accessors.js	fail	error	SyntaxError: expecting '('
+assignment/compound-add-super-instructions.js	fail	error	SyntaxError: expecting '}'
+assignment/compound-coercion-and-setter.js	fail	error	SyntaxError: unexpected character in expression
+assignment/computed-read-after-key-coercion.js	fail	error	SyntaxError: unexpected character in expression
+assignment/destructuring-resolves-global-before-getter.js	fail	error	SyntaxError: unexpected character in expression
+assignment/destructuring-rhs-retains-result.js	fail	error	SyntaxError: unexpected character in expression
+assignment/destructuring-source-assigned-to-target.js	fail	error	SyntaxError: unexpected character in expression
+assignment/direct-single-arg-call.js	fail	error	SyntaxError: expecting ','
+assignment/failed-strict-store-converts-key-once.js	fail	error	SyntaxError: unexpected character in expression
+assignment/keys-in-variables-are-read-before-the-value.js	fail	error	SyntaxError: unexpected character in expression
+assignment/logical-assignment-paths.js	fail	error	SyntaxError: unexpected character in expression
+assignment/member-reference-before-getter.js	fail	error	SyntaxError: invalid property name
+assignment/member-reference-before-value.js	fail	error	SyntaxError: unexpected character in expression
+assignment/packed-int-compound-updates.js	fail	error	SyntaxError: unexpected character in expression
+assignment/same-property-compound-updates.js	fail	error	Error: { message: "Expected an exception" }
+assignment/setter-observes-old-destination.js	fail	error	SyntaxError: unexpected character in expression
+assignment/strict-global-reference-before-coercion.js	fail	error	SyntaxError: unexpected character in expression
+assignment/throwing-setter-preserves-destination.js	fail	error	SyntaxError: unexpected character in expression
+assignment/uninitialized-captured-variable-preserves-destination.js	fail	error	SyntaxError: unexpected character in expression
+assignment/unresolvable-name-before-global-lexical.js	fail	error	SyntaxError: unexpected character in expression
+assignment/updates-of-literal-indices.js	fail	error	Error: { message: "Array length: actual=0, expected=2" }
+assignment/warm-element-updates.js	fail	error	SyntaxError: unexpected character in expression
+assignment/warm-property-updates.js	fail	error	Error: { message: "Expected an exception" }
+bigint-large-bits/a-value-that-already-fits-is-returned.js	fail	error	SyntaxError: expecting ','
+bigint/a-sum-accumulated-in-a-loop-carries-past-512-bits.js	fail	error	SyntaxError: unexpected character in expression
+bigint/a-sum-accumulated-with-a-product-reads-the-sum-first-and-converts-it-last.js	fail	error	SyntaxError: unexpected character in expression
+bigint/arithmetic-aliases.js	fail	error	SyntaxError: unexpected character in expression
+bigint/calling-a-huge-bigint-throws-a-typeerror.js	fail	error	SyntaxError: expecting ')'
+bigint/comparisons-with-numbers.js	fail	error	SyntaxError: unexpected character in expression
+bigint/int64-boundaries.js	fail	error	SyntaxError: expecting ','
+bigint/literals-across-word-boundaries.js	fail	error	SyntaxError: expecting ','
+bigint/map-and-set-keys.js	fail	error	SyntaxError: unexpected character in expression
+bigint/multiplication-results.js	fail	error	SyntaxError: unexpected character in expression
+bigint/right-shift-by-2-to-the-63.js	fail	error	SyntaxError: expecting ','
+bigint/values-saved-from-a-sum-accumulated-in-a-loop.js	fail	error	SyntaxError: unexpected character in expression
+builtins/regexp-literal-fastpath.js	fail	error	SyntaxError: invalid regular expression flags
+captured-variables/block-variable-assigned-by-a-call-that-throws.js	fail	error	SyntaxError: function name expected
+captured-variables/block-variable-assigned-by-a-closure-after-another-block.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/block-variable-of-a-region-that-throws.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/catch-parameter-declared-again-by-var.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/catch-shadowed-var-assigned-by-annex-b-block-function.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/default-values-that-refer-to-later-bindings.js	fail	error	SyntaxError: identifier expected
+captured-variables/discarded-updates.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/distinct-functions-without-upvalues.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/function-declarations-instantiated-together.js	fail	error	SyntaxError: expecting ';'
+captured-variables/generator-loop-and-outer-cells.js	fail	error	SyntaxError: function name expected
+captured-variables/generator-suspended-across-an-assignment.js	fail	error	SyntaxError: function name expected
+captured-variables/let-read-before-its-initialization.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/let-whose-initialization-a-switch-skips.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/locals-of-a-module-assigned-by-a-closure.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/locals-of-a-script-assigned-by-a-closure.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/locals-of-eval-code-assigned-by-a-closure.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
+captured-variables/loop-bounds-and-operands-that-change-during-the-loop.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/loop-variable-of-a-generator-that-returns.js	fail	error	SyntaxError: function name expected
+captured-variables/operand-before-global-getter.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/operand-before-unary-coercion.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-after-the-closure-is-created.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-by-a-nested-function.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-by-eval-in-a-nested-function.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-by-eval.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-in-a-with-statement.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-assigned-through-arguments.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/parameter-declared-again-by-var.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/per-iteration-bindings-of-the-loop-update.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/per-iteration-bindings.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/shared-cells-captured-out-of-order.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/this-before-and-after-super.js	fail	error	SyntaxError: unexpected character in expression
+captured-variables/variables-of-a-finally-region-that-throws.js	fail	error	SyntaxError: catch variable already exists
+class-fields/cached-definition-receivers.js	fail	error	SyntaxError: unexpected character in expression
+class-fields/define-on-returned-objects.js	fail	error	SyntaxError: unexpected character in expression
+class-fields/literal-initializers.js	fail	error	SyntaxError: unexpected character in expression
+class-inline-new/inline-new.js	fail	error	SyntaxError: unexpected character in expression
+class-inline-new/prototype-replaced-after-a-cached-new.js	fail	error	SyntaxError: unexpected character in expression
+concatenation-deque/deque.js	fail	error	TypeError: not a function
+concatenation-deque/wrapped-index-access.js	fail	error	SyntaxError: unexpected character in expression
+concatenation-memo/repeated-results-keep-their-contents.js	fail	error	SyntaxError: unexpected character in expression
+constant-array-literals/array-methods.js	fail	error	SyntaxError: unexpected character in expression
+constant-array-literals/changes-of-every-kind-leave-the-next-array-of-the-literal-unchanged.js	fail	error	SyntaxError: unexpected character in expression
+constant-array-literals/stores-into-elements.js	fail	error	Error: { message: "Array[0]: actual=1, expected=undefined" }
+date/make-day-large-year.js	fail	error	TypeError: not a function
+date/make-day-month-rounding-order.js	fail	error	SyntaxError: unexpected character in expression
+date/month-carry-is-exact.js	fail	error	TypeError: not a function
+date/parse-compact-utc-offset.js	fail	error	SyntaxError: unexpected character in expression
+destructuring/bindings-written-once-by-each-step.js	fail	error	SyntaxError: unexpected character in expression
+destructuring/duplicate-proto.js	fail	error	SyntaxError: unexpected character in expression
+destructuring/plain-array-close.js	fail	error	SyntaxError: unexpected character in expression
+destructuring/plain-array-step-throws.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/a-block-level-function-of-eval-code-is-hoisted-over-a-catch-parameter.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/a-call-does-not-see-the-eval-scope-of-an-earlier-call.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/a-lone-surrogate-in-the-source-joins-an-escaped-surrogate-into-a-pair.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/arguments-in-class-static-block.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/closures-made-by-eval-code-outlive-the-caller.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/declarations-in-catch-clauses.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/eval-declarations-in-parameter-defaults-shadow-the-name-of-a-function-expression.js	fail	error	SyntaxError: expecting ','
+direct-eval/eval-declarations-shadow-the-name-of-a-function-expression.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/generator-arguments.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/one-source-at-one-site-sees-the-current-values.js	fail	error	SyntaxError: unexpected character in expression
+direct-eval/one-source-at-two-sites-sees-the-scope-of-each.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/spread-calls-of-eval.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/strict-direct-eval-outer-eval-scope-this.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+direct-eval/var-in-a-function-created-by-eval.js	fail	error	SyntaxError: unexpected character in expression
+dynamic-function-cache/cache-observables.js	fail	error	SyntaxError: expecting ','
+for-await-close/non-object-result.js	fail	error	SyntaxError: invalid property name
+for-await-close/return-value.js	fail	error	SyntaxError: expecting ';'
+for-await-close/throw.js	fail	error	SyntaxError: invalid property name
+for-in/array-keys-and-two-prototypes.js	fail	error	SyntaxError: unexpected character in expression
+for-in/holes.js	fail	error	SyntaxError: unexpected character in expression
+for-in/keys-added-during-the-loop-come-up-only-from-prototypes.js	fail	error	Error: { message: "Array length: actual=2, expected=3" }
+for-in/keys-deleted-before-they-come-up-do-not-hide-the-keys-of-prototypes.js	fail	error	Error: { message: "Array[1]: actual=1, expected=2" }
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	SyntaxError: invalid lvalue
+for-in/own-keys-hide-the-keys-of-prototypes.js	fail	error	TypeError: unsupported additional properties
+for-in/prototype-that-changes-between-loops.js	fail	error	Error: { message: "Array length: actual=1, expected=2" }
+for-in/proxy-as-a-prototype.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+for-in/proxy-get-prototype-of-not-replayed.js	fail	error	SyntaxError: unexpected character in expression
+general/10-to-an-integer-power.js	fail	error	Error: { message: "Values differ: actual=1.0000000000000001e-303, expected=1e-303" }
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	TypeError: not a function
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: unexpected character in expression
+general/a-call-that-throws-leaves-the-variable-it-assigns-unchanged.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+general/a-function-of-another-realm-stays-in-its-realm-after-catching-an-exception-through-a-native-function.js	fail	error	SyntaxError: unexpected character in expression
+general/a-key-that-for-in-gives-for-an-array-index-has-the-length-of-its-string.js	fail	error	SyntaxError: unexpected character in expression
+general/a-literal-reads-the-variable-it-is-stored-to.js	fail	error	SyntaxError: unexpected character in expression
+general/a-long-chain-of-bound-functions.js	fail	error	Error: { message: "Values differ: actual=5, expected=1200001" }
+general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	error	SyntaxError: expected 'of' or 'in' in for control expression
+general/a-map-or-set-made-from-another-calls-replaced-iteration-methods.js	fail	error	SyntaxError: expecting '('
+general/a-map-or-set-made-from-another-has-its-entries-in-order.js	fail	error	SyntaxError: unexpected character in expression
+general/a-parenthesized-destructuring-target-does-not-name-its-default.js	fail	error	SyntaxError: invalid lvalue
+general/a-product-added-to-a-sum-in-a-loop-is-rounded-first.js	fail	error	SyntaxError: unexpected character in expression
+general/a-read-of-object-prototype-after-stores-before-its-first-use.js	fail	error	SyntaxError: unexpected character in expression
+general/a-set-made-from-an-array-keeps-its-keys-as-it-grows.js	fail	error	SyntaxError: unexpected character in expression
+general/a-store-to-object-prototype-before-its-first-use.js	fail	error	SyntaxError: unexpected character in expression
+general/a-subclass-of-map-or-set-made-from-a-map-or-set-calls-its-adder.js	fail	error	SyntaxError: unexpected character in expression
+general/a-tagged-template-in-a-loop-condition-is-one-site.js	fail	error	SyntaxError: expecting ';'
+general/a-weakmap-entry-through-replacements-and-deletions.js	fail	error	SyntaxError: unexpected character in expression
+general/accessor-import-meta.js	fail	error	SyntaxError: unexpected character in expression
+general/adding-the-empty-string-to-a-number.js	fail	error	SyntaxError: unexpected character in expression
+general/adding-the-empty-string-to-numbers-of-up-to-nine-characters-in-a-callback.js	fail	error	SyntaxError: unexpected character in expression
+general/an-array-literal-of-constants-is-a-new-array-each-time.js	fail	error	SyntaxError: expecting ','
+general/an-async-generator-queues-more-requests-than-it-yields.js	fail	error	SyntaxError: expecting ';'
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	SyntaxError: variable name expected
+general/an-object-with-more-than-65535-properties.js	fail	error	SyntaxError: unexpected character in expression
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	SyntaxError: unexpected character in expression
+general/appended-string-as-a-property-key-and-in-comparisons.js	fail	error	ReferenceError: variable 'Map' is not defined
+general/appending-non-ascii-strings-while-reading-the-length-and-the-end.js	fail	error	TypeError: not a function
+general/appending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: unexpected character in expression
+general/apply-snapshots-dense-array-elements.js	fail	error	SyntaxError: unexpected character in expression
+general/arguments-filled-from-the-end-keep-their-mapping.js	fail	error	TypeError: invalid array subscript
+general/arguments-passed-on-after-a-parameter-is-assigned.js	fail	error	SyntaxError: unexpected character in expression
+general/arguments-passed-on-after-a-parameter-is-declared-again.js	fail	error	SyntaxError: unexpected character in expression
+general/arguments-passed-on-past-a-parameter-default.js	fail	error	SyntaxError: expecting ','
+general/arguments-passed-on-through-super.js	fail	error	SyntaxError: unexpected character in expression
+general/array-filled-from-the-end-becomes-sparse-and-dense-again.js	fail	error	TypeError: invalid array subscript
+general/array-filled-from-the-end-keeps-the-attributes-of-its-elements.js	fail	error	TypeError: invalid array subscript
+general/array-filled-from-the-end.js	fail	error	TypeError: invalid array subscript
+general/array-from-array-like-too-long.js	fail	error	Expected test to throw error of type RangeError, got TypeError: not a function
+general/array-from-gets-the-iterator-method-once.js	fail	error	SyntaxError: invalid property name
+general/array-iteration-modified-after-an-iteration.js	fail	error	SyntaxError: unexpected character in expression
+general/array-iterator-cache-observes-data-slot-writes.js	fail	error	SyntaxError: expecting '('
+general/array-iterator-reentrant-length.js	fail	error	SyntaxError: unexpected character in expression
+general/array-length-after-a-cached-property-store.js	fail	error	SyntaxError: unexpected character in expression
+general/array-literal-spread-of-each-kind-of-array.js	fail	error	SyntaxError: unexpected character in expression
+general/array-methods.js	fail	error	SyntaxError: invalid lvalue
+general/array-rest-observes-getters-and-throwing-steps.js	fail	error	SyntaxError: unexpected character in expression
+general/array-skip-holes-proto-and-arraylike.js	fail	error	SyntaxError: unexpected character in expression
+general/array-with-a-few-holes.js	fail	error	TypeError: invalid array subscript
+general/arrow-function-own-keys.js	fail	error	SyntaxError: unexpected character in expression
+general/assignment-result-survives-a-setter.js	fail	error	SyntaxError: unexpected character in expression
+general/async-function-return-resolution-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	SyntaxError: expecting ';'
+general/async-generator-return-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/async-generator-throw-during-return-unwrap.js	fail	error	SyntaxError: invalid lvalue
+general/async-generator-yield-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	error	SyntaxError: unexpected character in expression
+general/atomics-pause-arguments.js	fail	error	ReferenceError: variable 'Atomics' is not defined
+general/await-captures-then-before-running-its-job.js	fail	error	SyntaxError: expecting ';'
+general/backward-walk-over-sparse-indices-among-elements.js	fail	error	TypeError: invalid array subscript
+general/bigint-addition-retains-operands-and-carry-results.js	fail	error	SyntaxError: expecting ']'
+general/bigint-asuintn-and-asintn-of-at-most-64-bits-on-values-beyond-64-bits.js	fail	error	SyntaxError: expecting ','
+general/bigint-steps-retain-prefix-and-postfix-values.js	fail	error	SyntaxError: expecting ']'
+general/bigint.js	fail	error	SyntaxError: expecting ','
+general/binary-constructor-prototype-falls-back-to-another-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/binary-first-use-after-global-mutations.js	fail	error	SyntaxError: unexpected character in expression
+general/bitand-shl-add-fusion.js	fail	error	SyntaxError: unexpected character in expression
+general/block-level-function-arguments-and-parameter-expressions.js	fail	error	SyntaxError: expecting ','
+general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	ReferenceError: variable 'Reflect' is not defined
+general/built-ins-close-an-iterator-when-their-callback-throws-or-they-stop-not-when-next-throws.js	fail	error	SyntaxError: catch variable already exists
+general/builtin-namespace-first-use-in-another-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/calls-of-one-line-functions-return-their-values-and-update-captured-variables.js	fail	error	SyntaxError: expecting ','
+general/calls-without-a-receiver-from-a-function-pass-undefined-or-the-global-object-as-this.js	fail	error	Error: { message: "the second call: actual=false, expected=true" }
+general/case-insensitive-regexp-search-for-a-long-literal-that-almost-matches-everywhere.js	fail	error	SyntaxError: unexpected character in expression
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	SyntaxError: unexpected character in expression
+general/class-with-fields-accessors-and-inheritance.js	fail	error	SyntaxError: unexpected character in expression
+general/closures-in-a-loop-condition-see-their-iteration.js	fail	error	SyntaxError: unexpected character in expression
+general/compiling-a-regexp-from-a-literal-leaves-the-other-objects-of-the-literal-alone.js	fail	error	TypeError: not a function
+general/compound-assignment-to-elements-of-a-long-integer-array.js	fail	error	SyntaxError: unexpected character in expression
+general/compound-subtraction-from-elements-subtraction-of-products-and-sums-at-an-offset-index.js	fail	error	SyntaxError: unexpected character in expression
+general/computed-property-store-value-survives-key-conversion.js	fail	error	SyntaxError: unexpected character in expression
+general/computed-super-property-evaluation-order.js	fail	error	SyntaxError: unexpected character in expression
+general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	SyntaxError: unexpected character in expression
+general/concat-of-packed-integer-and-fractional-arrays.js	fail	error	SyntaxError: unexpected character in expression
+general/conditions-compare-isHTMLDDA-with-null-loosely.js	unmeasurable		Error: Error: $262.IsHTMLDDA is not supported by this engine
+general/const-assignment.js	fail	error	SyntaxError: unexpected character in expression
+general/constructor-storage-follows-conditional-property-order-and-prototype-changes.js	fail	error	SyntaxError: unexpected character in expression
+general/constructor-storage-grows-beyond-its-hint-and-survives-a-thrown-construction.js	fail	error	SyntaxError: unexpected character in expression
+general/constructor-storage-remains-independent-through-reentrancy-and-alternate-returns.js	fail	error	SyntaxError: unexpected character in expression
+general/constructors-of-one-function-that-forward-to-init-methods-of-many-classes-nest-and-see-later-changes.js	fail	error	TypeError: cannot modify getter/setter/value kind
+general/constructors-that-forward-their-arguments-to-an-init-method.js	fail	error	SyntaxError: unexpected character in expression
+general/constructors-that-store-their-parameters-with-falsy-defaults-or-construct-nested-instances.js	fail	error	SyntaxError: unexpected character in expression
+general/copying-a-map-or-set-observes-the-adder-getter.js	fail	error	SyntaxError: unexpected character in expression
+general/cross-realm-join-cycle.js	fail	error	SyntaxError: unexpected character in expression
+general/current-realm-array-species-getter-throws-before-splice-mutates.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+general/current-realm-array-species-getter.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+general/current-realm-array-species-inherited-getter.js	fail	error	SyntaxError: unexpected character in expression
+general/current-realm-array-species-is-not-a-constructor.js	fail	error	SyntaxError: unexpected character in expression
+general/current-realm-array-species-value.js	fail	error	SyntaxError: unexpected character in expression
+general/dataview-detached-during-length-conversion.js	fail	error	Expected test to throw error of type TypeError, got ReferenceError: variable 'DataView' is not defined
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	Error: { message: "numeric literal: actual=9007199254740992, expected=9007199254740994" }
+general/delete-of-a-super-property-before-super.js	fail	error	SyntaxError: unexpected character in expression
+general/delete-of-an-optional-chain-whose-last-link-short-circuits.js	fail	error	SyntaxError: invalid lvalue for delete
+general/deleted-properties-and-the-sites-that-read-them.js	fail	error	SyntaxError: unexpected character in expression
+general/deleting-many-properties-keeps-the-order-and-values-of-the-others.js	fail	error	SyntaxError: invalid lvalue
+general/destructuring-assignment-source-survives-assignments.js	fail	error	SyntaxError: unexpected character in expression
+general/destructuring-declaration-source-survives-its-bindings.js	fail	error	SyntaxError: variable name expected
+general/destructuring-source-survives-nested-targets.js	fail	error	SyntaxError: unexpected character in expression
+general/destructuring.js	fail	error	SyntaxError: variable name expected
+general/difference-and-symmetricdifference-while-the-set-changes.js	fail	error	SyntaxError: unexpected character in expression
+general/dollar-substitutions-in-string-replacement.js	fail	error	SyntaxError: unexpected character in expression
+general/empty-counting-loops.js	fail	error	SyntaxError: expecting ','
+general/empty-separator-split-counts-utf-16-units-with-uint32-limits.js	fail	error	SyntaxError: unexpected character in expression
+general/fields-of-a-base-class-are-initialized-before-the-parameters.js	fail	error	SyntaxError: unexpected character in expression
+general/fill-of-holes-and-past-the-elements.js	fail	error	SyntaxError: unexpected character in expression
+general/fill-through-a-setter-on-the-prototype.js	fail	error	TypeError: not a function
+general/fill-with-a-start-that-shrinks-the-array.js	fail	error	TypeError: not a function
+general/flat-with-a-depth-that-grows-the-array.js	fail	error	TypeError: not a function
+general/flatmap-reentry-during-abrupt-close.js	fail	error	SyntaxError: unexpected character in expression
+general/for-in-and-for-of.js	fail	error	SyntaxError: unexpected character in expression
+general/for-of-calls-a-throwing-return-method-once-when-left-normally.js	fail	error	SyntaxError: invalid property name
+general/for-of-close-outside-catch.js	fail	error	SyntaxError: unexpected character in expression
+general/for-of-reports-a-throwing-return-method-when-a-generator-returns.js	fail	error	SyntaxError: invalid property name
+general/for-of-with-two-bindings-observes-replaced-iteration.js	fail	error	SyntaxError: expecting '('
+general/for-of-with-two-bindings-over-entries.js	fail	error	SyntaxError: unexpected character in expression
+general/foreign-lazy-has-instance.js	fail	error	SyntaxError: unexpected character in expression
+general/foreign-promise-await.js	fail	error	SyntaxError: unexpected character in expression
+general/forward-ctor-cache-respects-overridden-apply.js	fail	error	SyntaxError: unexpected character in expression
+general/forward-ctor-polymorphic-shared-prototype.js	fail	error	SyntaxError: unexpected character in expression
+general/forwarded-arguments-with-a-modified-array-iterator-next.js	fail	error	SyntaxError: missing formal parameter
+general/freeze-of-an-object-with-its-own-shape-after-a-cached-store.js	fail	error	TypeError: not a function
+general/function-length-after-deleting-initial-properties.js	fail	error	SyntaxError: unexpected character in expression
+general/function-own-keys-after-a-definition.js	fail	error	TypeError: not a function
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	TypeError: not a function
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	SyntaxError: function name expected
+general/function-own-keys-after-an-assignment.js	fail	error	TypeError: not a function
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	TypeError: not a function
+general/fused-call-return-frame-reuse.js	fail	error	SyntaxError: unexpected character in expression
+general/generator-delegated-return-destructuring.js	fail	error	SyntaxError: unexpected character in expression
+general/generator-nested-return.js	fail	error	SyntaxError: function name expected
+general/generator-return-runs-finally.js	fail	error	SyntaxError: function name expected
+general/generator.js	fail	error	SyntaxError: function name expected
+general/getter-of-caller.js	fail	error	SyntaxError: unexpected character in expression
+general/getters-setters-and-defineproperty.js	fail	error	Error: { message: "Array length: actual=3, expected=2" }
+general/global-declaration-error-order.js	fail	error	SyntaxError: unexpected character in expression
+general/global-let-and-var.js	fail	error	SyntaxError: unexpected character in expression
+general/global-lexical-bindings-throw-before-initialization-on-every-access.js	fail	error	SyntaxError: unexpected character in expression
+general/groupby-with-an-index-accessor-on-array-prototype.js	fail	error	SyntaxError: unexpected character in expression
+general/indexed-appends-call-a-set-trap-of-a-proxy-on-the-prototype-chain-of-arrays.js	fail	error	SyntaxError: unexpected character in expression
+general/indexed-appends-call-an-index-setter-of-array-prototype.js	fail	error	SyntaxError: unexpected character in expression
+general/init-methods-with-falsy-defaults-called-by-constructors-of-one-function.js	fail	error	SyntaxError: unexpected character in expression
+general/instanceof-finds-symbol-hasinstance-on-the-prototype-chain-of-the-constructor.js	fail	error	SyntaxError: unexpected character in expression
+general/instanceof-sees-changes-after-a-cached-check.js	fail	error	SyntaxError: unexpected character in expression
+general/iterator-chunks-and-windows-take-sizes-up-to-2-to-the-32-minus-1.js	fail	error	SyntaxError: unexpected character in expression
+general/iterator-includes-non-number-skip.js	fail	error	SyntaxError: unexpected character in expression
+general/joining-an-appended-string-and-a-prepended-string.js	fail	error	SyntaxError: unexpected character in expression
+general/joining-two-prepended-strings.js	fail	error	SyntaxError: unexpected character in expression
+general/joins-of-arrays-of-strings.js	fail	error	SyntaxError: unexpected character in expression
+general/left-nested-addition-chains-with-assignments-strings-and-objects.js	fail	error	SyntaxError: unexpected character in expression
+general/lengths-of-objects-read-at-a-warm-site.js	fail	error	TypeError: cannot modify getter/setter/value kind
+general/let-per-iteration-and-closures.js	fail	error	SyntaxError: unexpected character in expression
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	error	ReferenceError: variable 'Intl' is not defined
+general/logical-not-of-each-kind-of-value.js	fail	error	SyntaxError: expecting ']'
+general/lone-surrogates-joined-by-concatenation.js	fail	error	SyntaxError: unexpected character in expression
+general/lone-surrogates-joined-by-prepending.js	fail	error	SyntaxError: unexpected character in expression
+general/long-runs-of-holes.js	fail	error	SyntaxError: invalid lvalue
+general/loop-conditions-of-each-kind.js	fail	error	SyntaxError: unexpected character in expression
+general/loose-equality-of-each-kind-of-value.js	fail	error	SyntaxError: expecting ']'
+general/many-top-level-declarations-and-private-names.js	fail	error	SyntaxError: unexpected character in expression
+general/map-and-object-fromentries-read-each-entry-in-order.js	fail	error	SyntaxError: unexpected character in expression
+general/map-and-set-from-arrays-that-repeat-a-hundred-keys.js	fail	error	SyntaxError: unexpected character in expression
+general/map-and-set-from-arrays-with-many-distinct-keys-of-several-kinds-and-duplicates.js	fail	error	SyntaxError: expecting ','
+general/mapped-arguments-for-a-method-called-apply.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+general/mapped-arguments-outlive-the-call.js	fail	error	SyntaxError: function name expected
+general/mapped-arguments-with-a-repeated-parameter-name.js	fail	error	SyntaxError: duplicate argument name
+general/masked-stores-through-a-post-incremented-index.js	fail	error	SyntaxError: unexpected character in expression
+general/math-functions-near-the-ends-of-the-double-range.js	fail	error	TypeError: not a function
+general/math-functions-of-numbers-match-their-general-calls.js	fail	error	SyntaxError: unexpected character in expression
+general/math-subnormal-and-endpoint.js	fail	error	SyntaxError: unexpected character in expression
+general/method-call-on-a-local-keeps-the-object-the-method-was-read-from.js	fail	error	SyntaxError: unexpected character in expression
+general/method-calls-and-property-reads-on-numbers-and-an-object-in-a-loop.js	fail	error	SyntaxError: unexpected character in expression
+general/moving-array-elements-across-runs-of-holes.js	fail	error	SyntaxError: unexpected character in expression
+general/named-properties-of-arrays-array-literals-and-match-results.js	fail	error	SyntaxError: unexpected character in expression
+general/named-properties-on-sliced-packed-arrays.js	fail	error	SyntaxError: unexpected character in expression
+general/nested-bound-function-calls.js	fail	error	SyntaxError: unexpected character in expression
+general/normalize-of-long-runs-of-combining-marks-also-across-the-chunks-of-a-long-string.js	fail	error	TypeError: not a function
+general/normalize-of-normalized-unnormalized-and-ill-formed-strings.js	fail	error	TypeError: not a function
+general/numbers-pushed-at-a-warm-site-keep-their-values.js	fail	error	SyntaxError: unexpected character in expression
+general/numeric-loads-and-loop-steps.js	fail	error	SyntaxError: unexpected character in expression
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	SyntaxError: invalid property name
+general/object-prototype-is-immutable-across-realms.js	fail	error	SyntaxError: unexpected character in expression
+general/object-prototype-tostring-of-primitives.js	fail	error	SyntaxError: expecting ','
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-getter.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+general/object-prototype-tostring-passes-a-wrapper-of-a-primitive-to-a-proxy.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+general/object-spread-copies-enumerable-data-properties-into-an-independent-object.js	fail	error	SyntaxError: invalid property name
+general/object-with-index-keys-filled-from-the-end.js	fail	error	Error: { message: "Values differ: actual=first, expected=0" }
+general/one-line-functions-and-methods-see-inherited-properties-getters-holes-and-changed-globals.js	fail	error	SyntaxError: unexpected character in expression
+general/one-line-methods-that-store-to-this-leave-a-frozen-object-and-a-read-only-property-unchanged.js	fail	error	SyntaxError: unexpected character in expression
+general/one-line-methods-that-test-properties-of-this-against-globals-see-nan-and-a-changed-global.js	fail	error	SyntaxError: unexpected character in expression
+general/optional-chaining-and-nullish.js	fail	error	SyntaxError: unexpected character in expression
+general/order-of-the-constants-of-math.js	fail	error	TypeError: not a function
+general/ordinary-call-reuses-a-constructor-frame.js	fail	error	SyntaxError: unexpected character in expression
+general/own-keys-of-many-scattered-indices-in-ascending-order.js	fail	error	ReferenceError: variable 'Reflect' is not defined
+general/packed-array-elements.js	fail	error	SyntaxError: unexpected character in expression
+general/packed-array-iteration-override.js	fail	error	SyntaxError: unexpected character in expression
+general/padstart-and-padend-of-short-strings.js	fail	error	TypeError: not a function
+general/pending-revoked-promise-handler-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/plain-calls-pass-undefined-as-this-after-a-method-call.js	fail	error	SyntaxError: expecting ';'
+general/pop-with-holes.js	fail	error	SyntaxError: unexpected character in expression
+general/postfix-updates-of-local-variables-convert-once.js	fail	error	SyntaxError: unexpected character in expression
+general/prefix-update-member-base-survives-right-operand.js	fail	error	SyntaxError: unexpected character in expression
+general/prefix-update-operands-convert-once.js	fail	error	SyntaxError: unexpected character in expression
+general/prefix-update-result-survives-a-setter.js	fail	error	SyntaxError: unexpected character in expression
+general/prefix-update-result-survives-destructuring.js	fail	error	SyntaxError: unexpected character in expression
+general/prepended-strings-read-in-every-way.js	fail	error	SyntaxError: expecting ','
+general/prepending-a-lead-surrogate-twice-in-a-template-literal.js	fail	error	SyntaxError: unexpected character in expression
+general/prepending-a-short-string-twice-in-a-template-literal.js	fail	error	SyntaxError: unexpected character in expression
+general/prepending-in-template-literals.js	fail	error	SyntaxError: unexpected character in expression
+general/prepending-non-ascii-strings-while-saving-each-result.js	fail	error	SyntaxError: unexpected character in expression
+general/products-and-sums-of-products-stored-into-elements.js	fail	error	SyntaxError: unexpected character in expression
+general/promise-combinator-element-settlement-return-value.js	fail	error	SyntaxError: unexpected character in expression
+general/promise-job-realm-after-revocation.js	fail	error	SyntaxError: unexpected character in expression
+general/promise-reaction-self-resolution-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/promise-try-callback-order-and-promise-identity.js	fail	error	SyntaxError: unexpected character in expression
+general/properties-added-to-built-in-objects.js	fail	error	TypeError: not a function
+general/properties-of-shapes-of-every-size.js	fail	error	SyntaxError: invalid lvalue
+general/property-store-cache-does-not-add-to-string-primitives.js	fail	error	TypeError: not an object
+general/push-and-unshift-through-a-setter-on-the-prototype-of-a-subclass.js	fail	error	SyntaxError: unexpected character in expression
+general/read-property-before-returning-argument.js	fail	error	SyntaxError: unexpected character in expression
+general/reading-units-and-comparing-a-string-while-prepending-to-it.js	fail	error	TypeError: not a function
+general/regexp-captures-of-a-short-string.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-exec-after-converting-lastindex-recompiles-the-regexp.js	fail	error	TypeError: not a function
+general/regexp-input-after-subclass-match.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-legacy-static-property-order-and-identity.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-literal-offsets-and-result-storage.js	fail	error	Error: { message: "Values differ: actual=😀, expected=null" }
+general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-named-groups-in-replacement-patterns-groups-objects-and-indices.js	fail	error	SyntaxError: invalid group
+general/regexp-replace-with-a-string-leaves-lastindex-and-legacy-properties.js	fail	error	Error: { message: "Values differ: actual=undefined, expected=3" }
+general/regexp-search-restores-lastindex-before-reading-the-index.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	SyntaxError: unexpected character in expression
+general/regexp-unicode-property-wspace.js	fail	error	SyntaxError: invalid escape sequence in regular expression
+general/relational-comparisons-of-strings-follow-utf-16-code-units.js	fail	error	SyntaxError: unexpected character in expression
+general/remainders-of-2-to-the-63-by-a-constant-and-by-a-parameter.js	fail	error	SyntaxError: unexpected character in expression
+general/repeated-deletes-from-one-object.js	fail	error	TypeError: not a function
+general/repeated-reads-with-string-keys-that-are-array-indices.js	fail	error	SyntaxError: unexpected character in expression
+general/repeated-stores-with-string-keys-that-are-array-indices.js	fail	error	SyntaxError: unexpected character in expression
+general/return-before-super-inside-try.js	fail	error	SyntaxError: unexpected character in expression
+general/return-property-after-spread.js	fail	error	SyntaxError: unexpected character in expression
+general/return-property-from-changed-receiver.js	fail	error	SyntaxError: unexpected character in expression
+general/return-value-survives-iterator-close.js	fail	error	SyntaxError: unexpected character in expression
+general/returning-an-array-filled-in-a-loop.js	fail	error	TypeError: not a function
+general/revoked-promise-handler-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/set-methods-call-a-has-method-of-a-set-other-than-the-built-in-one.js	fail	error	SyntaxError: unexpected character in expression
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	SyntaxError: unexpected character in expression
+general/shift-moves-holes.js	fail	error	SyntaxError: unexpected character in expression
+general/shift-of-holes-reads-the-prototype.js	fail	error	SyntaxError: unexpected character in expression
+general/shortest-nondecimal-number-strings.js	fail	error	Error: { message: "Values differ: actual=0.11111111111111111111111111111111112, expected=0.1111111111111111111111111111111112" }
+general/slice-reads-an-inherited-element-in-the-requested-range.js	fail	error	SyntaxError: unexpected character in expression
+general/sloppy-deletes-of-non-configurable-properties-of-arrays-and-string-objects-return-false.js	fail	error	SyntaxError: unexpected character in expression
+general/sort-deletes-every-index-after-the-sorted-values.js	fail	error	SyntaxError: unexpected character in expression
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+general/sparse-array-walk-sees-changes-made-by-the-callback.js	fail	error	TypeError: invalid array subscript
+general/sparse-array.js	fail	error	TypeError: invalid array subscript
+general/spread-and-rest.js	fail	error	SyntaxError: unexpected character in expression
+general/store-to-length-after-an-array-prototype-s-length-is-frozen.js	fail	error	TypeError: not an array
+general/stores-at-the-length-of-an-array-with-room-call-a-setter-of-object-prototype.js	fail	error	Error: { message: "Values differ: actual=6, expected=5" }
+general/stores-at-the-length-of-an-array-with-room.js	fail	error	TypeError: not a function
+general/stores-to-literal-indices.js	fail	error	SyntaxError: unexpected character in expression
+general/strict-deletes-of-non-configurable-properties-of-arrays-and-string-objects-throw-a-typeerror.js	fail	error	SyntaxError: unexpected character in expression
+general/strict-equality-of-each-kind-of-value.js	fail	error	SyntaxError: expecting ']'
+general/string-as-utf-16.js	fail	error	SyntaxError: unexpected character in expression
+general/string-concatenation-conversion-order.js	fail	error	SyntaxError: invalid property name
+general/string-concatenation.js	fail	error	SyntaxError: unexpected character in expression
+general/string-exotic-define-own-property.js	fail	error	SyntaxError: unexpected character in expression
+general/string-of-a-symbol-with-a-lone-surrogate.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+general/string-prefix-and-suffix-at-surrogate-boundaries.js	fail	error	TypeError: not a function
+general/string-range-error-argument-conversion.js	fail	error	SyntaxError: unexpected character in expression
+general/string-raw-joins-a-surrogate-pair-split-across-many-parts.js	fail	error	TypeError: not a function
+general/string-replacement-callback-code-unit-positions.js	fail	error	SyntaxError: invalid lvalue
+general/string-search-at-surrogate-boundaries.js	fail	error	TypeError: not a function
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
+general/sums-of-the-results-of-a-function-that-returns-a-product.js	fail	error	SyntaxError: unexpected character in expression
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	SyntaxError: unexpected character in expression
+general/super-property-in-a-method-that-uses-this-only-through-super.js	fail	error	SyntaxError: unexpected character in expression
+general/switch-compares-the-discriminant-strictly.js	fail	error	SyntaxError: expecting ','
+general/symbols-as-keys.js	fail	error	SyntaxError: invalid property name
+general/template-literal-and-tagged-template.js	fail	error	SyntaxError: unexpected character in expression
+general/template-literal-of-short-strings-and-lone-surrogates.js	fail	error	SyntaxError: unexpected character in expression
+general/template-literals.js	fail	error	SyntaxError: unexpected character in expression
+general/temporal-dead-zone.js	fail	error	SyntaxError: unexpected character in expression
+general/temporal-plaindatetime-truncates-to-months-across-a-leap-day.js	fail	error	SyntaxError: unexpected character in expression
+general/the-heritage-and-computed-keys-of-a-class-are-strict.js	fail	error	SyntaxError: unexpected character in expression
+general/thenable-resolver-self-resolution-realm.js	fail	error	SyntaxError: unexpected character in expression
+general/this-in-sloppy-and-strict-functions.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+general/tofixed-and-toprecision-truncate-their-digit-counts.js	fail	error	SyntaxError: unexpected character in expression
+general/towellformed-of-a-literal-of-a-trail-and-a-lead-surrogate.js	fail	error	TypeError: not a function
+general/two-stores-to-object-prototype-before-its-first-use.js	fail	error	SyntaxError: unexpected character in expression
+general/typed-array-lookup-stops-before-a-proxy.js	fail	error	SyntaxError: unexpected character in expression
+general/typed-array-numeric-properties-at-a-warm-site.js	fail	error	SyntaxError: unexpected character in expression
+general/typed-array-set-overlapping-shared-subarrays.js	fail	error	SyntaxError: unexpected character in expression
+general/typedarray-slice-shrink-and-lastindexof-underflow.js	fail	error	SyntaxError: unexpected character in expression
+general/union-and-symmetricdifference-copy-the-set-after-getting-the-keys-iterator.js	fail	error	SyntaxError: unexpected character in expression
+general/unshift-and-splice-move-holes.js	fail	error	SyntaxError: unexpected character in expression
+general/unshift-and-splice-of-holes-read-the-prototype.js	fail	error	SyntaxError: unexpected character in expression
+general/variables-start-undefined-where-a-previous-call-ran.js	fail	error	SyntaxError: unexpected character in expression
+general/walk-of-a-sparse-array-with-many-indices-sees-indices-added-by-the-callback.js	fail	error	TypeError: invalid array subscript
+general/with-scope-outside-a-block-binding.js	fail	error	SyntaxError: unexpected character in expression
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	SyntaxError: function name expected
+general/yield-delegation.js	fail	error	SyntaxError: function name expected
+general/zero-and-negative-zero-constants-among-many-constants.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/a-cached-global-assignment-does-not-write-a-read-only-property.js	fail	error	Error: { message: "Values differ: actual=4, expected=3" }
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/cached-global-reads-see-a-redefined-or-deleted-property.js	fail	error	TypeError: cannot modify getter/setter/value kind
+global-variables/cached-globals-after-adding-and-deleting-properties.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/cached-globals-see-lexical-declarations-of-later-scripts.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/class-fields-and-cached-sites-on-the-global-object.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/declaration-property-order.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/define-delete-and-prevent-extensions-on-the-global-objects-of-other-realms.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/delete-of-built-in-globals-before-and-after-their-first-read.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/delete-resolves-global-binding.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/each-realm-reads-its-own-global-variables.js	unmeasurable		Error: Error: $262.createRealm is not supported by this engine
+global-variables/enumeration-of-the-global-object.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/read-after-a-global-setter-grows-the-stack.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/single-arg-global-call-fusion.js	fail	error	TypeError: cannot modify getter/setter/value kind
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	SyntaxError: unexpected character in expression
+global-variables/stores-of-values-that-run-no-code-to-accessors-and-uninitialized-bindings.js	fail	error	SyntaxError: unexpected character in expression
+increment-index-reads/counters-that-are-not-numbers-are-converted-once.js	fail	error	SyntaxError: expecting ','
+increment-index-reads/reads-of-int32-elements.js	fail	error	SyntaxError: unexpected character in expression
+increment-index-reads/reads-other-than-elements.js	fail	error	SyntaxError: unexpected character in expression
+increment-index-reads/sums-of-reads-through-three-counters-or-one.js	fail	error	SyntaxError: unexpected character in expression
+increment-index-reads/the-counter-keeps-its-new-value-when-the-read-throws.js	fail	error	Error: { message: "Array length: actual=4, expected=3" }
+increment-index-reads/the-read-sees-the-updated-counter.js	fail	error	Error: { message: "Values differ: actual=2, expected=i=2 j=0" }
+intl-collator-cache/cache-observables.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/comparisons-are-a-consistent-order.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/lone-surrogates.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/long-runs.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/non-ascii-collation.js	fail	error	Expected test to throw error of type RangeError, got ReferenceError: variable 'Intl' is not defined
+intl-collator/numeric-order.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/search-collation.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	SyntaxError: unexpected character in expression
+intl-collator/uppercase-collation.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/format-range-date-only-timezone.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/fractional-second-numbering-system.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/partial-date-ranges.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/range-field-letters.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/regional-day-numbering.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/style-hour-cycle.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/week-year-pattern.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/zero-offset-time-zone-names.js	fail	error	SyntaxError: unexpected character in expression
+intl-datetimeformat/zone-name-through-alias.js	fail	error	SyntaxError: unexpected character in expression
+intl-displaynames/localized-codes.js	fail	error	SyntaxError: unexpected character in expression
+intl-displaynames/non-ascii-codes.js	fail	error	SyntaxError: unexpected character in expression
+intl-durationformat/format-matches-formattoparts.js	fail	error	SyntaxError: unexpected character in expression
+intl-durationformat/localized-units.js	fail	error	SyntaxError: unexpected character in expression
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	ReferenceError: variable 'Intl' is not defined
+intl-listformat/contextual-conjunctions.js	fail	error	SyntaxError: unexpected character in expression
+intl-listformat/format-matches-formattoparts.js	fail	error	SyntaxError: unexpected character in expression
+intl-listformat/long-list.js	fail	error	ReferenceError: variable 'Intl' is not defined
+intl-listformat/surrogate-pair.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	ReferenceError: variable 'Intl' is not defined
+intl-locale/calendar-preferences-are-canonical.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/primitive-options-and-canonical-locale-lists.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/region-overrides-without-region-data.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	ReferenceError: variable 'Intl' is not defined
+intl-locale/supported-time-zones.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/und-hour-cycles.js	fail	error	SyntaxError: unexpected character in expression
+intl-locale/variant-length.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/accounting-approximately-sign.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/ascii-inputs.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/compact-magnitudes.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/compact-pattern-without-digits.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/exponent-directional-rounding.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/format-matches-formattoparts.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/plural-forms.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/trailing-zero-display.js	fail	error	SyntaxError: unexpected character in expression
+intl-numberformat/unit-pattern-without-digits.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/categories-of-select-and-selectrange.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/exact-integer-inputs.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/exponent-directional-rounding.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/fractions-rounded-by-scientific-and-compact-notation.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/range-end-category.js	fail	error	SyntaxError: unexpected character in expression
+intl-pluralrules/values-rounded-to-zero.js	fail	error	SyntaxError: unexpected character in expression
+intl-relativetimeformat/format-matches-formattoparts.js	fail	error	SyntaxError: unexpected character in expression
+intl-relativetimeformat/localized-days-and-hours.js	fail	error	ReferenceError: variable 'Intl' is not defined
+intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	SyntaxError: unexpected character in expression
+intl-segmenter/word-and-grapheme-indices.js	fail	error	SyntaxError: unexpected character in expression
+intl-segmenter/word-like-rule-status.js	fail	error	SyntaxError: unexpected character in expression
+intl-tolocalestring-cache/cache-observables.js	fail	error	TypeError: not a function
+iteration-without-results/async-generator-await-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/borrowed-collection-entries.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/borrowed-helper-next.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/borrowed-helper-return.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/builtin-result-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/exhausted-built-in-iterators-stay-done-and-keep-their-kind.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/generator-reentry-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/generator-result-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/map-entry-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/plain-array-exhaustion-and-abrupt-close.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/plain-array-for-of-close.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/plain-array-from-close.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/skipped-step-error-realm.js	fail	error	SyntaxError: unexpected character in expression
+iteration-without-results/the-next-method-of-another-kind-of-built-in-iterator-throws.js	fail	error	ReferenceError: variable 'Set' is not defined
+iteration-without-results/the-result-that-yield-passes-through-is-read-by-the-loop.js	fail	error	SyntaxError: invalid property name
+iteration-without-results/yield-star-result-getter-resumption.js	fail	error	SyntaxError: unexpected character in expression
+json/a-gap-whose-copies-form-a-pair.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+json/index-keys-and-repeated-index-keys.js	fail	error	Error: { message: "Array[0]: actual=9999999, expected=0" }
+json/parse-after-a-syntax-error.js	fail	error	SyntaxError: unexpected character in expression
+json/parse-escaped-multibyte-chunk-boundary.js	fail	error	SyntaxError: unexpected character in expression
+json/parse-escaped-non-ascii-strings.js	fail	error	SyntaxError: unexpected character in expression
+json/stringify-called-from-tojson.js	fail	error	Error: { message: "Values differ: actual={\\"a\\":{\\"toJSON\\":null},\\"c\\":\\"d\\"}, expected={\\"a\\":\\"[1,\\\\\\"b\\\\\\"]\\",\\"c\\":\\"d\\"}" }
+json/stringify-of-a-deep-chain-of-shared-objects-and-then-of-a-cycle.js	fail	error	SyntaxError: unexpected character in expression
+json/stringify-sees-changes-that-its-calls-make-to-later-objects.js	fail	error	Error: { message: "Values differ: actual=[{\\"v\\":0},{\\"toJSON\\":null},{\\"v\\":1}], expected=[{\\"v\\":0},0,{\\"v\\":\\"g\\"}]" }
+native-calls/a-native-function-called-during-a-native-construction-sees-no-new-target.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/a-native-function-of-another-realm-throws-in-its-realm.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/map-and-set-methods-on-other-receivers.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/math-min-and-max-of-two-arguments.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/number-to-string.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/push-and-pop-on-other-receivers.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/state-of-a-resolve-function-that-is-a-weak-key.js	fail	error	SyntaxError: unexpected character in expression
+native-calls/synchronous-context.js	fail	error	SyntaxError: unexpected character in expression
+object-assign-merge/assign-observables.js	fail	error	SyntaxError: invalid property name
+object-assign/elements-of-the-source.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/getter-mutating-the-source.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/inherited-read-only-property.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/inherited-setter.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/key-order.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/later-source-after-the-target-took-the-shape-of-the-first.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/proto-key.js	fail	error	SyntaxError: unexpected character in expression
+object-assign/target-and-source-without-prototypes.js	fail	error	SyntaxError: unexpected character in expression
+object-freeze-private/freeze-private.js	fail	error	SyntaxError: unexpected character in expression
+promises/allsettled-custom-resolve.js	fail	error	SyntaxError: unexpected character in expression
+promises/any-unrelated-resolve.js	fail	error	SyntaxError: unexpected character in expression
+promises/combinator-then.js	fail	error	SyntaxError: unexpected character in expression
+promises/saved-capability-executor.js	fail	error	SyntaxError: unexpected character in expression
+promises/split-capability.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/a-function-reads-its-own-length-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/cached-prototype-reads-see-the-prototype-grow.js	fail	error	Error: { message: "Values differ: actual=[{},{}], expected=[\\"j1\\",\\"j2\\"]" }
+prototype-reads/forwarded-method-calls-see-changes.js	fail	error	TypeError: cannot modify getter/setter/value kind
+prototype-reads/indexed-property-of-this.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/indices-past-the-end-of-shared-strings-are-inherited.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/megamorphic-read-mutations.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/megamorphic-reads-see-the-current-descriptor.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/number-prototype-cache-keeps-the-primitive-receiver.js	fail	error	TypeError: cannot modify getter/setter/value kind
+prototype-reads/own-property-added-after-a-cached-read.js	fail	error	SyntaxError: unexpected character in expression
+prototype-reads/primitive-prototype-mutations.js	fail	error	SyntaxError: expecting ','
+prototype-reads/sites-shared-by-numbers-and-objects-read-number-prototype.js	fail	error	TypeError: cannot modify getter/setter/value kind
+prototype-reads/string-prototype-mutations.js	fail	error	TypeError: cannot modify getter/setter/value kind
+prototype-reads/strings-read-the-prototypes-of-the-reading-realm.js	fail	error	SyntaxError: unexpected character in expression
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-hit.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/a-proxy-installed-as-a-prototype-after-a-load-site-cached-a-miss.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/a-proxy-installed-as-a-prototype-after-a-store-site-cached-an-addition.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/an-index-store-to-a-primitive-calls-an-inherited-setter.js	fail	error	Error: { message: "Array length: actual=2, expected=1" }
+proxy/appending-to-an-array-whose-prototype-inherits-from-a-proxy.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/class-fields-on-a-proxy-receiver.js	fail	error	SyntaxError: unexpected character in expression
+proxy/for-in-over-a-proxy.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/forwarded-named-read-preserves-the-getter-receiver.js	fail	error	SyntaxError: unexpected character in expression
+proxy/get-trap-defining-a-property-with-a-concatenated-key.js	fail	error	SyntaxError: unexpected character in expression
+proxy/get-trap-defining-a-property-with-a-new-key-and-returning-another-value.js	fail	error	SyntaxError: unexpected character in expression
+proxy/getownpropertydescriptor-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	SyntaxError: unexpected character in expression
+proxy/global-assignment-around-getter.js	fail	error	SyntaxError: unexpected character in expression
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/has-trap-defining-a-property-with-a-new-key-and-reporting-it-missing.js	fail	error	SyntaxError: unexpected character in expression
+proxy/instanceof-with-proxies.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/private-fields-are-no-own-keys.js	fail	error	SyntaxError: unexpected character in expression
+proxy/stores-to-primitives-reach-a-proxy-on-the-prototype-chain.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+proxy/super-property-accesses-with-a-proxy-as-the-prototype-of-the-home-object.js	fail	error	SyntaxError: unexpected character in expression
+reentry/a-using-declaration-reads-the-dispose-method-with-a-getter.js	fail	error	SyntaxError: expecting ';'
+reentry/array-arguments.js	fail	error	SyntaxError: unexpected character in expression
+reentry/array-elements.js	fail	error	SyntaxError: unexpected character in expression
+reentry/collections.js	fail	error	SyntaxError: unexpected character in expression
+reentry/deleting-a-variable-of-a-with-statement-calls-a-trap.js	fail	error	SyntaxError: unexpected character in expression
+reentry/objects.js	fail	error	SyntaxError: unexpected character in expression
+reentry/operators-continue-after-their-operands-call-functions.js	fail	error	SyntaxError: unexpected character in expression
+reentry/regexp.js	fail	error	SyntaxError: unexpected character in expression
+reentry/resizable-buffers.js	fail	error	SyntaxError: unexpected character in expression
+regexp-cache/pattern-and-flags.js	fail	error	SyntaxError: unexpected character in expression
+regexp-literal-lending/a-literal-in-a-loop-after-a-test-getter-is-defined.js	fail	error	SyntaxError: unexpected character in expression
+regexp-literal-lending/assigned-exec.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/assigned-string-prototype-replace.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/assigned-symbol-replace.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+regexp-literal-lending/assigned-test.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/callee-that-is-not-the-string-method.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/method-found-through-a-proxy.js	fail	error	ReferenceError: variable 'Proxy' is not defined
+regexp-literal-lending/method-getter.js	fail	error	TypeError: cannot modify getter/setter/value kind
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	ReferenceError: variable 'Set' is not defined
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	TypeError: string constructor not supported
+regexp-literal-lending/symbol-methods.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+regexp-modified/assigned-exec.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/assigned-symbol-match.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Error: { message: "Values differ: actual=axax, expected=abab" }
+regexp-modified/exec-changed-during-replace.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/length-of-the-result-of-exec.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/own-properties.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/prototype-modified-during-split.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/recompiled-during-replace.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/redefined-flag-getter.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/reentrant-match-all.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/species-constructor.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/species-getter-of-regexp.js	fail	error	SyntaxError: unexpected character in expression
+regexp-modified/subclass.js	fail	error	SyntaxError: unexpected character in expression
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	SyntaxError: invalid regular expression flags
+regexp-non-ascii/exec-from-a-last-index-at-or-past-the-end.js	fail	error	Error: { message: "Values differ: actual=, expected=null" }
+regexp-non-ascii/exec-returns-halves-of-surrogate-pairs.js	fail	error	TypeError: cannot read property '0' of null
+regexp-non-ascii/exec-returns-the-captures-of-a-string-that-is-not-ascii.js	fail	error	Error: { message: "Values differ: actual=, expected=undefined" }
+regexp-non-ascii/large-alternation-dispatch.js	fail	error	SyntaxError: invalid regular expression flags
+regexp-non-ascii/legacy-static-getters.js	fail	error	Error: { message: "Values differ: actual=undefined, expected=é" }
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	SyntaxError: unexpected character in expression
+regexp-result-storage/1-captures.js	fail	error	SyntaxError: unexpected character in expression
+regexp-result-storage/16-captures.js	fail	error	SyntaxError: unexpected character in expression
+regexp-result-storage/captures-after-adding-an-element-and-a-property.js	fail	error	SyntaxError: unexpected character in expression
+regexp-result-storage/legacy-statics-groups.js	fail	error	SyntaxError: unexpected character in expression
+sort/a-permutation-with-an-inconsistent-comparison-function.js	fail	error	SyntaxError: unexpected character in expression
+sort/default-comparison-coercion.js	fail	error	SyntaxError: unexpected character in expression
+sort/short-length-returns-without-element-access.js	fail	error	SyntaxError: unexpected character in expression
+sort/stable-with-a-comparison-function.js	fail	error	SyntaxError: invalid lvalue
+sort/untouched-by-a-throwing-comparison-function.js	fail	error	SyntaxError: unexpected character in expression
+spread-arguments/lone-spread.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/ascii-buffer-boundaries.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/ascii-growth-with-short-and-empty-operands.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/assignments-between-appends.js	fail	error	SyntaxError: invalid lvalue
+string-appends/conversions-and-reads-of-prepends.js	fail	error	SyntaxError: function name expected
+string-appends/conversions-of-appended-values.js	fail	error	SyntaxError: invalid property name
+string-appends/generators-and-async-functions.js	fail	error	SyntaxError: function name expected
+string-appends/hidden-readers-see-every-append.js	fail	error	SyntaxError: direct eval is not supported. Use (1,eval) instead for indirect
+string-appends/non-ascii-cached-length-short-long-sliced.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/prepending-to-local-strings.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/reads-before-appends.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/reads-between-appends-keep-their-values.js	fail	error	SyntaxError: unexpected character in expression
+string-appends/surrogate-seam-inplace.js	fail	error	SyntaxError: unexpected character in expression
+string-mappings/html-attribute-quotes.js	fail	error	SyntaxError: unexpected character in expression
+string-mappings/locale-case.js	fail	error	SyntaxError: unexpected character in expression
+string-mappings/lowercase-final-sigma.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+string-mappings/normalize-combining-marks.js	fail	error	TypeError: not a function
+string-mappings/pad-paths.js	fail	error	SyntaxError: unexpected character in expression
+string-mappings/repeated-fill-alignment.js	fail	error	SyntaxError: unexpected character in expression
+string-mappings/unicode-17-casing.js	fail	error	Error: { message: "Values differ: actual=𖺻, expected=𖺠" }
+string-mappings/uppercase-expansion.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+super-inline/super-observables.js	fail	error	SyntaxError: unexpected character in expression
+tagged-template/member-receiver.js	fail	error	SyntaxError: unexpected character in expression
+tagged-template/optional-member-receiver.js	fail	error	SyntaxError: unexpected character in expression
+tagged-template/with-receiver.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	InternalError: out of memory
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	InternalError: out of memory
+tail-calls/apply-with-a-typed-array.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/apply-with-an-array-like.js	fail	error	TypeError: not an array
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	TypeError: not an array
+tail-calls/call-a-million-deep.js	fail	error	InternalError: out of memory
+tail-calls/call-through-a-bound-function.js	fail	error	InternalError: out of memory
+tail-calls/closure-of-a-per-iteration-binding.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/constructor-and-generator.js	fail	error	SyntaxError: function name expected
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	InternalError: out of memory
+tail-calls/mutual-recursion-a-million-deep.js	fail	error	InternalError: out of memory
+tail-calls/native-function.js	fail	error	ReferenceError: variable 'Reflect' is not defined
+tail-calls/proxy-calls-through-call-apply-and-reflect-apply-of-another-realm.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/spread-arguments-a-million-deep.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	SyntaxError: unexpected character in expression
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	SyntaxError: missing formal parameter
+temporal-calendars/date-add-large-deltas.js	fail	error	SyntaxError: unexpected character in expression
+temporal-calendars/era-replaces-year.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-calendars/field-access-order.js	fail	error	SyntaxError: unexpected character in expression
+temporal-calendars/gregory-bce-year.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-calendars/hebrew-date-fields.js	fail	error	SyntaxError: unexpected character in expression
+temporal-calendars/hebrew-month-day.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-calendars/islamic-calendar-resolution.js	fail	error	ReferenceError: variable 'Intl' is not defined
+temporal-calendars/plainyearmonth-string-limits.js	fail	error	SyntaxError: unexpected character in expression
+temporal-calendars/resolve-fields-missing-leap-month-with-month.js	fail	error	SyntaxError: unexpected character in expression
+temporal-calendars/unknown-era-order.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/computed-own-property-query-on-first-use.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/computed-read-on-first-use.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/date-to-instant.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/delete-now.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/enumerable-property.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/foreign-new-target.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/freeze.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/instant-epoch-nanoseconds.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/locale-string.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/own-property-order.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-namespace/read-after-a-cached-miss-on-an-object-of-its-new-prototype.js	fail	error	SyntaxError: unexpected character in expression
+temporal-namespace/read-after-a-cached-miss.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-time-zones/a-utc-designator-ignores-the-offset-option.js	fail	error	ReferenceError: variable 'Temporal' is not defined
+temporal-time-zones/boundary-date-time-limits.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/iana-dot-segments.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/next-transition-after-the-end-of-a-leap-year.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/nudge-across-skipped-day.js	fail	error	SyntaxError: unexpected character in expression
+temporal-time-zones/transitions-of-a-week-of-daylight-saving-time.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/base64-and-hex-decoding-around-whole-chunks.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/base64-and-hex-round-trip.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/base64-options.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/constant-index-fast-path.js	fail	error	TypeError: not a function
+typed-array/construction-from-arrays-that-start-with-numbers.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/copies-between-shared-and-ordinary-buffers.js	fail	error	SyntaxError: invalid property name
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/element-access.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/immutable-element-descriptors.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/immutable-element-store.js	fail	error	TypeError: not a function
+typed-array/iteration-over-shared-buffers.js	fail	error	SyntaxError: expecting ']'
+typed-array/large-index.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/length.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/little-endian.js	fail	error	SyntaxError: expecting ']'
+typed-array/long-sort.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/out-of-bounds-store-after-an-in-bounds-store.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/search-and-int-join.js	fail	error	SyntaxError: unexpected character in expression
+typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	TypeError: not a function
+typed-array/setfromhex-even-utf-16-length-beyond-capacity.js	fail	error	TypeError: not a function
+typed-array/setfromhex-invalid-unicode-pair-after-writing.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+typed-array/setfromhex-odd-utf-16-length-before-writing.js	fail	error	Error: { message: "Values differ: actual=false, expected=true" }
+typed-array/sort-of-each-integer-element-type.js	fail	error	TypeError: not a function
+typed-array/sort-shared-and-ordinary.js	fail	error	SyntaxError: unexpected character in expression
+typedarray-apply/apply-observables.js	fail	error	TypeError: not an array
+typedarray-subarray/subarray-observables.js	fail	error	SyntaxError: catch variable already exists
+uint8array-decode-into-resizable-views/base64-growth-during-options.js	fail	error	SyntaxError: unexpected character in expression
+uint8array-decode-into-resizable-views/base64-shrink-during-options.js	fail	error	SyntaxError: unexpected character in expression
+uint8array-decode-into-resizable-views/hex-grown-shared-view-partial-write.js	fail	error	SyntaxError: unexpected character in expression
+uri/decoding-across-chunks.js	fail	error	SyntaxError: unexpected character in expression
+uri/encodeuri-safe-prefix.js	fail	error	SyntaxError: unexpected character in expression
+uri/encodeuricomponent-safe-prefix.js	fail	error	SyntaxError: unexpected character in expression
+using/an-error-of-disposing-on-a-break-is-thrown.js	fail	error	SyntaxError: expecting ';'
+using/async-dispose-sync-between-nulls.js	fail	error	SyntaxError: expecting ';'
+using/async-generator-return.js	fail	error	SyntaxError: expecting ';'
+using/break-continue-and-return-dispose-the-resources-they-leave.js	fail	error	SyntaxError: expecting ';'
+using/for-of-disposes-the-binding-before-it-closes-the-iterator.js	fail	error	SyntaxError: invalid property name
+using/return-of-a-generator-disposes-and-an-error-of-disposing-replaces-the-return.js	fail	error	SyntaxError: function name expected
+weak-collections/delete-all-primitives-then-lookup.js	fail	error	SyntaxError: unexpected character in expression
+weak-collections/getorinsertcomputed-checks-the-key-and-the-callback-first.js	fail	error	SyntaxError: unexpected character in expression
+weak-collections/shared-keys.js	fail	error	ReferenceError: variable 'Symbol' is not defined
+weak-collections/three-collections.js	fail	error	ReferenceError: variable 'WeakMap' is not defined
+weak-collections/two-collections-first-deleted-first.js	fail	error	ReferenceError: variable 'WeakMap' is not defined
+weak-collections/two-collections-second-deleted-first.js	fail	error	ReferenceError: variable 'WeakMap' is not defined

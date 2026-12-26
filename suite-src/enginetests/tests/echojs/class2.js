@@ -1,0 +1,34 @@
+/*---
+description: echojs class2.js
+info: source=echojs license=MIT rev=
+includes: [host.js, zoo-assert.js]
+flags: [noStrict]
+---*/
+// generator: esm
+
+class SuperClass {
+    constructor() {
+        console.log("constructing SuperClass");
+    }
+
+    sayHi() {
+        console.log("hi from SuperClass");
+    }
+}
+
+class TestClass extends SuperClass {
+    constructor() {
+        console.log("constructing TestClass");
+        super();
+    }
+
+    sayHi() {
+        console.log("hi from TestClass");
+        super.sayHi();
+    }
+}
+
+let t = new TestClass();
+t.sayHi();
+
+;__ce.end("constructing TestClass\nconstructing SuperClass\nhi from TestClass\nhi from SuperClass\n");

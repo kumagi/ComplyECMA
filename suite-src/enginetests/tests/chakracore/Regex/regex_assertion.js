@@ -1,0 +1,22 @@
+/*---
+description: chakracore Regex/regex_assertion.js
+info: source=chakracore license=MIT rev=
+includes: [host.js, chakra.js]
+flags: [noStrict]
+---*/
+//-------------------------------------------------------------------------------------------------------
+// Copyright (C) Microsoft. All rights reserved.
+// Licensed under the MIT license. See LICENSE.txt file in the project root for full license information.
+//-------------------------------------------------------------------------------------------------------
+
+// This is a variant of the prototype regex for finding CSS classes
+// that was causing problems on CNN.com because it had classes
+// with -'s in their names 
+WScript.Echo("b-b".match(/([\w\-\*]+)\b/));
+
+// Here is a simpler repro of the above:
+WScript.Echo("one two".match(/.*\b/));
+
+// TODO - fix this:
+//WScript.Echo(("a a a aa").match(/([a ]\b)*\b/));
+;__ce.end("b-b,b-b\none two\n");

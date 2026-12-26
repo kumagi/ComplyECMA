@@ -33,9 +33,12 @@ KEEPS = 25          # MiB per 100 steps from which a second, longer look is take
 FLAGS = {
     "beastjs": ["--memory-limit", "3G"],
     "boa": ["--debug-object"],
+    "brimstone": ["--expose-test-262", "--expose-gc", "--annex-b"],
+    "chakracore": ["-test262", "-CollectGarbage"],
     "graaljs": ["--experimental-options", "--js.test262-mode", "--js.ecmascript-version=staging",
                 "--js.temporal", "--js.shadow-realm", "--js.explicit-resource-management", "--vm.Xmx300m"],
     "jillclimb": ["--agents"],
+    "libjs": ["--use-test262-global"],
     "node": ["--no-warnings", "--expose-gc"],
     "nova": ["eval", "-n", "--expose-internals"],
     "quickjsorig": ["--std"],
@@ -43,14 +46,17 @@ FLAGS = {
 }
 # The JVM would rather grow its heap than collect. Go engines without a gc() of their own
 # (Goja, beastjs) get a low GOGC instead, which makes Go collect more often.
+# .NET gets a heap limit like the JVM's (0x12C00000 is 300 MiB).
 ENV = dict(os.environ, PATH=f"{JSE}/node/bin:{JSE}/jre/bin:{os.environ['PATH']}", LC_ALL="C.UTF-8",
-           TZ="UTC", CE_JVM="-Xmx300m", GOGC="20")
+           TZ="UTC", CE_JVM="-Xmx300m", GOGC="20",
+           DOTNET_GCHeapHardLimit="12C00000")
 
 
 def run(engine, source, tmp, name):
     js, peak = f"{tmp}/{name}.{engine}.js", f"{tmp}/{name}.{engine}.kb"
     with open(js, "w") as f:
-        f.write(source)
+        # Brimstone's own print writes nothing.
+        f.write(("print = function (s) { console.log(s); };\n" if engine == "brimstone" else "") + source)
     if engine == "ekuma":
         cmd = ["sh", "-c", 'ulimit -t 60; ulimit -d 3000000; exec "$0" "$@"', f"{JSE}/ekuma/bin/ekuma-run"]
     else:
@@ -59,7 +65,9 @@ def run(engine, source, tmp, name):
     p = subprocess.run([TIME, "-q", "-o", peak, "-f", "%M", "timeout", "-s", "KILL", str(LIMIT), *cmd,
                         *FLAGS.get(engine, []), js], capture_output=True, env=ENV, stdin=subprocess.DEVNULL)
     s = round(time.time() - t, 2)
-    out = (p.stdout + b"\n" + p.stderr).decode("utf8", "replace")
+    # An engine that floods its output would keep the searches below busy for hours.
+    ends = [o if len(o) < 40000 else o[:20000] + b"\n" + o[-20000:] for o in (p.stdout, p.stderr)]
+    out = b"\n".join(ends).decode("utf8", "replace")
     r = {"mb": int(open(peak).read().split()[-1]) // 1024, "s": s, "ok": "DONE" in out}
     os.remove(js)
     if not r["ok"]:

@@ -222,8 +222,7 @@ function escapeString (str)
 if (typeof assertEq == 'undefined')
 {
   var assertEq =
-    function (actual, expected, message)
-    {
+    function (actual, expected, message) {
       function SameValue(v1, v2)
       {
         if (v1 === 0 && v2 === 0)

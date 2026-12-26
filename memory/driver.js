@@ -11,7 +11,7 @@ var collect = (function () {
     function () { gc(); }, function () { $262.gc(); }, function () { Bun.gc(true); },
     function () { std.gc(); }, function () { __gc(); }, function () { $boa.gc.collect(); },
     function () { Kiesel.gc.collect(); }, function () { Duktape.gc(); },
-    function () { java.lang.System.gc(); }];
+    function () { java.lang.System.gc(); }, function () { forceGC(); }, function () { CollectGarbage(); }];
   for (var i = 0; i < ways.length; i++) try { ways[i](); return ways[i]; } catch (e) {}
   return null;
 })();

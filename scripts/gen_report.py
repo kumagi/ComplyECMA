@@ -361,9 +361,13 @@ def load_excluded():
 NO_AGREEMENT = "No engine outside its own project passes it"
 APPROX = "Exact digits of results ECMAScript leaves approximate"
 FAMILY = {"llrt": "quickjs", "beastjs": "quickjs", "quickjs": "quickjs",
-          "quickjsorig": "quickjs", "quickjsoxide": "quickjs", "node": "v8"}
+          "quickjsorig": "quickjs", "quickjsoxide": "quickjs", "node": "v8",
+          "modernc-quickjs": "quickjs", "fastschema-qjs": "quickjs", "hako": "quickjs",
+          "primjs": "quickjs", "mquickjs": "quickjs", "sobek": "goja",
+          "starlingmonkey": "spidermonkey"}
 ORIGIN = {"v8": "v8", "v7": "v7", "quickjs": "quickjs",
-          "spidermonkey-jit": "spidermonkey"}
+          "spidermonkey-jit": "spidermonkey", "primjs": "quickjs",
+          "njs-unit": "njs"}
 MATH_RE = re.compile(r"\bMath\.(?:a?(?:sin|cos|tan)h?|atan2|exp(?:m1)?|log(?:1p|2|10)?|pow|cbrt|hypot)\b")
 DIGITS_RE = re.compile(r"(?:expected|got) <?(-?\d\.\d{8,}(?:e-?\d+)?)>?,? (?:found|expected) <?(-?\d\.\d{8,}(?:e-?\d+)?)")
 
@@ -537,6 +541,20 @@ LIC_FILES = {
     "lumen": "lumen-LICENSE",
     "jillclimb": "jillclimb-LICENSE",
     "ekuma": "ekuma-LICENSE",
+    "ant": "ant-LICENSE",
+    "brimstone": "brimstone-LICENSE",
+    "chakracore": "chakracore-LICENSE",
+    "echojs": "echojs-LICENSE",
+    "jint": "jint-LICENSE",
+    "js_interpreter": "kodjodevf-LICENSE",
+    "lebjs": "lebjs-LICENSE",
+    "libjs": "libjs-LICENSE",
+    "njs": "njs-LICENSE",
+    "otto": "otto-LICENSE",
+    "primjs": "primjs-LICENSE",
+    "SandboxJS": "sandboxjs-LICENSE",
+    "ssrlive/javascript": "ssrlive-LICENSE",
+    "yantra": "yantra-LICENSE",
     "gpl": "GPL-2.0.txt",
     "": "ekuma-LICENSE",
 }

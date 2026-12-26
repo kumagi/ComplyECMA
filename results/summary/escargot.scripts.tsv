@@ -1,0 +1,165 @@
+arguments/annex-b-block-function-arguments.js	fail	error	Values differ: actual=function, expected=object:
+arguments/lexical-declarations-named-arguments.js	fail	error	an eval that declares a var over a let declaration: actual=ok, expected=SyntaxError:
+arguments/mapped-unmap-and-delete.js	fail	error	Values differ: actual=3, expected=33:
+assignment/a-warm-assignment-resolves-a-deleted-global-before-coercion-creates-it.js	fail	error	Array length: actual=2, expected=3:
+assignment/a-warm-destructuring-converts-a-member-target-key-after-the-default.js	fail	error	events[2]: actual=get, expected=expr target:
+assignment/a-warm-logical-assignment-in-with-over-a-proxy-looks-up-the-binding-before-each-access.js	fail	error	Array length: actual=16, expected=14:
+assignment/compound-add-super-instructions.js	fail	error	Values differ: actual=2, expected=1:
+assignment/destructuring-resolves-global-before-getter.js	fail	error	Values differ: actual=false, expected=true:
+assignment/keys-in-variables-are-read-before-the-value.js	fail	error	Values differ: actual=5, expected=3:
+assignment/member-reference-before-getter.js	fail	error	Values differ: actual=undefined, expected=1:
+assignment/strict-global-reference-before-coercion.js	fail	error	Values differ: actual=false, expected=true:
+assignment/unresolvable-name-before-global-lexical.js	fail	error	Values differ: actual=undefined, expected=2:
+date/make-day-large-year.js	fail	error	Values differ: actual=NaN, expected=0:
+date/make-day-month-rounding-order.js	fail	error	Values differ: actual=NaN, expected=1588291200000:
+date/month-carry-is-exact.js	fail	error	RangeError: Date.prototype.toISOString: Invalid Date:
+date/parse-compact-utc-offset.js	fail	error	Date.parse(2009-07-23T00:53:21.001-2400): actual=false, expected=true:
+direct-eval/a-block-level-function-of-eval-code-is-not-hoisted-over-a-lexical-declaration.js	fail	error	SyntaxError: Identifier 'h' has already been declared:
+direct-eval/arguments-in-parameter-defaults.js	fail	error	SyntaxError: Cannot declare arguments in direct eval during parameter initialization:
+direct-eval/block-level-functions-of-direct-and-indirect-eval-code.js	fail	error	SyntaxError: Identifier 'blocked' has already been declared:
+direct-eval/declarations-in-catch-clauses.js	fail	error	Expected an exception:
+direct-eval/hidden-lexical-binding-blocks-function-hoisting.js	fail	error	SyntaxError: Identifier 'x' has already been declared:
+direct-eval/var-redeclares-a-destructured-catch-binding.js	fail	error	Expected test to throw error of type SyntaxError, but did not throw error
+for-in/keys-of-prototypes-between-those-without-any.js	fail	error	Array length: actual=3, expected=4:
+general/10-to-an-integer-power.js	fail	error	Values differ: actual=9.999999999999994e-309, expected=1e-308:
+general/a-block-level-function-is-not-hoisted-onto-a-non-extensible-global-object.js	fail	error	TypeError: Cannot redefine non-configurable property 'g':
+general/a-block-level-function-is-not-hoisted-over-a-lexical-declaration-of-an-earlier-script.js	fail	error	SyntaxError: Identifier 'f' has already been declared:
+general/a-long-chain-of-bound-functions.js	fail	error	Error: Out of memory allocating 188750 bytes (GC heap: 3036037120 bytes, free: 0 bytes, unmapped: 23453696 bytes).
+general/a-map-or-set-made-from-a-long-array-keeps-every-key-in-order.js	fail	timeout	Test timed out
+general/accessor-import-meta.js	fail	error	SyntaxError: Line 54: Unexpected token [
+general/an-elision-in-array-destructuring-does-not-read-the-value-of-the-iterator-result.js	fail	error	Array length: actual=4, expected=3:
+general/anonymous-functions-named-after-keys-known-at-run-time.js	fail	error	Values differ: actual=, expected=a:
+general/async-generator-return-leaves-the-variable-unawaited.js	fail	error	Values differ: actual=[object Promise], expected=1
+general/atomics-notify-wakes-asynchronous-waiters-of-its-index-in-order.js	fail	timeout	Test timed out
+general/atomics-pause-arguments.js	fail	error	TypeError: : illegal first argument:
+general/built-in-constructors-take-the-prototype-of-new-target.js	fail	error	a built-in constructor without a prototype property: actual=function revocable() { [native code] }, expected=[object Map]:
+general/class-bodies-in-sloppy-code-read-and-write-bindings-as-strict-code.js	fail	error	read of a with-scope binding that is gone: actual=no error, expected=ReferenceError:
+general/computed-super-property-evaluation-order.js	fail	error	Array length: actual=10, expected=9:
+general/concat-into-a-species-array-keeps-its-length-until-the-end.js	fail	error	Values differ: actual=2, expected=5:
+general/decimal-numbers-with-more-than-800-digits.js	fail	error	JSON.parse: actual=Infinity, expected=9007199254740994:
+general/delete-of-a-super-property-before-super.js	fail	error	Array length: actual=2, expected=1:
+general/destructuring-declaration-source-survives-its-bindings.js	fail	error	Values differ: actual=undefined, expected=function toFixed() { [native code] }:
+general/destructuring-source-survives-nested-targets.js	fail	error	a nested pattern assigns the source: actual=undefined, expected=4:
+general/function-own-keys-after-a-definition.js	fail	error	Array length: actual=4, expected=6:
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-new-prototype.js	fail	error	Array length: actual=4, expected=6:
+general/function-own-keys-after-a-store-cached-for-an-object-with-the-same-prototype.js	fail	error	Array length: actual=4, expected=6:
+general/function-own-keys-after-an-assignment.js	fail	error	Array length: actual=4, expected=6:
+general/function-own-keys-after-deleting-an-initial-property.js	fail	error	Array length: actual=3, expected=5:
+general/getter-of-caller.js	fail	error	TypeError: cannot convert undefined into object:
+general/global-declaration-error-order.js	fail	error	Values differ: actual=function TypeError() { [native code] }, expected=function SyntaxError() { [native code] }:
+general/locale-resolution-of-a-tag-with-many-variants.js	fail	timeout	Test timed out
+general/nested-bound-function-calls.js	fail	timeout	Test timed out
+general/object-destructuring-assignment-evaluates-property-targets-first.js	fail	error	Array[0]: actual=get a, expected=target a:
+general/order-of-the-constants-of-math.js	fail	error	Array[0]: actual=PI, expected=E:
+general/promise-combinator-element-settlement-return-value.js	fail	error	TypeError: cannot convert undefined into object:
+general/promise-job-realm-after-revocation.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/promise-try-callback-order-and-promise-identity.js	fail	error	Values differ: actual=false, expected=true:
+general/regexp-input-after-subclass-match.js	fail	error	TypeError: Invalid string length:
+general/regexp-legacy-properties-after-cross-realm-exec.js	fail	error	Values differ: actual=second, expected=first:
+general/regexp-legacy-static-property-order-and-identity.js	fail	error	Values differ: actual=input, expected=escape:
+general/regexp-literal-offsets-and-result-storage.js	fail	error	TypeError: cannot convert null into object:
+general/regexp-match-results-made-in-turn-by-two-realms.js	fail	error	Array[4]: actual=indices, expected=groups:
+general/regexp-split-reads-exec-only-in-regexpexec.js	fail	error	Values differ: actual=0, expected=3:
+general/shadowrealm-proxy-traps-get-no-objects-of-the-other-side.js	fail	error	the arguments of an inner apply trap: actual=OUTER, expected=undefined:
+general/shortest-nondecimal-number-strings.js	fail	error	Values differ: actual=314404114120101444444443333322044102313, expected=314404114120102000000000000000000000000:
+general/source-of-a-regexp-with-an-escaped-line-separator.js	fail	error	Values differ: actual=\\ , expected=\\u2028:
+general/string-exotic-define-own-property.js	fail	error	TypeError: Cannot redefine non-configurable property '0':
+general/string-range-error-argument-conversion.js	fail	error	Values differ: actual=valueOfvalueOf, expected=valueOf:
+general/substring-search-for-a-needle-that-collides-with-every-window.js	fail	timeout	Test timed out
+general/super-gets-the-parent-constructor-before-the-arguments-and-checks-it-after.js	fail	error	Values differ: actual=false, expected=true:
+general/thenable-resolver-self-resolution-realm.js	fail	error	Values differ: actual=TypeError, expected=TypeError
+general/typed-array-lookup-stops-before-a-proxy.js	fail	error	unexpected lookup beyond the typed array:
+general/with-scope-resolved-before-a-destructuring-step.js	fail	error	Values differ: actual=undefined, expected=1:
+global-variables/a-warm-strict-logical-assignment-throws-when-the-lookup-removes-the-prototype.js	fail	error	TypeError: can't set prototype of this object:
+global-variables/a-warm-strict-update-uses-the-lexical-binding-that-the-lookup-declares.js	fail	error	TypeError: can't set prototype of this object:
+global-variables/declaration-property-order.js	fail	error	Values differ: actual=false, expected=true:
+global-variables/delete-resolves-global-binding.js	fail	error	TypeError: can't set prototype of this object:
+global-variables/operations-on-a-global-identifier-whose-bindings-change-during-the-operation.js	fail	error	TypeError: can't set prototype of this object:
+global-variables/stores-of-values-that-run-no-code-resolve-the-reference-first.js	fail	error	TypeError: can't set prototype of this object:
+intl-collator/tailoring-defaults-of-thai-and-danish.js	fail	error	Values differ: actual=true, expected=false:
+intl-collator/uppercase-collation.js	fail	error	Values differ: actual=default, expected=phonebk:
+intl-datetimeformat/format-matches-formattoparts.js	fail	error	Values differ: actual=jeudi 1 janvier 1970 à 12:00:00 AM UTC, expected=jeudi 1 janvier 1970 à 12:00:00 UTC:
+intl-datetimeformat/format-range-fractional-second-digits.js	fail	error	fsd=1 sub-100ms collapsed: actual=00:00:00.0 – 00:00:00.0, expected=00:00:00.0:
+intl-datetimeformat/format-range-resolved-pattern.js	fail	error	Values differ: actual=1 – 2, expected=1 – 2:
+intl-datetimeformat/format-range-spec-compliance.js	fail	error	part 0: actual=startRange, expected=endRange:
+intl-datetimeformat/japanese-calendar-years-before-meiji.js	fail	error	Values differ: actual=大化-643年6月17日, expected=西暦1年6月15日:
+intl-datetimeformat/japanese-era-year-digits.js	fail	error	Values differ: actual=٢٠١٩年٥月١日水曜日, expected=令和元年٥月١日水曜日:
+intl-datetimeformat/negative-year-and-minus-sign.js	fail	error	Values differ: actual=٦٠١, expected=؜-٥٧ BE:
+intl-datetimeformat/partial-date-ranges.js	fail	error	month: actual=false, expected=true:
+intl-datetimeformat/range-field-letters.js	fail	error	Values differ: actual=۱۴۰۳ فروردین, expected=فروردین تا خرداد ۱۴۰۳:
+intl-datetimeformat/style-hour-cycle.js	fail	error	ja: actual=1970/1/1木曜日 0:00, expected=1970年1月1日木曜日 0:00:
+intl-datetimeformat/time-zone-names-outside-the-allowlist.js	fail	error	Values differ: actual=undefined, expected=function RangeError() { [native code] }:
+intl-datetimeformat/week-year-pattern.js	fail	error	Values differ: actual=2026, expected=2568:
+intl-displaynames/localized-codes.js	fail	error	Values differ: actual=Chinese (Traditional, Taiwan), expected=Traditional Chinese (Taiwan):
+intl-durationformat/localized-units.js	fail	error	Values differ: actual=1:02:03, expected=1.02.03:
+intl-durationformat/two-digit-hours-only-for-numeric-style.js	fail	error	Values differ: actual=numeric, expected=2-digit:
+intl-listformat/format-matches-formattoparts.js	fail	error	Values differ: actual=0, expected=1:
+intl-locale/best-fit-prefers-a-requested-language.js	fail	error	Values differ: actual=de-u-nu-thai, expected=de-AT-u-nu-thai:
+intl-locale/calendar-preferences-are-canonical.js	fail	error	Array length: actual=4, expected=3:
+intl-locale/region-overrides-without-region-data.js	fail	error	Array[0]: actual=2, expected=7:
+intl-locale/subdivisions-and-unknown-script-and-region-subtags.js	fail	error	Values differ: actual=1, expected=7:
+intl-locale/transformed-extension-duplicate-tkeys.js	fail	error	Values differ: actual=en-u-ca-gregory-ca-hebrew, expected=en-u-ca-gregory:
+intl-locale/und-hour-cycles.js	fail	error	und-001[0]: actual=h12, expected=h23:
+intl-numberformat/accounting-approximately-sign.js	fail	error	Values differ: actual=($1.00), expected=~($1.00):
+intl-numberformat/ascii-inputs.js	fail	error	Values differ: actual=false, expected=true:
+intl-numberformat/compact-auto-grouping-and-bidi-marks-of-unit-and-currency-parts.js	fail	error	Values differ: actual=-9,007TB, expected=-9007TB:
+intl-numberformat/compact-magnitudes.js	fail	error	Values differ: actual=1,2 Mio. %, expected=1,2 Mio. %:
+intl-numberformat/compact-ranges-collapse-a-shared-unit.js	fail	error	Values differ: actual=44–100 тыс., expected=44 тыс. – 100 тыс.:
+intl-numberformat/format-matches-formattoparts.js	fail	error	TypeError: Could not convert BigInt to number:
+intl-numberformat/format-range-no-ambiguous-collapse.js	fail	error	Values differ: actual=3–5 thousand, expected=3 thousand – 5 thousand:
+intl-numberformat/unit-pattern-without-digits.js	fail	error	Values differ: actual=سنتان, expected=‎-سنتان:
+intl-pluralrules/exact-integer-inputs.js	fail	error	Values differ: actual=many, expected=one:
+intl-pluralrules/range-end-category.js	fail	error	Values differ: actual=other, expected=two:
+intl-pluralrules/values-rounded-to-zero.js	fail	error	Values differ: actual=other, expected=many:
+intl-relativetimeformat/format-matches-formattoparts.js	fail	error	RangeError: value is valid in RelativeTimeFormat formatToParts():
+intl-segmenter/segments-cover-the-string-and-containing-finds-each.js	fail	error	Values differ: actual=😀👨‍👩‍👧‍👦, expected=👨‍👩‍👧‍👦:
+iteration-without-results/borrowed-collection-entries.js	fail	error	Values differ: actual=[object Object], expected=[object Object]:
+iteration-without-results/borrowed-helper-next.js	fail	error	borrowed next: yielded result: expected C.Object.prototype, observed B.Object.prototype:
+iteration-without-results/borrowed-helper-return.js	fail	error	borrowed return after first yield: close error: expected C.TypeError.prototype, observed B.TypeError.prototype:
+iteration-without-results/builtin-result-realm.js	fail	error	Values differ: actual=[object Object], expected=[object Object]:
+iteration-without-results/destructure-foreign-collection-entries.js	fail	error	Values differ: actual=key, expected=value:
+promises/allsettled-custom-resolve.js	fail	error	TypeError: cannot convert undefined into object:
+proxy/global-assignment-around-getter.js	fail	error	TypeError: can't set prototype of this object:
+proxy/global-variables-with-a-proxy-on-the-prototype-chain-of-the-global-object.js	fail	error	TypeError: can't set prototype of this object:
+reentry/objects.js	fail	error	Values differ: actual=1, expected=2:
+regexp-literal-lending/other-arguments-converted-by-script-code.js	fail	error	Values differ: actual=1, expected=4:
+regexp-literal-lending/receiver-used-by-script-code.js	fail	error	Values differ: actual=0, expected=4:
+regexp-literal-lending/subject-converted-by-script-code.js	fail	error	Values differ: actual=2, expected=4:
+regexp-literal-lending/symbol-methods.js	fail	error	Values differ: actual=2, expected=4:
+regexp-modified/assigned-exec.js	fail	error	Values differ: actual=true, expected=false:
+regexp-modified/exec-assigned-after-a-new-prototype-property.js	fail	error	Values differ: actual=true, expected=false:
+regexp-modified/exec-changed-during-replace.js	fail	error	Values differ: actual=a[b]ca[b]c, expected=a[b]ca[b][c]:
+regexp-modified/length-of-the-result-of-exec.js	fail	error	Values differ: actual=RangeError: Invalid capture group count in RegExp replace, expected=stop:
+regexp-modified/own-properties.js	fail	error	Values differ: actual=axax, expected=axab:
+regexp-modified/prototype-modified-during-split.js	fail	error	Array[0]: actual=a,b, expected=a:
+regexp-modified/quiet-kernel-decline-no-mutation.js	fail	error	Values differ: actual=2, expected=3:
+regexp-modified/redefined-flag-getter.js	fail	error	Values differ: actual=g, expected=:
+regexp-modified/species-constructor.js	fail	error	Array length: actual=1, expected=2:
+regexp-modified/species-getter-of-regexp.js	fail	error	Array length: actual=1, expected=2:
+regexp-modified/subclass.js	fail	error	Array length: actual=3, expected=6:
+regexp-non-ascii/ascii-pruning-no-hang.js	fail	error	TypeError: cannot convert null into object:
+regexp-non-ascii/repeated-classes-that-ignore-case.js	fail	error	iu: actual=true, expected=false:
+sort/short-length-returns-without-element-access.js	fail	error	TypeError: Cannot redefine non-configurable property '0':
+tail-calls/apply-forwarding-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/apply-that-is-not-function-prototype-apply.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/apply-with-an-array-or-no-array-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/bound-function.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/call-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/call-through-a-bound-function.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/indirect-and-proxy-tail-calls.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/more-arguments-than-the-frame-of-the-caller-holds.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/spread-arguments-a-million-deep.js	fail	error	RangeError: Maximum call stack size exceeded:
+tail-calls/spread-arguments-to-a-value-that-is-not-callable.js	fail	error	Values differ: actual=Callee is not a function object, expected=1 is not a function:
+tail-calls/surplus-arguments-arguments-and-rest-parameters.js	fail	error	RangeError: Maximum call stack size exceeded:
+temporal-calendars/date-add-large-deltas.js	fail	error	TypeError: failed to get value from ICU calendar:
+temporal-calendars/islamic-calendar-resolution.js	fail	error	Values differ: actual=gregory, expected=islamic-tbla:
+temporal-namespace/own-property-order.js	fail	error	Array[0]: actual=ZonedDateTime, expected=Now:
+temporal-time-zones/differences-across-a-dst-fallback.js	fail	error	RangeError: date time is out of range of ECMAScript representation:
+temporal-time-zones/differences-across-repeated-time-transitions.js	fail	error	RangeError: Invalid Duration value:
+temporal-time-zones/differences-across-the-pacific-apia-dateline-jump.js	fail	error	in hours: actual=-P1DT1H, expected=-PT1H:
+temporal-time-zones/factory-is-not-a-time-zone.js	fail	error	ZonedDateTime.from: actual=false, expected=true:
+temporal-time-zones/iana-dot-segments.js	fail	error	RangeError: ToTemporalDate needs ISO Date string:
+typed-array/dataviews-of-an-empty-immutable-buffer-and-a-shrunk-buffer.js	fail	error	TypeError: Callee is not a function object:
+typed-array/immutable-element-descriptors.js	fail	error	TypeError: Callee is not a function object:
+typed-array/immutable-element-store.js	fail	error	TypeError: Callee is not a function object:
+typed-array/searches-for-negative-and-out-of-range-numbers.js	fail	error	Values differ: actual=1, expected=-1:

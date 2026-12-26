@@ -30,29 +30,40 @@ var __ce = (function () {
   }
   ce.Error = Test262Error;
   // Keep pristine copies: tests patch these on purpose.
-  var Str = String, P = typeof Promise === "function" ? Promise : null;
+  var Str = String, Obj = Object, P = typeof Promise === "function" ? Promise : null;
   var then = P && P.prototype.then, call = Function.prototype.call;
   var dp = Object.defineProperty, apply = Function.prototype.apply;
   var sIndexOf = Str.prototype.indexOf, sSlice = Str.prototype.slice, sCode = Str.prototype.charCodeAt;
   // Tests redefine Array.prototype indices, String.prototype methods and
   // RegExp internals on purpose, so the harness's own bookkeeping uses only
   // defineProperty, the copies above and no regular expressions.
+  // DMDScript has no defineProperty; that of Micro QuickJS and js_interpreter loses array elements.
+  var defines = false;
+  try { var probe = []; dp(probe, 0, { value: 1, writable: true, enumerable: true, configurable: true }); defines = probe[0] === 1; } catch (e6) {}
   function add(arr, v) {
     var n = arr.length;
-    dp(arr, n, { value: v, writable: true, enumerable: true, configurable: true });
+    if (defines) dp(arr, n, { value: v, writable: true, enumerable: true, configurable: true });
+    else arr[n] = v;
     if (arr.length === n) arr.length = n + 1;  // muJS does not grow it
   }
-  function find(s, sub, from) { return call.call(sIndexOf, s, sub, from || 0); }
-  function cut(s, a, b) { return b === undefined ? call.call(sSlice, s, a) : call.call(sSlice, s, a, b); }
+  // Dart's js_interpreter has no Function.prototype.call.call.
+  var indirect = false;
+  try { indirect = call.call(sSlice, "abc", 1) === "bc"; } catch (e0) {}
+  function find(s, sub, from) { return indirect ? call.call(sIndexOf, s, sub, from || 0) : s.indexOf(sub, from || 0); }
+  function cut(s, a, b) {
+    if (!indirect) return b === undefined ? s.slice(a) : s.slice(a, b);
+    return b === undefined ? call.call(sSlice, s, a) : call.call(sSlice, s, a, b);
+  }
   function swap(s, from, to) {
     var out = "", i = 0, j;
     while ((j = find(s, from, i)) >= 0) { out += cut(s, i, j) + to; i = j + from.length; }
     return out + cut(s, i);
   }
+  function runTimer(t) { if (indirect) call.call(apply, t.fn, undefined, t.args); else t.fn.apply(undefined, t.args); }
   function trimEnd(s) {
     var n = s.length, c;
     while (n > 0) {
-      c = call.call(sCode, s, n - 1);
+      c = indirect ? call.call(sCode, Obj(s), n - 1) : s.charCodeAt(n - 1);
       if (!(c === 32 || (c >= 9 && c <= 13) || c === 160 || c === 0x1680 || (c >= 0x2000 && c <= 0x200a) ||
           c === 0x2028 || c === 0x2029 || c === 0x202f || c === 0x205f || c === 0x3000 || c === 0xfeff)) break;
       n--;
@@ -68,9 +79,17 @@ var __ce = (function () {
   ce.add = add;
   ce.def = function (name, value) {
     try { dp(g, name, { value: value, writable: true, enumerable: false, configurable: true }); }
-    catch (e) { g[name] = value; }
+    catch (e1) { g[name] = value; }
+    // sval and LightJS look global names up somewhere else than in the global object.
+    if (name === "print" && typeof print !== "undefined" && print !== value) print = value;
+    if (name === "console" && typeof console !== "undefined" && console !== value) console = value;
   };
   var def = ce.def;
+  // The same for a helper that the test may bring itself: its functions are hoisted, so
+  // they are there already.
+  ce.give = function (name, value) {
+    if (typeof g[name] !== "function") def(name, value);
+  };
   function capture() {
     var s = "";
     for (var i = 0; i < arguments.length; i++) s += (i ? " " : "") + Str(arguments[i]);
@@ -129,7 +148,7 @@ var __ce = (function () {
     var r = $262.createRealm(), w = r.global;
     var put = function (k, v) {
       try { dp(w, k, { value: v, writable: true, enumerable: false, configurable: true }); }
-      catch (e) { try { w[k] = v; } catch (e2) {} }
+      catch (e3) { try { w[k] = v; } catch (e4) {} }
     };
     put("print", capture);
     put("gc", nothing);
@@ -176,7 +195,7 @@ var __ce = (function () {
   ce.end = function (expected, done) {
     if (!done) {
       // Synchronous tests still get their timers (none of them need jobs).
-      for (var t; (t = nextTimer());) call.call(apply, t.fn, undefined, t.args);
+      for (var t; (t = nextTimer());) runTimer(t);
       var bad = ce.check(expected);
       if (bad) throw new ce.Error(bad);
       return;
@@ -194,12 +213,12 @@ var __ce = (function () {
         var t = nextTimer();
         if (!t) { finish(); return; }
         idle = 0;
-        try { call.call(apply, t.fn, undefined, t.args); }
-        catch (e) { add(ce.fails, "in timer: " + Str(e && e.message || e)); }
+        try { runTimer(t); }
+        catch (e5) { add(ce.fails, "in timer: " + Str(e5 && e5.message || e5)); }
       }
       var p = new P(function (r) { r(); });
       dp(p, "constructor", { value: undefined });
-      call.call(then, p, step);
+      if (indirect) call.call(then, p, step); else p.then(step);
     };
     step();
   };

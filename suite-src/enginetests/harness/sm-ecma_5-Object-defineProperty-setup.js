@@ -486,18 +486,12 @@ function mapTestDescriptors(filter)
       desc[field] = value;
   }
 
-  VALUES.forEach(function(value)
-  {
-    GETS.forEach(function(get)
-    {
-      SETS.forEach(function(set)
-      {
-        ENUMERABLES.forEach(function(enumerable)
-        {
-          CONFIGURABLES.forEach(function(configurable)
-          {
-            WRITABLES.forEach(function(writable)
-            {
+  VALUES.forEach(function(value) {
+    GETS.forEach(function(get) {
+      SETS.forEach(function(set) {
+        ENUMERABLES.forEach(function(enumerable) {
+          CONFIGURABLES.forEach(function(configurable) {
+            WRITABLES.forEach(function(writable) {
               desc = {};
               put("value", value);
               put("get", get);
