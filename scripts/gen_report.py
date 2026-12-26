@@ -437,7 +437,14 @@ HINT_SKIP_RE = re.compile(
     r"copyright|license|SPDX|@license|all rights reserved|redistribution|"
     r"warranty|http://|https://|^\s*//\s*\||^\s*//\s*@|^\s*//\s*Flags?:|"
     r"^\s*//\s*MODULE|^\s*//\s*jit\||^\s*//\s*no-|^\s*//\s*cat |"
-    r"^\s*\*|^\s*$", re.I)
+    r"^\s*\*|^\s*$|"
+    r"^flags?\s*:|^-[a-z]+:|"                                   # options for the engine's own shell
+    r"-\*-|indent-tabs-mode|^vim?:|^\|(jit-test|reftest)\||"   # settings of editors and test runners
+    r"^Unless required by applicable|^This Source Code Form|"
+    r"^(generator|contributors?|date|author|binary|filename)\s*:|^@\w+|<\S+@\S+>", re.I)
+LICENSE_RE = re.compile(r"Redistribution and use in source.*?SUCH\s+DAMAGE\.?|"      # BSD, then Apache
+                        r"Licensed under the Apache License.*?limitations\W+under\W+the\W+License\.?", re.S)
+RULE_RE = re.compile(r"^[-=*#/~_\s]{4,}|[-=*#/~_\s]{4,}$")   # lines drawn around a comment
 
 
 def parse_front_matter(text):
@@ -454,7 +461,7 @@ def parse_front_matter(text):
 
 def hint_of(body):
     """First meaningful comment line — a one-line 'what this tests' hint."""
-    for line in body.split("\n")[:60]:
+    for line in LICENSE_RE.sub("", body[:20000]).split("\n")[:60]:
         s = line.strip()
         if not s:
             continue
@@ -466,6 +473,7 @@ def hint_of(body):
             t = s.lstrip("*").strip()
         else:
             break  # reached code
+        t = RULE_RE.sub("", t).removeprefix("SUMMARY: ")
         if len(t) >= 12 and not HINT_SKIP_RE.search(t):
             return t[:160]
     return ""
